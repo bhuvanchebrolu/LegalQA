@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_031",
+  "question": "I Was Not Able To Pay School Fee As I Had Lost Job Covid School Is Not Providing 10th Class Report Card And Tc What I Can Do",
+  "answer": "The situation you're describing involves a dispute over the payment of a scholarship and related issues, which appears to be a legal matter rather than a school administrative issue. However, I can provide some general advice that might be helpful in your situation:\n\n1. **Documentation**: Gather all relevant documents and evidence that support your claim. This includes any proof of your job loss, any correspondence with the school regarding the 10th class report card and TC, and any receipts or records related to your scholarship.\n\n2. **Contact the School Administration**: Reach out to the school administration to discuss your situation. They may be able to provide you with a 10th class report card and TC, or they might have a process for addressing your financial difficulties.\n\n3. **Seek Legal Advice**: Given the complexity of your situation, it might be advisable to consult with a legal professional who can provide tailored advice based on the specific details of your case. They can help you understand your rights and the best course of action.\n\n4. **Documentation of Financial Hardship**: If you are facing financial hardship due to the loss of your job, you might consider providing documentation to support this claim. This could include recent pay stubs, unemployment benefits information, or any other relevant financial documents.\n\n5. **Contact the School Development Committee**: If the school administration is not able to resolve the issue, you might consider reaching out to the School Development Committee. They may have the authority to address your concerns and provide you with the necessary documents.\n\n6. **Consider Mediation**: Sometimes, mediation can be a helpful process to resolve disputes. You might consider seeking the assistance of a mediator who can help facilitate a resolution between you and the school.\n\nRemember, the specific legal advice you need will depend on the laws and regulations in your area, as well as the specific details of your situation. It's important to seek professional legal advice to ensure you are fully informed and protected.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 870,
+  "eval_count": 390,
+  "answer_char_count": 2099,
+  "generation_time_seconds": 83.504,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3509__chunk_00003",
+      "source_filename": "doc_3509.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.344622,
+      "question_id": "ts2_q_031"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2901__chunk_00001",
+      "source_filename": "doc_2901.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.350409,
+      "question_id": "ts2_q_031"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_018",
+  "question": "Sir, What Is Required To Be Done To Get Anticipatory Bail Or In Ipc 354 B Case, What Is The Maximum Cost To Get Anticipatory Bail Or In How Many Days Can Anticipatory Bail Be Obtained",
+  "answer": "Based on the context provided, the process and requirements for obtaining anticipatory bail under Section 438 of the Code of Criminal Procedure (CrPC) 1973 involve several steps:\n\n1. **Application**: The appellant (the person seeking bail) must file an application for anticipatory bail before the Sessions Judge.\n2. **Hearing**: The Sessions Judge will hear the application and consider the arguments of both the appellant and the Public Prosecutor.\n3. **Decision**: The Sessions Judge may grant or deny the application. If granted, the judge will set conditions for the bail, which can include monetary bail, sureties, and other conditions.\n4. **Appeal**: If the High Court overturns the decision, the appellant can appeal to a higher court.\n\nRegarding the cost and time involved:\n\n- **Cost**: The cost of obtaining anticipatory bail can vary depending on the jurisdiction and the specific circumstances of the case. In this case, the appellant was granted Rs. 5,000 in cash bail and two sureties of Rs. 2,500 each. The High Court also imposed a condition for the appellant to attend the police station once a week for eight weeks.\n- **Time**: The process can take several months to complete. From the initial application to the final decision, it can take several months, depending on the court's schedule and the complexity of the case.\n\nIn summary, the maximum cost to get anticipatory bail can be substantial, including the initial bail amount, sureties, and any additional conditions. The process can take several months to complete.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 800,
+  "eval_count": 324,
+  "answer_char_count": 1540,
+  "generation_time_seconds": 67.162,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4384__chunk_00001",
+      "source_filename": "doc_4384.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.209834,
+      "question_id": "ts2_q_018"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2356__chunk_00010",
+      "source_filename": "doc_2356.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 10,
+      "distance": 0.220323,
+      "question_id": "ts2_q_018"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_027",
+  "question": "I Had Confess My Crime In Juvenile Court And Got Punishment Of 1 Year Probation And 20000 Fine...i Want To Know That Can I Join Police Or Other Government Jobs",
+  "answer": "Based on the information provided, you have been convicted of a crime and have served a period of probation and a fine. The Probation of Offenders Act, 1958, allows for the benefit of probation for certain offenders, which may mitigate the impact of your conviction on your suitability for government service. \n\nHowever, the decision to allow you to join the police or other government jobs will ultimately be made by the Screening Committee. They will consider your case in the context of the Probation of Offenders Act and the other factors mentioned in the guidelines, such as the nature of the offense, the circumstances of your conviction, and any extenuating circumstances.\n\nGiven that you have already served a period of probation, it is likely that the Screening Committee will consider your suitability for government service. However, the final decision will depend on the specific circumstances of your case and the judgment of the Screening Committee.\n\nIt is advisable to provide the Screening Committee with all relevant details and documentation related to your conviction and the probation period. This might include your conviction order, the probation order, and any other relevant information that could support your suitability for government service.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 774,
+  "eval_count": 231,
+  "answer_char_count": 1270,
+  "generation_time_seconds": 56.594,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2226__chunk_00165",
+      "source_filename": "doc_2226.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 165,
+      "distance": 0.339716,
+      "question_id": "ts2_q_027"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4199__chunk_00015",
+      "source_filename": "doc_4199.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 15,
+      "distance": 0.358232,
+      "question_id": "ts2_q_027"
+    }
+  ]
+}

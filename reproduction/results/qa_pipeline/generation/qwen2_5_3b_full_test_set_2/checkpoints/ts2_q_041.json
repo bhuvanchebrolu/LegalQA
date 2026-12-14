@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_041",
+  "question": "If A Married Man Working In Central Govt. Job In The Name Of Love And Relation Do Home Sex With A Man And Ghost Him After Some Time. Then What To Do?",
+  "answer": "Based on the context provided, it seems that the scenario you're describing involves a married man engaging in sexual relations with another man, which is illegal and unethical. The law in India, as per Section 377 of the Indian Penal Code, criminalizes consensual homosexual acts between adults. However, the law does not apply retroactively, meaning that past actions cannot be prosecuted if they were legal at the time they were committed.\n\nGiven this context, here are some steps you could consider:\n\n1. **Seek Legal Advice**: Consult with a legal expert who specializes in family law and criminal law. They can provide you with a comprehensive understanding of your rights and the legal implications of your situation.\n\n2. **Document Everything**: Keep all communications, including emails, messages, and any other forms of documentation, as evidence. This can be crucial in any legal proceedings.\n\n3. **Seek Support**: Consider seeking support from friends, family, or professional counselors. Dealing with such a situation can be emotionally challenging, and support can help you navigate through it.\n\n4. **Consider Mediation**: If you believe mediation might help resolve the issue amicably, you could explore that option. However, it's important to ensure that any agreement reached is legally binding and protects your rights.\n\n5. **Consult with a Family Law Attorney**: If you are concerned about the impact on your marriage and the potential for legal action, consulting with a family law attorney can provide you with guidance on how to proceed.\n\n6. **Report to the Police**: If you feel that the actions of the married man are a violation of your rights and you believe that the law should be enforced, you can report the incident to the police. However, it's important to ensure that you have all the necessary evidence and documentation to support your case.\n\nRemember, the law in India does not recognize consensual homosexual acts as crimes, but it does not provide immunity from other forms of legal action or consequences. It's important to navigate this situation with the help of legal professionals and to consider the broader implications for your personal and professional life.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 769,
+  "eval_count": 421,
+  "answer_char_count": 2203,
+  "generation_time_seconds": 78.201,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4571__chunk_00172",
+      "source_filename": "doc_4571.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 172,
+      "distance": 0.338483,
+      "question_id": "ts2_q_041"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_825__chunk_00016",
+      "source_filename": "doc_825.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 16,
+      "distance": 0.363871,
+      "question_id": "ts2_q_041"
+    }
+  ]
+}

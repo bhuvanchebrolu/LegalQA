@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_031",
+  "question": "I Was Not Able To Pay School Fee As I Had Lost Job Covid School Is Not Providing 10th Class Report Card And Tc What I Can Do",
+  "answer": "The scenario you've described involves a different set of circumstances than the legal context provided earlier. The earlier context pertained to a school scholarship dispute and disciplinary action against a respondent. The current situation you're describing involves financial difficulties related to a job loss and school-related issues.\n\nGiven your situation, here are some steps you can consider:\n\n1. **Contact the School Authorities**: Reach out to the school administration to explain your situation. They may be able to provide some relief or alternative solutions, such as waiving the fee or providing a deferred payment plan.\n\n2. **Seek Assistance from Financial Aid Programs**: Many schools and educational institutions have financial aid programs for students who are facing financial hardships. You can inquire about these programs to see if you qualify for any assistance.\n\n3. **Documentation**: Gather all relevant documents and information that can support your case. This might include proof of job loss, any financial hardship documentation, and any other relevant documents.\n\n4. **Legal Advice**: If you feel that your rights are being violated, you might consider seeking legal advice. A lawyer can help you understand your rights and the best course of action to resolve your situation.\n\n5. **Community Support**: Sometimes, community support groups or local charities can offer assistance. They might be able to provide financial aid or other forms of support.\n\n6. **School Policy**: Review the school's policies and procedures regarding financial difficulties and job loss. They might have specific guidelines or procedures in place to assist students in such situations.\n\nRemember, it's important to communicate clearly and professionally with the school authorities. Providing them with all the necessary information and support can help them understand your situation better and find a solution that works for both parties.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 803,
+  "eval_count": 340,
+  "answer_char_count": 1950,
+  "generation_time_seconds": 66.109,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3509__chunk_00003",
+      "source_filename": "doc_3509.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.344622,
+      "question_id": "ts2_q_031"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1037__chunk_00009",
+      "source_filename": "doc_1037.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.3901,
+      "question_id": "ts2_q_031"
+    }
+  ]
+}

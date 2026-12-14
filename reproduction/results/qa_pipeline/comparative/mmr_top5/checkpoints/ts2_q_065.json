@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_065",
+  "question": "I Have Got A Link While Browsing Like Women Seeking Men, And Accidentally Clicked And It Has Taken Me To Other Website. There It Shows Contact Number For Services And When I Texted Them It's A Call Girl Service. Need To Pay Some Amount To Book Service I Paid, Sent Got Location They Shared, I Went There They Asked Me To Pay The Full Amount To Let Me Know The Flat Number, After Paying She Blocked Me, I Said After Coming To Your Flat I Will Amount And They Are Saying Only After Payment And Gave The Apartment Floor Number Also But Not The Flat Number, Can I Report This To Police Will Be Punished For This",
+  "answer": "I understand you've encountered a situation where you've been contacted by someone claiming to be a call girl service, and you've been asked to pay a fee to proceed. This is a serious matter involving fraud and harassment. Here are some steps you can take:\n\n1. **Document Everything**: Keep a record of all communications, including screenshots of the website, messages, and any contact details provided. This will be crucial for any legal action you might take.\n\n2. **Report to the Police**: Yes, you should report this to the police. The police can investigate the matter and take appropriate action. It is important to report such incidents to ensure that the perpetrators are held accountable.\n\n3. **Contact the Internet Crime Complaint Center (IC3)**: IC3 is a service provided by the United States Department of Justice. They can provide guidance and help you file a report. You can reach out to them at [www.ic3.gov](http://www.ic3.gov).\n\n4. **Report to Relevant Authorities**: In India, you can report such incidents to the local police station. You can also report to the Telecom Regulatory Authority of India (TRAI) if the issue involves telecommunications fraud.\n\n5. **Legal Advice**: Consider seeking legal advice from a lawyer who specializes in cybercrime and fraud. They can provide you with more tailored advice and help you understand your rights and options.\n\n6. **Avoid Further Communication**: Do not respond to any further communications from the service provider. This could escalate the situation and potentially lead to more harassment or financial loss.\n\n7. **Protect Your Personal Information**: Be cautious about sharing your personal information, especially your location, with anyone you do not trust. This can help prevent further incidents.\n\nBy taking these steps, you can help protect yourself and ensure that the perpetrators are held accountable for their actions.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1775,
+  "eval_count": 368,
+  "answer_char_count": 1898,
+  "generation_time_seconds": 81.671,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7091__chunk_00006",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 6,
+      "distance": 0.316619,
+      "question_id": "ts2_q_065"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4077__chunk_00006",
+      "source_filename": "doc_4077.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.368484,
+      "question_id": "ts2_q_065"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_2073__chunk_00005",
+      "source_filename": "doc_2073.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.339739,
+      "question_id": "ts2_q_065"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2183__chunk_00014",
+      "source_filename": "doc_2183.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 14,
+      "distance": 0.373091,
+      "question_id": "ts2_q_065"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_3707__chunk_00002",
+      "source_filename": "doc_3707.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.324213,
+      "question_id": "ts2_q_065"
+    }
+  ]
+}

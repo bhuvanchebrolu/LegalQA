@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_047",
+  "question": "A Boy In My Near By Place Used To Stalked Me While My Studying 8th Standard....due To False Friendship I Too Talked With Him Unknowingly At That Tender Age...but My Parents Found Out That And Fought With His House...and We Stopped Talking...but After Two Years He Got My Contact Number Somewhere Else..and Contacted Me...at This Time ...he Spoke With Me For Some Days And Without Any Reason He Blocked Me In Social Media And All Sort Of Thhings And Went Out...the Same Thing Continue After Two Years...and In The Year Of 2021 He Joined In Indian Army ...at The Year Of 2022 In The Month Of January After Completing His Training...he Got My Number Somewhere And Used To Call Me Always Eventhough I Blocked Him...and At Once I Called Hi Back And Explained...i Dont Have Much Maturity At That Time So I Talked With You...but Now I Have Some Bit Of Maturity And Said That It Wont It Work It Out And Dont Disturb Me...but He Didnt Leave Me...he Ued To Call Again And Again Daily....and At Some Point I Too Accepted His Love...because Even After These Much Of Years He Searched And Returned Backed To Me...i Had Been Emotionally Fooled....one Day He Said That If We Have Physical Relationship No One Even Can Separate Us...but I Refused To That...he Used To Force Me For A Long Time..but I Refused All Time...one Day While We Went Out For An Outing...he Forcefully Made Me To Have An Intimate Relationship...i Cant Resist Him...as He Was Very Much Violent At That Time...now He Is Saying That I Cant Marry You As We Are Belonging To Different Community And My Family Wont Accept This...i Dont Know What To Do..since I Was Studying...i Have Been Undergoing A Sever Mental Depression And Agony",
+  "answer": "It sounds like you are in a very difficult and emotionally challenging situation. It's important to seek professional legal and psychological help to navigate this complex and sensitive matter. Here are some steps you might consider:\n\n### Legal Advice\n1. **Consult a Lawyer**: Given the circumstances, it would be wise to consult a lawyer who specializes in family law and matrimonial disputes. They can provide you with legal advice and help you understand your rights and options. They can also help you draft a legal document if you decide to end the relationship or seek a restraining order.\n\n2. **Restraining Order**: If you are in immediate danger, you can seek a restraining order to prevent further contact. This can be done through the legal system.\n\n3. **Community Relations**: If you decide to proceed with a marriage, you should ensure that both parties are of the same community. If your family is not accepting of the relationship, you might need to address this with your lawyer.\n\n### Psychological Support\n1. **Therapy**: Engaging in therapy can be very helpful. A therapist can provide you with emotional support and help you process your feelings and experiences. They can also provide strategies to cope with the stress and anxiety you are experiencing.\n\n2. **Support Groups**: Joining a support group for individuals who have experienced similar situations can provide you with a sense of community and understanding.\n\n### Practical Steps\n1. **Document Everything**: Keep a record of all communications, including dates, times, and content. This can be crucial for legal proceedings.\n\n2. **Safety Plan**: Develop a safety plan to ensure your safety. This might include changing your phone number, avoiding places where you might encounter him, and having a trusted friend or family member who can assist you.\n\n### Communication\n1. **Clear Communication**: If you decide to continue the relationship, it's important to have clear and open communication. Make sure you both understand each other's boundaries and expectations.\n\n2. **Professional Guidance**: Seek guidance from professionals who can help you navigate this complex situation. They can provide you with the support and advice you need to make informed decisions.\n\n### Final Thoughts\nIt's important to prioritize your mental and emotional well-being. Seeking help from professionals can provide you with the support you need to navigate this challenging situation. Remember, you are not alone, and there are resources available to help you.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1109,
+  "eval_count": 476,
+  "answer_char_count": 2521,
+  "generation_time_seconds": 114.776,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3371__chunk_00004",
+      "source_filename": "doc_3371.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.237656,
+      "question_id": "ts2_q_047"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_173__chunk_00049",
+      "source_filename": "doc_173.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 49,
+      "distance": 0.264379,
+      "question_id": "ts2_q_047"
+    }
+  ]
+}

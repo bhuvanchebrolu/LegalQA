@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_014",
+  "question": "A Girl Is Threatening To Implicate Me In A False Case..can I Apply For Anticipatory Bail...what Do I Need To Write In The Application For Anticipatory Bail...because I Don't Know In Which Case The Girl Is Threatening To Implicate.. That Girl Can Implicate Me In Any Non-bailable Case... Please Help Me",
+  "answer": "Based on the context provided, you can apply for anticipatory bail if you believe you have a reasonable belief that you may be arrested for a non-bailable offense. The key points to include in your application for anticipatory bail are:\n\n1. **Reasonable Belief**: You must demonstrate that you have a reasonable belief that you may be arrested for a non-bailable offense. This belief must be founded on reasonable grounds, not just vague or general allegations.\n\n2. **Specific Case**: You need to specify the type of non-bailable offense you are concerned about. Since the girl is threatening to implicate you in a false case, you should mention that you are concerned about being implicated in a false case, which could be a non-bailable offense.\n\n3. **Reasons for Anticipatory Bail**: You should explain why you believe you need anticipatory bail. This could include your concerns about being influenced, induced, or coerced by the girl to desist from providing relevant information to the investigating agency.\n\nHere is a sample application for anticipatory bail:\n\n---\n\n**Application for Anticipatory Bail**\n\n**To the [Name of the Court]:**\n\n**Applicant:** [Your Name]\n\n**Respondent:** [Name of the Respondent (the girl)]\n\n**Date:** [Date]\n\n**1. Reason for Application:**\n\nI, [Your Name], am writing to apply for anticipatory bail. I have a reasonable belief that I may be arrested for a non-bailable offense, specifically a false case being threatened against me by [Name of the Respondent].\n\n**2. Reasonable Belief:**\n\nI have a reasonable belief that I may be arrested for a non-bailable offense due to the threat made by [Name of the Respondent]. She has threatened to implicate me in a false case, which could be a non-bailable offense. I am concerned that she may use her influence to induce or coerce me to desist from providing relevant information to the investigating agency.\n\n**3. Need for Anticipatory Bail:**\n\nI request the court to grant anticipatory bail to ensure my liberty and to prevent me from being arrested for a non-bailable offense. I believe that the court should consider the need for custodial interrogation to find out what exactly happened to Kausarbi or how she met with her end, as the court has already considered this aspect in the charge sheet.\n\n**4. Conclusion:**\n\nI humbly request the court to consider the above application and grant anticipatory bail to me.\n\n---\n\n**Signature:** [Your Signature]\n\n**Date:** [Date]\n\n---\n\nMake sure to tailor the application to your specific situation and include any relevant details. If you have any specific concerns or additional information, you can include those as well.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 727,
+  "eval_count": 560,
+  "answer_char_count": 2648,
+  "generation_time_seconds": 78.754,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5410__chunk_00003",
+      "source_filename": "doc_5410.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.224392,
+      "question_id": "ts2_q_014"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_107__chunk_00072",
+      "source_filename": "doc_107.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 72,
+      "distance": 0.26208,
+      "question_id": "ts2_q_014"
+    }
+  ]
+}

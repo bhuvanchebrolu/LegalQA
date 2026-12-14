@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_020",
+  "question": "If Police Arrests An Accused In Ipc Section 354b Case, Then In How Many Days Does He Get Bail And How Much Does It Cost To Get Bail In Ipc Section 354b Case",
+  "answer": "I don't have specific information about the exact procedures and costs for bail in IPC Section 354B cases. The relevant section you're referring to is Section 354B of the Indian Penal Code (IPC), which deals with offenses involving sexual assault on a child under 12 years of age.\n\nFor bail in IPC Section 354B cases, the general procedure would be as follows:\n\n1. **Bail Application**: The accused would file an application for bail with the court. This application would be based on the grounds provided in Section 450 of the Code of Criminal Procedure (CrPC), which includes the possibility of bail in cases involving offenses under Section 354B.\n\n2. **Bail Hearing**: The court would then conduct a bail hearing where the accused and the prosecution would present their arguments. The court would consider various factors such as the nature of the offense, the accused's criminal record, the likelihood of the accused absconding, and the victim's safety.\n\n3. **Decision on Bail**: The court would then decide whether to grant bail or not. If bail is granted, the court would set conditions for the bail, such as the accused appearing before a police officer or a court, and possibly providing sureties.\n\n4. **Costs**: The cost of bail in such cases would depend on the court and the jurisdiction. Generally, bail applications are free of cost, but there might be other associated costs such as court fees, legal fees, and any other expenses related to the bail application process.\n\nFor precise details, it would be best to consult the bail rules of the specific jurisdiction or the bail guidelines issued by the High Court or the Supreme Court of that state.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 790,
+  "eval_count": 351,
+  "answer_char_count": 1663,
+  "generation_time_seconds": 71.565,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5970__chunk_00105",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 105,
+      "distance": 0.235454,
+      "question_id": "ts2_q_020"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6872__chunk_00001",
+      "source_filename": "doc_6872.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.257834,
+      "question_id": "ts2_q_020"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_068",
+  "question": "How To Reopen A Case In Which Judgement Was Given In 2012 In Consumer Court In2012",
+  "answer": "To reopen a case in which a judgment was given in 2012 in a Consumer Court, you would typically need to follow the procedures outlined in the Consumer Protection Act, 2012, as amended. Here are the general steps you might consider:\n\n1. **Review the Judgment**: Understand the reasons for the judgment given in 2012. Sometimes, the judgment may have been based on incomplete or insufficient evidence, or there might have been procedural errors.\n\n2. **Gather New Evidence**: If you have new evidence that was not available at the time of the judgment, you should collect and present it. This could include new witness statements, additional documents, or any other material that could support your case.\n\n3. **File a New Petition**: You can file a new petition in the Consumer Court. The petition should clearly state the grounds for reopening the case, including any new evidence or reasons why the judgment should be reopened.\n\n4. **Present Your Case**: At the hearing, you should present your case, including the new evidence and any other relevant information. You may need to argue why the earlier judgment should be reopened.\n\n5. **Obtain Permission from the Court**: The Consumer Court may require you to obtain permission to reopen the case. This is often done through a petition or application, and the court will decide whether to grant permission based on the grounds presented.\n\n6. **Follow Court Orders**: If the court grants permission to reopen the case, you will need to follow the court's orders, which may include providing further evidence or attending additional hearings.\n\n7. **Consider Mediation**: Sometimes, the court may suggest mediation as a way to resolve the case without further litigation. If mediation is successful, it can help avoid the need to reopen the case.\n\n8. **Seek Legal Advice**: It is advisable to consult with a legal expert who specializes in Consumer Protection Act cases. They can provide guidance on the best course of action and help you navigate the legal process.\n\nRemember that reopening a case can be a complex and time-consuming process, and the outcome is not guaranteed. It is important to have a thorough understanding of the Consumer Protection Act and the procedures involved.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1652,
+  "eval_count": 443,
+  "answer_char_count": 2234,
+  "generation_time_seconds": 68.591,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5624__chunk_00021",
+      "source_filename": "doc_5624.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 21,
+      "distance": 0.302878,
+      "question_id": "ts2_q_068"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_375__chunk_00001",
+      "source_filename": "doc_375.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.328795,
+      "question_id": "ts2_q_068"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_1480__chunk_00018",
+      "source_filename": "doc_1480.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 18,
+      "distance": 0.330029,
+      "question_id": "ts2_q_068"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_1289__chunk_00006",
+      "source_filename": "doc_1289.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.304561,
+      "question_id": "ts2_q_068"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5416__chunk_00003",
+      "source_filename": "doc_5416.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.32663,
+      "question_id": "ts2_q_068"
+    }
+  ]
+}

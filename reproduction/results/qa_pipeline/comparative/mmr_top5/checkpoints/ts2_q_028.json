@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_028",
+  "question": "My Question Is: I'm And 17 Year Old Boy And One Of My School's Senior Teacher Humiliates Each And Every Student For No Reason Or Just For A Really Small Problem Like Couldn't Answer The Question They Asked To Me Regarding Studies. There's A Rumour In My School That She Forced A Student To Commit Suicide A Few Years Ago, Again It's A Rumour I'm Not 100% Sure Yet. Can You Please Help Me If I Can Take Any Legal Actions For Humiliation And Mental Harrasment. Thank You",
+  "answer": "Based on the information provided, it seems that you are facing a serious situation involving harassment and humiliation from a senior teacher at your school. However, it's important to note that taking legal action requires specific evidence and a thorough understanding of the legal framework in India. Here are some steps and considerations:\n\n### 1. **Document Everything:**\n   - **Keep Records:** Keep a record of all instances of humiliation and harassment. Note the dates, times, and details of each incident.\n   - **Witnesses:** If possible, gather witnesses who can corroborate your statements. This could include other students, teachers, or parents.\n\n### 2. **School Complaints and Grievance Procedures:**\n   - **Report to School Authorities:** File a formal complaint with the school administration. Schools are required to have grievance redressal committees to handle such complaints.\n   - **Anti-Bullying Committee:** Schools are mandated to have an Anti-Bullying Committee. Report your concerns to this committee.\n   - **Principal:** Approach the principal or the head of the school for a formal complaint. Provide them with your documented evidence.\n\n### 3. **Legal Framework:**\n   - **Protection of Children from Sexual Offences Act (POCSO):** While this act primarily deals with sexual offenses against children, it might not cover harassment of students by teachers. However, if the teacher's actions constitute harassment, it could be covered under other laws.\n   - **Protection of Women from Domestic Violence Act (PWDVA):** If the harassment is related to your gender, this act might apply.\n   - **Indian Penal Code (IPC):** Section 506 of the IPC deals with defamation, which could be applicable if the teacher makes false statements about you or your school.\n   - **Indian Evidence Act:** This act governs the admissibility of evidence in court. It might be useful to understand how to present your evidence.\n\n### 4. **Legal Actions:**\n   - **Civil Lawsuits:** You can file a civil lawsuit for harassment and humiliation. This would require proving that the teacher's actions caused you mental distress.\n   - **Criminal Lawsuits:** If the teacher's actions constitute harassment or defamation, you can file a criminal case. However, this would require evidence of specific offenses like defamation or harassment.\n\n### 5. **Seek Legal Advice:**\n   - **Consult a Lawyer:** It's advisable to consult a lawyer who specializes in harassment cases. They can provide you with legal advice and help you navigate the legal process.\n   - **Legal Aid:** If you cannot afford a lawyer, you can seek legal aid from organizations that provide free legal services.\n\n### 6. **Support System:**\n   - **Support Groups:** Join support groups for victims of harassment. They can provide emotional support and guidance.\n   - **School Support:** Inform your school counselor or a trusted teacher about the situation. They can provide support and help you navigate the school's procedures.\n\n### 7. **Reporting to Authorities:**\n   - **Local Police:** If you have evidence of harassment, you can report the incident to the local police. They can investigate and take necessary actions.\n   - **District Magistrate:** If the school administration does not take adequate action, you can escalate the issue to the District Magistrate.\n\n### 8. **Mental Health Support:**\n   - **Therapy:** Consider seeking help from a mental health professional to manage the emotional impact of the situation.\n\n### Conclusion:\nWhile the situation you're facing is serious, taking legal action requires specific evidence and understanding of the applicable laws. It's important to document everything and seek support from your school and legal professionals.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1436,
+  "eval_count": 751,
+  "answer_char_count": 3737,
+  "generation_time_seconds": 115.017,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2307__chunk_00001",
+      "source_filename": "doc_2307.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.266268,
+      "question_id": "ts2_q_028"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_7073__chunk_00012",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 12,
+      "distance": 0.275707,
+      "question_id": "ts2_q_028"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_7161__chunk_00000",
+      "source_filename": "doc_7161.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 0,
+      "distance": 0.322546,
+      "question_id": "ts2_q_028"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2768__chunk_00039",
+      "source_filename": "doc_2768.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 39,
+      "distance": 0.359638,
+      "question_id": "ts2_q_028"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5041__chunk_00012",
+      "source_filename": "doc_5041.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 12,
+      "distance": 0.318576,
+      "question_id": "ts2_q_028"
+    }
+  ]
+}

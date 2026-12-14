@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_012",
+  "question": "My Ex Girlfriend Tried To Implicate Me In A False Case...for Which I Was Called To The Police Station...i Was Threatened And Asked For My Social Media Account's I'd Password At The Police Station...which I Told The Reason For The Police Rate..after That The Policemen Left After Giving A Warning...now I Have No Relation With My Ex Girlfriend...but When I Gave The Password Of My Social Media Account To The Police, My Ex Girlfriend's Brother Overheard It And Hacked My Password...now I Do Police Complaint In Cyber Cell...and After That What Should Be Done If The Girl Tries To Trap Again In The Same Old Case.. I Have No Contact With My Ex Girlfriend Since One Year Now Girl's Brother Has Hacked Her Social Media Account If I Complain Then Girl Back I Have Any Chance Of Getting False Case...the Old Case Was Settled In The Police Station Last Time, Now If The Girl Complains About The Same Old Case, Can The Police Take Action? Please Give Me Advise What Should I Do So That The Person Who Hacked My Id Is Punished And My Old Pea Doesn't Even Open",
+  "answer": "Based on the context provided, it seems you have already taken some steps to address the situation, such as filing a complaint with the Cyber Cell and providing your social media account password. Here are some steps you can consider to ensure that the person who hacked your account is held accountable and to prevent your ex-girlfriend from trying to implicate you in a false case again:\n\n1. **Document Everything**: Keep a record of all communications, including emails, messages, and any other interactions related to the hacking and the false case. This documentation can be crucial in proving that the hacking was not your fault.\n\n2. **Report to Cyber Crime Cells**: Since you have already filed a complaint with the Cyber Cell, continue to follow up with them. Ensure that they have all the necessary information and are actively investigating the hacking incident.\n\n3. **Contact the Police Station**: Inform the police station where you were called to, about the hacking incident. They may have jurisdiction over the hacking and can take further action if necessary.\n\n4. **Seek Legal Advice**: Consult with a legal professional who specializes in cybercrime and privacy issues. They can provide you with more tailored advice and help you understand your rights and the legal options available to you.\n\n5. **Report to Social Media Platforms**: Contact the social media platforms where your account was hacked. They may have specific procedures for dealing with such incidents and can help you take further steps to secure your accounts and prevent future hacking attempts.\n\n6. **Protect Your Accounts**: Change your passwords and enable two-factor authentication (2FA) on all your accounts. This will make it more difficult for the hacker to access your accounts.\n\n7. **Avoid Contacting Your Ex-Girlfriend**: Given that you have no contact with your ex-girlfriend and she has hacked her own account, it is best to avoid any communication with her. She may try to use the hacking incident to implicate you again.\n\n8. **Consider a Legal Intervention**: If the hacking incident is severe enough, you might consider filing a complaint with the Magistrate or the High Court to ensure that the hacker is held accountable. This can be done through a legal intervention, such as filing a complaint under relevant cybercrime laws.\n\n9. **Witness Protection**: If you are concerned about your safety and the safety of your accounts, you might consider seeking witness protection services. This can help you avoid further harassment and ensure your privacy.\n\n10. **Monitor Your Accounts**: Keep a close eye on your accounts and report any suspicious activities immediately. This can help prevent further damage and ensure that your accounts remain secure.\n\nBy taking these steps, you can help ensure that the hacker is held accountable and that your accounts are protected. It is also important to stay informed about the legal process and to seek professional legal advice to navigate this situation effectively.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 871,
+  "eval_count": 566,
+  "answer_char_count": 3008,
+  "generation_time_seconds": 75.667,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7073__chunk_00010",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 10,
+      "distance": 0.29256,
+      "question_id": "ts2_q_012"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5697__chunk_00043",
+      "source_filename": "doc_5697.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 43,
+      "distance": 0.293688,
+      "question_id": "ts2_q_012"
+    }
+  ]
+}

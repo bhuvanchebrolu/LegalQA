@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_044",
+  "question": "My Name Is Shushant Verma,i Am In Relationship With A Girl Since One Year, Girl Promised To Marry With Me,but After Physical Relationship She Is Refusing To Marry With Me,can I Take Legal Action On This Please Suggest Me",
+  "answer": "Based on the information provided, it seems that you are dealing with a situation where your girlfriend has broken off a relationship and refused to marry you after having had physical relations. This situation is complex and involves several legal and ethical considerations.\n\nGiven the context of your situation, you might consider the following points:\n\n1. **Legal Action**: In India, the law does not recognize a \"breach of promise to marry\" as a legal claim. The Indian Penal Code (IPC) does not have a specific section for breach of promise. Therefore, you cannot take legal action based on the promise of marriage being broken.\n\n2. **Cruelty**: If you believe that your girlfriend has been cruel to you, you might consider filing a case under Section 125 of the Hindu Marriage Act, 1955, which deals with maintenance and custody of children. However, this is not applicable if you are not married under Hindu law.\n\n3. **Domestic Violence**: If you are facing domestic violence, you can file a complaint under the Protection of Women from Domestic Violence Act, 2005. This act provides for protection and relief to women who are victims of domestic violence.\n\n4. **Counseling and Mediation**: Sometimes, mediation or counseling can help resolve such issues amicably. It might be beneficial to seek the help of a counselor or mediator to understand the situation better and find a solution.\n\n5. **Legal Advice**: It is advisable to consult a legal expert who can provide you with a more detailed understanding of your rights and options under Indian law. They can also help you navigate the legal system effectively.\n\nIn summary, you cannot take legal action based on the promise of marriage being broken. However, you can consider filing a case under the Protection of Women from Domestic Violence Act, 2005, or seek help through counseling and mediation. It is important to seek professional legal advice to understand your options better.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 743,
+  "eval_count": 395,
+  "answer_char_count": 1946,
+  "generation_time_seconds": 60.353,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1074__chunk_00008",
+      "source_filename": "doc_1074.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.256598,
+      "question_id": "ts2_q_044"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2760__chunk_00007",
+      "source_filename": "doc_2760.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.289036,
+      "question_id": "ts2_q_044"
+    }
+  ]
+}

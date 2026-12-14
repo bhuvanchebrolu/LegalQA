@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_082",
+  "question": "How To Handle Fake Police Threatening ??",
+  "answer": "Handling fake police threats is a complex and serious matter, and it's important to approach it with caution and thorough documentation. Here are some steps you can take:\n\n1. **Document Everything**: Keep a detailed record of all interactions with the fake police officers. Note down the dates, times, locations, and any details about the threats or instructions given. This documentation will be crucial for your legal defense.\n\n2. **Seek Legal Advice**: Consult with a legal professional who specializes in criminal intimidation and false imprisonment. They can provide you with the best advice based on the specific details of your case and the laws in your jurisdiction.\n\n3. **Report the Incident**: Report the incident to the appropriate authorities, such as the local police department or the district magistrate. Provide them with your documentation and seek their assistance in investigating the matter.\n\n4. **Avoid Further Interaction**: Do not engage further with the fake police officers. Avoid any actions that could be seen as cooperation or acknowledgment of their authority. This could be seen as an admission of guilt, which is not in your favor.\n\n5. **Legal Action**: If you believe the fake police officers are acting under the guise of the law, you might consider filing a complaint with the police and seeking legal action against them. This could involve filing a case under sections related to criminal intimidation or false imprisonment.\n\n6. **Support System**: Seek support from friends, family, or legal support groups. Having a support system can help you navigate the complexities of the situation and provide emotional support.\n\n7. **Stay Informed**: Keep yourself updated on the progress of your case and any developments in the investigation. This will help you stay proactive and informed.\n\nRemember, the key to handling such a situation is to remain calm, document everything meticulously, and seek professional legal advice to protect your rights and interests.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 721,
+  "eval_count": 366,
+  "answer_char_count": 1994,
+  "generation_time_seconds": 63.416,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5876__chunk_00006",
+      "source_filename": "doc_5876.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.330147,
+      "question_id": "ts2_q_082"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_313__chunk_00202",
+      "source_filename": "doc_313.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 202,
+      "distance": 0.367306,
+      "question_id": "ts2_q_082"
+    }
+  ]
+}

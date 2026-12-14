@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_069",
+  "question": "I Hacked A Friend's Instagram As A Prank To Show Him Later. But He Is Taking It Too Seriously. If He Presses Charges, What Are My Options?",
+  "answer": "If you hacked your friend's Instagram account as a prank and he is taking it seriously, and if he decides to press charges, you have several options to consider:\n\n1. **Negotiate a Settlement**: You can try to negotiate a settlement with your friend. This might involve apologizing sincerely and offering to compensate for any inconvenience or distress caused. Sometimes, a face-to-face conversation can help resolve the issue amicably.\n\n2. **Seek Legal Advice**: Consulting with a legal professional can provide you with a clearer understanding of your legal options and the potential consequences of your actions. They can also help you prepare for any legal proceedings that may arise.\n\n3. **Avoid Further Interaction**: If you believe that further interaction could escalate the situation, you might choose to avoid contact with your friend until the matter is resolved. This can prevent any potential escalation of the situation.\n\n4. **Consider the Severity of the Charges**: Depending on the severity of the charges, you might consider the possibility of a lesser charge or a reduced sentence if you can demonstrate that you had no intention of causing harm and that you have taken steps to rectify the situation.\n\n5. **Seek a Lawyer**: If you decide to proceed with legal action, it is advisable to seek the advice of a lawyer who specializes in cybercrime and social media-related offenses. They can provide you with guidance on how to proceed and what defenses you might have.\n\nRemember, the best course of action will depend on the specific circumstances of your situation, including the severity of the charges and the nature of your actions. It is important to act responsibly and consider the potential consequences of your actions.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 790,
+  "eval_count": 329,
+  "answer_char_count": 1744,
+  "generation_time_seconds": 45.765,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1119__chunk_00018",
+      "source_filename": "doc_1119.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 18,
+      "distance": 0.377233,
+      "question_id": "ts2_q_069"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_7073__chunk_00011",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 11,
+      "distance": 0.378295,
+      "question_id": "ts2_q_069"
+    }
+  ]
+}

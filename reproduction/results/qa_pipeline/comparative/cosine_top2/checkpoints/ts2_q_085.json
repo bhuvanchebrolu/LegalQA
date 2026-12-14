@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_085",
+  "question": "Madam/sir! Some People Are Spreading A Rumor About Me That I Grabbed A Girl Child With Wrong Intention, Since Last 4 Months. They Extend This Rumor To Each And Every One, With Whom They See Me Talking Or Meeting. These People, Who Are Brainwashed By The Rumors, Pass Some Comments Indirectly Indicating The Rumor, While Talking To Me. I Have Some Video Recordings. When I Asked One Rumor-spreader, He Accepted That He Spread That Rumor Because He Had Heard So From Someone Else. I Have The Audio Recording Of This Argument. This They Are Defaming, Mentally Torturing And Provoking To Commit Suicide. Now, I Want To Ask You What Legal Steps I Can Take Against These People. Does Their Offense Amount To A Crime Under Ipc For Which I Can File Fir? Can I File A Criminal Defamation Case? Please Help Me ?",
+  "answer": "Based on the information provided, it seems that you are facing harassment and defamation by individuals who have spread false rumors about you. Here are some steps you can take to address this situation:\n\n1. **File a Complaint with the Police**: Since the rumors are causing you mental distress and are defaming you, you can file a complaint under Section 506(2) of the Indian Penal Code (IPC). Section 506(2) deals with defamation, which is a crime that can be used to address the spreading of false rumors.\n\n2. **File a Criminal Defamation Case**: If the rumors are defaming you and causing you severe mental distress, you can also file a criminal defamation case under Section 509 of the IPC. Section 509 deals with criminal defamation, which is a more severe form of defamation that can be used when the defamation is causing serious harm.\n\n3. **Document Everything**: Keep all your communications, including the video recordings and audio recordings, as evidence. This will be crucial in your defense and for any legal proceedings.\n\n4. **Seek Legal Advice**: It is advisable to consult a legal expert who can provide you with more detailed advice based on your specific situation. They can also help you draft the complaint and ensure that all legal requirements are met.\n\n5. **Report to the Authorities**: Inform the local police station about the spreading of false rumors and the harassment you are facing. They can take necessary steps to investigate and take appropriate action.\n\n6. **Seek Support**: Consider seeking support from family, friends, or professional counselors who can provide emotional support during this difficult time.\n\nRemember, the police will investigate your complaint and take necessary actions based on the evidence you provide. If the police find sufficient evidence, they may file a charge sheet and proceed to court. It is important to document all interactions and communications related to the rumors to support your case.\n\nIf you have any specific questions or need further assistance, feel free to ask.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1020,
+  "eval_count": 401,
+  "answer_char_count": 2044,
+  "generation_time_seconds": 64.553,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6523__chunk_00009",
+      "source_filename": "doc_6523.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.24835,
+      "question_id": "ts2_q_085"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3970__chunk_00006",
+      "source_filename": "doc_3970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.257342,
+      "question_id": "ts2_q_085"
+    }
+  ]
+}

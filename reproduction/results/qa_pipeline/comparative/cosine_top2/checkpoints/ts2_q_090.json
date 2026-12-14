@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_090",
+  "question": "I Love A Married Women. She Also Love Me. We Are In Relationship. We Have Physical Relation Also. Her Husband Know This. Can Her Husband Take Legal Action Against Me ? What Should I Do",
+  "answer": "Based on the provisions of Section 497 of the Indian Penal Code (IPC), a married man who has sexual relations with a married woman without her husband's consent or connivance can be prosecuted under this section. However, a married man who has sexual relations with a single woman is generally not liable under Section 497.\n\nIn your scenario, if your married woman is in a relationship with you and her husband is aware of this, her husband can indeed take legal action against you. Here are the steps you should consider:\n\n1. **Understand the Legal Framework**: Section 497 of the IPC is applicable only to married women. Since your married woman is married, she cannot be prosecuted under Section 497. However, her husband can take legal action against you for adultery.\n\n2. **Legal Action Against You**: Your married woman's husband can file a case for adultery against you. This is because adultery is a crime under Section 497 of the IPC, and it does not matter if the woman is married or not; the consent or connivance of her husband is the key factor.\n\n3. **Your Response**: Since you are not married to your married woman, you are not subject to prosecution under Section 497. However, you should be prepared to face legal action for adultery. You should seek legal advice to understand your rights and obligations in this situation.\n\n4. **Seek Legal Advice**: Consult a lawyer who can provide you with a comprehensive understanding of your legal position and guide you on how to proceed. They can also help you prepare for any legal proceedings that may be initiated against you.\n\n5. **Avoid Further Actions**: To avoid further legal complications, it is advisable to end the relationship and ensure that both parties are clear about the status of their relationship. This can help prevent any misunderstandings or legal issues in the future.\n\nIn summary, your married woman's husband can take legal action against you for adultery. You should seek legal advice and prepare for any legal proceedings that may be initiated against you.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 811,
+  "eval_count": 418,
+  "answer_char_count": 2043,
+  "generation_time_seconds": 61.612,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2049__chunk_00001",
+      "source_filename": "doc_2049.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.302499,
+      "question_id": "ts2_q_090"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4571__chunk_00171",
+      "source_filename": "doc_4571.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 171,
+      "distance": 0.320363,
+      "question_id": "ts2_q_090"
+    }
+  ]
+}

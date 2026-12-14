@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_068",
+  "question": "How To Reopen A Case In Which Judgement Was Given In 2012 In Consumer Court In2012",
+  "answer": "To reopen a case in which a judgment was given in 2012 in a Consumer Court, you would typically need to follow the procedures outlined in the Consumer Protection Act, 2019, as amended. Here are the general steps you might consider:\n\n1. **Review the Judgment**: Ensure that the judgment you are referring to is indeed the final judgment in the case. If it is, then you need to consider whether there are grounds to challenge or reopen the judgment.\n\n2. **Identify Grounds for Reopening**: The grounds for reopening a judgment in a Consumer Court typically include:\n   - Mistake of law or fact.\n   - Fraud, misrepresentation, or undue influence.\n   - Discovery of new evidence.\n   - Fundamental irregularity in the proceedings.\n   - Inability to obtain evidence due to circumstances beyond the control of the party.\n\n3. **File an Application**: You would need to file an application with the Consumer Court seeking reopening of the judgment. The application should clearly state the grounds for reopening and provide any relevant supporting documents.\n\n4. **Obtain Permission**: The Consumer Court may require you to obtain permission to file the application. This is often granted if the grounds for reopening are strong and there is a reasonable chance of success.\n\n5. **Proceed with the Application**: If your application is granted, you will need to proceed with the application. This may involve presenting evidence, cross-examining witnesses, and arguing your case before the Consumer Court.\n\n6. **Await the Decision**: The Consumer Court will then decide on your application. They may uphold the judgment, dismiss the application, or order the reopening of the case.\n\n### Specific Steps for Your Case\n\nGiven that your case involves a judgment given in 2012, you should focus on the grounds that apply to your specific situation. For example, if you believe there was a mistake in the judgment or that new evidence has emerged, you should clearly state these grounds in your application.\n\n### Example Application for Reopening Judgment\n\n**Title of Application**: Application for Reopening Judgment\n\n**Applicant**: [Your Name]\n\n**Respondent**: [Name of Consumer Court]\n\n**Grounds for Application**:\n- The judgment was based on a clerical error.\n- New evidence has been discovered that was not available at the time of the judgment.\n- There was a fundamental irregularity in the proceedings.\n\n**Conclusion**: The applicant requests that the Consumer Court reopens the case and allows the applicant to present the new evidence and arguments.\n\n### Conclusion\n\nTo reopen a case in which a judgment was given in 2012 in a Consumer Court, you should file an application with the Consumer Court, clearly stating the grounds for reopening. Ensure that you provide any relevant supporting documents and evidence. The Consumer Court will then decide whether to grant your application and allow you to proceed with the reopening of the case.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 768,
+  "eval_count": 585,
+  "answer_char_count": 2933,
+  "generation_time_seconds": 106.444,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5624__chunk_00021",
+      "source_filename": "doc_5624.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 21,
+      "distance": 0.302878,
+      "question_id": "ts2_q_068"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1289__chunk_00006",
+      "source_filename": "doc_1289.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.304561,
+      "question_id": "ts2_q_068"
+    }
+  ]
+}

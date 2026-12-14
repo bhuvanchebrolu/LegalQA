@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_019",
+  "question": "If A Woman Writes A False Complaint Against A Man Or Is Unable To Provide Any Evidence, Can The Police Arrest The Man Without Investigating The Man?i Specifically In Gender Crime..how Can It Be Avoided.. Because The Police Only Listens To Women.. You Tell Me How It Can Be Avoided In The Police Station Itself",
+  "answer": "In cases involving gender crimes, the police must exercise caution and adhere to the principles of due process. Here are some steps that can be taken to avoid the situation where the police arrest a man without investigating him:\n\n1. **Proper Documentation**: Ensure that all complaints are thoroughly documented. This includes recording the woman's account of the incident, any corroborating evidence, and the woman's reasons for believing the complaint to be true.\n\n2. **Investigation Before Arrest**: The police should conduct a thorough investigation before making any arrest. This includes interviewing the accused, gathering evidence, and consulting with forensic experts if necessary.\n\n3. **Legal Advice**: Provide legal advice to the woman to ensure she understands the legal process and the importance of providing credible evidence. Encourage her to gather any available evidence, such as witness statements, medical reports, or forensic evidence.\n\n4. **Gender-Sensitive Approach**: Train the police to adopt a gender-sensitive approach. This includes understanding the unique challenges faced by women in reporting such crimes and ensuring they are treated with dignity and respect.\n\n5. **Medical Examination**: Ensure that any medical examination is conducted by a female medical practitioner, as required by law.\n\n6. **Legal Representation**: If the woman is unable to provide evidence, consider referring her to legal aid services or a women's rights organization that can provide representation and support.\n\n7. **Community Support**: Engage community support networks and organizations that can provide additional assistance and support to the woman.\n\n8. **Legal Orders**: If the woman is unable to provide evidence, the police may need to seek a court order to proceed with the investigation. This can be done through a magistrate's order, which can be obtained if the woman is unable to provide sufficient evidence.\n\n9. **Provisions for Disabled Persons**: If the accused is temporarily or permanently disabled, ensure that the police follow the provisions of the Criminal Law (Amendment) Act, 2013, which mandates that such information be recorded by a police officer in the presence of an interpreter or special educator.\n\n10. **Legal Advice and Support**: Provide legal advice and support to the woman to ensure she understands her rights and the legal process. This can help prevent her from making false complaints or from being arrested without proper investigation.\n\nBy taking these steps, the police can ensure that they are acting in accordance with the law and the principles of justice, particularly in cases involving gender crimes.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1796,
+  "eval_count": 488,
+  "answer_char_count": 2662,
+  "generation_time_seconds": 82.176,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1656__chunk_00018",
+      "source_filename": "doc_1656.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 18,
+      "distance": 0.278517,
+      "question_id": "ts2_q_019"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_421__chunk_00026",
+      "source_filename": "doc_421.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 26,
+      "distance": 0.292262,
+      "question_id": "ts2_q_019"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_84__chunk_00030",
+      "source_filename": "doc_84.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 30,
+      "distance": 0.297122,
+      "question_id": "ts2_q_019"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_5718__chunk_00022",
+      "source_filename": "doc_5718.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 22,
+      "distance": 0.29933,
+      "question_id": "ts2_q_019"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_6472__chunk_00099",
+      "source_filename": "doc_6472.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 99,
+      "distance": 0.299755,
+      "question_id": "ts2_q_019"
+    }
+  ]
+}

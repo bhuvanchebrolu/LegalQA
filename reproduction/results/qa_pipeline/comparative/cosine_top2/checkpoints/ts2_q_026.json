@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_026",
+  "question": "My Daughter's Teacher Confiscated Her Earrings And Has Lost Them.now She Is Not Willing To Repay",
+  "answer": "Based on the information provided, it seems that the context involves a legal dispute related to the alleged misappropriation of valuable articles by the accused, who are accused of committing a criminal breach of trust. The complainant (likely the daughter) is now facing a situation where her earrings, which were allegedly taken by her daughter's teacher, have been lost and she is not willing to repay them.\n\nHowever, the question you're asking is about a different situation: your daughter's teacher has confiscated her earrings and lost them. This is a separate legal issue and does not directly relate to the criminal breach of trust case you mentioned. The two situations are distinct and should be addressed separately.\n\nFor the situation with your daughter's teacher, you should consider the following steps:\n\n1. **Document Everything**: Keep a record of all communications with the teacher, including any letters or emails. This will be important for any legal action you might take.\n\n2. **Contact the School**: Reach out to the school administration to understand the situation and to express your concerns. They may have a protocol for such incidents and can provide guidance.\n\n3. **Legal Advice**: Consult with a legal professional who can provide advice specific to your situation. They can help you understand your rights and the best course of action.\n\n4. **Claim Compensation**: If the teacher has indeed lost the earrings, you may need to seek compensation. This could involve filing a claim with the school or seeking legal recourse.\n\n5. **Seek Support**: Depending on the severity of the situation, you might also consider seeking support from family, friends, or community organizations.\n\nIn summary, the situation with your daughter's teacher is a separate matter from the criminal breach of trust case. You should address each issue separately and seek appropriate legal advice for each situation.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 828,
+  "eval_count": 359,
+  "answer_char_count": 1921,
+  "generation_time_seconds": 82.115,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1670__chunk_00025",
+      "source_filename": "doc_1670.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 25,
+      "distance": 0.338024,
+      "question_id": "ts2_q_026"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5907__chunk_00012",
+      "source_filename": "doc_5907.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 12,
+      "distance": 0.353646,
+      "question_id": "ts2_q_026"
+    }
+  ]
+}

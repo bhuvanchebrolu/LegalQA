@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_020",
+  "question": "If Police Arrests An Accused In Ipc Section 354b Case, Then In How Many Days Does He Get Bail And How Much Does It Cost To Get Bail In Ipc Section 354b Case",
+  "answer": "I don't have specific information about the exact number of days and costs for bail in IPC Section 354B cases. The process for bail in IPC Section 354B (which deals with rape) is governed by the Code of Criminal Procedure (CrPC) and the Indian Penal Code (IPC). \n\nAccording to the relevant provisions, if an accused is arrested without a warrant by an officer in charge of a police station on an accusation under IPC Section 354B, they are to be released on bail. The CrPC Section 436 states that if a Magistrate takes cognizance of the offense, they should issue a bailable warrant. \n\nThe cost of bail is not specified in the laws and can vary based on local practices and court procedures. Typically, bail is given at any stage of the proceedings, including pre-trial, during trial, and even after the trial is completed. The accused is required to furnish a bond and bail-bond as per the prescribed format of Form No. 45 of Schedule 2 of the Code.\n\nFor precise details, it would be best to consult the local CrPC rules or seek legal advice from a qualified lawyer who is familiar with the specific jurisdiction and case details.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1503,
+  "eval_count": 255,
+  "answer_char_count": 1131,
+  "generation_time_seconds": 50.92,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5970__chunk_00105",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 105,
+      "distance": 0.235454,
+      "question_id": "ts2_q_020"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6472__chunk_00572",
+      "source_filename": "doc_6472.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 572,
+      "distance": 0.251087,
+      "question_id": "ts2_q_020"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_2958__chunk_00010",
+      "source_filename": "doc_2958.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 10,
+      "distance": 0.251308,
+      "question_id": "ts2_q_020"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2998__chunk_00043",
+      "source_filename": "doc_2998.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 43,
+      "distance": 0.251571,
+      "question_id": "ts2_q_020"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_144__chunk_00002",
+      "source_filename": "doc_144.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.252455,
+      "question_id": "ts2_q_020"
+    }
+  ]
+}

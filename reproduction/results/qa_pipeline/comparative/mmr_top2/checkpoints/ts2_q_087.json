@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_087",
+  "question": "Sir Vac Iniated Trial Case In 2015 Against Me In A Trap Case. Since I Have Got Various Docs Thro Rti In Various Dept In Support Me They Got Irritated N Intentionally Filed 2nd Fir On Me In 2016 On D Grounds That I Got It Out Of My Influence As Well Fabricated By Inserting In The File Illegally During My Suspension Period. This I Don't Know. Now In 5/2021 They Transferred This Fir To Commissioner Of Disciplinary Proceedings With Additional Corruption Demand Charges. I Know They Intentionally Foisted This Case. Can I Move To Hc To Quash This On Merit?",
+  "answer": "Based on the information provided, it seems that the second FIR was filed with the intention of creating a new case against you, possibly to circumvent the original case that was initiated in 2015. The fact that the FIR was transferred to the Commissioner of Disciplinary Proceedings with additional corruption demand charges suggests that the original FIR might have been dismissed or withdrawn, leading to the filing of a new one.\n\nGiven the context, you have a strong case to argue that the second FIR was filed with the intention of creating a new case against you, which is a violation of your rights and the principles of fair trial. Here are some steps you might consider:\n\n1. **Legal Advice**: It is crucial to consult with a legal expert who can provide you with a detailed analysis of your case and advise you on the best course of action. Given the complexity of the situation, it would be wise to seek the advice of a legal professional who specializes in such matters.\n\n2. **Evidence Collection**: Gather all the documents and evidence that support your claim that the second FIR was filed with the intention of creating a new case against you. This includes RTI documents, emails, and any other relevant material.\n\n3. **Legal Action**: If you decide to move to the High Court, you can file a Writ Petition (Crl.) challenging the validity of the second FIR. You can argue that the second FIR was filed with the intention of creating a new case against you, which is a violation of your rights and the principles of fair trial.\n\n4. **Legal Representation**: It is advisable to have a strong legal team representing your case. They can help you prepare a robust legal argument and ensure that all your rights are protected.\n\n5. **Legal Proceedings**: If the High Court dismisses your petition, you can then consider filing an appeal to the Supreme Court if necessary.\n\nGiven the complexity and the potential seriousness of the allegations, it is important to have a thorough understanding of the legal process and to seek professional legal advice.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 853,
+  "eval_count": 407,
+  "answer_char_count": 2059,
+  "generation_time_seconds": 75.578,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3371__chunk_00009",
+      "source_filename": "doc_3371.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.235105,
+      "question_id": "ts2_q_087"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_418__chunk_00045",
+      "source_filename": "doc_418.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 45,
+      "distance": 0.261615,
+      "question_id": "ts2_q_087"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chroma_count": 130085,
+  "chroma_metadata": {
+    "hnsw:space": "cosine",
+    "model_revision": "b33106f585b9ce46904ad7443a3b52b7a63e231c",
+    "chunking_configuration": "exp_d_recursive_1500_150",
+    "embedding_model": "mixedbread-ai/mxbai-embed-large-v1"
+  },
+  "baseline_sha256": {
+    "reproduction/results/qa_pipeline/generation/qwen2_5_3b_full_test_set_2/qwen2_5_3b_full_test_set_2.csv": "51fe558e93e64c72f6dbe9b8f73bb334a21dcd2e553e1eb00d36acc64dc52de7",
+    "reproduction/results/qa_pipeline/generation/qwen2_5_3b_full_test_set_2/qwen2_5_3b_full_test_set_2_provenance.csv": "9aa8f6b4e427e3b8aeaa867f74942a37085a1cf278736c8a5c7a0574281180e5",
+    "reproduction/results/qa_pipeline/generation/qwen2_5_3b_full_test_set_2/qwen2_5_3b_full_test_set_2_metadata.json": "d20f94c8c221fae655c494978295f6e3b1173b3fb654d48c0ffbbac4a6deff22",
+    "reproduction/results/qa_pipeline/generation/qwen2_5_3b_full_test_set_2/checkpoints/_experiment_config.json": "afbaa4c2c00bc8b4944e9c8a33d30e011064f5496dc9615aae671e912e864b0f",
+    "reproduction/results/qa_pipeline/evaluation/automated/overall_metrics.json": "b607f5233c52086cc1372b4e7354975adc30c0aabbd7ca9b622b0b73ef183aa9",
+    "reproduction/results/qa_pipeline/evaluation/automated/per_question_metrics.csv": "b4196dd3a619e9f65e593c30c530f7b4532ca3b1237945c7286a2945aec90e34",
+    "reproduction/results/qa_pipeline/evaluation/automated/category_metrics.csv": "a2a5ed1f8bb97a9524ed7b9dae286e37b20170d45a366bd2040cc8dad401b4f6",
+    "reproduction/evaluation_audit/INDEPENDENT_METRIC_VALIDATION.md": "2450d3287cb9d68357cbb6ca7e889cd445bee696ac359445cab1ee32f6d6631f"
+  }
+}

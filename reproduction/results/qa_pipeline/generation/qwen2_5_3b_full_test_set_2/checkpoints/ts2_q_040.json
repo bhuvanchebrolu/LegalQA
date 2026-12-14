@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_040",
+  "question": "How To Child Marage Cansilation In Not Supported Child Girl Parents His Demanding Money",
+  "answer": "The context you've provided seems to be a mix of a legal case and a personal undertaking. The legal case appears to be about a dowry demand and harassment, while the personal undertaking seems to be about a child's education and care in the United States. \n\nRegarding the question about child marriage cancellation, it's important to note that child marriage is illegal in India and is not supported by law. If a child marriage has been arranged and is not in the best interest of the child, it can be legally challenged. However, the specific details of the case you've provided do not seem to support a child marriage cancellation. \n\nIf you are dealing with a situation where a child marriage is being pressured or forced, you should seek legal advice from a qualified Indian legal professional who can provide guidance based on the specific circumstances. \n\nIn summary, if you are dealing with a situation where a child marriage is being pressured or forced, you should seek legal advice to understand your rights and options.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 761,
+  "eval_count": 198,
+  "answer_char_count": 1029,
+  "generation_time_seconds": 48.285,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4227__chunk_00001",
+      "source_filename": "doc_4227.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.297936,
+      "question_id": "ts2_q_040"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_610__chunk_00025",
+      "source_filename": "doc_610.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 25,
+      "distance": 0.319925,
+      "question_id": "ts2_q_040"
+    }
+  ]
+}

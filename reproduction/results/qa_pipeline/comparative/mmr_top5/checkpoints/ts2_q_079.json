@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_079",
+  "question": "I Was Asked To Transfer Rs. 2000 And Then I Got Back Rs. 2800 To My A/c. Then I More Amount , And I Did Not Get Back Amount With The Interest. Its A Authorised Push Payment",
+  "answer": "Based on the context provided, it seems like you are describing a situation where you were asked to transfer Rs. 2000, and after transferring, you received Rs. 2800 back into your account. Then, you made an additional transfer, but did not receive the amount back along with the interest. This sounds like a case of unauthorized push payment, where unauthorized parties are transferring funds from your account without your consent.\n\nIn such a scenario, you should immediately contact your bank to report this unauthorized activity. You should also report it to the police and keep all the relevant documents and transaction records. \n\nIf you have any evidence such as transaction receipts, emails, or messages related to the unauthorized transfers, it would be helpful to provide these to your bank and the police. \n\nAdditionally, you should review your bank statements and transaction history to ensure no other unauthorized transactions have occurred. \n\nIf you have a valid account and you believe the bank has not acted promptly, you may also consider filing a complaint with the Reserve Bank of India (RBI) or seeking legal advice to protect your rights and recover any losses.\n\nRemember, it's important to act quickly to preserve your rights and evidence.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1852,
+  "eval_count": 243,
+  "answer_char_count": 1261,
+  "generation_time_seconds": 83.623,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4077__chunk_00006",
+      "source_filename": "doc_4077.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.291589,
+      "question_id": "ts2_q_079"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6701__chunk_00024",
+      "source_filename": "doc_6701.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 24,
+      "distance": 0.302568,
+      "question_id": "ts2_q_079"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_34__chunk_00002",
+      "source_filename": "doc_34.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.29577,
+      "question_id": "ts2_q_079"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_5366__chunk_00022",
+      "source_filename": "doc_5366.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 22,
+      "distance": 0.31553,
+      "question_id": "ts2_q_079"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_2298__chunk_00072",
+      "source_filename": "doc_2298.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 72,
+      "distance": 0.322023,
+      "question_id": "ts2_q_079"
+    }
+  ]
+}

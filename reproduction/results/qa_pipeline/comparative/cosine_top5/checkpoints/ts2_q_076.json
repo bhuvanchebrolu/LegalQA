@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_076",
+  "question": "Hello ... I M Getting Unwanted Calls In A Single Days Out Of 100 Calls They Are Abusing Me .... Harrassing Me Mentally. It's Been 3 Days I Facing Same Issue. What Should I Do For Stom Them I'm Worried. They Have My All Documents. And My All Datas",
+  "answer": "The situation you're describing sounds very distressing and concerning. Unwanted calls, especially those that are abusive and harassing, can be extremely stressful and damaging. Here are some steps you can take to address the issue:\n\n1. **Report to the Authorities**: Contact your local police station to report the harassment. Provide them with all the details you have, including the phone numbers involved, the content of the calls, and any evidence you have (like screenshots or recordings).\n\n2. **Block the Numbers**: Most mobile operators allow you to block numbers that are harassing you. Check your operator's website or app to see how you can block these numbers.\n\n3. **Change Your Phone Number**: If possible, consider changing your phone number. This can help reduce the frequency of these calls and make it harder for the harassers to reach you.\n\n4. **Document Everything**: Keep a record of all the harassment, including dates, times, and any evidence you have. This can be useful for your police report and any legal action you might take.\n\n5. **Seek Support**: Consider speaking to a counselor or therapist who can provide support and guidance through this difficult time. They can also help you develop strategies to cope with the harassment.\n\n6. **Legal Advice**: If the harassment continues and you feel it's escalating, consider seeking legal advice. You might need to file a complaint with the police and potentially take further legal action.\n\n7. **Contact Your Service Provider**: Reach out to your mobile service provider to report the harassment. They may have additional measures to help you manage the situation.\n\n8. **Avoid Responding**: Do not respond to the harassers. This can encourage them to continue their harassment. If you do respond, make sure to keep a record of your interactions.\n\n9. **Contact Your Family and Friends**: Let your family and friends know what's happening. They can provide support and help you navigate this situation.\n\n10. **Stay Safe**: If you feel unsafe, consider taking additional steps to ensure your safety, such as changing your home address or seeking temporary accommodation.\n\nRemember, you are not alone, and there are resources available to help you. It's important to take steps to protect yourself and seek the support you need.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1879,
+  "eval_count": 450,
+  "answer_char_count": 2298,
+  "generation_time_seconds": 85.429,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3707__chunk_00002",
+      "source_filename": "doc_3707.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.331109,
+      "question_id": "ts2_q_076"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3038__chunk_00008",
+      "source_filename": "doc_3038.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.354599,
+      "question_id": "ts2_q_076"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_6399__chunk_00002",
+      "source_filename": "doc_6399.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.360375,
+      "question_id": "ts2_q_076"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_3378__chunk_00002",
+      "source_filename": "doc_3378.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.360571,
+      "question_id": "ts2_q_076"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_2183__chunk_00009",
+      "source_filename": "doc_2183.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.362033,
+      "question_id": "ts2_q_076"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_098",
+  "question": "Is It Illegal Or Crime To Use Someone Else Profile Picture As My Profile My Profile Picture In Social Media Although The Image Of That Person Can Be Downloaded Over Internet",
+  "answer": "Using someone else's profile picture as your profile picture in social media, even if the image of that person can be downloaded over the internet, is generally not considered illegal or a crime. However, it can be seen as a violation of privacy and could potentially be considered a form of identity theft if the person whose image is used does not consent to it.\n\nThe specific laws and penalties for such actions can vary depending on the jurisdiction and the specific circumstances. For example, in India, the Indian Penal Code (IPC) does not explicitly cover the use of someone else's profile picture without their consent. However, if the use of the image is done with the intent to defraud or cause wrongful gain, it could potentially be considered fraud or identity theft under certain circumstances.\n\nAdditionally, the Indian Information Technology Act (IT Act) does cover certain aspects related to privacy and misuse of personal information. For instance, Section 66E of the IT Act deals with the privacy of individuals and could apply if the use of the image is done without the person's consent and causes them distress or harm.\n\nIn summary, while using someone else's profile picture without their consent is not illegal in the strictest sense, it is morally and ethically questionable and could be seen as a violation of privacy. It is advisable to obtain explicit consent from the person whose image is used, especially if it involves sensitive or personal information.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1446,
+  "eval_count": 282,
+  "answer_char_count": 1484,
+  "generation_time_seconds": 62.29,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7073__chunk_00009",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 9,
+      "distance": 0.321598,
+      "question_id": "ts2_q_098"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3252__chunk_00046",
+      "source_filename": "doc_3252.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 46,
+      "distance": 0.337262,
+      "question_id": "ts2_q_098"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_3134__chunk_00217",
+      "source_filename": "doc_3134.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 217,
+      "distance": 0.353305,
+      "question_id": "ts2_q_098"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_6263__chunk_01260",
+      "source_filename": "doc_6263.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1260,
+      "distance": 0.363402,
+      "question_id": "ts2_q_098"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4486__chunk_00023",
+      "source_filename": "doc_4486.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 23,
+      "distance": 0.364435,
+      "question_id": "ts2_q_098"
+    }
+  ]
+}

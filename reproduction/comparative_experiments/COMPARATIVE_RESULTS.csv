@@ -1,0 +1,5 @@
+config,retrieval_method,context_top_k,valid_n,excluded_n,mean_answer_words,total_elapsed_sec,corpus_bleu_smoothed,rouge_1_f1_mean,rouge_1_f1_std,rouge_2_f1_mean,rouge_2_f1_std,rouge_l_f1_mean,rouge_l_f1_std,sentence_bleu_smoothed_mean,sentence_bleu_smoothed_std,meteor_corrected_mean,meteor_corrected_std,mpnet_cosine_similarity_mean,mpnet_cosine_similarity_std
+cosine_top2,cosine,2,100,0,332.6,4.019,0.019512,0.197653,0.127082,0.047454,0.043643,0.114106,0.057973,0.017517,0.024597,0.216941,0.075528,0.599078,0.180279
+cosine_top5,cosine,5,100,0,334.3,4597.923,0.018289,0.193372,0.122793,0.046104,0.040855,0.113123,0.055881,0.016856,0.02343,0.214751,0.075379,0.600932,0.175882
+mmr_top2,mmr,2,98,2,331.1,7629.096,0.019271,0.188225,0.122573,0.046247,0.04316,0.11222,0.055526,0.017053,0.025108,0.212012,0.073593,0.607218,0.166538
+mmr_top5,mmr,5,96,4,332.3,9278.213,0.020385,0.193928,0.124866,0.046874,0.044836,0.111052,0.055117,0.018171,0.027427,0.208425,0.074874,0.608148,0.164891

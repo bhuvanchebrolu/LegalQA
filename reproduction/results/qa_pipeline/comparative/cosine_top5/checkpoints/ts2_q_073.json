@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_073",
+  "question": "I Sent A Hii To A Number I Got From A Whatsapp Group,it Is A Dating Number...they Call Me Back And Started Threatening Me That They Have My Photo..and Give Case To Station...bt I Didnt Send Or Talk Anything Except A Hii...i Believe It Is A Honeytrap. Is There Anything I Need To Worry About?",
+  "answer": "Based on the information provided, it sounds like you may have been a victim of a \"honeytrap\" scam. In this type of scam, scammers often use fake dating profiles to lure victims into conversations, and then use the conversations as a pretext to escalate the threat or demand money. Here are some steps you can take to protect yourself and seek help:\n\n1. **Report the Incident**: Report the incident to the police and provide them with all the details you have, including the phone number and any messages exchanged. Inform them that you believe it is a honeytrap scam.\n\n2. **Do Not Respond**: Do not respond to any further messages or calls from the number. Avoid engaging with them in any way, as this could escalate the situation.\n\n3. **Document Everything**: Keep a record of all communications, including screenshots of messages and any calls. This documentation can be crucial for the police and for any legal action you might take.\n\n4. **Seek Legal Advice**: Consult with a legal professional who specializes in cybercrime and fraud. They can provide guidance on your rights and options, such as filing a complaint with the police and potentially filing a civil suit if necessary.\n\n5. **Report to Relevant Authorities**: Report the incident to the relevant authorities, including the National Cyber Crime Reporting Portal (https://www.nicp.gov.in/), and to the Indian Police.\n\n6. **Monitor Your Accounts**: Keep a close eye on your bank accounts and other online accounts for any unauthorized activity. If you notice any suspicious transactions, report them immediately.\n\n7. **Avoid Sharing Personal Information**: Do not share any personal information, such as your address, bank details, or any other sensitive information with the scammers. This can help prevent further exploitation.\n\n8. **Stay Informed**: Stay updated on the latest scams and how to protect yourself. This can help you recognize similar scams in the future.\n\nBy taking these steps, you can help ensure that you are protected and that the authorities are aware of the situation.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1844,
+  "eval_count": 406,
+  "answer_char_count": 2055,
+  "generation_time_seconds": 85.37,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7091__chunk_00010",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 10,
+      "distance": 0.367229,
+      "question_id": "ts2_q_073"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5348__chunk_00162",
+      "source_filename": "doc_5348.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 162,
+      "distance": 0.373676,
+      "question_id": "ts2_q_073"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_7091__chunk_00006",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 6,
+      "distance": 0.378605,
+      "question_id": "ts2_q_073"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_3707__chunk_00002",
+      "source_filename": "doc_3707.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.378759,
+      "question_id": "ts2_q_073"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_7073__chunk_00008",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 8,
+      "distance": 0.3816,
+      "question_id": "ts2_q_073"
+    }
+  ]
+}

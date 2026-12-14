@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_053",
+  "question": "My Bestie And His Bf Had 1.5 Yrs Of Relationship But His Bf Used To Always Lie And Hide Many Things From Her.. He Even Hugged And Lifted Another Girls And Posted On Social Media Even After Having Gf..he Promised To Marry Her After Completion Of His Studies And Had Sexual Intercourse..but One Day My Bestie Told His Mom About Hug And Lift Which He Did With Other Girls And He Broke Up With Her And Said That He Doesn't Want Any Kind Of Relation With Her..what Should She Do Now?",
+  "answer": "The situation you're describing involves a complex web of issues related to trust, communication, and personal boundaries. Here are some steps your best friend might consider:\n\n1. **Communicate Clearly**: It's important for your best friend to have an open and honest conversation with her boyfriend. She should express her feelings about his dishonesty and the lack of trust. She might want to remind him of his promises and the importance of honesty in a relationship.\n\n2. **Seek Support**: Encourage your best friend to seek support from friends, family, or a counselor. Sometimes, talking to someone outside the relationship can provide a fresh perspective and help her process her emotions.\n\n3. **Set Boundaries**: If she feels that her trust has been violated, she might need to set clear boundaries. This could involve limiting the time they spend together or even ending the relationship if she feels it's necessary.\n\n4. **Consider Legal Advice**: If the boyfriend's actions have caused significant distress or if there are legal implications (such as harassment or stalking), she might want to consult with a legal professional.\n\n5. **Self-Care**: It's important for your best friend to take care of her own emotional and mental health. This might involve engaging in activities she enjoys, seeking therapy, or simply taking time to rest and recharge.\n\n6. **Document Everything**: If she decides to end the relationship, it might be helpful to document any incidents of dishonesty or inappropriate behavior. This can be useful for any future discussions or if she needs to seek legal advice.\n\n7. **Move Forward**: While it's important to address the issues, it's also important for your best friend to move forward with her life. She might consider focusing on her education, career, or other interests to help her heal and grow.\n\nRemember, it's important for your best friend to prioritize her emotional well-being and to make decisions that align with her values and needs.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 769,
+  "eval_count": 387,
+  "answer_char_count": 1984,
+  "generation_time_seconds": 91.643,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4291__chunk_00019",
+      "source_filename": "doc_4291.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 19,
+      "distance": 0.407375,
+      "question_id": "ts2_q_053"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3371__chunk_00004",
+      "source_filename": "doc_3371.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.412118,
+      "question_id": "ts2_q_053"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_023",
+  "question": "Due To On Going Daily Fight Between Us ( Husband And Wife) , When Ever I Try To Take Tuition For My 9 Yr Old Kid My Wife Purposely Fight And Not Allow Him To Study, Is There Any Legal Action I Can Take , Which Can Make Her Realize, ( According To Her She Says Mera Beta Nahi Padega Chalega )",
+  "answer": "The situation you're describing involves a significant power struggle over your child's education, which is a serious matter. In many jurisdictions, such issues are typically addressed through the court system, rather than through direct legal action. However, there are several steps you can take to address the situation:\n\n1. **Documentation**: Keep a detailed record of all instances where your wife obstructs your child's education. Document everything, including dates, times, and any witnesses.\n\n2. **Consult a Lawyer**: Given the ongoing conflict, it might be beneficial to consult with a lawyer who can provide guidance specific to your situation. They can help you understand your legal rights and options.\n\n3. **Custody and Parenting Time**: If you are in a shared parenting arrangement, ensure that you are adhering to the terms of the shared parenting agreement. If your wife is not allowing your child to attend tuition, you can seek a court order to enforce the agreement.\n\n4. **Court Intervention**: If the conflict is severe and ongoing, you may need to seek a court order to ensure your child's education is not disrupted. This could involve filing a motion or petition for a court order compelling your wife to allow your child to attend tuition.\n\n5. **Mediation**: Sometimes, mediation can help resolve conflicts without going to court. A neutral third party can facilitate discussions and help both parties reach a mutually acceptable solution.\n\n6. **Support Services**: Consider seeking support from local support groups or counseling services that can provide you with strategies to handle the conflict and support your child's education.\n\n7. **Legal Advice**: Consult with a family law attorney who can provide legal advice tailored to your specific situation. They can help you understand your rights and the best course of action.\n\nRemember, the well-being of your child is paramount. It's important to ensure that your child receives the education they need, and legal action can sometimes be necessary to protect your child's interests.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1786,
+  "eval_count": 390,
+  "answer_char_count": 2063,
+  "generation_time_seconds": 67.634,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_610__chunk_00025",
+      "source_filename": "doc_610.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 25,
+      "distance": 0.279647,
+      "question_id": "ts2_q_023"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6399__chunk_00002",
+      "source_filename": "doc_6399.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.285258,
+      "question_id": "ts2_q_023"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_4109__chunk_00007",
+      "source_filename": "doc_4109.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.296626,
+      "question_id": "ts2_q_023"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2751__chunk_00020",
+      "source_filename": "doc_2751.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 20,
+      "distance": 0.300853,
+      "question_id": "ts2_q_023"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_2049__chunk_00001",
+      "source_filename": "doc_2049.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.311507,
+      "question_id": "ts2_q_023"
+    }
+  ]
+}

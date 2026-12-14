@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_026",
+  "question": "My Daughter's Teacher Confiscated Her Earrings And Has Lost Them.now She Is Not Willing To Repay",
+  "answer": "I understand your concern, but I don't have enough context to provide a legal opinion on this specific situation. The scenario you've described involves a conflict between a parent and a teacher regarding the loss of earrings, which appears to be a civil dispute rather than a criminal one. The Indian Penal Code (IPC) and Criminal Procedure Code (CrPC) are not applicable in this case.\n\nIf you need legal advice regarding this matter, you should consult with a lawyer who specializes in civil law or family law, depending on the nature of your relationship with the teacher and the circumstances of the loss. They can provide guidance on how to resolve the issue through negotiation, mediation, or other civil legal procedures.\n\nIf you believe that the teacher has acted improperly and is refusing to return the earrings, you might consider filing a complaint with the local police station, but this would be for a civil matter, not a criminal one. The police can help mediate the dispute or provide a report that can be used in a civil court.\n\nPlease seek professional legal advice to address this issue appropriately.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 865,
+  "eval_count": 215,
+  "answer_char_count": 1120,
+  "generation_time_seconds": 41.811,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1670__chunk_00025",
+      "source_filename": "doc_1670.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 25,
+      "distance": 0.338024,
+      "question_id": "ts2_q_026"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3124__chunk_00002",
+      "source_filename": "doc_3124.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.362936,
+      "question_id": "ts2_q_026"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_062",
+  "question": "Hi Initially This Company, Vision Infotech Took The Details Which Is My Aadhar Card Pic And Signature ( They Told To Put The First Letter Of My Name As The Signature). They Then Called And Asked Me On Call If If Anyone In My Family Is Earning And Told Me To Tell Them An Approx Monthly Salary Of My Family. They Also Asked Me If The Signature Is Mine Or Not. The Rules They Told Was To Fill 800 Forms With 90 Percent Accuracy In 8 Days. They Also Told Not To Login From Two Devices. I Started The Work And The Very Next Day They Say That I Logged In From Two Devices. Which Is False, Because I Have Not. They Told That They Will Call In The Next 48 Hours And Then Tell Me What To Do. They Have Not Called Me Yet For Money But Will Shortly Call. What Should I Do Sir? Also Will They Send Legal Notice? Kindly Advice And Help :(",
+  "answer": "The scenario you've described involves a situation where your Aadhar card details and signature were taken by Vision Infotech, and they are now accusing you of logging in from multiple devices. Here are some steps you can take:\n\n1. **Document Everything**: Keep all communications with Vision Infotech, including emails, calls, and any messages. Document any interactions with them, and keep copies of all documents.\n\n2. **Verify Your Aadhar Details**: Contact the Aadhar Center to verify the authenticity of your Aadhar card and signature. They can provide you with a verification report.\n\n3. **Contact the Police**: If you believe you have been wrongfully accused, you can report the incident to the police. They can take a statement and possibly file a complaint.\n\n4. **Seek Legal Advice**: Consult with a legal professional who can provide you with advice tailored to your specific situation. They can help you understand your rights and the legal steps you can take.\n\n5. **Do Not Cooperate Further**: Do not provide any further information or sign any documents without consulting a legal expert. Cooperating with Vision Infotech could be seen as admitting guilt, which could be used against you.\n\n6. **File a Complaint with the Consumer Protection Authority**: If you believe Vision Infotech has violated your rights under the Consumer Protection Act, you can file a complaint with the relevant Consumer Protection Authority.\n\n7. **Monitor Your Accounts**: Keep a close eye on your bank accounts and Aadhar-linked accounts for any unauthorized transactions. Report any suspicious activities to your bank and the relevant authorities.\n\n8. **Seek Support**: If you are facing financial distress, you might consider seeking support from non-profit organizations or legal aid clinics that provide free or low-cost legal services.\n\nRemember, it's important to act cautiously and seek professional legal advice to protect your rights and interests.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1011,
+  "eval_count": 369,
+  "answer_char_count": 1948,
+  "generation_time_seconds": 97.031,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3038__chunk_00006",
+      "source_filename": "doc_3038.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.262939,
+      "question_id": "ts2_q_062"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3038__chunk_00007",
+      "source_filename": "doc_3038.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.264798,
+      "question_id": "ts2_q_062"
+    }
+  ]
+}

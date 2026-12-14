@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_071",
+  "question": "I Took Loan From 2 Apps(takamall And Upwordcapital ) And Repay All The Amount Of Them After They Harrsae Me To Repay, Can They Still Msg Me Or Not?? Or I Should Complaint About It Or Where To Complaint About It",
+  "answer": "Based on the information provided, it seems that you have taken loans from two different entities (Takamall and Upwordcapital) and have already repaid the amounts. The context provided does not include any details about the communication between you and these entities post-repayment. \n\nIf you are still receiving messages or communications from Takamall and Upwordcapital, it is likely that they are trying to recover any outstanding amounts or to enforce their rights under the agreements you signed. However, since you have already repaid the loans, you should not be receiving further communications from them regarding repayment.\n\nIf you are receiving messages or communications that you believe are inappropriate or harassing, you should take the following steps:\n\n1. **Document Everything**: Keep a record of all communications, including dates, times, and any messages or emails. This will be useful if you need to escalate the issue.\n\n2. **Contact the Entities**: Reach out to Takamall and Upwordcapital to inform them that you have already repaid the loans and that you do not wish to receive further communications related to repayment. You can do this via email or phone, depending on their communication channels.\n\n3. **Seek Legal Advice**: If the entities continue to harass you or if you feel that their communications are inappropriate, you may want to seek legal advice. You can consult with a legal professional who can provide guidance on how to proceed and whether you have any legal recourse.\n\n4. **Report to Relevant Authorities**: If the harassment continues, you can report the issue to the relevant authorities such as the Consumer Protection Department or the local police. They can provide guidance on how to handle the situation.\n\nIn summary, you should not be receiving further communications from Takamall and Upwordcapital regarding repayment since you have already repaid the loans. If you continue to receive such communications, you should document them and contact the entities to inform them of your position. If the harassment continues, you should seek legal advice and consider reporting the issue to relevant authorities.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 788,
+  "eval_count": 405,
+  "answer_char_count": 2161,
+  "generation_time_seconds": 54.86,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1046__chunk_00015",
+      "source_filename": "doc_1046.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 15,
+      "distance": 0.333021,
+      "question_id": "ts2_q_071"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1588__chunk_00001",
+      "source_filename": "doc_1588.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.337359,
+      "question_id": "ts2_q_071"
+    }
+  ]
+}

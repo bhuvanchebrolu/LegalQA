@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_033",
+  "question": "Sir, I Am A Student That Has Been Falsely Charged For Section 307 And Arms Act. The Gun Was Not In My Possession It Was Falsely Given To The Police By The Goons Who Filed Case On Me. Sir The Case Is Still Going On. My Question Is That Can I Get The Government Job ?",
+  "answer": "I'm sorry, but I don't have enough context to provide a specific answer to your question about getting a government job after being falsely charged for Section 307 and the Arms Act. The information you've provided is about a case that has already been decided, and it doesn't directly relate to your current situation as a student who has been falsely charged.\n\nTo address your question, the answer would depend on several factors, including the nature of your false charges, the outcome of your case, and the specific job you are interested in. Generally, if you have been acquitted of the charges, you should be able to pursue government jobs. However, the process and the extent to which your past can affect your current job prospects can vary widely depending on the nature of the charges and the specific job you are applying for.\n\nFor accurate and specific advice, you should consult with a legal professional who can review your case and provide guidance based on the current laws and your specific circumstances.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1825,
+  "eval_count": 197,
+  "answer_char_count": 1021,
+  "generation_time_seconds": 51.494,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4808__chunk_00001",
+      "source_filename": "doc_4808.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.261195,
+      "question_id": "ts2_q_033"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3626__chunk_00004",
+      "source_filename": "doc_3626.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.29451,
+      "question_id": "ts2_q_033"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_4199__chunk_00022",
+      "source_filename": "doc_4199.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 22,
+      "distance": 0.292773,
+      "question_id": "ts2_q_033"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_4529__chunk_00201",
+      "source_filename": "doc_4529.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 201,
+      "distance": 0.286746,
+      "question_id": "ts2_q_033"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_1107__chunk_00007",
+      "source_filename": "doc_1107.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.277269,
+      "question_id": "ts2_q_033"
+    }
+  ]
+}

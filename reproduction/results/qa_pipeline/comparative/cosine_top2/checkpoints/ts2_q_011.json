@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_011",
+  "question": "I Had A Business Loan With Iifl Which Gone Default In 2020 Due To Covid-19 & Now My Business Is Shut Down. I Am Currently Unemployed Since 2years..niifl People Filed A 420 Case Against Me In Calcutta Metropolitan Court In March This Year, & I Failed To Appear Before Court Due To Traveling Issues. Now The Court Has Issued \"e/r Of Warrant\" Which Is Due For 6th Jul 2023.. Kindly Guide Me The Best Resolutions For This Matter",
+  "answer": "Given your situation, it's important to address the legal issues you're facing with care and diligence. Here are some steps you might consider to resolve your matter:\n\n1. **Consult a Legal Expert**: Given the complexity of your case, it would be wise to consult with a legal expert who specializes in corporate and criminal law. They can provide you with tailored advice based on the specific details of your case.\n\n2. **Review the Case Details**: Understand the nature of the 420 case filed against you. The 420 case is a criminal case where the accused is accused of cheating or fraud. You need to understand the charges, the evidence against you, and the legal defenses you might have.\n\n3. **Seek Legal Representation**: If you haven't already, seek legal representation. A lawyer can help you navigate the legal process and provide you with the best possible defense.\n\n4. **Negotiate with the Prosecution**: Sometimes, negotiations can lead to a resolution. You might be able to negotiate a plea bargain or a reduced sentence in exchange for your cooperation or admission of guilt.\n\n5. **Address the Default on the Business Loan**: Since your business loan with IIFL has defaulted due to the pandemic, you should address this issue. You might need to negotiate with IIFL to find a way to resolve the default, such as restructuring the loan or restructuring your financial obligations.\n\n6. **Financial Assistance**: Given your unemployment for two years, you might be eligible for financial assistance or support programs. Contact local government bodies or NGOs to see if you can access any such support.\n\n7. **Stay Informed**: Keep yourself updated with the progress of your case. Regularly check the court's website or contact the court directly to stay informed about any developments.\n\n8. **Prepare for the Hearing**: If you are required to appear in court, prepare yourself by understanding the court procedures, gathering any relevant documents, and being ready to present your case.\n\n9. **Seek Support**: Consider seeking support from family, friends, or community organizations. They can provide emotional support and help you navigate the legal process.\n\nRemember, the best course of action will depend on the specifics of your case and the advice of your legal counsel. It's important to take proactive steps to address both the legal and financial aspects of your situation.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 827,
+  "eval_count": 470,
+  "answer_char_count": 2389,
+  "generation_time_seconds": 67.115,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4609__chunk_00009",
+      "source_filename": "doc_4609.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.259604,
+      "question_id": "ts2_q_011"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6820__chunk_00003",
+      "source_filename": "doc_6820.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.273119,
+      "question_id": "ts2_q_011"
+    }
+  ]
+}

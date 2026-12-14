@@ -1,0 +1,129 @@
+================================================================================================
+AILQA REPRODUCTION — TASK 5: PILOT CHROMADB INDEXING & RETRIEVAL VALIDATION REPORT
+================================================================================================
+Timestamp (local)        : 2026-12-02 16:06:33
+ChromaDB version         : 1.5.9
+PyTorch version          : 2.15.0+cpu (CUDA available: False)
+CPU threads (PyTorch)    : 6
+Embedding model          : mixedbread-ai/mxbai-embed-large-v1
+Model device / dtype     : cpu / torch.float32
+Normalization / prefixes : Disabled (faithful to original notebook)
+Model loading time       : 2.174 s
+HF_HOME / HF_HUB_CACHE   : D:\ML\huggingface | D:\ML\huggingface\hub
+Pilot DB root (D:)       : D:\legalQA\AILQA\reproduction\vector_db\pilot
+Total pipeline wall time : 81287.57 s (1354.79 min)
+Process CPU time         : user=117870.7 s | system=9595.3 s
+Process Memory (RSS)     : start=467.4 MB | after_load=1785.8 MB | peak=1828.7 MB | end=1626.4 MB
+
+------------------------------------------------------------------------------------------------
+1. PILOT DATASET SUMMARY (EXACT 45 TASK 4 DOCUMENTS)
+------------------------------------------------------------------------------------------------
+  Indian Statute / Act         : 15 docs | total_chars=2,449,004 | sample=doc_4774.txt..doc_6472.txt
+  Supreme Court Judgment       : 15 docs | total_chars=4,889,997 | sample=doc_4700.txt..doc_6263.txt
+  Legal Article                : 15 docs | total_chars=  182,248 | sample=doc_7201.txt..doc_7047.txt
+  Total pilot documents        : 45 docs (7,521,249 chars)
+  Exact duplicates within pilot: 0 groups (none removed)
+  Pilot docs with corpus dups  : 0 files (none removed)
+
+------------------------------------------------------------------------------------------------
+2. CHROMADB COLLECTIONS SUMMARY & PERSISTENCE VERIFICATION
+------------------------------------------------------------------------------------------------
+Collection               |  Chunks | CountOK |  Dim |  DiskMB | EmbedMin | WallMin |  >512% | Trunc%
+----------------------------------------------------------------------------------------------------
+ailqa_pilot_original_a   |      45 |    True | 1024 |   46.69 |     0.00 |    0.00 | 95.56% | 98.65%
+ailqa_pilot_original_b   |   9,918 |    True | 1024 |  112.07 |   720.68 | 1019.49 |  0.21% |  0.16%
+ailqa_pilot_exp_d        |   5,996 |    True | 1024 |   95.93 |   325.07 |  334.55 |  0.37% |  0.11%
+
+  [ailqa_pilot_original_a]
+    Configuration            : Original A: CharacterTextSplitter(chunk_size=5000, chunk_overlap=150)
+    Separator behavior       : Default separator '\n\n'. Because 100% of Dataset_For_Context files are single-line (zero newlines), exact LangChain CharacterTextSplitter produces 1 unsplit chunk per document.
+    Storage directory        : D:\legalQA\AILQA\reproduction\vector_db\pilot\ailqa_pilot_original_a
+    Documents processed      : 45 / 45
+    Chunks created           : 45
+    Embeddings inserted      : 0 this run (pre-existing: 45; final count: 45)
+    Verified embedding dim   : 1024 (expected 1024)
+    Sample L2 norm (unnorm.) : nan
+    Persistence close/reopen : PASSED
+    Timing                   : embed=0.00s | chroma_add=0.00s | wall=0.00s
+    Database storage size    : 46.69 MB
+    Failed docs / chunks     : 0 docs / 0 chunks
+    Token truncation stats   : mean=36555.4 tok | median=4636.0 tok | max=458,080 tok | >512=43 (95.56%) | content_truncated=98.65%
+
+  [ailqa_pilot_original_b]
+    Configuration            : Original B: CharacterTextSplitter(separator='.', chunk_size=1000, chunk_overlap=250)
+    Separator behavior       : Explicit separator '.' matching Codes/legal_question_answering.ipynb Cell 4. Splits on periods and merges segments up to 1,000 chars with 250-char overlap.
+    Storage directory        : D:\legalQA\AILQA\reproduction\vector_db\pilot\ailqa_pilot_original_b
+    Documents processed      : 45 / 45
+    Chunks created           : 9,918
+    Embeddings inserted      : 9,502 this run (pre-existing: 416; final count: 9,918)
+    Verified embedding dim   : 1024 (expected 1024)
+    Sample L2 norm (unnorm.) : 17.3290
+    Persistence close/reopen : PASSED
+    Timing                   : embed=43240.90s | chroma_add=86.25s | wall=61169.52s
+    Database storage size    : 112.07 MB
+    Failed docs / chunks     : 0 docs / 0 chunks
+    Token truncation stats   : mean=195.8 tok | median=193.0 tok | max=894 tok | >512=21 (0.21%) | content_truncated=0.16%
+
+  [ailqa_pilot_exp_d]
+    Configuration            : Experimental D: Recursive sentence-aware splitter (chunk_size=1500, chunk_overlap=150)
+    Separator behavior       : RecursiveCharacterTextSplitter with separators ('\n\n', '\n', '. ', '.', '; ', ', ', ' ', ''), chunk_size=1500, chunk_overlap=150.
+    Storage directory        : D:\legalQA\AILQA\reproduction\vector_db\pilot\ailqa_pilot_exp_d
+    Documents processed      : 45 / 45
+    Chunks created           : 5,996
+    Embeddings inserted      : 5,996 this run (pre-existing: 0; final count: 5,996)
+    Verified embedding dim   : 1024 (expected 1024)
+    Sample L2 norm (unnorm.) : 17.1531
+    Persistence close/reopen : PASSED
+    Timing                   : embed=19504.26s | chroma_add=69.43s | wall=20073.22s
+    Database storage size    : 95.93 MB
+    Failed docs / chunks     : 0 docs / 0 chunks
+    Token truncation stats   : mean=287.3 tok | median=292.0 tok | max=732 tok | >512=22 (0.37%) | content_truncated=0.11%
+
+------------------------------------------------------------------------------------------------
+3. RETRIEVAL SMOKE TESTS (20 STRATIFIED TEST SET 2 QUESTIONS — REOPENED FROM DISK)
+------------------------------------------------------------------------------------------------
+  Question source          : D:\legalQA\AILQA\Test Set 2\test_questions_100.csv
+  Questions selected       : 20 (4 per category: {'Anticipatory_bail': 4, 'Criminal': 4, 'Cyber_crime': 4, 'Juvenile': 4, 'Sex_crime': 4})
+  Query embedding time     : 0.09 s
+  ChromaDB native MMR      : Not built into ChromaDB 1.5.9 Collection API; evaluated via client-side MMR (fetch_k=20, top_k=5, lambda=0.5) over persisted Chroma embeddings.
+
+  [ailqa_pilot_original_a]
+    Reopened count           : 45
+    Retrieval time (20 q)    : 0.606 s (cosine + MMR)
+    Cosine results CSV       : D:\legalQA\AILQA\reproduction\results\pilot\retrieval_cosine_ailqa_pilot_original_a.csv (100 rows)
+    MMR results CSV          : D:\legalQA\AILQA\reproduction\results\pilot\retrieval_mmr_ailqa_pilot_original_a.csv (100 rows)
+    Mean cosine distance     : top-1=0.4367 | top-5=0.4661 | MMR top-5=0.4814
+    Mean unique docs / top-5 : cosine=5.00 | MMR=5.00
+    Top-5 doc types (cosine) : {'Legal Article': 51, 'Indian Statute / Act': 26, 'Supreme Court Judgment': 23}
+    Top-5 doc types (MMR)    : {'Legal Article': 52, 'Supreme Court Judgment': 28, 'Indian Statute / Act': 20}
+    Sample Q1 top-1 hit      : doc_4700 (Supreme Court Judgment) | cosine_dist=0.3907
+  [ailqa_pilot_original_b]
+    Reopened count           : 9,918
+    Retrieval time (20 q)    : 0.822 s (cosine + MMR)
+    Cosine results CSV       : D:\legalQA\AILQA\reproduction\results\pilot\retrieval_cosine_ailqa_pilot_original_b.csv (100 rows)
+    MMR results CSV          : D:\legalQA\AILQA\reproduction\results\pilot\retrieval_mmr_ailqa_pilot_original_b.csv (100 rows)
+    Mean cosine distance     : top-1=0.3393 | top-5=0.3552 | MMR top-5=0.3691
+    Mean unique docs / top-5 : cosine=2.35 | MMR=3.00
+    Top-5 doc types (cosine) : {'Indian Statute / Act': 76, 'Supreme Court Judgment': 18, 'Legal Article': 6}
+    Top-5 doc types (MMR)    : {'Indian Statute / Act': 65, 'Supreme Court Judgment': 26, 'Legal Article': 9}
+    Sample Q1 top-1 hit      : doc_6472 (Indian Statute / Act) | cosine_dist=0.2394
+  [ailqa_pilot_exp_d]
+    Reopened count           : 5,996
+    Retrieval time (20 q)    : 0.805 s (cosine + MMR)
+    Cosine results CSV       : D:\legalQA\AILQA\reproduction\results\pilot\retrieval_cosine_ailqa_pilot_exp_d.csv (100 rows)
+    MMR results CSV          : D:\legalQA\AILQA\reproduction\results\pilot\retrieval_mmr_ailqa_pilot_exp_d.csv (100 rows)
+    Mean cosine distance     : top-1=0.3498 | top-5=0.3644 | MMR top-5=0.3753
+    Mean unique docs / top-5 : cosine=2.45 | MMR=3.45
+    Top-5 doc types (cosine) : {'Indian Statute / Act': 77, 'Supreme Court Judgment': 15, 'Legal Article': 8}
+    Top-5 doc types (MMR)    : {'Indian Statute / Act': 67, 'Supreme Court Judgment': 19, 'Legal Article': 14}
+    Sample Q1 top-1 hit      : doc_6472 (Indian Statute / Act) | cosine_dist=0.2453
+
+------------------------------------------------------------------------------------------------
+4. EVALUATION SCOPE & LIMITATIONS NOTE
+------------------------------------------------------------------------------------------------
+  - This pilot validates end-to-end engineering correctness (chunking, embedding, validation,
+    ChromaDB disk persistence, cosine retrieval, and MMR retrieval) on 45 documents.
+  - Cosine distances and similarity scores are NOT relevance judgments and do NOT establish
+    that any chunking configuration improves retrieval or QA accuracy.
+  - No LLM generation was performed, and the full 7,221-document corpus was not indexed.
+================================================================================================

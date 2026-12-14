@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_068",
+  "question": "How To Reopen A Case In Which Judgement Was Given In 2012 In Consumer Court In2012",
+  "answer": "To reopen a case in which a judgment was given in 2012 in a Consumer Court, you would typically need to follow the procedures outlined in the Consumer Protection Act, 2012, as amended. Here are the general steps you would need to take:\n\n1. **Review the Judgment**: Understand the grounds on which the judgment was given. If the judgment is based on a clerical or arithmetical error, you might need to seek a correction.\n\n2. **Seek Correction of Clerical or Arithmetical Error**: If the judgment is based on a clerical or arithmetical error, you can file a petition for correction of the judgment. This can be done by filing a petition under Section 173(8) of the Consumer Protection Act, 2012. The petition should be filed within six months from the date of the judgment.\n\n3. **File a Revision Application**: If the judgment is not based on a clerical or arithmetical error, you can file a revision application before the High Court. The High Court will then decide whether to allow the revision application and, if so, what action should be taken.\n\n4. **High Court's Decision**: The High Court will review the matter and may order a reinvestigation if it deems necessary. If the High Court orders a reinvestigation, it will be conducted by a court of appropriate jurisdiction.\n\n5. **Reinvestigation**: The court conducting the reinvestigation will gather evidence and make findings based on the new evidence. The findings will be presented to the High Court.\n\n6. **High Court's Final Decision**: Based on the findings of the reinvestigation, the High Court will make a final decision. This decision may include allowing the case to be reopened, dismissing the case, or taking any other appropriate action.\n\n### Specific Steps:\n\n1. **Petition for Correction of Judgment**:\n   - **Form**: File Form 17 (Petition for Correction of Judgment) before the Consumer Court.\n   - **Grounds**: State the grounds on which the judgment was given and why it should be corrected.\n   - **Fees**: Pay the prescribed fees for filing the petition.\n\n2. **Revision Application**:\n   - **Form**: File Form 18 (Application for Revision) before the High Court.\n   - **Grounds**: State the grounds on which the judgment was given and why it should be revised.\n   - **Fees**: Pay the prescribed fees for filing the application.\n\n3. **High Court's Decision**:\n   - **Decision**: The High Court will decide whether to allow the revision application and what action should be taken.\n   - **Reinvestigation**: If the High Court orders a reinvestigation, the court will conduct the reinvestigation as per the procedure.\n\n### Important Notes:\n- **Time Limit**: Ensure that you file your petition or application within the prescribed time limits.\n- **Evidence**: Gather all relevant evidence and documents to support your case.\n- **Legal Representation**: It is advisable to have legal representation, especially if you are dealing with complex legal issues.\n\nIf you need more detailed guidance or specific advice, consulting with a legal expert who specializes in consumer protection cases would be beneficial.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1623,
+  "eval_count": 665,
+  "answer_char_count": 3079,
+  "generation_time_seconds": 114.557,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5624__chunk_00021",
+      "source_filename": "doc_5624.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 21,
+      "distance": 0.302878,
+      "question_id": "ts2_q_068"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1289__chunk_00006",
+      "source_filename": "doc_1289.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.304561,
+      "question_id": "ts2_q_068"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_1747__chunk_00002",
+      "source_filename": "doc_1747.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.30733,
+      "question_id": "ts2_q_068"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_6148__chunk_00001",
+      "source_filename": "doc_6148.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.311032,
+      "question_id": "ts2_q_068"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5215__chunk_00004",
+      "source_filename": "doc_5215.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.314862,
+      "question_id": "ts2_q_068"
+    }
+  ]
+}

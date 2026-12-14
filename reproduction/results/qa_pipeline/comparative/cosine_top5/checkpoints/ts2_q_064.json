@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_064",
+  "question": "My Elder Brother Is Getting Blackmailed By Someone They Had Some Sex Chat Of Him Even When Girl Said No So They Took Screenshot And They Started Blackmailing Him And They Took 2 Lakh Something And Today They Also Called From Money So Now We Got To Know About This.so My Family Was Saying To File A Complaint But The People Who Wree Blackmailing They From Another State Will Police Will Take Action Or Not",
+  "answer": "Based on the information provided, it seems like your elder brother is being blackmailed through screenshots of a sexual chat, which he had with someone who initially said no. The blackmailers have demanded a significant amount of money and are now threatening to take more. Here are some key points to consider:\n\n1. **Legal Action**: It is important to file a complaint with the police. The police can take action even if the blackmailers are from another state. The Indian Penal Code (IPC) and Information Technology Act (ITA) can be relevant in such cases.\n\n2. **Evidence**: Ensure that you have all the evidence, including the screenshots, and any communications with the blackmailers. This will be crucial for the police investigation.\n\n3. **Legal Advice**: It might be beneficial to consult with a legal expert who can provide guidance specific to your situation. They can help you understand your rights and the legal process.\n\n4. **Police Investigation**: The police will investigate the case and may need to gather more evidence. They may also need to contact the blackmailers in another state, which can be a complex process.\n\n5. **Court Proceedings**: If the blackmailers are found, they can be prosecuted under various sections of the IPC and ITA. The court will decide on the appropriate charges and penalties.\n\n6. **Protection**: Consider seeking protection from the police or a legal advisor to ensure your safety and the safety of your family.\n\nGiven the seriousness of the situation, it is advisable to file a complaint with the local police and seek legal advice to ensure that all necessary steps are taken.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 2022,
+  "eval_count": 320,
+  "answer_char_count": 1626,
+  "generation_time_seconds": 81.337,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3707__chunk_00002",
+      "source_filename": "doc_3707.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.258097,
+      "question_id": "ts2_q_064"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5533__chunk_00001",
+      "source_filename": "doc_5533.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.284974,
+      "question_id": "ts2_q_064"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_6523__chunk_00009",
+      "source_filename": "doc_6523.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.285097,
+      "question_id": "ts2_q_064"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_3738__chunk_00001",
+      "source_filename": "doc_3738.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.289321,
+      "question_id": "ts2_q_064"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_1051__chunk_00001",
+      "source_filename": "doc_1051.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.29218,
+      "question_id": "ts2_q_064"
+    }
+  ]
+}

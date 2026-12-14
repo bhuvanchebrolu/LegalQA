@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_010",
+  "question": "My Wife Is Given Dowry Case On My Family But I Was Staying Out Of My Village. So First I Can Get Anticipatory Bail,after I Getting Bail I Can Apply For My Family Members Is This Possible",
+  "answer": "Based on the information provided, it seems that you are in a situation where your wife is involved in a dowry case, and you are staying out of your village. Here are some key points to consider regarding your request for anticipatory bail and subsequent bail for your family members:\n\n1. **Anticipatory Bail**: Anticipatory bail is typically granted when there is a reasonable apprehension that the accused might abscond before the trial begins. Since you are staying out of your village, this might be seen as a potential reason for absconding, which could affect your eligibility for anticipatory bail. However, the decision on whether to grant anticipatory bail lies with the court, and they would consider all relevant factors.\n\n2. **Bail for Your Family Members**: If you are granted anticipatory bail, you can then apply for bail for your family members. However, the court will consider the specific circumstances of each case. If your family members are also involved in the dowry case, they will need to be present in court to apply for bail. The court will evaluate the necessity and appropriateness of bail for each individual based on the facts of the case and the likelihood of absconding.\n\n3. **Legal Advice**: It is crucial to seek legal advice from a qualified legal practitioner who can provide tailored guidance based on the specific details of your case, including the nature of the dowry case, the involvement of your family members, and the court's jurisdiction.\n\n4. **Legal Framework**: In India, the law on bail is governed by various provisions of the Code of Criminal Procedure (CrPC) and the Indian Penal Code (IPC). The court will consider these laws and the specific circumstances of your case when deciding on bail.\n\nIn summary, while it is possible to apply for bail for your family members after you have been granted anticipatory bail, the court's decision will depend on the specific facts of your case and the likelihood of absconding. It is advisable to consult with a legal expert to understand your options and the best course of action.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1444,
+  "eval_count": 417,
+  "answer_char_count": 2075,
+  "generation_time_seconds": 79.891,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1069__chunk_00022",
+      "source_filename": "doc_1069.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 22,
+      "distance": 0.261703,
+      "question_id": "ts2_q_010"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2987__chunk_00014",
+      "source_filename": "doc_2987.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 14,
+      "distance": 0.264653,
+      "question_id": "ts2_q_010"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_6044__chunk_00001",
+      "source_filename": "doc_6044.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.265152,
+      "question_id": "ts2_q_010"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_1664__chunk_00001",
+      "source_filename": "doc_1664.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.267022,
+      "question_id": "ts2_q_010"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_3354__chunk_00006",
+      "source_filename": "doc_3354.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.275156,
+      "question_id": "ts2_q_010"
+    }
+  ]
+}

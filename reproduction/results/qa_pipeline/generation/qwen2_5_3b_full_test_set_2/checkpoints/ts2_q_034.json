@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_034",
+  "question": "On 21 August We Took Our Child To A Hospital On The Recommendation Of One Of The Doctor, They Did A Blood Test In Which Child Had 3.8 Gm Blood Only Also Cells Were Down, They Told Us To Go To Blood Bank For The Blood, Give Me A Incomplete Filled Form And One Blood Sample, But As I Reach Blood Bank They Refuses To Give Blood As In The Form It Was Not Mentioned That What Type Of Blood Is Needed(whole Blood/red Cells) , Further I Had Only One Sample Of Blood And I Was Told I Need Two Sample , Thats The First Error That Hospital Make, Further When I Came Back To Hospital , I Told The Doctor Everything And He Then Filled The Form And Said Me That We Will Provide You The Second Sample, Just Wait. In This Process Our Child Was Get 4 Injections, We Didnt Even Know What Type Of Injections They Were, And Person Who Is Giving Injection Was Merely 25 Yr Old, One Of The Staff Member, We Didnt Even Know How Educated He Was To Gave That Injection, And Then I Go Back To The Senior Doctor And He Said That Second Sample Will Be Taken Early In The Morning And Then We Will Pump Blood Into His Body In The Morning, You Can Go Home And Come Tomorrow, We Thought Everything Is Fine, Because They Gave Us Leave And After 4 To 6hr Between 2am To 3am Our Baby Lost His Life, We Want To File Case Against The Doctor, How Can We Do That, What Are The Procedure, And What We Needed To Make Our Case Strong",
+  "answer": "Based on the context provided, it seems that you are in a difficult situation where your child's health deteriorated after receiving blood transfusions and injections at a hospital. The hospital's actions, including the refusal to provide the second blood sample and the use of an inexperienced staff member to administer injections, may have contributed to your child's death. Here are some steps you can take to file a case against the doctor and hospital:\n\n### Steps to File a Case\n\n1. **Gather Documentation:**\n   - **Medical Records:** Collect all medical records, including the blood test results, the doctor's notes, and any other relevant documents.\n   - **Witness Statements:** Obtain statements from witnesses who can testify about the hospital's actions and the condition of your child.\n   - **Photographs:** Take photographs of the hospital's premises and any relevant equipment or documents.\n   - **Witnesses:** Identify and contact any witnesses who can support your case, such as other parents, medical professionals, or hospital staff.\n\n2. **Consult a Legal Professional:**\n   - **Legal Consultation:** Consult with a legal professional who specializes in medical malpractice cases. They can provide guidance on the best course of action and help you understand your legal rights.\n   - **Medical Malpractice Attorney:** Hire a medical malpractice attorney who can represent you in court. They will help you build a strong case and negotiate with the hospital.\n\n3. **File a Complaint with the Medical Council:**\n   - **Medical Council:** File a complaint with the Medical Council of India or the relevant state medical council. They can investigate the hospital and doctors and take appropriate action.\n\n4. **File a Consumer Disputes Redressal Commission Complaint:**\n   - **State Consumer Disputes Redressal Commission:** File a complaint with the A.P. State Consumer Disputes Redressal Commission. They can investigate the hospital's actions and take appropriate measures.\n\n5. **File a Criminal Complaint:**\n   - **Criminal Complaint:** File a private complaint in terms of Section 200 of the Code of Criminal Procedure, 1973. This can be done through the Police Station Panjagutta under Section 156(3) of the Code of Criminal Procedure.\n\n6. **File a Civil Suit:**\n   - **Civil Suit:** File a civil suit in the court of competent jurisdiction. You can file a case under the Indian Medical Council Act, 1956, or the Indian Penal Code, 1860, depending on the nature of the allegations.\n\n### What to Include in Your Case\n\n- **Medical Records:** Detailed medical records of your child's condition, including the blood test results, the doctor's notes, and any other relevant documents.\n- **Witness Statements:** Statements from witnesses who can testify about the hospital's actions and the condition of your child.\n- **Photographs:** Photographs of the hospital's premises and any relevant equipment or documents.\n- **Expert Reports:** Obtain expert reports from medical professionals who can testify about the hospital's negligence and the impact of their actions on your child's health.\n- **Medical Reports:** Any reports from the hospital or doctors that support your case.\n\n### Legal Basis\n\n- **Medical Malpractice:** The hospital and doctors may be held liable for medical malpractice if their actions were negligent and contributed to your child's death.\n- **Negligence:** The hospital's refusal to provide the second blood sample and the use of an inexperienced staff member to administer injections can be grounds for negligence.\n- **Informed Consent:** Ensure that the hospital provided informed consent for the blood transfusions and injections, and that the consent was properly documented.\n\n### Conclusion\n\nIt is crucial to take legal action to hold the hospital and doctors accountable for their actions. A legal professional can guide you through the process and help you build a strong case.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1093,
+  "eval_count": 787,
+  "answer_char_count": 3920,
+  "generation_time_seconds": 143.957,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6081__chunk_00002",
+      "source_filename": "doc_6081.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.248578,
+      "question_id": "ts2_q_034"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4602__chunk_00070",
+      "source_filename": "doc_4602.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 70,
+      "distance": 0.29212,
+      "question_id": "ts2_q_034"
+    }
+  ]
+}

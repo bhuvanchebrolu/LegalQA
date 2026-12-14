@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_060",
+  "question": "I Already Sent A Sexual Message To Unknown Girl And She Filed A Complain Against Me In Police Station By Email Only After All A Lady Constable And Male Constable Called Me And I Said Him That Yes We Are Frnds Frm Fb And Then I Message Her Sexually Things On What's App Police Don't Have Girl Number They Called Me Always And Ask Her No What's Should I Do Sir",
+  "answer": "Based on the context provided, it seems like you are describing a situation where you sent a sexual message to an unknown girl on Facebook, and she subsequently filed a complaint against you via email. The police have contacted you multiple times, asking you to provide information about the girl and what you did. \n\nIn this scenario, it is important to be honest and transparent with the police. Here are some steps you can take:\n\n1. **Be Honest**: The police are likely asking for details to understand the situation better. It is important to be truthful about what you did and what you know. \n\n2. **Provide Information**: If you have any information about the girl, her number, or any other details, share them with the police. This could help in identifying her and resolving the issue.\n\n3. **Avoid Further Communication**: Do not communicate with the girl or anyone else about the incident. This could lead to more complications and could be seen as obstruction of justice.\n\n4. **Follow Instructions**: Follow the instructions given by the police. They may ask you to come in for an interview or provide further details. It is important to cooperate with their investigation.\n\n5. **Seek Legal Advice**: If you are unsure about what to do or feel that your rights are being violated, it might be helpful to seek legal advice from a lawyer who specializes in criminal law.\n\nRemember, it is crucial to cooperate with the police and provide accurate information to help them in their investigation. If you have any concerns about the process or your rights, you should seek legal advice.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1906,
+  "eval_count": 313,
+  "answer_char_count": 1589,
+  "generation_time_seconds": 63.717,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3371__chunk_00007",
+      "source_filename": "doc_3371.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.307125,
+      "question_id": "ts2_q_060"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_7073__chunk_00008",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 8,
+      "distance": 0.342712,
+      "question_id": "ts2_q_060"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_313__chunk_00194",
+      "source_filename": "doc_313.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 194,
+      "distance": 0.334252,
+      "question_id": "ts2_q_060"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_5876__chunk_00001",
+      "source_filename": "doc_5876.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.323876,
+      "question_id": "ts2_q_060"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_6523__chunk_00009",
+      "source_filename": "doc_6523.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.32017,
+      "question_id": "ts2_q_060"
+    }
+  ]
+}

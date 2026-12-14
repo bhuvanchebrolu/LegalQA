@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_032",
+  "question": "My 15 Yrs Old Son Was Brutely Beaten By Neighbor's 23 Yrs Old Son Caused Sever Hurts On Nose Bone And Left Eye Surroundings (medical Done) , Fir Lodged And After Several Apologizes Of That Accused Parent And False Cross Complain Against Us, We Are Going To A Mutual Compromise In The View Of Neighboring Resident And Accused Career ,so That Accused Become Safe This Time Only But No Further Such Crime Could Be Arise By Him And Our Family Would Remain Harmless By All Direct-indirect Acts Through Accused Side In Future",
+  "answer": "Based on the context provided, it seems that your son was physically assaulted by the 23-year-old son of a neighbor, resulting in injuries to his nose bone and surrounding areas. You have already lodged a FIR and have received several apologies from the accused parent. You are considering a mutual compromise with the neighboring resident and the accused parent, with the aim of ensuring that the accused does not commit such a crime again and that your family remains safe from any further harm.\n\nHowever, it is important to note that the legal system typically requires a thorough investigation and consideration of all relevant factors before accepting a compromise. The involvement of law enforcement and medical professionals is crucial to establish the facts of the case. Additionally, the legal system often requires that the accused be held accountable for their actions, even if a compromise is reached.\n\nGiven the severity of the injuries and the nature of the assault, it is advisable to consult with a legal professional who can provide guidance specific to your situation. They can help you understand the legal implications of the compromise and ensure that your rights are protected. \n\nIn summary, while a compromise can be a positive step, it is important to ensure that all legal requirements are met and that the accused is held accountable for their actions.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1730,
+  "eval_count": 249,
+  "answer_char_count": 1378,
+  "generation_time_seconds": 50.849,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2594__chunk_00005",
+      "source_filename": "doc_2594.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.286543,
+      "question_id": "ts2_q_032"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3845__chunk_00046",
+      "source_filename": "doc_3845.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 46,
+      "distance": 0.307431,
+      "question_id": "ts2_q_032"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_6794__chunk_00043",
+      "source_filename": "doc_6794.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 43,
+      "distance": 0.289183,
+      "question_id": "ts2_q_032"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_1072__chunk_00008",
+      "source_filename": "doc_1072.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.303533,
+      "question_id": "ts2_q_032"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4580__chunk_00035",
+      "source_filename": "doc_4580.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 35,
+      "distance": 0.2984,
+      "question_id": "ts2_q_032"
+    }
+  ]
+}

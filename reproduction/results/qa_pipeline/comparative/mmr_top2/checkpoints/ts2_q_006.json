@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_006",
+  "question": "Sir Me And My Ex Girlfriend Went To A Hotel With Proper I'd In Hardcopy We Didn't Made Any Physical Relation But Now The Family Of Girl Is Making Pressure On Me And Threatening Me To File A Rape Case I've Chat And Call Proofs Now What Should I Have To Do",
+  "answer": "Based on the context provided, it seems like you are in a very difficult situation. Here are some steps you might consider:\n\n1. **Document Everything**: Keep all communications, including chats and calls, as evidence. Ensure you have copies of any documents or agreements related to your stay at the hotel.\n\n2. **Seek Legal Advice**: Consult with a lawyer who specializes in sexual assault cases. They can provide you with legal advice and help you understand your rights and options.\n\n3. **Report to the Police**: If you feel threatened or pressured, you can report the situation to the police. Make sure to provide them with all the evidence you have, including chat and call records.\n\n4. **Seek Support**: Consider seeking support from friends, family, or support groups. Sometimes, talking to someone who understands your situation can provide comfort and guidance.\n\n5. **Consider Your Health**: Given your emotional distress, it might be helpful to speak with a mental health professional. They can provide you with support and help you manage your stress and anxiety.\n\n6. **Avoid Escalating the Situation**: Try to avoid any actions that could escalate the situation further. This includes not responding in kind to threats or not engaging in any further communications with your ex-girlfriend's family.\n\n7. **Consider Your Future**: Reflect on your future and whether you want to continue with this relationship. Sometimes, it might be best to end the relationship to protect yourself from further harm.\n\nIt's important to take these steps to ensure your safety and to protect your rights.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 829,
+  "eval_count": 309,
+  "answer_char_count": 1596,
+  "generation_time_seconds": 47.799,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_824__chunk_00001",
+      "source_filename": "doc_824.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.307091,
+      "question_id": "ts2_q_006"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6399__chunk_00002",
+      "source_filename": "doc_6399.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.328822,
+      "question_id": "ts2_q_006"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "experiment_classification": "Local-model reproduction variant automated text evaluation (qwen2.5:3b, MMR top-2, original_stage2_rag v1.0)",
+  "disclaimer": "Automated lexical and semantic similarity metrics measure surface/embedding overlap with scraped Test Set 2 reference answers and do NOT establish legal correctness.",
+  "inputs": {
+    "generated_csv": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\generation\\qwen2_5_3b_full_test_set_2\\qwen2_5_3b_full_test_set_2.csv",
+    "generated_csv_sha256": "51fe558e93e64c72f6dbe9b8f73bb334a21dcd2e553e1eb00d36acc64dc52de7",
+    "reference_csv": "D:\\legalQA\\AILQA\\Test Set 2\\test_questions_100.csv",
+    "reference_csv_sha256": "3a39d830cbf8e760ded16f9394f58a8940d8d25ad7026f706fa1895e1ca1e493",
+    "provenance_csv": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\generation\\qwen2_5_3b_full_test_set_2\\qwen2_5_3b_full_test_set_2_provenance.csv",
+    "provenance_csv_sha256": "9aa8f6b4e427e3b8aeaa867f74942a37085a1cf278736c8a5c7a0574281180e5"
+  },
+  "join_validation": {
+    "total_rows": 100,
+    "valid_n": 99,
+    "excluded_n": 1,
+    "excluded_questions": [
+      {
+        "question_id": "ts2_q_066",
+        "category": "Cyber_crime",
+        "done_reason": "length",
+        "reason": "Incomplete generation (hit max_output_tokens limit); excluded rather than scored as 0."
+      }
+    ]
+  },
+  "metric_configuration": {
+    "rouge": "rouge-score RougeScorer(['rouge1','rouge2','rougeL'], use_stemmer=True); F1",
+    "bleu": "NLTK corpus_bleu (primary) & sentence_bleu (secondary) with SmoothingFunction().method1 and lowercase word_tokenize",
+    "meteor": "NLTK meteor_score([reference_tokens], hypothesis_tokens) \u2014 corrects swapped-argument bug in original Codes/metric.ipynb",
+    "semantic_similarity": "sentence-transformers/all-mpnet-base-v2 (revision=e8c3b32edf5434bc2275fc9bab85f82640a19130, CPU float32, cosine similarity)"
+  },
+  "package_versions": {
+    "rouge-score": "0.1.2",
+    "nltk": "3.10.4",
+    "sentence-transformers": "6.3.0",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1"
+  },
+  "hardware": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "device": "cpu"
+  },
+  "elapsed_sec": 126.596,
+  "outputs": {
+    "evaluation_dataset": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\evaluation\\automated\\evaluation_dataset.csv",
+    "per_question_metrics": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\evaluation\\automated\\per_question_metrics.csv",
+    "overall_metrics": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\evaluation\\automated\\overall_metrics.json",
+    "category_metrics": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\evaluation\\automated\\category_metrics.csv",
+    "evaluation_report": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\evaluation\\automated\\evaluation_report.md"
+  }
+}

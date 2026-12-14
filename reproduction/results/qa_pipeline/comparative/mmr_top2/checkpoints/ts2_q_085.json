@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_085",
+  "question": "Madam/sir! Some People Are Spreading A Rumor About Me That I Grabbed A Girl Child With Wrong Intention, Since Last 4 Months. They Extend This Rumor To Each And Every One, With Whom They See Me Talking Or Meeting. These People, Who Are Brainwashed By The Rumors, Pass Some Comments Indirectly Indicating The Rumor, While Talking To Me. I Have Some Video Recordings. When I Asked One Rumor-spreader, He Accepted That He Spread That Rumor Because He Had Heard So From Someone Else. I Have The Audio Recording Of This Argument. This They Are Defaming, Mentally Torturing And Provoking To Commit Suicide. Now, I Want To Ask You What Legal Steps I Can Take Against These People. Does Their Offense Amount To A Crime Under Ipc For Which I Can File Fir? Can I File A Criminal Defamation Case? Please Help Me ?",
+  "answer": "Based on the information provided, it sounds like you are dealing with a serious situation involving defamation, harassment, and possibly criminal intimidation. Here are some steps you can consider taking:\n\n1. **File a First Information Report (FIR):** Since the allegations are defamatory and could potentially lead to mental torture and provocation to commit suicide, you can file a First Information Report (FIR) with the local police. Section 154 of the Code of Criminal Procedure (CrPC) allows for the filing of an FIR. The police will then investigate the matter.\n\n2. **Criminal Defamation:** If the statements made by the rumor-spreader are defamatory and have caused you mental torture and provoked you to commit suicide, you can file a criminal defamation case under Section 506 of the Indian Penal Code (IPC). Section 506 IPC deals with defamation and its consequences, including mental torture.\n\n3. **Section 354A (Sexual Harassment):** If the allegations are related to sexual harassment, you can also consider filing a case under Section 354A of the IPC, which deals with sexual harassment and punishment for sexual harassment.\n\n4. **Section 354D (Stalking):** If the allegations involve stalking, you can file a case under Section 354D of the IPC, which deals with stalking.\n\n5. **Section 499 (Defamation):** If the statements are defamatory and have caused you mental torture, you can also file a case under Section 499 of the IPC, which deals with defamation.\n\n6. **Section 507 (Criminal Intimidation):** If the statements are made in an anonymous manner, you can file a case under Section 507 of the IPC, which deals with criminal intimidation by an anonymous communication.\n\n7. **Section 509 (Words, Gesture or Act Intended to Insult the Modesty of a Woman):** If the statements are related to insulting your modesty, you can file a case under Section 509 of the IPC.\n\n### Steps to Take:\n- **Document Everything:** Keep all your communications, recordings, and any other evidence related to the situation. This includes the FIR, the audio recording, and any other relevant documents.\n- **Consult a Lawyer:** It is advisable to consult a lawyer who can provide you with legal advice tailored to your specific situation. They can help you understand the legal process and guide you on the best course of action.\n- **Report to Authorities:** Report the situation to the local police and ensure that all relevant parties are informed about the FIR and the ongoing investigation.\n- **Seek Support:** Consider seeking support from family, friends, or professional counselors to help you cope with the situation.\n\n### Conclusion:\nGiven the severity of the situation, it is important to take immediate legal action. You can file a FIR and consider filing criminal defamation cases under Section 506 of the IPC, as well as cases under Sections 354A, 354D, 499, 507, and 509 of the IPC. Consulting a lawyer will be beneficial in understanding your rights and the best course of action.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 965,
+  "eval_count": 669,
+  "answer_char_count": 2993,
+  "generation_time_seconds": 102.806,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6523__chunk_00009",
+      "source_filename": "doc_6523.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.24835,
+      "question_id": "ts2_q_085"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_7073__chunk_00009",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 9,
+      "distance": 0.260986,
+      "question_id": "ts2_q_085"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_080",
+  "question": "If I Get A 41a Notice From A State In North State, And I Stay In Extreme South State For Some Medical Reason I Can't Travel, Can I Approach Nearby Police Station?",
+  "answer": "No, you cannot approach a nearby police station. The 41A Notice is issued by the police officer in the state where the person is found. If you are staying in the extreme south state for medical reasons and cannot travel, you should inform the police officer who issued the 41A Notice about your situation. The police officer will then decide how to proceed based on the specific circumstances. They may consider your inability to travel as a reason to not arrest you, provided they have recorded reasons for their decision in writing.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 735,
+  "eval_count": 107,
+  "answer_char_count": 534,
+  "generation_time_seconds": 26.454,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6969__chunk_00001",
+      "source_filename": "doc_6969.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 1,
+      "distance": 0.336339,
+      "question_id": "ts2_q_080"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1664__chunk_00010",
+      "source_filename": "doc_1664.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 10,
+      "distance": 0.337834,
+      "question_id": "ts2_q_080"
+    }
+  ]
+}

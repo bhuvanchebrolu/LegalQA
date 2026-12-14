@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_070",
+  "question": "Sbi Credit Card Used Fraudulently Multiple Times Consecutively In Flipkart To Order Apple Store Gift Cards. (card Was Stored In Flipkart Account) Otp Received In My Phone And Amount Directly Deducted From My Card. Sbi Customer Care Is Saying Dispute Is Not In My Favour Now. How Do I Go About This To Not Be Liable For These Transactions. Complaint Lodged On Same Day To Bank Card And Also To Flipkart. Complaint Lodged On Cybercrime Portal The Next Day",
+  "answer": "The scenario you've described involves a fraudulent use of your SBI credit card to purchase Apple Store gift cards from Flipkart. Here\u2019s a step-by-step approach to address this issue:\n\n### Step 1: Contact SBI Customer Care\n- **Initial Steps**: SBI Customer Care has already stated that the dispute is not in your favor. This means they believe the transactions were legitimate and have been processed according to the terms of your credit card agreement.\n- **Further Steps**: You can request SBI Customer Care to provide you with the transaction details and a copy of the transaction history. This will help you understand the full extent of the fraudulent activity.\n- **Documentation**: Keep all communication with SBI Customer Care documented, including emails, phone calls, and any written responses.\n\n### Step 2: Contact Flipkart\n- **Report the Fraud**: Inform Flipkart about the fraudulent activity. They may have a fraud prevention team that can help you resolve the issue.\n- **Documentation**: Provide them with all the necessary details, including the transaction history, your SBI card details, and any communication with SBI Customer Care.\n- **Resolution**: Ask Flipkart to reverse the transactions and refund the amount to your SBI credit card. They may also need to take further action, such as reporting the incident to their fraud prevention team.\n\n### Step 3: Report to Cybercrime Cell\n- **Documentation**: Gather all the necessary documents, including the transaction history, communication with SBI Customer Care, and any other relevant information.\n- **Report**: File a complaint with the Cybercrime Cell. Provide them with all the details you have collected, including the transaction history, communication with SBI and Flipkart, and any other relevant information.\n- **Follow Up**: Keep track of the progress of your complaint and follow up with the Cybercrime Cell to ensure that the issue is being addressed.\n\n### Step 4: Legal Advice\n- **Consult a Lawyer**: Given the complexity of the situation, it might be advisable to consult a lawyer who specializes in consumer protection and fraud cases. They can provide you with legal advice and help you navigate the process more effectively.\n- **Legal Action**: If the issue is not resolved satisfactorily, you might consider taking legal action. This could involve filing a complaint with the Consumer Protection Authority or even considering a lawsuit against Flipkart and SBI.\n\n### Summary of Steps:\n1. **Document Everything**: Keep all communications and documentation related to the fraudulent activity.\n2. **Contact SBI Customer Care**: Request them to provide you with the transaction details and a copy of the transaction history.\n3. **Contact Flipkart**: Inform them about the fraudulent activity and ask them to reverse the transactions and refund the amount.\n4. **Report to Cybercrime Cell**: File a complaint with the Cybercrime Cell and provide them with all the necessary details.\n5. **Consult a Lawyer**: Consider legal advice to ensure your rights are protected.\n\nBy following these steps, you can better manage and resolve the issue of fraudulent transactions on your SBI credit card.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 738,
+  "eval_count": 618,
+  "answer_char_count": 3169,
+  "generation_time_seconds": 91.767,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4615__chunk_00001",
+      "source_filename": "doc_4615.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.300526,
+      "question_id": "ts2_q_070"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2073__chunk_00005",
+      "source_filename": "doc_2073.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.321347,
+      "question_id": "ts2_q_070"
+    }
+  ]
+}

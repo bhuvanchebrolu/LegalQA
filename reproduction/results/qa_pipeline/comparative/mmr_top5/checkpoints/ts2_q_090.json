@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_090",
+  "question": "I Love A Married Women. She Also Love Me. We Are In Relationship. We Have Physical Relation Also. Her Husband Know This. Can Her Husband Take Legal Action Against Me ? What Should I Do",
+  "answer": "Based on the legal principles and the context provided, your situation involves a complex set of legal issues. Here are some key points to consider:\n\n1. **Legal Status of Your Relationship**: In India, the legal status of a relationship between a married woman and a third party is governed by the Indian Penal Code (IPC) and the Indian Evidence Act. The IPC includes Section 497, which deals with adultery, and Section 198A, which deals with criminal conversation (also known as \"criminal conversation\" or \"criminal conversation\" in some jurisdictions).\n\n2. **Section 497 (Adultery)**: This section criminalizes sexual intercourse with a married woman without her husband's consent. However, it does not apply if the woman consents to the act. In your case, if your wife consents to the relationship, she cannot be prosecuted under Section 497.\n\n3. **Section 198A (Criminal Conversation)**: This section criminalizes sexual intercourse with a married woman with the consent of her husband. If your wife consents to the relationship, she cannot be prosecuted under Section 198A either.\n\n4. **Her Husband's Legal Action**: If your wife consents to the relationship, her husband cannot take legal action against you under Section 497 or Section 198A. However, he can still take legal action for alienation of affection or criminal conversation if he believes that you have caused emotional distress or financial loss due to your relationship with your wife.\n\n5. **Alienation of Affection**: This is a civil action that can be taken by a husband against a third party who has caused emotional distress or financial loss to his wife. The court may award damages to the husband in such cases.\n\n6. **Criminal Conversation**: This is a criminal action that can be taken by a husband against a third party who has engaged in sexual intercourse with his wife without her consent. However, if the wife consents, the husband cannot take this action.\n\n### What You Should Do:\n\n1. **Consult a Lawyer**: Given the complexity of your situation, it is advisable to consult a lawyer who specializes in matrimonial and family law. They can provide you with tailored legal advice based on the specific details of your case.\n\n2. **Document Everything**: Keep a record of all communications, dates, and any other relevant information. This can be crucial in any legal proceedings.\n\n3. **Consider the Emotional Impact**: Your wife's consent is crucial. If she consents, you are not in legal trouble. However, if she does not consent, you may face legal action.\n\n4. **Seek Support**: Consider seeking support from family, friends, or professional counselors to help navigate this difficult situation.\n\nIn summary, if your wife consents to the relationship, you are not in legal trouble. However, if she does not consent, you may face legal action. It is important to consult with a legal professional to understand your rights and obligations fully.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1505,
+  "eval_count": 613,
+  "answer_char_count": 2926,
+  "generation_time_seconds": 132.224,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2049__chunk_00001",
+      "source_filename": "doc_2049.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.302499,
+      "question_id": "ts2_q_090"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4571__chunk_00158",
+      "source_filename": "doc_4571.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 158,
+      "distance": 0.325884,
+      "question_id": "ts2_q_090"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_7071__chunk_00002",
+      "source_filename": "doc_7071.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 2,
+      "distance": 0.320862,
+      "question_id": "ts2_q_090"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_5591__chunk_00009",
+      "source_filename": "doc_5591.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.326345,
+      "question_id": "ts2_q_090"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5747__chunk_00014",
+      "source_filename": "doc_5747.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 14,
+      "distance": 0.337107,
+      "question_id": "ts2_q_090"
+    }
+  ]
+}

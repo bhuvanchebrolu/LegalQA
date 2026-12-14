@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_012",
+  "question": "My Ex Girlfriend Tried To Implicate Me In A False Case...for Which I Was Called To The Police Station...i Was Threatened And Asked For My Social Media Account's I'd Password At The Police Station...which I Told The Reason For The Police Rate..after That The Policemen Left After Giving A Warning...now I Have No Relation With My Ex Girlfriend...but When I Gave The Password Of My Social Media Account To The Police, My Ex Girlfriend's Brother Overheard It And Hacked My Password...now I Do Police Complaint In Cyber Cell...and After That What Should Be Done If The Girl Tries To Trap Again In The Same Old Case.. I Have No Contact With My Ex Girlfriend Since One Year Now Girl's Brother Has Hacked Her Social Media Account If I Complain Then Girl Back I Have Any Chance Of Getting False Case...the Old Case Was Settled In The Police Station Last Time, Now If The Girl Complains About The Same Old Case, Can The Police Take Action? Please Give Me Advise What Should I Do So That The Person Who Hacked My Id Is Punished And My Old Pea Doesn't Even Open",
+  "answer": "Your situation involves multiple layers of complexity, including cybercrime, harassment, and potential legal action. Here\u2019s a structured approach to address your concerns:\n\n### 1. **Document Everything**\n   - **Keep Records:** Maintain a detailed record of all communications, including dates, times, and details of conversations. This includes any messages, calls, and emails.\n   - **Social Media Activity:** Keep a log of all activity on your social media accounts, including any suspicious or unauthorized access.\n   - **Emails:** Save all emails, especially those from your ex-girlfriend or her brother.\n\n### 2. **Report to Cyber Crime Cell**\n   - **Cyber Cell:** Since you have already reported to the Cyber Crime Cell, continue to follow up with them. Ensure you provide them with all the necessary details and evidence.\n   - **Legal Advice:** Consider consulting a cyber law expert or a legal professional who specializes in cybercrime and harassment cases. They can provide you with more tailored advice and help you navigate the legal system effectively.\n\n### 3. **Contact the Police**\n   - **New Complaint:** If your ex-girlfriend tries to implicate you in a false case again, you should file a fresh complaint with the police. Ensure you provide them with all the evidence and records you have.\n   - **Witness Statements:** Gather statements from witnesses who can corroborate your claims. This could include friends, family members, or anyone who can vouch for your innocence.\n   - **Legal Representation:** Consider hiring a lawyer who specializes in cybercrime and harassment. They can help you build a strong case and represent you in court.\n\n### 4. **Protect Your Social Media Accounts**\n   - **Change Passwords:** Regularly change the passwords for all your social media accounts, especially those linked to your ex-girlfriend\u2019s account.\n   - **Two-Factor Authentication:** Enable two-factor authentication (2FA) on all your accounts to add an extra layer of security.\n   - **Secure Your Devices:** Ensure your devices are secure and regularly updated. Use strong, unique passwords for all accounts.\n\n### 5. **Legal Action Against the Hacker**\n   - **Cyber Crime Act:** If your ex-girlfriend\u2019s brother is involved in hacking your account, you can file a complaint under the **Cyber Crime Act** (Section 66A of the IT Act). This can lead to legal action against him.\n   - **Court Proceedings:** If the hacker is caught, you can file a case in the court. The court can issue orders to prevent further hacking and punish the hacker.\n\n### 6. **Prevent Future Incidents**\n   - **Legal Protection:** Consider applying for a **Protection Order** to prevent your ex-girlfriend from contacting you or accessing your accounts.\n   - **Cyber Security Measures:** Invest in robust cybersecurity measures to protect your accounts from future unauthorized access.\n\n### 7. **Communication with the Police**\n   - **Report to the Police:** If your ex-girlfriend tries to implicate you again, report it to the police. Ensure you provide them with all the necessary evidence and details.\n   - **Witness Statements:** Gather statements from witnesses who can support your claims and provide evidence of the hacking.\n\n### 8. **Legal Advice**\n   - **Legal Consultation:** Consult with a lawyer who specializes in cybercrime and harassment. They can provide you with legal advice and help you navigate the legal system effectively.\n\n### 9. **Community Support**\n   - **Support Groups:** Consider joining support groups or forums where you can share your experiences and get support from others who have faced similar issues.\n\n### 10. **Follow Up**\n   - **Regular Updates:** Keep the police and cyber crime cell updated about any new developments. Regular follow-ups can help ensure that the case is progressing and that you are receiving the necessary support.\n\nBy taking these steps, you can better protect yourself and ensure that any future attempts to implicate you in a false case are handled appropriately.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1819,
+  "eval_count": 812,
+  "answer_char_count": 4005,
+  "generation_time_seconds": 143.137,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7073__chunk_00010",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 10,
+      "distance": 0.29256,
+      "question_id": "ts2_q_012"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6653__chunk_00006",
+      "source_filename": "doc_6653.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.310353,
+      "question_id": "ts2_q_012"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_5697__chunk_00043",
+      "source_filename": "doc_5697.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 43,
+      "distance": 0.293688,
+      "question_id": "ts2_q_012"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_3275__chunk_00003",
+      "source_filename": "doc_3275.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.324955,
+      "question_id": "ts2_q_012"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_3707__chunk_00002",
+      "source_filename": "doc_3707.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.31955,
+      "question_id": "ts2_q_012"
+    }
+  ]
+}

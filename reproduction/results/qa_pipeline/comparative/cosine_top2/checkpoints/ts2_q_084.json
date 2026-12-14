@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_084",
+  "question": "How Can We Get Early Hearing For Matter Pending In District Court, Can We File Writ Petition?",
+  "answer": "Writ petitions are typically used to address serious issues that have not been adequately addressed by the regular court system. They are usually filed when there is a perceived violation of fundamental rights or when the regular court system has failed to provide a fair hearing or remedy. \n\nIn your case, the matter is already pending in the District Court, and you are seeking an expedited hearing. Filing a writ petition in such a scenario might not be the most appropriate course of action. Instead, you should consider the following options:\n\n1. **Direct Appeal to the High Court**: If you believe that the District Court's decision is flawed or if you have a strong case for a faster resolution, you can file a direct appeal to the High Court. The High Court can then hear your case and decide whether to expedite the proceedings.\n\n2. **Application for Special Leave to Appeal (SLAT)**: If your case is before the High Court, you can file an application for special leave to appeal (SLAT) to the Supreme Court. The Supreme Court has the power to hear cases expeditiously and can direct the High Court to expedite the proceedings.\n\n3. **Direct Application to the High Court**: You can also directly approach the High Court and file an application seeking an expedited hearing. The High Court has the authority to expedite cases and can direct the District Court to expedite the proceedings.\n\n4. **Petition for Special Leave to Appeal (PLAT)**: If your case is before the High Court, you can file a petition for special leave to appeal (PLAT) to the Supreme Court. The Supreme Court can then direct the High Court to expedite the proceedings.\n\n5. **Direct Application to the District Court**: In some cases, you can directly approach the District Court and file an application seeking an expedited hearing. However, this is less common and may not be as effective as the other options.\n\nGiven the context provided, it seems that the High Court has already been involved and has set the matter for consideration on merits. Therefore, filing a writ petition might not be the best course of action. Instead, you should explore the options mentioned above to seek an expedited hearing in the District Court or the High Court.\n\nIf you need more specific guidance or if you have additional details about your case, feel free to provide them, and I can offer more tailored advice.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 534,
+  "eval_count": 481,
+  "answer_char_count": 2378,
+  "generation_time_seconds": 60.141,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_172__chunk_00004",
+      "source_filename": "doc_172.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.268758,
+      "question_id": "ts2_q_084"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2136__chunk_00001",
+      "source_filename": "doc_2136.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.276091,
+      "question_id": "ts2_q_084"
+    }
+  ]
+}

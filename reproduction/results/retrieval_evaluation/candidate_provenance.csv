@@ -1,0 +1,301 @@
+question_id,candidate_id,configuration,rank,cosine_distance,cosine_similarity,chunk_id,document_id,source_filename,document_type,chunk_index,chunk_start,chunk_end
+q_01,q_01_cand_ceed51a17c65,exp_d,1,0.245348,0.754652,doc_6472__chunk_00581,doc_6472,doc_6472.txt,Indian Statute / Act,581,679646,681050
+q_01,q_01_cand_b682e4b71d2b,exp_d,2,0.246239,0.753761,doc_6472__chunk_00574,doc_6472,doc_6472.txt,Indian Statute / Act,574,670518,671898
+q_01,q_01_cand_4aa8172332ed,exp_d,3,0.265666,0.734334,doc_6472__chunk_00582,doc_6472,doc_6472.txt,Indian Statute / Act,582,681052,682135
+q_01,q_01_cand_c331ff92a887,exp_d,4,0.269913,0.730087,doc_6472__chunk_00575,doc_6472,doc_6472.txt,Indian Statute / Act,575,671900,673133
+q_01,q_01_cand_2701b9ee7c73,exp_d,5,0.27137,0.72863,doc_6472__chunk_00583,doc_6472,doc_6472.txt,Indian Statute / Act,583,682137,683371
+q_01,q_01_cand_76fe53ca2605,original_a,1,0.390703,0.609297,doc_4700__chunk_00000,doc_4700,doc_4700.txt,Supreme Court Judgment,0,0,504
+q_01,q_01_cand_3d33b96359aa,original_a,2,0.396426,0.603574,doc_7103__chunk_00000,doc_7103,doc_7103.txt,Legal Article,0,0,9909
+q_01,q_01_cand_1057f179eaa1,original_a,3,0.40702,0.59298,doc_7010__chunk_00000,doc_7010,doc_7010.txt,Legal Article,0,0,8933
+q_01,q_01_cand_80ef683993c0,original_a,4,0.420576,0.579424,doc_6593__chunk_00000,doc_6593,doc_6593.txt,Indian Statute / Act,0,0,35235
+q_01,q_01_cand_a9465212595a,original_a,5,0.423671,0.576329,doc_6263__chunk_00000,doc_6263,doc_6263.txt,Supreme Court Judgment,0,0,2207983
+q_01,q_01_cand_ae4dd0dcf063,original_b,1,0.239446,0.760554,doc_6472__chunk_00874,doc_6472,doc_6472.txt,Indian Statute / Act,874,671373,671898
+q_01,q_01_cand_9c4d58d11260,original_b,2,0.252418,0.747582,doc_6472__chunk_00885,doc_6472,doc_6472.txt,Indian Statute / Act,885,679706,681050
+q_01,q_01_cand_e5dd00908065,original_b,3,0.255574,0.744426,doc_6472__chunk_00875,doc_6472,doc_6472.txt,Indian Statute / Act,875,671900,672963
+q_01,q_01_cand_4aa8172332ed,original_b,4,0.265666,0.734334,doc_6472__chunk_00886,doc_6472,doc_6472.txt,Indian Statute / Act,886,681052,682135
+q_01,q_01_cand_752e7c99e9ed,original_b,5,0.267508,0.732492,doc_6472__chunk_00887,doc_6472,doc_6472.txt,Indian Statute / Act,887,682137,682886
+q_02,q_02_cand_92a66ab4cb07,exp_d,1,0.371185,0.628815,doc_5640__chunk_00233,doc_5640,doc_5640.txt,Supreme Court Judgment,233,306082,307494
+q_02,q_02_cand_fb86b982ef60,exp_d,2,0.373531,0.626469,doc_6472__chunk_00730,doc_6472,doc_6472.txt,Indian Statute / Act,730,863643,864343
+q_02,q_02_cand_d9b56c5dae04,exp_d,3,0.379198,0.620802,doc_1032__chunk_00020,doc_1032,doc_1032.txt,Indian Statute / Act,20,27163,28625
+q_02,q_02_cand_29448b6a7498,exp_d,4,0.388888,0.611112,doc_6472__chunk_00699,doc_6472,doc_6472.txt,Indian Statute / Act,699,826910,827737
+q_02,q_02_cand_0cfb26cc1335,exp_d,5,0.393292,0.606708,doc_6472__chunk_00702,doc_6472,doc_6472.txt,Indian Statute / Act,702,829962,831366
+q_02,q_02_cand_9c365ceea166,original_a,1,0.444268,0.555732,doc_4425__chunk_00000,doc_4425,doc_4425.txt,Indian Statute / Act,0,0,55010
+q_02,q_02_cand_a4721dc6e7e3,original_a,2,0.492792,0.507208,doc_7165__chunk_00000,doc_7165,doc_7165.txt,Legal Article,0,0,12600
+q_02,q_02_cand_59973fad6f71,original_a,3,0.512315,0.487685,doc_3787__chunk_00000,doc_3787,doc_3787.txt,Supreme Court Judgment,0,0,9232
+q_02,q_02_cand_cb058c853476,original_a,4,0.521155,0.478845,doc_2368__chunk_00000,doc_2368,doc_2368.txt,Indian Statute / Act,0,0,96601
+q_02,q_02_cand_3d33b96359aa,original_a,5,0.527767,0.472233,doc_7103__chunk_00000,doc_7103,doc_7103.txt,Legal Article,0,0,9909
+q_02,q_02_cand_55dc6680e493,original_b,1,0.356036,0.643964,doc_6472__chunk_01095,doc_6472,doc_6472.txt,Indian Statute / Act,1095,834867,836145
+q_02,q_02_cand_34842c35c76f,original_b,2,0.361539,0.638461,doc_1032__chunk_00036,doc_1032,doc_1032.txt,Indian Statute / Act,36,27163,28139
+q_02,q_02_cand_fb86b982ef60,original_b,3,0.373531,0.626469,doc_6472__chunk_01133,doc_6472,doc_6472.txt,Indian Statute / Act,1133,863643,864343
+q_02,q_02_cand_f2e3a87a3219,original_b,4,0.375416,0.624584,doc_5640__chunk_00845,doc_5640,doc_5640.txt,Supreme Court Judgment,845,633201,634123
+q_02,q_02_cand_47c4e609853c,original_b,5,0.380511,0.619489,doc_5640__chunk_00411,doc_5640,doc_5640.txt,Supreme Court Judgment,411,306527,307513
+q_03,q_03_cand_f0890ecc90a7,exp_d,1,0.299328,0.700672,doc_7103__chunk_00000,doc_7103,doc_7103.txt,Legal Article,0,0,1410
+q_03,q_03_cand_e750638d7136,exp_d,2,0.303228,0.696772,doc_6472__chunk_00747,doc_6472,doc_6472.txt,Indian Statute / Act,747,882295,883182
+q_03,q_03_cand_58cca17ece17,exp_d,3,0.307922,0.692078,doc_7103__chunk_00007,doc_7103,doc_7103.txt,Legal Article,7,9154,9909
+q_03,q_03_cand_7aa0b477a70a,exp_d,4,0.308721,0.691279,doc_6472__chunk_00750,doc_6472,doc_6472.txt,Indian Statute / Act,750,884791,885980
+q_03,q_03_cand_3abd903c4bf0,exp_d,5,0.311915,0.688085,doc_6472__chunk_00746,doc_6472,doc_6472.txt,Indian Statute / Act,746,880882,882379
+q_03,q_03_cand_3d33b96359aa,original_a,1,0.295982,0.704018,doc_7103__chunk_00000,doc_7103,doc_7103.txt,Legal Article,0,0,9909
+q_03,q_03_cand_e11e7e783a52,original_a,2,0.368548,0.631452,doc_7171__chunk_00000,doc_7171,doc_7171.txt,Legal Article,0,0,5909
+q_03,q_03_cand_122517c0a872,original_a,3,0.39705,0.60295,doc_7134__chunk_00000,doc_7134,doc_7134.txt,Legal Article,0,0,5042
+q_03,q_03_cand_4754d2cf1efb,original_a,4,0.397664,0.602336,doc_7206__chunk_00000,doc_7206,doc_7206.txt,Legal Article,0,0,11238
+q_03,q_03_cand_76fe53ca2605,original_a,5,0.410236,0.589764,doc_4700__chunk_00000,doc_4700,doc_4700.txt,Supreme Court Judgment,0,0,504
+q_03,q_03_cand_17954b5b3eeb,original_b,1,0.273029,0.726971,doc_7103__chunk_00001,doc_7103,doc_7103.txt,Legal Article,1,792,1646
+q_03,q_03_cand_e166bc4d0e55,original_b,2,0.290982,0.709018,doc_6472__chunk_01165,doc_6472,doc_6472.txt,Indian Statute / Act,1165,887430,888260
+q_03,q_03_cand_c8cd2cae4ac6,original_b,3,0.299337,0.700663,doc_7103__chunk_00000,doc_7103,doc_7103.txt,Legal Article,0,0,999
+q_03,q_03_cand_e750638d7136,original_b,4,0.303227,0.696773,doc_6472__chunk_01159,doc_6472,doc_6472.txt,Indian Statute / Act,1159,882295,883182
+q_03,q_03_cand_dee8b0086475,original_b,5,0.304556,0.695444,doc_6472__chunk_01157,doc_6472,doc_6472.txt,Indian Statute / Act,1157,880882,881685
+q_04,q_04_cand_7aa0b477a70a,exp_d,1,0.271415,0.728585,doc_6472__chunk_00750,doc_6472,doc_6472.txt,Indian Statute / Act,750,884791,885980
+q_04,q_04_cand_38c663ed0c23,exp_d,2,0.276592,0.723408,doc_6472__chunk_00752,doc_6472,doc_6472.txt,Indian Statute / Act,752,887049,888260
+q_04,q_04_cand_e62fab0afb0c,exp_d,3,0.278537,0.721463,doc_6472__chunk_00710,doc_6472,doc_6472.txt,Indian Statute / Act,710,839974,841473
+q_04,q_04_cand_0cfb26cc1335,exp_d,4,0.281828,0.718172,doc_6472__chunk_00702,doc_6472,doc_6472.txt,Indian Statute / Act,702,829962,831366
+q_04,q_04_cand_70788d487a8f,exp_d,5,0.281912,0.718088,doc_6472__chunk_00722,doc_6472,doc_6472.txt,Indian Statute / Act,722,853695,854901
+q_04,q_04_cand_1057f179eaa1,original_a,1,0.361624,0.638376,doc_7010__chunk_00000,doc_7010,doc_7010.txt,Legal Article,0,0,8933
+q_04,q_04_cand_a4721dc6e7e3,original_a,2,0.36951,0.63049,doc_7165__chunk_00000,doc_7165,doc_7165.txt,Legal Article,0,0,12600
+q_04,q_04_cand_76fe53ca2605,original_a,3,0.381945,0.618055,doc_4700__chunk_00000,doc_4700,doc_4700.txt,Supreme Court Judgment,0,0,504
+q_04,q_04_cand_b71fa381d9da,original_a,4,0.38809,0.61191,doc_3134__chunk_00000,doc_3134,doc_3134.txt,Indian Statute / Act,0,0,480181
+q_04,q_04_cand_59973fad6f71,original_a,5,0.39985,0.60015,doc_3787__chunk_00000,doc_3787,doc_3787.txt,Supreme Court Judgment,0,0,9232
+q_04,q_04_cand_ea950877b814,original_b,1,0.244802,0.755198,doc_6472__chunk_01153,doc_6472,doc_6472.txt,Indian Statute / Act,1153,877716,878443
+q_04,q_04_cand_754204e6c037,original_b,2,0.266077,0.733923,doc_6472__chunk_01079,doc_6472,doc_6472.txt,Indian Statute / Act,1079,825336,825990
+q_04,q_04_cand_20fd4aa53e7f,original_b,3,0.268594,0.731406,doc_6472__chunk_01161,doc_6472,doc_6472.txt,Indian Statute / Act,1161,884244,885206
+q_04,q_04_cand_18c497bd2f0d,original_b,4,0.272544,0.727456,doc_6472__chunk_01156,doc_6472,doc_6472.txt,Indian Statute / Act,1156,879883,880880
+q_04,q_04_cand_a42f5cbea79a,original_b,5,0.283819,0.716181,doc_6472__chunk_01151,doc_6472,doc_6472.txt,Indian Statute / Act,1151,876644,877373
+q_05,q_05_cand_cfe33535fb50,exp_d,1,0.294451,0.705549,doc_6472__chunk_00701,doc_6472,doc_6472.txt,Indian Statute / Act,701,828606,829960
+q_05,q_05_cand_0e4ff169aba3,exp_d,2,0.307669,0.692331,doc_6472__chunk_00704,doc_6472,doc_6472.txt,Indian Statute / Act,704,832797,833901
+q_05,q_05_cand_5cd9999b25c2,exp_d,3,0.312759,0.687241,doc_6472__chunk_00720,doc_6472,doc_6472.txt,Indian Statute / Act,720,851146,852488
+q_05,q_05_cand_89c33fa936b4,exp_d,4,0.31356,0.68644,doc_6472__chunk_00703,doc_6472,doc_6472.txt,Indian Statute / Act,703,831342,832795
+q_05,q_05_cand_caca8321b40c,exp_d,5,0.315943,0.684057,doc_5640__chunk_00291,doc_5640,doc_5640.txt,Supreme Court Judgment,291,382527,383701
+q_05,q_05_cand_93ea03d73d1d,original_a,1,0.407418,0.592582,doc_7012__chunk_00000,doc_7012,doc_7012.txt,Legal Article,0,0,14940
+q_05,q_05_cand_469aecb5dc56,original_a,2,0.412295,0.587705,doc_4774__chunk_00000,doc_4774,doc_4774.txt,Indian Statute / Act,0,0,9421
+q_05,q_05_cand_c3c4defd220c,original_a,3,0.415288,0.584712,doc_1032__chunk_00000,doc_1032,doc_1032.txt,Indian Statute / Act,0,0,179096
+q_05,q_05_cand_605a4e2fbf26,original_a,4,0.427697,0.572303,doc_4564__chunk_00000,doc_4564,doc_4564.txt,Supreme Court Judgment,0,0,2924
+q_05,q_05_cand_80ef683993c0,original_a,5,0.428098,0.571902,doc_6593__chunk_00000,doc_6593,doc_6593.txt,Indian Statute / Act,0,0,35235
+q_05,q_05_cand_6511ce843de6,original_b,1,0.289461,0.710539,doc_6472__chunk_01091,doc_6472,doc_6472.txt,Indian Statute / Act,1091,832783,833706
+q_05,q_05_cand_26b33e8fb5c4,original_b,2,0.300922,0.699078,doc_6472__chunk_00615,doc_6472,doc_6472.txt,Indian Statute / Act,615,473785,474733
+q_05,q_05_cand_e1a448cc172b,original_b,3,0.304388,0.695612,doc_5640__chunk_00518,doc_5640,doc_5640.txt,Supreme Court Judgment,518,387974,388951
+q_05,q_05_cand_7eb84ee77247,original_b,4,0.311062,0.688938,doc_6472__chunk_01085,doc_6472,doc_6472.txt,Indian Statute / Act,1085,828692,829698
+q_05,q_05_cand_700df858f0e6,original_b,5,0.312951,0.687049,doc_5640__chunk_00462,doc_5640,doc_5640.txt,Supreme Court Judgment,462,345269,346218
+q_06,q_06_cand_ad4e67719649,exp_d,1,0.314542,0.685458,doc_6472__chunk_00439,doc_6472,doc_6472.txt,Indian Statute / Act,439,516609,518025
+q_06,q_06_cand_fb86b982ef60,exp_d,2,0.343409,0.656591,doc_6472__chunk_00730,doc_6472,doc_6472.txt,Indian Statute / Act,730,863643,864343
+q_06,q_06_cand_f6679e2ce5d4,exp_d,3,0.34431,0.65569,doc_3134__chunk_00375,doc_3134,doc_3134.txt,Indian Statute / Act,375,460041,461500
+q_06,q_06_cand_9c76eb5bb61d,exp_d,4,0.348705,0.651295,doc_4425__chunk_00030,doc_4425,doc_4425.txt,Indian Statute / Act,30,31562,32767
+q_06,q_06_cand_d3f0d786b81f,exp_d,5,0.348875,0.651125,doc_6472__chunk_00441,doc_6472,doc_6472.txt,Indian Statute / Act,441,519229,520571
+q_06,q_06_cand_9c365ceea166,original_a,1,0.414207,0.585793,doc_4425__chunk_00000,doc_4425,doc_4425.txt,Indian Statute / Act,0,0,55010
+q_06,q_06_cand_1b9b053d804b,original_a,2,0.416664,0.583336,doc_6984__chunk_00000,doc_6984,doc_6984.txt,Legal Article,0,0,18460
+q_06,q_06_cand_356d1ae912c6,original_a,3,0.442931,0.557069,doc_6951__chunk_00000,doc_6951,doc_6951.txt,Supreme Court Judgment,0,0,11868
+q_06,q_06_cand_b71fa381d9da,original_a,4,0.458513,0.541487,doc_3134__chunk_00000,doc_3134,doc_3134.txt,Indian Statute / Act,0,0,480181
+q_06,q_06_cand_eaea1d8848be,original_a,5,0.45903,0.54097,doc_7205__chunk_00000,doc_7205,doc_7205.txt,Legal Article,0,0,7866
+q_06,q_06_cand_2db35623568e,original_b,1,0.317528,0.682472,doc_3134__chunk_00623,doc_3134,doc_3134.txt,Indian Statute / Act,623,459825,460618
+q_06,q_06_cand_c74a9a2d8edd,original_b,2,0.33523,0.66477,doc_6472__chunk_00547,doc_6472,doc_6472.txt,Indian Statute / Act,547,422609,423516
+q_06,q_06_cand_edadc691bd4a,original_b,3,0.341684,0.658316,doc_6472__chunk_00676,doc_6472,doc_6472.txt,Indian Statute / Act,676,519229,520032
+q_06,q_06_cand_fb86b982ef60,original_b,4,0.343409,0.656591,doc_6472__chunk_01133,doc_6472,doc_6472.txt,Indian Statute / Act,1133,863643,864343
+q_06,q_06_cand_17a442f73180,original_b,5,0.344765,0.655235,doc_4425__chunk_00038,doc_4425,doc_4425.txt,Indian Statute / Act,38,31562,32500
+q_07,q_07_cand_b05ef3c1bae1,exp_d,1,0.420015,0.579985,doc_6189__chunk_00018,doc_6189,doc_6189.txt,Indian Statute / Act,18,21151,22210
+q_07,q_07_cand_7b0c0d6b6ff6,exp_d,2,0.420191,0.579809,doc_3134__chunk_00285,doc_3134,doc_3134.txt,Indian Statute / Act,285,348889,350241
+q_07,q_07_cand_fe294d024c22,exp_d,3,0.429416,0.570584,doc_6472__chunk_00298,doc_6472,doc_6472.txt,Indian Statute / Act,298,345056,346359
+q_07,q_07_cand_278423a063ab,exp_d,4,0.430295,0.569705,doc_7047__chunk_00018,doc_7047,doc_7047.txt,Legal Article,18,23708,25148
+q_07,q_07_cand_596bfb84cf7e,exp_d,5,0.430913,0.569087,doc_3134__chunk_00280,doc_3134,doc_3134.txt,Indian Statute / Act,280,342451,343831
+q_07,q_07_cand_eaea1d8848be,original_a,1,0.483102,0.516898,doc_7205__chunk_00000,doc_7205,doc_7205.txt,Legal Article,0,0,7866
+q_07,q_07_cand_3d33b96359aa,original_a,2,0.501816,0.498184,doc_7103__chunk_00000,doc_7103,doc_7103.txt,Legal Article,0,0,9909
+q_07,q_07_cand_122517c0a872,original_a,3,0.501948,0.498052,doc_7134__chunk_00000,doc_7134,doc_7134.txt,Legal Article,0,0,5042
+q_07,q_07_cand_e11e7e783a52,original_a,4,0.512058,0.487942,doc_7171__chunk_00000,doc_7171,doc_7171.txt,Legal Article,0,0,5909
+q_07,q_07_cand_93ea03d73d1d,original_a,5,0.514085,0.485915,doc_7012__chunk_00000,doc_7012,doc_7012.txt,Legal Article,0,0,14940
+q_07,q_07_cand_24a54e51492c,original_b,1,0.42291,0.57709,doc_6263__chunk_02136,doc_6263,doc_6263.txt,Supreme Court Judgment,2136,1614446,1615311
+q_07,q_07_cand_872d13024e80,original_b,2,0.430138,0.569862,doc_3134__chunk_00463,doc_3134,doc_3134.txt,Indian Statute / Act,463,342451,343390
+q_07,q_07_cand_30645b6343b0,original_b,3,0.431238,0.568762,doc_7047__chunk_00032,doc_7047,doc_7047.txt,Legal Article,32,23839,24834
+q_07,q_07_cand_3976975c5dc3,original_b,4,0.43393,0.56607,doc_3134__chunk_00647,doc_3134,doc_3134.txt,Indian Statute / Act,647,477460,478424
+q_07,q_07_cand_8fdf2c4ee332,original_b,5,0.434192,0.565808,doc_3134__chunk_00471,doc_3134,doc_3134.txt,Indian Statute / Act,471,348889,349720
+q_08,q_08_cand_742c69308921,exp_d,1,0.272849,0.727151,doc_6472__chunk_00757,doc_6472,doc_6472.txt,Indian Statute / Act,757,893129,894550
+q_08,q_08_cand_1418cec81b4e,exp_d,2,0.295178,0.704822,doc_6472__chunk_00220,doc_6472,doc_6472.txt,Indian Statute / Act,220,259780,260983
+q_08,q_08_cand_7f9f2fbcf7a4,exp_d,3,0.296908,0.703092,doc_6472__chunk_00375,doc_6472,doc_6472.txt,Indian Statute / Act,375,438162,439152
+q_08,q_08_cand_717d28255b00,exp_d,4,0.297575,0.702425,doc_6472__chunk_00349,doc_6472,doc_6472.txt,Indian Statute / Act,349,406069,407455
+q_08,q_08_cand_1fca32d3c5ce,exp_d,5,0.297666,0.702334,doc_6472__chunk_00372,doc_6472,doc_6472.txt,Indian Statute / Act,372,434146,435265
+q_08,q_08_cand_3f6442fe2963,original_a,1,0.376649,0.623351,doc_6472__chunk_00000,doc_6472,doc_6472.txt,Indian Statute / Act,0,0,897112
+q_08,q_08_cand_3d33b96359aa,original_a,2,0.382082,0.617918,doc_7103__chunk_00000,doc_7103,doc_7103.txt,Legal Article,0,0,9909
+q_08,q_08_cand_cb058c853476,original_a,3,0.383492,0.616508,doc_2368__chunk_00000,doc_2368,doc_2368.txt,Indian Statute / Act,0,0,96601
+q_08,q_08_cand_9c365ceea166,original_a,4,0.386133,0.613867,doc_4425__chunk_00000,doc_4425,doc_4425.txt,Indian Statute / Act,0,0,55010
+q_08,q_08_cand_977a6f6c5987,original_a,5,0.395085,0.604915,doc_1763__chunk_00000,doc_1763,doc_1763.txt,Supreme Court Judgment,0,0,14640
+q_08,q_08_cand_9e6c73bcf81c,original_b,1,0.272047,0.727953,doc_6472__chunk_01173,doc_6472,doc_6472.txt,Indian Statute / Act,1173,893169,894550
+q_08,q_08_cand_c0a086c439f8,original_b,2,0.286735,0.713265,doc_6472__chunk_00727,doc_6472,doc_6472.txt,Indian Statute / Act,727,557986,558943
+q_08,q_08_cand_08669f86d75f,original_b,3,0.287322,0.712678,doc_6472__chunk_00337,doc_6472,doc_6472.txt,Indian Statute / Act,337,260985,261886
+q_08,q_08_cand_f2409959a454,original_b,4,0.291117,0.708883,doc_6472__chunk_00869,doc_6472,doc_6472.txt,Indian Statute / Act,869,668009,668678
+q_08,q_08_cand_f13668d16b25,original_b,5,0.29279,0.70721,doc_6472__chunk_00868,doc_6472,doc_6472.txt,Indian Statute / Act,868,667495,668248
+q_09,q_09_cand_8f11ebf99ba0,exp_d,1,0.348925,0.651075,doc_3134__chunk_00351,doc_3134,doc_3134.txt,Indian Statute / Act,351,431608,433031
+q_09,q_09_cand_ba080bd4e661,exp_d,2,0.367467,0.632533,doc_5640__chunk_00173,doc_5640,doc_5640.txt,Supreme Court Judgment,173,226727,228038
+q_09,q_09_cand_194db213148e,exp_d,3,0.369457,0.630543,doc_7153__chunk_00004,doc_7153,doc_7153.txt,Legal Article,4,5426,6556
+q_09,q_09_cand_84d30e93bd23,exp_d,4,0.370879,0.629121,doc_5640__chunk_00353,doc_5640,doc_5640.txt,Supreme Court Judgment,353,465018,466380
+q_09,q_09_cand_129aa8ef26a4,exp_d,5,0.371171,0.628829,doc_6472__chunk_00741,doc_6472,doc_6472.txt,Indian Statute / Act,741,875106,875993
+q_09,q_09_cand_e11e7e783a52,original_a,1,0.414013,0.585987,doc_7171__chunk_00000,doc_7171,doc_7171.txt,Legal Article,0,0,5909
+q_09,q_09_cand_eaea1d8848be,original_a,2,0.42032,0.57968,doc_7205__chunk_00000,doc_7205,doc_7205.txt,Legal Article,0,0,7866
+q_09,q_09_cand_3d33b96359aa,original_a,3,0.423901,0.576099,doc_7103__chunk_00000,doc_7103,doc_7103.txt,Legal Article,0,0,9909
+q_09,q_09_cand_e46806108436,original_a,4,0.435967,0.564033,doc_7065__chunk_00000,doc_7065,doc_7065.txt,Legal Article,0,0,7173
+q_09,q_09_cand_40d5056bc7ae,original_a,5,0.451933,0.548067,doc_7201__chunk_00000,doc_7201,doc_7201.txt,Legal Article,0,0,248
+q_09,q_09_cand_61158b1da92c,original_b,1,0.351928,0.648072,doc_5640__chunk_00416,doc_5640,doc_5640.txt,Supreme Court Judgment,416,310307,311253
+q_09,q_09_cand_cba636ed4c0b,original_b,2,0.354159,0.645841,doc_1032__chunk_00054,doc_1032,doc_1032.txt,Indian Statute / Act,54,41073,42031
+q_09,q_09_cand_a78fb4c1ce8a,original_b,3,0.356124,0.643876,doc_3134__chunk_00543,doc_3134,doc_3134.txt,Indian Statute / Act,543,402846,403835
+q_09,q_09_cand_898161626aed,original_b,4,0.356133,0.643867,doc_5640__chunk_00959,doc_5640,doc_5640.txt,Supreme Court Judgment,959,719816,720761
+q_09,q_09_cand_49e626e52569,original_b,5,0.357832,0.642168,doc_3134__chunk_00534,doc_3134,doc_3134.txt,Indian Statute / Act,534,395486,396475
+q_10,q_10_cand_94fb60ccd39a,exp_d,1,0.453591,0.546409,doc_6263__chunk_00319,doc_6263,doc_6263.txt,Supreme Court Judgment,319,418034,418724
+q_10,q_10_cand_cd2bdcb35e2b,exp_d,2,0.453779,0.546221,doc_3134__chunk_00318,doc_3134,doc_3134.txt,Indian Statute / Act,318,390689,391713
+q_10,q_10_cand_6b2a658f9934,exp_d,3,0.453874,0.546126,doc_6263__chunk_00615,doc_6263,doc_6263.txt,Supreme Court Judgment,615,810564,812027
+q_10,q_10_cand_dba77779615f,exp_d,4,0.454102,0.545898,doc_6263__chunk_00086,doc_6263,doc_6263.txt,Supreme Court Judgment,86,108687,109920
+q_10,q_10_cand_89c33fa936b4,exp_d,5,0.454395,0.545605,doc_6472__chunk_00703,doc_6472,doc_6472.txt,Indian Statute / Act,703,831342,832795
+q_10,q_10_cand_e11e7e783a52,original_a,1,0.516734,0.483266,doc_7171__chunk_00000,doc_7171,doc_7171.txt,Legal Article,0,0,5909
+q_10,q_10_cand_3d33b96359aa,original_a,2,0.520559,0.479441,doc_7103__chunk_00000,doc_7103,doc_7103.txt,Legal Article,0,0,9909
+q_10,q_10_cand_122517c0a872,original_a,3,0.530108,0.469892,doc_7134__chunk_00000,doc_7134,doc_7134.txt,Legal Article,0,0,5042
+q_10,q_10_cand_438fd0996de0,original_a,4,0.543834,0.456166,doc_1630__chunk_00000,doc_1630,doc_1630.txt,Indian Statute / Act,0,0,130725
+q_10,q_10_cand_eaea1d8848be,original_a,5,0.554107,0.445893,doc_7205__chunk_00000,doc_7205,doc_7205.txt,Legal Article,0,0,7866
+q_10,q_10_cand_3ab233b06d85,original_b,1,0.428872,0.571128,doc_5461__chunk_00131,doc_5461,doc_5461.txt,Indian Statute / Act,131,105421,106104
+q_10,q_10_cand_e166bc4d0e55,original_b,2,0.430148,0.569852,doc_6472__chunk_01165,doc_6472,doc_6472.txt,Indian Statute / Act,1165,887430,888260
+q_10,q_10_cand_caa14ed8800f,original_b,3,0.435566,0.564434,doc_6263__chunk_01955,doc_6263,doc_6263.txt,Supreme Court Judgment,1955,1478337,1479054
+q_10,q_10_cand_da12953968e3,original_b,4,0.44213,0.55787,doc_6263__chunk_01077,doc_6263,doc_6263.txt,Supreme Court Judgment,1077,810770,811692
+q_10,q_10_cand_198fa8eac4d6,original_b,5,0.446472,0.553528,doc_5461__chunk_00036,doc_5461,doc_5461.txt,Indian Statute / Act,36,30824,31538
+q_11,q_11_cand_ffd7e30cd7fa,exp_d,1,0.438122,0.561878,doc_2368__chunk_00015,doc_2368,doc_2368.txt,Indian Statute / Act,15,18759,20020
+q_11,q_11_cand_8014ac35a784,exp_d,2,0.455565,0.544435,doc_1032__chunk_00031,doc_1032,doc_1032.txt,Indian Statute / Act,31,41073,42512
+q_11,q_11_cand_e07e78b63c8e,exp_d,3,0.456328,0.543672,doc_6472__chunk_00713,doc_6472,doc_6472.txt,Indian Statute / Act,713,843624,844883
+q_11,q_11_cand_c6fc8ff92a1c,exp_d,4,0.457368,0.542632,doc_6263__chunk_01253,doc_6263,doc_6263.txt,Supreme Court Judgment,1253,1615313,1616615
+q_11,q_11_cand_712f80786a5c,exp_d,5,0.457403,0.542597,doc_3184__chunk_00103,doc_3184,doc_3184.txt,Supreme Court Judgment,103,135139,136562
+q_11,q_11_cand_e11e7e783a52,original_a,1,0.477168,0.522832,doc_7171__chunk_00000,doc_7171,doc_7171.txt,Legal Article,0,0,5909
+q_11,q_11_cand_3d33b96359aa,original_a,2,0.481299,0.518701,doc_7103__chunk_00000,doc_7103,doc_7103.txt,Legal Article,0,0,9909
+q_11,q_11_cand_122517c0a872,original_a,3,0.519408,0.480592,doc_7134__chunk_00000,doc_7134,doc_7134.txt,Legal Article,0,0,5042
+q_11,q_11_cand_1b9b053d804b,original_a,4,0.529626,0.470374,doc_6984__chunk_00000,doc_6984,doc_6984.txt,Legal Article,0,0,18460
+q_11,q_11_cand_eaea1d8848be,original_a,5,0.535686,0.464314,doc_7205__chunk_00000,doc_7205,doc_7205.txt,Legal Article,0,0,7866
+q_11,q_11_cand_e166bc4d0e55,original_b,1,0.419198,0.580802,doc_6472__chunk_01165,doc_6472,doc_6472.txt,Indian Statute / Act,1165,887430,888260
+q_11,q_11_cand_2acd9559425d,original_b,2,0.440503,0.559497,doc_1032__chunk_00163,doc_1032,doc_1032.txt,Indian Statute / Act,163,124039,125003
+q_11,q_11_cand_8c10af2e7b1d,original_b,3,0.441541,0.558459,doc_6263__chunk_02137,doc_6263,doc_6263.txt,Supreme Court Judgment,2137,1615313,1616257
+q_11,q_11_cand_b2331b843615,original_b,4,0.441745,0.558255,doc_6472__chunk_01162,doc_6472,doc_6472.txt,Indian Statute / Act,1162,885207,885980
+q_11,q_11_cand_61158b1da92c,original_b,5,0.444063,0.555937,doc_5640__chunk_00416,doc_5640,doc_5640.txt,Supreme Court Judgment,416,310307,311253
+q_12,q_12_cand_7ead0c03c41e,exp_d,1,0.425958,0.574042,doc_6472__chunk_00712,doc_6472,doc_6472.txt,Indian Statute / Act,712,842370,843708
+q_12,q_12_cand_873f9ea31c46,exp_d,2,0.430628,0.569372,doc_6472__chunk_00208,doc_6472,doc_6472.txt,Indian Statute / Act,208,245149,245190
+q_12,q_12_cand_0cfb26cc1335,exp_d,3,0.432211,0.567789,doc_6472__chunk_00702,doc_6472,doc_6472.txt,Indian Statute / Act,702,829962,831366
+q_12,q_12_cand_e07e78b63c8e,exp_d,4,0.43371,0.56629,doc_6472__chunk_00713,doc_6472,doc_6472.txt,Indian Statute / Act,713,843624,844883
+q_12,q_12_cand_89c33fa936b4,exp_d,5,0.433954,0.566046,doc_6472__chunk_00703,doc_6472,doc_6472.txt,Indian Statute / Act,703,831342,832795
+q_12,q_12_cand_40d5056bc7ae,original_a,1,0.511352,0.488648,doc_7201__chunk_00000,doc_7201,doc_7201.txt,Legal Article,0,0,248
+q_12,q_12_cand_9c365ceea166,original_a,2,0.534562,0.465438,doc_4425__chunk_00000,doc_4425,doc_4425.txt,Indian Statute / Act,0,0,55010
+q_12,q_12_cand_3d33b96359aa,original_a,3,0.535421,0.464579,doc_7103__chunk_00000,doc_7103,doc_7103.txt,Legal Article,0,0,9909
+q_12,q_12_cand_469aecb5dc56,original_a,4,0.540086,0.459914,doc_4774__chunk_00000,doc_4774,doc_4774.txt,Indian Statute / Act,0,0,9421
+q_12,q_12_cand_e11e7e783a52,original_a,5,0.540734,0.459266,doc_7171__chunk_00000,doc_7171,doc_7171.txt,Legal Article,0,0,5909
+q_12,q_12_cand_ca4ede8ed955,original_b,1,0.418983,0.581017,doc_6263__chunk_02796,doc_6263,doc_6263.txt,Supreme Court Judgment,2796,2115890,2116528
+q_12,q_12_cand_0b683dd2a908,original_b,2,0.424796,0.575204,doc_6472__chunk_01107,doc_6472,doc_6472.txt,Indian Statute / Act,1107,844708,845096
+q_12,q_12_cand_ea3dd8b642a3,original_b,3,0.425929,0.574071,doc_6472__chunk_01134,doc_6472,doc_6472.txt,Indian Statute / Act,1134,864278,865232
+q_12,q_12_cand_67b76c18f23c,original_b,4,0.426893,0.573107,doc_6263__chunk_00600,doc_6263,doc_6263.txt,Supreme Court Judgment,600,452314,453211
+q_12,q_12_cand_a17486da5b69,original_b,5,0.431045,0.568955,doc_6263__chunk_02324,doc_6263,doc_6263.txt,Supreme Court Judgment,2324,1756187,1756957
+q_13,q_13_cand_f72dfb345429,exp_d,1,0.241285,0.758715,doc_6472__chunk_00587,doc_6472,doc_6472.txt,Indian Statute / Act,587,685197,686486
+q_13,q_13_cand_fd9221cf1c89,exp_d,2,0.248494,0.751506,doc_6472__chunk_00350,doc_6472,doc_6472.txt,Indian Statute / Act,350,407329,408685
+q_13,q_13_cand_fb86b982ef60,exp_d,3,0.250867,0.749133,doc_6472__chunk_00730,doc_6472,doc_6472.txt,Indian Statute / Act,730,863643,864343
+q_13,q_13_cand_b3de752dd7fa,exp_d,4,0.252719,0.747281,doc_6472__chunk_00505,doc_6472,doc_6472.txt,Indian Statute / Act,505,587784,589267
+q_13,q_13_cand_e1b6a02660df,exp_d,5,0.255864,0.744136,doc_6472__chunk_00742,doc_6472,doc_6472.txt,Indian Statute / Act,742,875912,877373
+q_13,q_13_cand_b71fa381d9da,original_a,1,0.315733,0.684267,doc_3134__chunk_00000,doc_3134,doc_3134.txt,Indian Statute / Act,0,0,480181
+q_13,q_13_cand_9c365ceea166,original_a,2,0.319062,0.680938,doc_4425__chunk_00000,doc_4425,doc_4425.txt,Indian Statute / Act,0,0,55010
+q_13,q_13_cand_59973fad6f71,original_a,3,0.327405,0.672595,doc_3787__chunk_00000,doc_3787,doc_3787.txt,Supreme Court Judgment,0,0,9232
+q_13,q_13_cand_977a6f6c5987,original_a,4,0.329084,0.670916,doc_1763__chunk_00000,doc_1763,doc_1763.txt,Supreme Court Judgment,0,0,14640
+q_13,q_13_cand_605a4e2fbf26,original_a,5,0.331586,0.668414,doc_4564__chunk_00000,doc_4564,doc_4564.txt,Supreme Court Judgment,0,0,2924
+q_13,q_13_cand_bb2e1e1515f8,original_b,1,0.221433,0.778567,doc_4425__chunk_00054,doc_4425,doc_4425.txt,Indian Statute / Act,54,43390,44248
+q_13,q_13_cand_bb6b94109e81,original_b,2,0.246127,0.753873,doc_6472__chunk_00891,doc_6472,doc_6472.txt,Indian Statute / Act,891,685197,686716
+q_13,q_13_cand_fb86b982ef60,original_b,3,0.250867,0.749133,doc_6472__chunk_01133,doc_6472,doc_6472.txt,Indian Statute / Act,1133,863643,864343
+q_13,q_13_cand_e4e108641f15,original_b,4,0.260273,0.739727,doc_6472__chunk_00764,doc_6472,doc_6472.txt,Indian Statute / Act,764,587784,588603
+q_13,q_13_cand_6cc48828a998,original_b,5,0.264378,0.735622,doc_6472__chunk_00531,doc_6472,doc_6472.txt,Indian Statute / Act,531,410721,411682
+q_14,q_14_cand_2df3e76721c1,exp_d,1,0.368919,0.631081,doc_3134__chunk_00302,doc_3134,doc_3134.txt,Indian Statute / Act,302,369177,370643
+q_14,q_14_cand_cfe08e3cba5a,exp_d,2,0.382715,0.617285,doc_3134__chunk_00303,doc_3134,doc_3134.txt,Indian Statute / Act,303,370645,372088
+q_14,q_14_cand_129aa8ef26a4,exp_d,3,0.404392,0.595608,doc_6472__chunk_00741,doc_6472,doc_6472.txt,Indian Statute / Act,741,875106,875993
+q_14,q_14_cand_cd2bdcb35e2b,exp_d,4,0.40503,0.59497,doc_3134__chunk_00318,doc_3134,doc_3134.txt,Indian Statute / Act,318,390689,391713
+q_14,q_14_cand_7ead0c03c41e,exp_d,5,0.419894,0.580106,doc_6472__chunk_00712,doc_6472,doc_6472.txt,Indian Statute / Act,712,842370,843708
+q_14,q_14_cand_3d33b96359aa,original_a,1,0.562372,0.437628,doc_7103__chunk_00000,doc_7103,doc_7103.txt,Legal Article,0,0,9909
+q_14,q_14_cand_e11e7e783a52,original_a,2,0.562821,0.437179,doc_7171__chunk_00000,doc_7171,doc_7171.txt,Legal Article,0,0,5909
+q_14,q_14_cand_9c365ceea166,original_a,3,0.567744,0.432256,doc_4425__chunk_00000,doc_4425,doc_4425.txt,Indian Statute / Act,0,0,55010
+q_14,q_14_cand_1057f179eaa1,original_a,4,0.570183,0.429817,doc_7010__chunk_00000,doc_7010,doc_7010.txt,Legal Article,0,0,8933
+q_14,q_14_cand_40d5056bc7ae,original_a,5,0.571455,0.428545,doc_7201__chunk_00000,doc_7201,doc_7201.txt,Legal Article,0,0,248
+q_14,q_14_cand_2b800934bde0,original_b,1,0.353896,0.646104,doc_3134__chunk_00497,doc_3134,doc_3134.txt,Indian Statute / Act,497,368821,369580
+q_14,q_14_cand_c91d16fb3052,original_b,2,0.371984,0.628016,doc_3134__chunk_00499,doc_3134,doc_3134.txt,Indian Statute / Act,499,369985,370883
+q_14,q_14_cand_8e5936325495,original_b,3,0.372378,0.627622,doc_3134__chunk_00498,doc_3134,doc_3134.txt,Indian Statute / Act,498,369341,370204
+q_14,q_14_cand_973af0b5ca1a,original_b,4,0.375045,0.624955,doc_3134__chunk_00501,doc_3134,doc_3134.txt,Indian Statute / Act,501,371423,372358
+q_14,q_14_cand_5eb64e1dcbac,original_b,5,0.378096,0.621904,doc_3134__chunk_00650,doc_3134,doc_3134.txt,Indian Statute / Act,650,479573,480180
+q_15,q_15_cand_d78c16934e14,exp_d,1,0.425789,0.574211,doc_7134__chunk_00001,doc_7134,doc_7134.txt,Legal Article,1,1415,2372
+q_15,q_15_cand_d276de59d278,exp_d,2,0.429749,0.570251,doc_6263__chunk_01605,doc_6263,doc_6263.txt,Supreme Court Judgment,1605,2072725,2074222
+q_15,q_15_cand_eaf2164926ba,exp_d,3,0.434626,0.565374,doc_6263__chunk_01191,doc_6263,doc_6263.txt,Supreme Court Judgment,1191,1536840,1537796
+q_15,q_15_cand_d8ec91a74054,exp_d,4,0.436714,0.563286,doc_6263__chunk_01625,doc_6263,doc_6263.txt,Supreme Court Judgment,1625,2099454,2100804
+q_15,q_15_cand_b7a2a8a1fb07,exp_d,5,0.437546,0.562454,doc_6263__chunk_01202,doc_6263,doc_6263.txt,Supreme Court Judgment,1202,1550487,1551707
+q_15,q_15_cand_3d33b96359aa,original_a,1,0.480819,0.519181,doc_7103__chunk_00000,doc_7103,doc_7103.txt,Legal Article,0,0,9909
+q_15,q_15_cand_1b9b053d804b,original_a,2,0.482508,0.517492,doc_6984__chunk_00000,doc_6984,doc_6984.txt,Legal Article,0,0,18460
+q_15,q_15_cand_f7a1725bcb23,original_a,3,0.49062,0.50938,doc_5617__chunk_00000,doc_5617,doc_5617.txt,Supreme Court Judgment,0,0,25337
+q_15,q_15_cand_a9465212595a,original_a,4,0.506066,0.493934,doc_6263__chunk_00000,doc_6263,doc_6263.txt,Supreme Court Judgment,0,0,2207983
+q_15,q_15_cand_122517c0a872,original_a,5,0.508245,0.491755,doc_7134__chunk_00000,doc_7134,doc_7134.txt,Legal Article,0,0,5042
+q_15,q_15_cand_bff1bc2d7530,original_b,1,0.398564,0.601436,doc_6263__chunk_02052,doc_6263,doc_6263.txt,Supreme Court Judgment,2052,1550793,1551741
+q_15,q_15_cand_3ae126baa25d,original_b,2,0.417317,0.582683,doc_6263__chunk_00849,doc_6263,doc_6263.txt,Supreme Court Judgment,849,640395,641393
+q_15,q_15_cand_071b4e9d787b,original_b,3,0.422614,0.577386,doc_7134__chunk_00002,doc_7134,doc_7134.txt,Legal Article,2,1779,2372
+q_15,q_15_cand_143f7582a0e5,original_b,4,0.429474,0.570526,doc_6263__chunk_00826,doc_6263,doc_6263.txt,Supreme Court Judgment,826,623534,624436
+q_15,q_15_cand_47df6a9f4b1a,original_b,5,0.429603,0.570397,doc_6189__chunk_00007,doc_6189,doc_6189.txt,Indian Statute / Act,7,5433,6601
+q_16,q_16_cand_ed7a69e1b447,exp_d,1,0.314606,0.685394,doc_4425__chunk_00010,doc_4425,doc_4425.txt,Indian Statute / Act,10,11227,11464
+q_16,q_16_cand_53aff48be51b,exp_d,2,0.341716,0.658284,doc_4425__chunk_00022,doc_4425,doc_4425.txt,Indian Statute / Act,22,20754,22189
+q_16,q_16_cand_1bf9e82bbafc,exp_d,3,0.356805,0.643195,doc_4425__chunk_00013,doc_4425,doc_4425.txt,Indian Statute / Act,13,12982,14271
+q_16,q_16_cand_ff004437479c,exp_d,4,0.360072,0.639928,doc_4425__chunk_00020,doc_4425,doc_4425.txt,Indian Statute / Act,20,19008,20425
+q_16,q_16_cand_de9f70837154,exp_d,5,0.365243,0.634757,doc_785__chunk_00067,doc_785,doc_785.txt,Indian Statute / Act,67,68614,69863
+q_16,q_16_cand_9c365ceea166,original_a,1,0.404783,0.595217,doc_4425__chunk_00000,doc_4425,doc_4425.txt,Indian Statute / Act,0,0,55010
+q_16,q_16_cand_1057f179eaa1,original_a,2,0.513431,0.486569,doc_7010__chunk_00000,doc_7010,doc_7010.txt,Legal Article,0,0,8933
+q_16,q_16_cand_407d7261c0f5,original_a,3,0.52712,0.47288,doc_3015__chunk_00000,doc_3015,doc_3015.txt,Indian Statute / Act,0,0,58212
+q_16,q_16_cand_a4721dc6e7e3,original_a,4,0.528719,0.471281,doc_7165__chunk_00000,doc_7165,doc_7165.txt,Legal Article,0,0,12600
+q_16,q_16_cand_977a6f6c5987,original_a,5,0.545941,0.454059,doc_1763__chunk_00000,doc_1763,doc_1763.txt,Supreme Court Judgment,0,0,14640
+q_16,q_16_cand_1299457c698f,original_b,1,0.346189,0.653811,doc_3134__chunk_00104,doc_3134,doc_3134.txt,Indian Statute / Act,104,75910,76680
+q_16,q_16_cand_dda20a190582,original_b,2,0.350356,0.649644,doc_4425__chunk_00017,doc_4425,doc_4425.txt,Indian Statute / Act,17,12982,14674
+q_16,q_16_cand_afad90da2096,original_b,3,0.356519,0.643481,doc_785__chunk_00077,doc_785,doc_785.txt,Indian Statute / Act,77,68697,69858
+q_16,q_16_cand_434db3abff30,original_b,4,0.358297,0.641703,doc_4425__chunk_00034,doc_4425,doc_4425.txt,Indian Statute / Act,34,28851,29773
+q_16,q_16_cand_9c85c98add22,original_b,5,0.375722,0.624278,doc_4425__chunk_00001,doc_4425,doc_4425.txt,Indian Statute / Act,1,758,1715
+q_17,q_17_cand_7a61ce0f25ef,exp_d,1,0.348453,0.651547,doc_3134__chunk_00270,doc_3134,doc_3134.txt,Indian Statute / Act,270,329736,331218
+q_17,q_17_cand_073129f7fef8,exp_d,2,0.351178,0.648822,doc_3134__chunk_00371,doc_3134,doc_3134.txt,Indian Statute / Act,371,455401,456680
+q_17,q_17_cand_c93f33f70d0c,exp_d,3,0.361593,0.638407,doc_6472__chunk_00348,doc_6472,doc_6472.txt,Indian Statute / Act,348,404826,406189
+q_17,q_17_cand_adce7074b1da,exp_d,4,0.362108,0.637892,doc_6472__chunk_00191,doc_6472,doc_6472.txt,Indian Statute / Act,191,225484,226982
+q_17,q_17_cand_45df26854c8c,exp_d,5,0.378358,0.621642,doc_3134__chunk_00299,doc_3134,doc_3134.txt,Indian Statute / Act,299,365117,366505
+q_17,q_17_cand_977a6f6c5987,original_a,1,0.443202,0.556798,doc_1763__chunk_00000,doc_1763,doc_1763.txt,Supreme Court Judgment,0,0,14640
+q_17,q_17_cand_a4721dc6e7e3,original_a,2,0.469474,0.530526,doc_7165__chunk_00000,doc_7165,doc_7165.txt,Legal Article,0,0,12600
+q_17,q_17_cand_27fc5491b650,original_a,3,0.481437,0.518563,doc_3345__chunk_00000,doc_3345,doc_3345.txt,Supreme Court Judgment,0,0,31727
+q_17,q_17_cand_97fa352abad8,original_a,4,0.483546,0.516454,doc_6189__chunk_00000,doc_6189,doc_6189.txt,Indian Statute / Act,0,0,57609
+q_17,q_17_cand_9c365ceea166,original_a,5,0.496701,0.503299,doc_4425__chunk_00000,doc_4425,doc_4425.txt,Indian Statute / Act,0,0,55010
+q_17,q_17_cand_154cfbfed32d,original_b,1,0.33364,0.66636,doc_3134__chunk_00493,doc_3134,doc_3134.txt,Indian Statute / Act,493,365893,366697
+q_17,q_17_cand_67eb8b65d16d,original_b,2,0.346757,0.653243,doc_3134__chunk_00485,doc_3134,doc_3134.txt,Indian Statute / Act,485,360420,361153
+q_17,q_17_cand_a3a3a2947db8,original_b,3,0.348343,0.651657,doc_6472__chunk_00293,doc_6472,doc_6472.txt,Indian Statute / Act,293,225484,226336
+q_17,q_17_cand_68029a42f465,original_b,4,0.355295,0.644705,doc_3134__chunk_00446,doc_3134,doc_3134.txt,Indian Statute / Act,446,329736,330705
+q_17,q_17_cand_fe257b8cd3cc,original_b,5,0.357566,0.642434,doc_3134__chunk_00447,doc_3134,doc_3134.txt,Indian Statute / Act,447,330694,331599
+q_18,q_18_cand_19e734952141,exp_d,1,0.34547,0.65453,doc_6356__chunk_00007,doc_6356,doc_6356.txt,Supreme Court Judgment,7,9360,10741
+q_18,q_18_cand_3b8717891cca,exp_d,2,0.354639,0.645361,doc_1032__chunk_00114,doc_1032,doc_1032.txt,Indian Statute / Act,114,143905,145282
+q_18,q_18_cand_412b4dbc2879,exp_d,3,0.358465,0.641535,doc_6472__chunk_00729,doc_6472,doc_6472.txt,Indian Statute / Act,729,862623,863641
+q_18,q_18_cand_0b08f132cf28,exp_d,4,0.35882,0.64118,doc_6356__chunk_00008,doc_6356,doc_6356.txt,Supreme Court Judgment,8,10743,12188
+q_18,q_18_cand_d9b56c5dae04,exp_d,5,0.362317,0.637683,doc_1032__chunk_00020,doc_1032,doc_1032.txt,Indian Statute / Act,20,27163,28625
+q_18,q_18_cand_80ef683993c0,original_a,1,0.410367,0.589633,doc_6593__chunk_00000,doc_6593,doc_6593.txt,Indian Statute / Act,0,0,35235
+q_18,q_18_cand_ba569e9518e1,original_a,2,0.431599,0.568401,doc_6356__chunk_00000,doc_6356,doc_6356.txt,Supreme Court Judgment,0,0,17497
+q_18,q_18_cand_977a6f6c5987,original_a,3,0.463287,0.536713,doc_1763__chunk_00000,doc_1763,doc_1763.txt,Supreme Court Judgment,0,0,14640
+q_18,q_18_cand_cb058c853476,original_a,4,0.470366,0.529634,doc_2368__chunk_00000,doc_2368,doc_2368.txt,Indian Statute / Act,0,0,96601
+q_18,q_18_cand_3d33b96359aa,original_a,5,0.473014,0.526986,doc_7103__chunk_00000,doc_7103,doc_7103.txt,Legal Article,0,0,9909
+q_18,q_18_cand_c34bcf143796,original_b,1,0.347081,0.652919,doc_6356__chunk_00013,doc_6356,doc_6356.txt,Supreme Court Judgment,13,9927,10868
+q_18,q_18_cand_fb9b2f73e280,original_b,2,0.348256,0.651744,doc_6472__chunk_00524,doc_6472,doc_6472.txt,Indian Statute / Act,524,405074,406067
+q_18,q_18_cand_7c2aac68002e,original_b,3,0.353175,0.646825,doc_3134__chunk_00619,doc_3134,doc_3134.txt,Indian Statute / Act,619,457197,457990
+q_18,q_18_cand_34842c35c76f,original_b,4,0.355966,0.644034,doc_1032__chunk_00036,doc_1032,doc_1032.txt,Indian Statute / Act,36,27163,28139
+q_18,q_18_cand_8e346abeed7e,original_b,5,0.356935,0.643065,doc_3134__chunk_00620,doc_3134,doc_3134.txt,Indian Statute / Act,620,457880,458684
+q_19,q_19_cand_45c58c3d16d0,exp_d,1,0.399351,0.600649,doc_3134__chunk_00263,doc_3134,doc_3134.txt,Indian Statute / Act,263,320384,321604
+q_19,q_19_cand_c93f33f70d0c,exp_d,2,0.427586,0.572414,doc_6472__chunk_00348,doc_6472,doc_6472.txt,Indian Statute / Act,348,404826,406189
+q_19,q_19_cand_0b800a910775,exp_d,3,0.430018,0.569982,doc_7165__chunk_00003,doc_7165,doc_7165.txt,Legal Article,3,4017,5409
+q_19,q_19_cand_37b26b8a7840,exp_d,4,0.431656,0.568344,doc_1630__chunk_00075,doc_1630,doc_1630.txt,Indian Statute / Act,75,84921,85990
+q_19,q_19_cand_d4f5e2432f98,exp_d,5,0.434091,0.565909,doc_3134__chunk_00264,doc_3134,doc_3134.txt,Indian Statute / Act,264,321530,322858
+q_19,q_19_cand_9c365ceea166,original_a,1,0.507986,0.492014,doc_4425__chunk_00000,doc_4425,doc_4425.txt,Indian Statute / Act,0,0,55010
+q_19,q_19_cand_a4721dc6e7e3,original_a,2,0.523145,0.476855,doc_7165__chunk_00000,doc_7165,doc_7165.txt,Legal Article,0,0,12600
+q_19,q_19_cand_977a6f6c5987,original_a,3,0.555716,0.444284,doc_1763__chunk_00000,doc_1763,doc_1763.txt,Supreme Court Judgment,0,0,14640
+q_19,q_19_cand_27fc5491b650,original_a,4,0.568901,0.431099,doc_3345__chunk_00000,doc_3345,doc_3345.txt,Supreme Court Judgment,0,0,31727
+q_19,q_19_cand_93ea03d73d1d,original_a,5,0.572282,0.427718,doc_7012__chunk_00000,doc_7012,doc_7012.txt,Legal Article,0,0,14940
+q_19,q_19_cand_7d9d302131f1,original_b,1,0.377096,0.622904,doc_3134__chunk_00434,doc_3134,doc_3134.txt,Indian Statute / Act,434,321012,321604
+q_19,q_19_cand_acc8d5c6cbdb,original_b,2,0.404691,0.595309,doc_3134__chunk_00475,doc_3134,doc_3134.txt,Indian Statute / Act,475,351942,352905
+q_19,q_19_cand_c50c34e27482,original_b,3,0.40776,0.59224,doc_7165__chunk_00005,doc_7165,doc_7165.txt,Legal Article,5,4017,4946
+q_19,q_19_cand_bc76b1792e57,original_b,4,0.421024,0.578976,doc_3134__chunk_00435,doc_3134,doc_3134.txt,Indian Statute / Act,435,321530,322528
+q_19,q_19_cand_b30e2f3957c2,original_b,5,0.424071,0.575929,doc_3134__chunk_00418,doc_3134,doc_3134.txt,Indian Statute / Act,418,308593,309551
+q_20,q_20_cand_0b800a910775,exp_d,1,0.396898,0.603102,doc_7165__chunk_00003,doc_7165,doc_7165.txt,Legal Article,3,4017,5409
+q_20,q_20_cand_e4044284833d,exp_d,2,0.41503,0.58497,doc_3134__chunk_00288,doc_3134,doc_3134.txt,Indian Statute / Act,288,352350,353831
+q_20,q_20_cand_4afd5699982b,exp_d,3,0.436361,0.563639,doc_7165__chunk_00007,doc_7165,doc_7165.txt,Legal Article,7,9245,10514
+q_20,q_20_cand_01df1fffbe2e,exp_d,4,0.436486,0.563514,doc_4425__chunk_00008,doc_4425,doc_4425.txt,Indian Statute / Act,8,9739,9776
+q_20,q_20_cand_45c58c3d16d0,exp_d,5,0.438229,0.561771,doc_3134__chunk_00263,doc_3134,doc_3134.txt,Indian Statute / Act,263,320384,321604
+q_20,q_20_cand_9c365ceea166,original_a,1,0.515933,0.484067,doc_4425__chunk_00000,doc_4425,doc_4425.txt,Indian Statute / Act,0,0,55010
+q_20,q_20_cand_a4721dc6e7e3,original_a,2,0.522094,0.477906,doc_7165__chunk_00000,doc_7165,doc_7165.txt,Legal Article,0,0,12600
+q_20,q_20_cand_27fc5491b650,original_a,3,0.577865,0.422135,doc_3345__chunk_00000,doc_3345,doc_3345.txt,Supreme Court Judgment,0,0,31727
+q_20,q_20_cand_977a6f6c5987,original_a,4,0.577981,0.422019,doc_1763__chunk_00000,doc_1763,doc_1763.txt,Supreme Court Judgment,0,0,14640
+q_20,q_20_cand_93ea03d73d1d,original_a,5,0.579421,0.420579,doc_7012__chunk_00000,doc_7012,doc_7012.txt,Legal Article,0,0,14940
+q_20,q_20_cand_c50c34e27482,original_b,1,0.373546,0.626454,doc_7165__chunk_00005,doc_7165,doc_7165.txt,Legal Article,5,4017,4946
+q_20,q_20_cand_acc8d5c6cbdb,original_b,2,0.376884,0.623116,doc_3134__chunk_00475,doc_3134,doc_3134.txt,Indian Statute / Act,475,351942,352905
+q_20,q_20_cand_7d9d302131f1,original_b,3,0.405653,0.594347,doc_3134__chunk_00434,doc_3134,doc_3134.txt,Indian Statute / Act,434,321012,321604
+q_20,q_20_cand_67eb8b65d16d,original_b,4,0.427593,0.572407,doc_3134__chunk_00485,doc_3134,doc_3134.txt,Indian Statute / Act,485,360420,361153
+q_20,q_20_cand_935614396736,original_b,5,0.428321,0.571679,doc_3134__chunk_00476,doc_3134,doc_3134.txt,Indian Statute / Act,476,352664,353520

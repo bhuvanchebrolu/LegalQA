@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_049",
+  "question": "I Am Aaromal 23 Years Old Living In Kodungallur. I Was Forced To Watch Pron Videos Around Age Of 11 And I Was Made To Stroke Him For So Many Days Whenever He Met And There Is One Other Relative At Age Of 8 Or 9 He Came To My Aunty House Showed The Phone And Called Me Near And Licked By Belly And Down Side . A2 Year Ago He Met Me Again And Did Same Thing Playing With My Belly And Reminded Of My Trauma .now I Am Going Through Trauma Difficult To Handle Feeling Worthlessness And No Motivation They Stole My Child Hood And Pushed Me Into Darkness And Seeking For You Assistance.thank You",
+  "answer": "I'm really sorry to hear about the trauma you're experiencing. It sounds like you've been through a lot. It's important to know that you are not alone and that seeking help is a brave step. Here are some steps you can take:\n\n1. **Seek Professional Help**: It's crucial to speak with a mental health professional who can provide you with the support and guidance you need. They can help you process your experiences and develop coping strategies.\n\n2. **Contact the Police**: If you feel it's necessary, you can also contact the police to report the incidents. They can provide you with legal advice and ensure that the necessary steps are taken to protect you and your child.\n\n3. **Support from Family and Friends**: It's important to have a support system. Let your family and friends know what you're going through. They can offer emotional support and help you navigate the situation.\n\n4. **Support Groups**: Consider joining support groups where you can connect with others who have experienced similar situations. This can provide you with a sense of community and understanding.\n\n5. **Legal Advice**: If you decide to report the incidents, it might be helpful to seek legal advice to understand your rights and the legal process.\n\nRemember, it's okay to take things one step at a time. You're doing the right thing by seeking help. If you need immediate support, you can contact local helplines or organizations that specialize in dealing with such issues.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 2018,
+  "eval_count": 293,
+  "answer_char_count": 1461,
+  "generation_time_seconds": 81.465,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4876__chunk_00005",
+      "source_filename": "doc_4876.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.250614,
+      "question_id": "ts2_q_049"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_522__chunk_00013",
+      "source_filename": "doc_522.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.277598,
+      "question_id": "ts2_q_049"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_2926__chunk_00006",
+      "source_filename": "doc_2926.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.284342,
+      "question_id": "ts2_q_049"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_313__chunk_00200",
+      "source_filename": "doc_313.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 200,
+      "distance": 0.284867,
+      "question_id": "ts2_q_049"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_6523__chunk_00009",
+      "source_filename": "doc_6523.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.286159,
+      "question_id": "ts2_q_049"
+    }
+  ]
+}

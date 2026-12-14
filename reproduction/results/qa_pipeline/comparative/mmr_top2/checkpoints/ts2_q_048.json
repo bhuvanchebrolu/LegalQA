@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_048",
+  "question": "How To Loadge A Complaint Against Sextotarion Un-offically( Bcz On Family Concern Pooint Of View)",
+  "answer": "Based on the context provided, it seems that you are dealing with a complex domestic violence and harassment case involving your husband, your mother-in-law, and a third party named Swetha. The situation involves allegations of domestic abuse, financial coercion, and possibly dowry-related issues. Here\u2019s how you might proceed to lodge a complaint, considering the context and the need to handle the matter with sensitivity and within the legal framework:\n\n### Step-by-Step Guide to Lodging a Complaint\n\n1. **Document Everything**: Keep a detailed record of all incidents, including dates, times, and any witnesses. This includes any conversations, texts, emails, or any other communications that support your claims.\n\n2. **Seek Legal Advice**: Consult with a legal professional who can provide guidance specific to your situation. Given the sensitive nature of the case, it is crucial to have legal advice tailored to your circumstances.\n\n3. **Contact the Police**: If you feel safe to do so, you can approach the police to file a complaint. The police will take a statement and may ask for supporting documents. They can also provide you with a complaint form to fill out.\n\n4. **File a Complaint with the Magistrate**: After the police have registered your complaint, you can file a complaint with the appropriate magistrate. Ensure you have all the necessary documents, including your police complaint form, medical reports (if any), and any other relevant evidence.\n\n5. **Legal Proceedings**: If the magistrate finds merit in your complaint, they may issue a summons to your husband and your mother-in-law. You can then proceed with legal proceedings, which may include filing a petition for divorce or seeking other legal remedies.\n\n### Specific Points to Consider\n\n- **Domestic Violence**: Since you are alleging domestic violence, ensure that your complaint includes all relevant details. The police and magistrate will take these allegations seriously.\n\n- **Financial Coercion**: Mention the instances where your husband and mother-in-law coerced you for money. This is a significant aspect of your complaint and should be clearly documented.\n\n- **Dowry**: If you believe your husband and mother-in-law demanded dowry, make sure to include this in your complaint. Dowry is illegal in India, and such allegations can be pursued through legal means.\n\n### Legal Advice\n\nGiven the complexity of your case, it is advisable to seek legal advice from a qualified lawyer who specializes in family law and domestic violence. They can provide you with a comprehensive understanding of your rights and the best course of action.\n\n### Summary of Your Request\n\n- **Complaint Against Husband and Mother-in-law**: You should lodge a complaint against your husband and your mother-in-law for domestic violence, financial coercion, and dowry-related issues.\n- **Complaint Against Swetha**: You should also lodge a complaint against Swetha for the alleged sexual harassment and for providing false information about your marriage.\n- **Request for Legal Action**: You can request the magistrate to take action against all parties involved, including your husband, your mother-in-law, and Swetha.\n\n### Conclusion\n\nLodging a complaint is a crucial step, but it is equally important to seek legal advice to ensure that your rights are protected and that the legal process is handled appropriately.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 600,
+  "eval_count": 654,
+  "answer_char_count": 3384,
+  "generation_time_seconds": 104.484,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4031__chunk_00002",
+      "source_filename": "doc_4031.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.327868,
+      "question_id": "ts2_q_048"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2049__chunk_00001",
+      "source_filename": "doc_2049.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.359374,
+      "question_id": "ts2_q_048"
+    }
+  ]
+}

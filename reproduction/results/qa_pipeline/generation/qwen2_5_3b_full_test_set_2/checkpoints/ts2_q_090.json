@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_090",
+  "question": "I Love A Married Women. She Also Love Me. We Are In Relationship. We Have Physical Relation Also. Her Husband Know This. Can Her Husband Take Legal Action Against Me ? What Should I Do",
+  "answer": "Based on the legal provisions and the context provided, your situation involves multiple complex legal issues. Here's a summary and some advice:\n\n1. **Legal Action Against You**: If your wife's husband knows about your relationship and you are engaging in sexual intercourse with her, your husband can indeed take legal action against you. The Indian Penal Code (IPC) Section 497, also known as the adultery law, can be applied in this scenario. This section criminalizes adultery, which is defined as sexual intercourse between a man and a woman who is the wife of another man.\n\n2. **Consequences of Adultery**: If found guilty, you could face imprisonment and/or a fine under Section 497 of the IPC. The severity of the punishment can vary based on the circumstances and the court's discretion.\n\n3. **Your Actions**: Given that your wife's husband is aware of your relationship, you should immediately cease all contact and communication with your wife. Continuing the relationship could lead to further legal complications and could be seen as obstruction of justice.\n\n4. **Legal Advice**: It is highly advisable to seek legal advice from a qualified lawyer who specializes in matrimonial and criminal law. They can provide you with a comprehensive understanding of your rights and obligations, and guide you through the legal process.\n\n5. **Protection and Support**: Given the circumstances, you should also consider seeking support from legal aid organizations or counseling services to help navigate this complex situation.\n\n6. **Consequences for Your Wife**: Your wife's husband can also take legal action against your wife for adultery. This could lead to a divorce and other legal consequences for your wife.\n\nIn summary, you should immediately stop all contact and communication with your wife, seek legal advice, and consider the broader implications of your actions. Your wife's husband has the right to take legal action against you, and you should take this seriously.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 779,
+  "eval_count": 381,
+  "answer_char_count": 1982,
+  "generation_time_seconds": 64.987,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2049__chunk_00001",
+      "source_filename": "doc_2049.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.302499,
+      "question_id": "ts2_q_090"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4571__chunk_00158",
+      "source_filename": "doc_4571.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 158,
+      "distance": 0.325884,
+      "question_id": "ts2_q_090"
+    }
+  ]
+}

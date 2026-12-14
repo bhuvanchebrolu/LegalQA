@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_079",
+  "question": "I Was Asked To Transfer Rs. 2000 And Then I Got Back Rs. 2800 To My A/c. Then I More Amount , And I Did Not Get Back Amount With The Interest. Its A Authorised Push Payment",
+  "answer": "Based on the context provided, it seems like you are dealing with a financial fraud and unauthorized transactions. The situation you described involves a series of transactions and payments that were not authorized by you, and you are not receiving the expected returns or interest. Here are some key points to consider:\n\n1. **Unauthorized Transactions**: You were asked to transfer Rs. 2000, and you received Rs. 2800 back to your account. You then made additional payments, but did not receive the expected amount with interest. This suggests that the transactions were not authorized by you, and you are not receiving the expected returns.\n\n2. **Authorised Push Payment**: The term \"Authorised Push Payment\" typically refers to a payment made by a bank or financial institution to a recipient's account, usually in response to a request from the recipient. If you are not receiving the expected amount, it could be due to unauthorized transactions or errors in the payment process.\n\nGiven the context, here are some steps you might consider:\n\n- **Document Everything**: Keep all communications, receipts, and any documents related to the transactions. This includes emails, text messages, and any correspondence with the individuals involved.\n\n- **Seek Legal Advice**: Given the nature of the transactions and the unauthorized nature of some of the payments, it would be wise to seek legal advice. You might want to consult with a legal professional who can provide guidance on your rights and options.\n\n- **Report to Financial Institutions**: If you believe the transactions were unauthorized, you might want to report them to your bank or financial institution. They may be able to provide additional assistance or investigate the matter further.\n\n- **Contact the Authorities**: If you believe you are a victim of fraud, you might want to contact the local police or the relevant financial regulatory body to report the fraud.\n\n- **Review Your Financial Statements**: Ensure that all your financial transactions are accurately recorded and that you are receiving the expected returns and interest.\n\nIf you need specific legal advice or guidance, it would be best to consult with a legal professional who can provide tailored advice based on the specific details of your situation.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 802,
+  "eval_count": 428,
+  "answer_char_count": 2285,
+  "generation_time_seconds": 57.537,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4077__chunk_00006",
+      "source_filename": "doc_4077.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.291589,
+      "question_id": "ts2_q_079"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3038__chunk_00007",
+      "source_filename": "doc_3038.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.292974,
+      "question_id": "ts2_q_079"
+    }
+  ]
+}

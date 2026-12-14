@@ -1,0 +1,5 @@
+question_id,question,answer,retrieval_method,context_top_k,prompt_name,prompt_version,model_name,model_digest,temperature,max_output_tokens,generation_status,elapsed_sec,error_message
+ts2_q_001,Dear Sir/mam Please Assist Me How And Where Should I Apply For Cancellation Of Anticipatory Bail Granted By High Court Without Hearing All Grounds,,mmr,2,original_stage2_rag,1.0,qwen2.5:3b,,0.0,256,error,0.0,"Ollama HTTP 403 for /api/tags: Port 11434 not allowed for HTTP
+"
+ts2_q_002,Can A Person Get Bail After Being Sentenced By The Court? If The Judge Has Sentenced The Accused Then How Can He Come Out?,,mmr,2,original_stage2_rag,1.0,qwen2.5:3b,,0.0,256,error,0.0,"Ollama HTTP 403 for /api/tags: Port 11434 not allowed for HTTP
+"

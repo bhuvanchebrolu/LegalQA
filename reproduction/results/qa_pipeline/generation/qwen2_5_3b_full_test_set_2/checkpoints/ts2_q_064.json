@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_064",
+  "question": "My Elder Brother Is Getting Blackmailed By Someone They Had Some Sex Chat Of Him Even When Girl Said No So They Took Screenshot And They Started Blackmailing Him And They Took 2 Lakh Something And Today They Also Called From Money So Now We Got To Know About This.so My Family Was Saying To File A Complaint But The People Who Wree Blackmailing They From Another State Will Police Will Take Action Or Not",
+  "answer": "Based on the information provided, it seems like your elder brother is being blackmailed through screenshots of a sexual chat, which he consented to. The blackmailers have already demanded a significant amount of money and are now threatening to do so again. Here are some key points to consider:\n\n1. **Legal Action**: It is advisable to file a complaint with the police. The police can investigate the matter and take necessary actions, even if the blackmailers are from another state.\n\n2. **Evidence**: Ensure that all the screenshots and any other relevant evidence are preserved. These can be crucial for the police investigation.\n\n3. **Legal Advice**: It might be helpful to consult with a legal professional who can provide guidance specific to your situation. They can help understand your rights and the legal process.\n\n4. **Support**: Your family's decision to file a complaint is a positive step. It shows your brother is taking the situation seriously and seeking help.\n\n5. **Police Investigation**: The police will likely need to gather more information and evidence. They may need to contact the blackmailers or their location to gather more details.\n\n6. **Legal Protection**: Depending on the severity and nature of the blackmail, your brother might need legal protection. This could include restraining orders or other legal measures.\n\nGiven the seriousness of the situation, it is important to take proactive steps. Filing a complaint is a good first step, and legal advice will provide you with more detailed guidance.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 913,
+  "eval_count": 294,
+  "answer_char_count": 1535,
+  "generation_time_seconds": 55.328,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3707__chunk_00002",
+      "source_filename": "doc_3707.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.258097,
+      "question_id": "ts2_q_064"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6523__chunk_00009",
+      "source_filename": "doc_6523.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.285097,
+      "question_id": "ts2_q_064"
+    }
+  ]
+}

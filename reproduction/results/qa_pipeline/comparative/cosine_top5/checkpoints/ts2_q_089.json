@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_089",
+  "question": "My Mom Got 0.9 Acres Of Agricultural Land As A Dowry From My Maternal Grand Father. He Used To Work And Give Us Some Amount Per Year As Compensation. 3 Years Back My Grandfather Was Ill And He Won't Be Able To Work Anymore ( He Died 2 Months Back) . My Uncle Took Over That Land As A Lease Farmer And 1st Year He Gave Us Compensation But From Past 2 Years He Is Not Giving Any Money. We Are Having Some Financial Problem Now And Want To Sell That Land. Now My Uncle Is Threatening He Will Not Allow Us To Sell That Land And Will Not Give Any Compensation Also ( He Is Falsely Accusing My Grandfather Gave Some Money In Return He Will Keep This Land ). This Is 100% False Argument And Don't Have Any Proofs. How Can We Throw Him From My Mother's Land So That We Can Sell That Land Peace Fully ( We Have 100% Original Documents, He Has Nothing )",
+  "answer": "The situation you're describing involves a complex legal and familial dispute. Here are some steps you can consider to address the situation:\n\n1. **Document Everything**: Keep all communications, threats, and any other relevant documents. This includes emails, letters, and any conversations with your uncle. It's important to have a record of everything that has transpired.\n\n2. **Seek Legal Advice**: Consult with a legal professional who specializes in property disputes and familial conflicts. They can provide you with a comprehensive understanding of your rights and the best course of action. They can also help you draft a formal letter to your uncle, outlining the false accusations and demanding that he cease his threats and allow you to sell the land.\n\n3. **File a Civil Complaint**: You can file a civil complaint against your uncle for harassment and threats. This can help establish a legal basis for your case and potentially deter him from continuing his threats.\n\n4. **Contact the Police**: If your uncle's threats are severe, you may need to contact the police. They can provide protection and may also investigate the situation.\n\n5. **Consult with Your Mother**: It might be helpful to consult with your mother and discuss your concerns. She may be able to provide additional support or insights into the situation.\n\n6. **Consider a Mediation**: Sometimes, mediation can help resolve disputes amicably. A neutral third party can facilitate a discussion between you and your uncle, potentially leading to a resolution.\n\n7. **Prepare for a Sale**: Once you have resolved the legal and familial issues, you can proceed with selling the land. Ensure that all necessary legal documents are in order and that you have the right to sell the land.\n\n8. **Seek Support**: Consider seeking support from family members or community organizations who can provide emotional and practical support during this challenging time.\n\nRemember, your primary goal should be to ensure your financial security and the safety of your family. It's important to have a clear understanding of your legal rights and to take appropriate steps to protect yourself and your interests.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1887,
+  "eval_count": 408,
+  "answer_char_count": 2171,
+  "generation_time_seconds": 89.044,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4757__chunk_00001",
+      "source_filename": "doc_4757.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.208104,
+      "question_id": "ts2_q_089"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3038__chunk_00007",
+      "source_filename": "doc_3038.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.240979,
+      "question_id": "ts2_q_089"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_1698__chunk_00002",
+      "source_filename": "doc_1698.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.242742,
+      "question_id": "ts2_q_089"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2831__chunk_00004",
+      "source_filename": "doc_2831.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.257611,
+      "question_id": "ts2_q_089"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_7071__chunk_00002",
+      "source_filename": "doc_7071.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 2,
+      "distance": 0.257761,
+      "question_id": "ts2_q_089"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_083",
+  "question": "My Friend Got Served A Notice From His Local Thana Asking Him To Visit The Police Station Relating To A Fight That Took Place Between Him & His Friend A Couple Of Days Back In Drunk State. The Other Friend Registered A Case Against My Friend Since He Got Hurt And Had A Few Stiches In The Head Area. I Want To Know If A Bail Can Be Taken Before Going To The Police Station Or Is It Safe For Him To Go To Police Station And Get A Bail Afterwards. I Also Need To Know About The Possibility Of My Friend Being Arrested If He Goes To The Police Station As Per What Is Mentioned In The Notice Received",
+  "answer": "Based on the information provided, it seems that your friend has been served with a notice from the local police station (Thana) asking him to visit the police station regarding a fight that took place when he was in a drunk state. The other party has already registered a case against him, and he has a few stitches in his head area.\n\n### Can Bail Be Taken Before Going to the Police Station?\nIn India, bail can typically be sought after an arrest or after being served with a notice to appear before the police. The notice itself does not automatically mean that your friend will be arrested. However, the notice does indicate that the police have grounds to arrest your friend, and they may arrest him if they believe it is necessary to ensure that he appears for the investigation.\n\n### Is It Safe for Your Friend to Go to the Police Station?\nYes, it is generally safe for your friend to go to the police station. The notice is a formal request, and the police are required to follow the proper procedures. If your friend complies with the terms of the notice, he should not be arrested unless the police officer has a reasonable suspicion that he might flee or interfere with the investigation.\n\n### Possibility of Arrest\nIf your friend complies with the terms of the notice, the police officer may not arrest him. However, if the officer believes that your friend might flee or interfere with the investigation, they may arrest him without a warrant. This is a possibility, but it is not guaranteed.\n\n### What to Do Next\n1. **Review the Notice**: Carefully review the terms of the notice to understand the specific requirements and deadlines.\n2. **Seek Legal Advice**: It is advisable to consult a legal expert who can provide you with a more detailed understanding of your friend's rights and the best course of action.\n3. **Furnish Bail**: If your friend decides to go to the police station, he should be prepared to furnish bail as required by the notice. This typically involves providing a bond and details of his sureties.\n4. **Follow the Notice**: Ensure that your friend complies with all the terms of the notice, including the specified date and time to appear at the police station.\n\n### Summary\nYour friend can go to the police station to comply with the notice, but he should be prepared to furnish bail if required. The police are required to follow proper procedures, and your friend should not be arrested unless there are reasonable grounds to believe he might flee or interfere with the investigation. It is advisable to seek legal advice to ensure that all procedures are followed correctly.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1599,
+  "eval_count": 521,
+  "answer_char_count": 2615,
+  "generation_time_seconds": 110.706,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5970__chunk_00105",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 105,
+      "distance": 0.217127,
+      "question_id": "ts2_q_083"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4167__chunk_00001",
+      "source_filename": "doc_4167.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.244088,
+      "question_id": "ts2_q_083"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_3354__chunk_00003",
+      "source_filename": "doc_3354.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.236359,
+      "question_id": "ts2_q_083"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_11__chunk_00004",
+      "source_filename": "doc_11.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.245644,
+      "question_id": "ts2_q_083"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_1664__chunk_00011",
+      "source_filename": "doc_1664.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 11,
+      "distance": 0.24688,
+      "question_id": "ts2_q_083"
+    }
+  ]
+}

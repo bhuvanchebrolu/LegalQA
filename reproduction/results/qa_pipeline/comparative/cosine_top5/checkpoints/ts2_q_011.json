@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_011",
+  "question": "I Had A Business Loan With Iifl Which Gone Default In 2020 Due To Covid-19 & Now My Business Is Shut Down. I Am Currently Unemployed Since 2years..niifl People Filed A 420 Case Against Me In Calcutta Metropolitan Court In March This Year, & I Failed To Appear Before Court Due To Traveling Issues. Now The Court Has Issued \"e/r Of Warrant\" Which Is Due For 6th Jul 2023.. Kindly Guide Me The Best Resolutions For This Matter",
+  "answer": "Given your situation, it's important to address your legal issues comprehensively. Here are some steps you can consider to resolve your case:\n\n1. **Consult a Legal Expert**: Since you have a default on a loan and are facing legal proceedings, consulting with a legal expert who specializes in corporate and criminal law would be beneficial. They can provide you with tailored advice based on your specific circumstances.\n\n2. **Negotiate with the Lender**: Reach out to IIFL to discuss the possibility of restructuring your loan. They might be willing to offer a more flexible repayment plan, especially given the circumstances of the pandemic.\n\n3. **Seek Assistance from Government Programs**: Given your unemployment, you might be eligible for government assistance programs that can help you manage your financial situation. Additionally, you can explore any government schemes that might offer support during such times.\n\n4. **Appeal the Court Order**: If you are unable to appear in court due to travel issues, you can seek an adjournment. However, this should be done promptly to avoid further complications.\n\n5. **Prepare for the Court Hearing**: If you are able to attend the hearing, prepare thoroughly. This includes understanding the charges, gathering any relevant documents, and being ready to explain your situation to the court.\n\n6. **Consider a Plea of Nemo Responsibilis**: If you are unable to appear in court due to travel issues, you can consider a plea of Nemo Responsibilis (no one is responsible). This plea is often used when a party is unable to attend court due to circumstances beyond their control.\n\n7. **Seek Legal Aid**: If you cannot afford a lawyer, you can seek legal aid from organizations that provide free legal services, especially for those in vulnerable situations.\n\n8. **Document Everything**: Keep a record of all communications with the lender, the court, and any government assistance programs. This documentation can be crucial in your defense.\n\n9. **Monitor Your Credit Score**: Your default on the loan could affect your credit score. Monitor your credit score and take steps to improve it, such as paying off other debts and maintaining a good payment history.\n\n10. **Stay Informed**: Keep yourself updated with any new developments in your case. Stay in touch with your legal advisor and the court.\n\nConsulting with a legal expert is the most critical step you can take to navigate this complex situation. They can provide you with the best advice and help you navigate the legal system effectively.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1866,
+  "eval_count": 498,
+  "answer_char_count": 2546,
+  "generation_time_seconds": 85.304,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4609__chunk_00009",
+      "source_filename": "doc_4609.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.259604,
+      "question_id": "ts2_q_011"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6820__chunk_00003",
+      "source_filename": "doc_6820.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.273119,
+      "question_id": "ts2_q_011"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_2356__chunk_00013",
+      "source_filename": "doc_2356.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.275826,
+      "question_id": "ts2_q_011"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_3077__chunk_00012",
+      "source_filename": "doc_3077.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 12,
+      "distance": 0.285037,
+      "question_id": "ts2_q_011"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_6871__chunk_00001",
+      "source_filename": "doc_6871.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.290878,
+      "question_id": "ts2_q_011"
+    }
+  ]
+}

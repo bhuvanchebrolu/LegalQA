@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_043",
+  "question": "I Was With My Boyfriend For A Year, And He Cheated On Me. Despite That, We Got Physically Involved, And He Promised To Marry Me. I Have Evidence, And I Want To File An Fir. Will The Police Involve My Parents In This?...i Am Legally 18",
+  "answer": "Based on the information provided, it seems like you are in a complex situation involving a potential misuse of the legal system. Here are some points to consider:\n\n1. **Legal Age and Consent**: In India, the legal age of consent for sexual intercourse is 18 years. If you are legally 18, then the sexual relationship with your boyfriend, despite him cheating on you, would not be illegal in itself. However, if he promised to marry you and you are under the impression that he will, it could be a form of coercion or manipulation.\n\n2. **False Case**: If your boyfriend is using the promise of marriage to coerce you into lodging a false FIR, this could be a serious issue. It is important to understand that false FIRs can have severe consequences, including legal repercussions for you and potentially for your boyfriend.\n\n3. **Police Involvement**: The police may involve your parents if they believe that your parents are complicit in the false FIR. This could happen if they are aware of the situation and are not taking appropriate action. However, it is also possible that the police will not involve your parents if they believe that your parents are not involved in the false FIR.\n\n4. **Legal Advice**: It is crucial to seek legal advice from a qualified lawyer who can provide you with a comprehensive understanding of your rights and the potential legal consequences. They can also help you navigate the process of filing a genuine FIR if you decide to do so.\n\n5. **Mental Health**: Given the emotional and psychological impact of such a situation, it might also be beneficial to seek support from a counselor or therapist to help you process your feelings and make informed decisions.\n\nIn summary, while you have evidence of a false FIR, it is important to ensure that the process is handled correctly and that you are not being coerced into making false accusations. Seeking legal advice is highly recommended to protect your rights and well-being.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 843,
+  "eval_count": 389,
+  "answer_char_count": 1961,
+  "generation_time_seconds": 76.598,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3953__chunk_00001",
+      "source_filename": "doc_3953.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.295298,
+      "question_id": "ts2_q_043"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_273__chunk_00008",
+      "source_filename": "doc_273.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.300768,
+      "question_id": "ts2_q_043"
+    }
+  ]
+}

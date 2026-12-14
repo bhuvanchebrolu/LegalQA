@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_071",
+  "question": "I Took Loan From 2 Apps(takamall And Upwordcapital ) And Repay All The Amount Of Them After They Harrsae Me To Repay, Can They Still Msg Me Or Not?? Or I Should Complaint About It Or Where To Complaint About It",
+  "answer": "Based on the information provided, it seems that you have taken loans from two different entities (Takamall and Upwordcapital) and have already repaid the amounts. The entities have allegedly harassed you for repayment, and you are now seeking clarification on whether they can still contact you or if you should file a complaint.\n\nIn India, harassment can be a serious issue, and you should consider taking appropriate legal steps if you feel that you are being harassed. However, it is important to understand that harassment does not necessarily mean that the entities can no longer communicate with you. They may still be able to contact you, but they should do so within the bounds of the law and without causing undue distress.\n\nHere are some steps you can consider:\n\n1. **Document Everything**: Keep a record of all communications, including emails, messages, and any harassment. This will be useful if you decide to take further legal action.\n\n2. **Legal Advice**: Consult with a legal professional who can provide you with specific advice based on your situation. They can help you understand your rights and the legal options available to you.\n\n3. **Complaint to the Appropriate Authorities**: If you feel that the harassment is severe and you have exhausted all internal remedies, you can file a complaint with the local police or the Consumer Protection Authority. They can investigate the matter and take appropriate action.\n\n4. **Banking and Financial Institutions**: If the harassment is related to your loans, you can also approach the banking regulatory authorities like the Reserve Bank of India (RBI) or the Financial Ombudsman Service (FOS) for assistance.\n\n5. **Civil Litigation**: If the harassment continues and you feel that your rights are being violated, you can file a civil suit against the entities. This can be done in the local court where you are a resident.\n\n6. **Seek Support**: Consider seeking support from organizations that deal with harassment and financial disputes, such as the National Commission for Women (NCW) or the Consumer Helpline.\n\nIn summary, while the entities cannot continue to harass you, they can still communicate with you. However, they should do so in a manner that does not cause undue distress. If the harassment continues, you should consider taking legal action.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1599,
+  "eval_count": 454,
+  "answer_char_count": 2325,
+  "generation_time_seconds": 69.938,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1046__chunk_00015",
+      "source_filename": "doc_1046.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 15,
+      "distance": 0.333021,
+      "question_id": "ts2_q_071"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1588__chunk_00001",
+      "source_filename": "doc_1588.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.337359,
+      "question_id": "ts2_q_071"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_4077__chunk_00006",
+      "source_filename": "doc_4077.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.34094,
+      "question_id": "ts2_q_071"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2073__chunk_00005",
+      "source_filename": "doc_2073.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.346051,
+      "question_id": "ts2_q_071"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_1588__chunk_00008",
+      "source_filename": "doc_1588.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.360931,
+      "question_id": "ts2_q_071"
+    }
+  ]
+}

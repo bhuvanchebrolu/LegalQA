@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_070",
+  "question": "Sbi Credit Card Used Fraudulently Multiple Times Consecutively In Flipkart To Order Apple Store Gift Cards. (card Was Stored In Flipkart Account) Otp Received In My Phone And Amount Directly Deducted From My Card. Sbi Customer Care Is Saying Dispute Is Not In My Favour Now. How Do I Go About This To Not Be Liable For These Transactions. Complaint Lodged On Same Day To Bank Card And Also To Flipkart. Complaint Lodged On Cybercrime Portal The Next Day",
+  "answer": "Your situation involves multiple parties\u2014SBI (your bank), Flipkart, and the Apple Store\u2014and it sounds like you have already taken some steps to address the issue. Here\u2019s a structured approach to ensure you are not liable for these transactions:\n\n### 1. **Document Everything**\n   - **Bank Statements:** Keep detailed records of your bank statements, especially those related to the SBI credit card transactions.\n   - **Emails and Communications:** Save all communications with SBI, Flipkart, and the Apple Store. This includes emails, messages, and any correspondence with customer service.\n   - **Receipts and Order Details:** Keep all receipts and order details from Flipkart and the Apple Store.\n\n### 2. **Contact SBI**\n   - **Dispute Resolution:** SBI may have a formal dispute resolution process. Follow the steps provided by SBI to file a dispute. This might involve submitting a formal letter or using their online dispute resolution system.\n   - **Customer Care:** If SBI customer care is not in your favor, escalate the issue to their higher authorities or a formal complaint to SBI\u2019s official complaint portal.\n\n### 3. **Contact Flipkart**\n   - **Customer Support:** Reach out to Flipkart\u2019s customer support. Explain the situation and request that they investigate the fraudulent activity. They may need to take action such as blocking your account or refunding the amount.\n   - **Escalation:** If Flipkart does not resolve the issue, escalate the matter to their customer support team or to their legal department.\n\n### 4. **Contact Apple Store**\n   - **Customer Support:** Contact Apple Store\u2019s customer support. Inform them of the fraudulent activity and request that they investigate and take appropriate action.\n   - **Escalation:** If Apple Store does not resolve the issue, escalate the matter to their legal department or customer support.\n\n### 5. **Report to Cybercrime Portal**\n   - **Cybercrime Portal:** You have already lodged a complaint with the cybercrime portal. Ensure that you provide all the necessary details and evidence.\n   - **Follow Up:** Keep track of the progress of your complaint and follow up with the cybercrime portal to ensure that the issue is being addressed.\n\n### 6. **Legal Advice**\n   - **Consult a Lawyer:** Given the complexity of the situation, consulting a lawyer who specializes in cybercrime and fraud might be beneficial. They can provide legal advice and help you navigate the process more effectively.\n\n### 7. **Document and Keep Records**\n   - **Maintain a Log:** Keep a detailed log of all communications, emails, and any other interactions with SBI, Flipkart, Apple Store, and the cybercrime portal.\n   - **Evidence:** Collect all relevant evidence, including receipts, emails, and any other documents that support your case.\n\n### 8. **Monitor Your Account**\n   - **Suspicious Activity:** Keep an eye on your SBI credit card account for any further unauthorized transactions. Report any suspicious activity immediately.\n\n### 9. **Follow Up**\n   - **Regular Updates:** Keep track of the progress of your complaints and ensure that all parties are taking the necessary actions. Follow up regularly to ensure that your concerns are being addressed.\n\n### 10. **Document Everything**\n   - **Keep Copies:** Always keep copies of all documents, emails, and communications. This will be useful for your records and in case you need to escalate the issue further.\n\nBy following these steps, you can ensure that you are not held liable for the fraudulent transactions and that the issue is addressed appropriately.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 884,
+  "eval_count": 728,
+  "answer_char_count": 3564,
+  "generation_time_seconds": 137.542,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4615__chunk_00001",
+      "source_filename": "doc_4615.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.300526,
+      "question_id": "ts2_q_070"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6134__chunk_00009",
+      "source_filename": "doc_6134.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.305677,
+      "question_id": "ts2_q_070"
+    }
+  ]
+}

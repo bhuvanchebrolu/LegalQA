@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_053",
+  "question": "My Bestie And His Bf Had 1.5 Yrs Of Relationship But His Bf Used To Always Lie And Hide Many Things From Her.. He Even Hugged And Lifted Another Girls And Posted On Social Media Even After Having Gf..he Promised To Marry Her After Completion Of His Studies And Had Sexual Intercourse..but One Day My Bestie Told His Mom About Hug And Lift Which He Did With Other Girls And He Broke Up With Her And Said That He Doesn't Want Any Kind Of Relation With Her..what Should She Do Now?",
+  "answer": "The situation you're describing involves a complex mix of emotional, social, and legal issues. Here are some steps your best friend might consider:\n\n1. **Seek Support**: It's important for your best friend to seek support from friends, family, or a counselor who can provide a safe and non-judgmental space to process her feelings.\n\n2. **Document Everything**: Keep a record of all communications, including messages, emails, and any other interactions with her boyfriend. This can be helpful if she decides to take further action.\n\n3. **Communicate with Her Boyfriend**: She should have an open and honest conversation with her boyfriend about his behavior. It might be helpful to have this conversation with a mutual friend or a trusted family member to ensure she is heard and supported.\n\n4. **Consider Legal Advice**: If her boyfriend's actions have caused significant distress and she feels that legal action might be necessary, she should consider consulting with a lawyer. This could involve issues such as harassment, breach of trust, or even defamation, depending on the specifics of her situation.\n\n5. **Seek Professional Help**: A therapist or counselor can provide her with the emotional support she needs to navigate this difficult situation. They can also help her understand her feelings and provide strategies for coping with the trauma she may be experiencing.\n\n6. **Support Her**: Be there for her emotionally. Let her know that she is not alone and that her feelings are valid. Encourage her to take care of herself and to prioritize her mental health.\n\n7. **Consider Her Future**: She may need to consider her future relationships and whether she wants to continue in a similar situation. This might involve setting boundaries or considering whether she wants to be in a relationship with someone who has a history of dishonesty and infidelity.\n\n8. **Legal Advice**: If she decides to take legal action, she should consult with a lawyer who specializes in family law or personal injury law. The lawyer can help her understand her rights and options, and guide her through the process.\n\nRemember, it's important for her to take care of her mental health and to seek support from trusted individuals and professionals.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 815,
+  "eval_count": 431,
+  "answer_char_count": 2236,
+  "generation_time_seconds": 72.667,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4291__chunk_00019",
+      "source_filename": "doc_4291.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 19,
+      "distance": 0.407375,
+      "question_id": "ts2_q_053"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1656__chunk_00022",
+      "source_filename": "doc_1656.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 22,
+      "distance": 0.434182,
+      "question_id": "ts2_q_053"
+    }
+  ]
+}

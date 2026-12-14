@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_067",
+  "question": "Fraudulently A Sum Of Rs 39500 Has Been Taken Away From My Paytm Postpaid Wallet.it Seems The Fraudster Called Me Up And Online Hacked My Paytm Account. I Reported The Matter To Paytm Via Mail The Same Day And Registered A Complaint With Gurgaon Cyber Cell The Next Day. Since It Was A Post Paid Account. Paytm Has Raised A Bill Now. What Is My Liability To Pay This Amount Of Rs 39500/-",
+  "answer": "Based on the information provided, it seems that you have reported the fraud to Paytm and registered a complaint with the Gurgaon Cyber Cell. Paytm has raised a bill for the amount of Rs 39,500, which they are holding as a precautionary measure until the matter is resolved.\n\nYour liability to pay this amount depends on several factors, including the terms of your Paytm account, the terms of your service agreement with Paytm, and any legal advice you may have received. Here are some general points to consider:\n\n1. **Paytm's Policy**: Paytm typically holds the amount until the fraud is verified and resolved. They may require proof of your identity, the details of the transaction, and possibly a court order or a resolution from the cyber cell.\n\n2. **Your Service Agreement**: The terms of your service agreement with Paytm might specify your liability in case of fraud. It's important to review this document to understand your obligations.\n\n3. **Legal Advice**: It would be prudent to seek legal advice to understand your specific liability. A lawyer can provide guidance based on the terms of your service agreement and any relevant laws.\n\n4. **Resolution with Paytm**: You should communicate with Paytm to understand their policy and the steps you need to take to resolve the issue. They may require you to provide proof of your complaint to the cyber cell and possibly a court order.\n\nIn summary, you are likely not personally liable to pay the Rs 39,500 amount, as it is held by Paytm as a precaution. However, you should follow Paytm's instructions and seek legal advice to ensure that your rights are protected and that the matter is resolved in your favor.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1716,
+  "eval_count": 348,
+  "answer_char_count": 1671,
+  "generation_time_seconds": 77.229,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2570__chunk_00013",
+      "source_filename": "doc_2570.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.308837,
+      "question_id": "ts2_q_067"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2570__chunk_00005",
+      "source_filename": "doc_2570.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.317965,
+      "question_id": "ts2_q_067"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_1200__chunk_00001",
+      "source_filename": "doc_1200.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.318075,
+      "question_id": "ts2_q_067"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_6134__chunk_00009",
+      "source_filename": "doc_6134.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.321144,
+      "question_id": "ts2_q_067"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_2440__chunk_00001",
+      "source_filename": "doc_2440.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.325167,
+      "question_id": "ts2_q_067"
+    }
+  ]
+}

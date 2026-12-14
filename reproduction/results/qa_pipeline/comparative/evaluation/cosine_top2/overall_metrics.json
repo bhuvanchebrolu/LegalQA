@@ -1,0 +1,19 @@
+{
+  "valid_n": 100,
+  "total_n": 100,
+  "excluded_n": 0,
+  "excluded_question_ids": [],
+  "corpus_bleu_smoothed": 0.019512,
+  "rouge_1_f1_mean": 0.197653,
+  "rouge_1_f1_std": 0.127082,
+  "rouge_2_f1_mean": 0.047454,
+  "rouge_2_f1_std": 0.043643,
+  "rouge_l_f1_mean": 0.114106,
+  "rouge_l_f1_std": 0.057973,
+  "sentence_bleu_smoothed_mean": 0.017517,
+  "sentence_bleu_smoothed_std": 0.024597,
+  "meteor_corrected_mean": 0.216941,
+  "meteor_corrected_std": 0.075528,
+  "mpnet_cosine_similarity_mean": 0.599078,
+  "mpnet_cosine_similarity_std": 0.180279
+}

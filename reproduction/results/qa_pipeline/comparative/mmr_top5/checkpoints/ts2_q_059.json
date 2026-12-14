@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_059",
+  "question": "I Am Married. I Have In Contact Of One Person Through Instagram. In Insta His Name Is Xyz. I Have Shared My Mobile Number Through Instagram. In Talk Between Us He Said That His Name Is Xyz And I Am Residing At Hij Area Of Surat, Native Savarkundla Of Amreli District. We Had Gone To Hotel 4 Times In City Of Surat. After That I Came Into Know That His Real Name Is Abc And He Is Residing At Efg Area Of Surat, His Real Native Is Different. He Was Lying All The Things. What Legal Action Can Be Taken Against Him?",
+  "answer": "The situation you're describing involves deception and misrepresentation, which could potentially fall under various legal categories depending on the specific details and the jurisdiction. Here are some steps and legal actions that can be considered:\n\n1. **Civil Action for Defamation and Misrepresentation**: Since the person is lying about their identity and location, they could be held liable for defamation and misrepresentation. This could be addressed through a civil lawsuit. The grounds for such a lawsuit include:\n   - Defamation: The person is making false statements about your identity and location, which could be considered defamation.\n   - Misrepresentation: The person is misleading you about their identity and location, which could be considered a form of misrepresentation.\n\n2. **Civil Action for Invasion of Privacy**: The person's actions could also be considered an invasion of your privacy, especially if they were using your information to contact you and create a false identity.\n\n3. **Civil Action for Breach of Contract**: If you shared your mobile number with them, they might be in breach of contract if you had an understanding about the nature of your relationship.\n\n4. **Civil Action for Fraud**: If the person is using your information to commit fraud, such as opening bank accounts or other financial transactions in your name, they could be held liable for fraud.\n\n### Steps to Take:\n\n1. **Document Everything**: Keep a record of all communications, including screenshots, messages, and any other evidence that supports your claims. This will be crucial for any legal action.\n\n2. **Seek Legal Advice**: Consult with a lawyer who specializes in civil law. They can provide guidance on the best course of action and help you prepare the necessary documents.\n\n3. **File a Complaint with the Police**: If you believe the person is engaging in criminal activities, such as fraud or identity theft, you can file a complaint with the local police. They may be able to take further action, such as issuing a restraining order or investigating the matter.\n\n4. **Civil Lawsuit**: If the police investigation does not yield the results you need, you can file a civil lawsuit. This will allow you to seek compensation and have the person held accountable for their actions.\n\n### Legal Remedies:\n\n- **Civil Injunction**: A court can issue a civil injunction to prevent the person from continuing their deceptive behavior.\n- **Damages**: You can seek damages for any losses incurred due to their actions.\n- **Compensatory Damages**: This can include compensation for emotional distress, financial losses, and any other damages you can prove.\n\n### Conclusion:\n\nGiven the nature of the deception and the potential for financial and emotional harm, it is advisable to seek legal advice to understand your rights and the best course of action.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1691,
+  "eval_count": 546,
+  "answer_char_count": 2862,
+  "generation_time_seconds": 89.457,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7091__chunk_00006",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 6,
+      "distance": 0.245653,
+      "question_id": "ts2_q_059"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1769__chunk_00001",
+      "source_filename": "doc_1769.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.294412,
+      "question_id": "ts2_q_059"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_438__chunk_00018",
+      "source_filename": "doc_438.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 18,
+      "distance": 0.291954,
+      "question_id": "ts2_q_059"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_4191__chunk_00008",
+      "source_filename": "doc_4191.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.291381,
+      "question_id": "ts2_q_059"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_7073__chunk_00009",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 9,
+      "distance": 0.285252,
+      "question_id": "ts2_q_059"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_050",
+  "question": "Recently I Had Sex With Call Girl Now Some Random People Are Calling Me And Blackmailing Me That I Will Ruin Your Carrier Blah Blah They Are Having My Location And They're Saying That They Will Send Police Etc",
+  "answer": "I understand you're experiencing harassment and threats from individuals who claim to have your location and are threatening to contact the police. This is a serious situation that requires immediate attention. Here are some steps you can take to address this:\n\n1. **Document Everything**: Keep a record of all communications, including dates, times, and any messages or calls. Take screenshots or note down the details of any threats or communications.\n\n2. **Report to the Police**: Contact your local police station to report the harassment. Provide them with all the information you have, including the names of the individuals involved, their contact details, and any evidence you have.\n\n3. **Contact Your Internet Service Provider (ISP)**: If the harassment involves your internet service, contact your ISP to ensure they are monitoring your account and can take appropriate action if necessary.\n\n4. **Contact Your Bank**: If the harassment involves your bank account or financial information, contact your bank to secure your accounts and prevent any unauthorized transactions.\n\n5. **Legal Advice**: Consider seeking legal advice from a lawyer who can provide you with guidance on how to protect your rights and interests. They can help you understand your options and provide you with the necessary support.\n\n6. **Change Your Contact Information**: If possible, change your phone number, email addresses, and other contact information to prevent further harassment.\n\n7. **Seek Support**: Consider reaching out to support services such as counseling services or hotlines that can provide you with emotional support and guidance.\n\nRemember, it's important to take these threats seriously and seek help from the authorities and professionals. Your safety and well-being are the most important considerations in this situation.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1816,
+  "eval_count": 330,
+  "answer_char_count": 1830,
+  "generation_time_seconds": 60.405,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_522__chunk_00013",
+      "source_filename": "doc_522.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.354458,
+      "question_id": "ts2_q_050"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_7091__chunk_00006",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 6,
+      "distance": 0.386557,
+      "question_id": "ts2_q_050"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_3038__chunk_00008",
+      "source_filename": "doc_3038.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.384567,
+      "question_id": "ts2_q_050"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_3370__chunk_00002",
+      "source_filename": "doc_3370.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.388861,
+      "question_id": "ts2_q_050"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_3707__chunk_00002",
+      "source_filename": "doc_3707.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.357305,
+      "question_id": "ts2_q_050"
+    }
+  ]
+}

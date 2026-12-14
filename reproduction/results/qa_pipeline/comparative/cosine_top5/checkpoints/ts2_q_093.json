@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_093",
+  "question": "Complainant Husband Submitted Theft Complaint To Local Police Station In June 2019 Against Wife & Inlaws As They Broke Lock Of House In The Absence Of Complainant And Stolen Material Worth Rs 3 Lacs. As Police Station Do Not Take Proper Cognizance Of Written Complaint, Then, Complainant Submitted Private Complaint Under Section 156(3) Before Hon. Jmfc Court In September 2019. Hon Court Called Report From Local Police Station & Local Police Station Submitted Report & Stated That There Is No Theft As It Is Done By Wife Of Complainant And She Only Took Material From The Locked House . Recently, Hon Court Disposed Of Application And Issued Order And Thereby Directed Registration Of Fir Against 03 Non Applicants (wife , Mother In Law, Father In Law) Under Section 378, 379 And 34 And Also Ordered Police Station To Submit Investigation Report To Court Within 01 Month. However, Police Station Again Submitted Similar Report In Favour Of Non Applicants And Stated That There Is No Theft Done As It Is Done By Wife Of Complaintant As She Only Took Material From The Locked House Of Complainant Husband. What To Do Next For Getting Justice In This Matter. Please Explain In Detail",
+  "answer": "Based on the context provided, it appears that the complainant husband has faced a series of legal challenges in his attempt to secure justice for the theft of his property. Here's a detailed breakdown of the situation and steps that can be taken to pursue justice:\n\n### Current Situation:\n- **Initial Complaint:** The complainant husband submitted a theft complaint to the local police station in June 2019, alleging that his wife and in-laws broke the lock of his house, stole material worth Rs 3 lakhs, and took the material from the locked house.\n- **Police Station's Response:** The police station did not take proper cognizance of the written complaint and did not register the FIR.\n- **Subsequent Steps:** The complainant then submitted a private complaint under Section 156(3) of the Criminal Procedure Code (Cr.P.C.) to the Hon'ble Judicial Magistrate First Class (JMC) in September 2019.\n- **JMC's Decision:** The JMC called the report from the local police station and directed the registration of an FIR against the non-applicants (wife, mother-in-law, and father-in-law) under Sections 378, 379, and 34 of the Indian Penal Code (IPC) and ordered the police station to submit an investigation report to the court within one month.\n- **Police Station's Response:** The police station submitted a similar report in favor of the non-applicants, stating that the theft was committed by the wife of the complainant and that she only took the material from the locked house of the complainant husband.\n- **JMC's Disposition:** The JMC has now disposed of the application and issued an order, directing the registration of an FIR against the non-applicants and ordering the police station to submit an investigation report to the court within one month.\n\n### Steps to Pursue Justice:\n1. **Review the Investigation Report:**\n   - The complainant should request the JMC to review the investigation report submitted by the police station. The report should be scrutinized for any discrepancies or inconsistencies.\n   - The complainant should also request the JMC to consider the complainant's version of events and the evidence provided by the complainant husband.\n\n2. **Legal Representation:**\n   - The complainant should seek legal representation. An experienced advocate can help in understanding the legal framework and the best course of action.\n   - The advocate can also help in preparing a strong case and presenting it to the court.\n\n3. **Legal Arguments:**\n   - The complainant should prepare legal arguments to counter the police station's report. The complainant can argue that the theft was committed by the wife of the complainant and that the material was taken from the locked house of the complainant husband.\n   - The complainant can also argue that the police station's report is biased and does not reflect the true facts of the case.\n\n4. **Legal Proceedings:**\n   - If the JMC's decision is not satisfactory, the complainant can file an appeal against the decision to a higher court, such as the Sessions Court.\n   - The complainant can also file a revision petition before the High Court if the Sessions Court's decision is not satisfactory.\n\n5. **Additional Evidence:**\n   - The complainant should gather additional evidence, such as witness statements, CCTV footage, and any other relevant documents, to support his case.\n   - The complainant should also consider filing a criminal revision petition before the High Court if the Sessions Court's decision is not satisfactory.\n\n6. **Legal Aid:**\n   - If the complainant is unable to afford legal representation, he can seek legal aid from organizations that provide legal assistance to underprivileged individuals.\n\n7. **Community Support:**\n   - The complainant can also seek support from his community and friends to build a strong case and to provide additional evidence.\n\n### Conclusion:\nThe complainant husband should take the following steps to pursue justice:\n- Request the JMC to review the investigation report submitted by the police station.\n- Seek legal representation to prepare a strong case.\n- Prepare legal arguments to counter the police station's report.\n- File an appeal or revision petition if the JMC's decision is not satisfactory.\n- Gather additional evidence to support his case.\n- Seek legal aid if necessary.\n- Seek community support to build a strong case.\n\nBy taking these steps, the complainant husband can increase the chances of securing justice for the theft of his property.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1975,
+  "eval_count": 915,
+  "answer_char_count": 4482,
+  "generation_time_seconds": 154.891,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_503__chunk_00003",
+      "source_filename": "doc_503.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.19067,
+      "question_id": "ts2_q_093"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4398__chunk_00017",
+      "source_filename": "doc_4398.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 17,
+      "distance": 0.19246,
+      "question_id": "ts2_q_093"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_4385__chunk_00003",
+      "source_filename": "doc_4385.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.199297,
+      "question_id": "ts2_q_093"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_425__chunk_00001",
+      "source_filename": "doc_425.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.199553,
+      "question_id": "ts2_q_093"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4979__chunk_00001",
+      "source_filename": "doc_4979.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.199553,
+      "question_id": "ts2_q_093"
+    }
+  ]
+}

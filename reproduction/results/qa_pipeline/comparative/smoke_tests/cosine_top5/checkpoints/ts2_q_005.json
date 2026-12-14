@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_005",
+  "question": "Hi. I've Been Wrongly Accused For A 354 Case And I Had Applied For An Anticipatory Bail And The Court Has Granted The Same. But The Court Has Asked Me To Sign At A Police Station At 10:30 Everyday. My Work Starts At 10 And Hence I'd Be Finding It Hard To Do This. The Police Station Is 1 Hour From My Work Place. Anyway I Can Either Prepone It Or Postpone It To 1 Or Something? If So, How Can I Approach The Police Or If Not How Can I Tackle This?",
+  "answer": "Given the context, you have already been granted an anticipatory bail by the court, which means you are not under arrest and should be released. However, the court has imposed a condition that you must appear at the police station at 10:30 AM every day. Since your work starts at 10 AM, you are indeed facing difficulty in complying with this condition.\n\nHere are some steps you can take:\n\n1. **Contact the Police Station**: You can directly contact the police station where you are required to appear. Explain your situation and the difficulty you are facing due to your work schedule. They may be able to provide some flexibility or alternative arrangements.\n\n2. **Contact the Court**: You can also contact the court that granted the anticipatory bail. Explain your situation to them and request a modification of the condition. They may be able to provide a reasonable alternative or postpone the time.\n\n3. **Seek Legal Advice**: If you are unable to resolve this issue through the police or the court, it might be helpful to seek legal advice. An experienced lawyer can provide guidance and potentially help you negotiate a solution.\n\nHere is a sample letter you can use to approach the police station:\n\n---\n\n**Subject: Request for Modification of Anticipatory Bail Condition**\n\nDear [Name of Police Station],\n\nI hope this letter finds you well. I am [Your Name], and I am currently under anticipatory bail granted by the [Name of Court] on [Date of Bail Grant]. I have been granted the condition to appear at your station at 10:30 AM every day. However, due to my work schedule, I am finding it difficult to comply with this condition.\n\nI would like to request a modification of this condition. I am available to appear at the police station at 10:00 AM instead, as my work starts at 10 AM. I believe this would be more convenient for me and would allow me to comply with the court's condition.\n\nPlease let me know if this is feasible and if there are any further steps I need to take. I appreciate your understanding and cooperation.\n\nThank you for your attention to this matter.\n\nBest regards,\n\n[Your Name]\n[Your Contact Information]\n\n---\n\nIf you are unable to resolve this issue, you can also seek legal advice to understand your rights and options further.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1565,
+  "eval_count": 473,
+  "answer_char_count": 2265,
+  "generation_time_seconds": 74.242,
+  "error_message": "",
+  "config_fingerprint": "30aa095dd127a12c4860e90f971f3903bfb3db2833d941102faf23a07137dd54",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6472__chunk_00729",
+      "source_filename": "doc_6472.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 729,
+      "distance": 0.224954,
+      "question_id": "ts2_q_005"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5970__chunk_00149",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 149,
+      "distance": 0.228343,
+      "question_id": "ts2_q_005"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_5970__chunk_00189",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 189,
+      "distance": 0.233422,
+      "question_id": "ts2_q_005"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_5787__chunk_00003",
+      "source_filename": "doc_5787.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.233961,
+      "question_id": "ts2_q_005"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_6472__chunk_00561",
+      "source_filename": "doc_6472.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 561,
+      "distance": 0.23517,
+      "question_id": "ts2_q_005"
+    }
+  ]
+}

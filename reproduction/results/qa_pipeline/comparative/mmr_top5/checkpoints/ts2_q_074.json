@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_074",
+  "question": "Hello Team I Recive Most Of Msg In My Whatsapp And Ask Money As A Loan Regarding Am Only Login One App In Huggo Loan But Still Msg Recive For Ask Loan This Regarding Recive With My Family Members And More Please Help Me",
+  "answer": "It seems like you are dealing with a situation where you are receiving messages asking for money as a loan, even though you are only using one app (Huggo Loan) for your financial transactions. This could be a scam or fraudulent activity. Here are some steps you can take to address this issue:\n\n1. **Report the Scam**: Report the messages to the relevant authorities, such as the police or the telecom provider, as they may be able to block the messages or identify the sender.\n\n2. **Change Your Passwords**: Ensure that you change your passwords for all your accounts, including your WhatsApp and any other financial accounts, to prevent unauthorized access.\n\n3. **Contact Huggo Loan**: If you are using Huggo Loan, contact their customer support to inform them of the situation. They may be able to help you block the sender or provide additional security measures.\n\n4. **Avoid Responding**: Do not respond to any messages asking for money. This could encourage further scams or fraudulent activities.\n\n5. **Monitor Your Accounts**: Keep a close eye on your financial accounts for any unusual activity. If you notice any unauthorized transactions, report them immediately.\n\n6. **Educate Your Family**: Inform your family members about the scam to prevent them from falling victim to similar scams.\n\n7. **Use Strong Security Measures**: Enable two-factor authentication (2FA) on all your accounts to add an extra layer of security.\n\nIf you need further assistance or have more specific questions, feel free to ask.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1926,
+  "eval_count": 305,
+  "answer_char_count": 1515,
+  "generation_time_seconds": 78.681,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_422__chunk_00037",
+      "source_filename": "doc_422.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 37,
+      "distance": 0.37513,
+      "question_id": "ts2_q_074"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_313__chunk_00132",
+      "source_filename": "doc_313.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 132,
+      "distance": 0.41232,
+      "question_id": "ts2_q_074"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_3378__chunk_00002",
+      "source_filename": "doc_3378.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.387232,
+      "question_id": "ts2_q_074"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_1473__chunk_00001",
+      "source_filename": "doc_1473.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.422577,
+      "question_id": "ts2_q_074"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5182__chunk_00004",
+      "source_filename": "doc_5182.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.41735,
+      "question_id": "ts2_q_074"
+    }
+  ]
+}

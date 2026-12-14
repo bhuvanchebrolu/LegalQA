@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_045",
+  "question": "If The Victim Is Minor So How Should I Case On That Person ... Can It Be Confidential? Without Any Noise",
+  "answer": "If the victim is a minor, the case should be handled with utmost confidentiality. The court should record the evidence in a child-friendly atmosphere, with frequent breaks, and in a manner that does not harass or demean the child. The Special Court should not permit repetitive, aggressive, or harassing questioning of the child. The identity of the victim should not be disclosed in the judgment unless it is in the interest of the child. \n\nFor minors, the police should also move with circumspection when taking samples or conducting medical examinations, ensuring that only enough information is disclosed to link the victim with the information sought. The police should keep all documents in which the name of the victim is disclosed in a sealed cover and not disclose these documents to the public, media, or under the Right to Information Act, 2005. \n\nIn summary, the case should be kept confidential and handled with sensitivity and care to protect the child's privacy and dignity.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1612,
+  "eval_count": 191,
+  "answer_char_count": 989,
+  "generation_time_seconds": 43.835,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2424__chunk_00041",
+      "source_filename": "doc_2424.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 41,
+      "distance": 0.282096,
+      "question_id": "ts2_q_045"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3430__chunk_00021",
+      "source_filename": "doc_3430.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 21,
+      "distance": 0.314821,
+      "question_id": "ts2_q_045"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_2387__chunk_00002",
+      "source_filename": "doc_2387.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.283949,
+      "question_id": "ts2_q_045"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_3845__chunk_00049",
+      "source_filename": "doc_3845.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 49,
+      "distance": 0.310828,
+      "question_id": "ts2_q_045"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_2424__chunk_00009",
+      "source_filename": "doc_2424.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.305968,
+      "question_id": "ts2_q_045"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_051",
+  "question": "Bf Forcefully Coming To Home After Denying By Doing Emotional Blackmails And Promises..also Emotionally Blackmailed To Masturbate On Video Call To Convince Him When He Was Angry And Upset And Broke Up When Gf Told Few Truths To His Mom..what Should She Do Now?",
+  "answer": "The scenario you've described involves complex emotional and legal issues. Here are some steps she might consider:\n\n1. **Seek Professional Legal Advice**: Given the severity of the allegations and the emotional blackmail, it would be wise to consult with a legal professional who specializes in family law. They can provide guidance on the best course of action, including whether to file a complaint or seek a restraining order.\n\n2. **Document Everything**: Keep a detailed record of all communications, including emails, text messages, and any other interactions. This documentation can be crucial in any legal proceedings.\n\n3. **Seek Support**: Consider seeking support from a counselor or therapist who can help her process her emotions and provide strategies for dealing with the situation. This can also be beneficial for her mental health.\n\n4. **Consider a Restraining Order**: If the emotional blackmail and threats are severe, she might consider seeking a restraining order to protect herself from further harassment and abuse.\n\n5. **Communicate with Her Parents**: If her parents are aware of the situation, it might be helpful to have an open conversation with them. They can provide support and may be able to intervene on her behalf.\n\n6. **Legal Representation**: Depending on the severity of the allegations, she might consider hiring a lawyer who can represent her in any legal proceedings. This can help ensure that her rights are protected and that she receives fair treatment.\n\n7. **Avoid Isolation**: While it's important to protect herself, she should also avoid isolating herself completely. Maintaining some social connections can be beneficial for her mental health and well-being.\n\n8. **Consider Moving**: If the situation is becoming unbearable, she might consider moving out of the current living situation. This can provide her with a safe environment and a fresh start.\n\n9. **Avoid Engaging Further**: It's important for her to avoid engaging further with Vikas, especially through video calls or any other means, as this could be considered harassment or further emotional blackmail.\n\nEach of these steps should be considered carefully, and she should consult with professionals to determine the best course of action.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 842,
+  "eval_count": 418,
+  "answer_char_count": 2247,
+  "generation_time_seconds": 79.238,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_824__chunk_00001",
+      "source_filename": "doc_824.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.345056,
+      "question_id": "ts2_q_051"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4291__chunk_00017",
+      "source_filename": "doc_4291.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 17,
+      "distance": 0.359851,
+      "question_id": "ts2_q_051"
+    }
+  ]
+}

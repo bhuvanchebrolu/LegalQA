@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_072",
+  "question": "Hi I Have Bought Some Membership Worth 1.50 Lakhs Via Credit Card 6 Days Back As They Said This Is Cancellable And Now No1 Is Responding Since Last 2 Days And Even Google Reviews Says Its A Fraud Company, They Have Got My Signatures On Noc And Annexure Documents Can Anything Be Done In This Case Please Suggest",
+  "answer": "The situation you're describing involves a potential scam or fraudulent activity, where you've been misled about the cancellability of a membership and your signatures have been used on documents. Given the context, it sounds like you might be dealing with a scam or fraudulent activity. Here are some steps you can consider:\n\n1. **Document Everything**: Keep all communications, including emails, messages, and any documents you have received or sent. This includes the signatures on the NOC (Notice of Cancellation) and any other documents.\n\n2. **Report to the Authorities**: Contact the local police and file a complaint. Provide them with all the documents and communications you have. You can also report to the relevant consumer protection bodies in India, such as the Consumer Protection Council of India (CPCI).\n\n3. **Contact the Credit Card Issuer**: Since you used a credit card, contact your credit card issuer and inform them about the fraudulent activity. They may be able to assist you in disputing the charges or freezing your card.\n\n4. **Seek Legal Advice**: Given the complexity of the situation, it might be advisable to seek legal advice. You can consult a lawyer who specializes in consumer protection and fraud cases. They can provide you with legal advice and help you navigate the process.\n\n5. **Report to Financial Regulators**: If you believe the company is operating outside the law, you can report them to financial regulators such as the Reserve Bank of India (RBI) or the Securities and Exchange Board of India (SEBI).\n\n6. **Monitor Your Credit Report**: Keep an eye on your credit report to ensure that your financial information hasn't been misused. You can check your credit report from credit bureaus like Credit Information Company of India (CIC) or Equifax India.\n\n7. **Contact the Consumer Helpline**: You can also contact the Consumer Helpline at 1800-11-4000 for further assistance.\n\nGiven the severity of the situation, it's important to take proactive steps to protect your financial and personal information. If you need more specific legal advice or assistance, it would be best to consult with a legal professional who can provide tailored guidance based on the specific details of your case.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1688,
+  "eval_count": 448,
+  "answer_char_count": 2235,
+  "generation_time_seconds": 82.403,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4077__chunk_00006",
+      "source_filename": "doc_4077.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.280078,
+      "question_id": "ts2_q_072"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_7091__chunk_00010",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 10,
+      "distance": 0.329435,
+      "question_id": "ts2_q_072"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_2073__chunk_00005",
+      "source_filename": "doc_2073.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.306733,
+      "question_id": "ts2_q_072"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_5014__chunk_00001",
+      "source_filename": "doc_5014.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.306958,
+      "question_id": "ts2_q_072"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_2238__chunk_00005",
+      "source_filename": "doc_2238.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.328549,
+      "question_id": "ts2_q_072"
+    }
+  ]
+}

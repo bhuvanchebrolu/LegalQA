@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_066",
+  "question": "Hi, I Took A Loan From One Of The Loan Lending Apps, And Now They Spied On My Mobile And Got Access To My Father Number Which Is Not Even On My Contact List How Can I Report This",
+  "answer": "I don't know. The context provided does not relate to the question you asked. The context was about a theft case involving multiple individuals and their alleged involvement. The question you asked is about a different issue related to a loan and privacy concerns. For your question about the loan lending app spying on your mobile, I recommend contacting the app directly to report the issue. You can also consider reporting it to the relevant authorities or consumer protection bodies if the issue persists.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 854,
+  "eval_count": 93,
+  "answer_char_count": 509,
+  "generation_time_seconds": 25.793,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3038__chunk_00006",
+      "source_filename": "doc_3038.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.358023,
+      "question_id": "ts2_q_066"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3378__chunk_00002",
+      "source_filename": "doc_3378.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.364107,
+      "question_id": "ts2_q_066"
+    }
+  ]
+}

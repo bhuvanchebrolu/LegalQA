@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_058",
+  "question": "From A Month Ago I(m31) Was In A Online Affair With A Married Woman(f42). Naturally We Got To Sexting As Well And This Was All Consensual. I Never Forced It On Her And We Never Shared Nudes. This Continued For Weeks. But I Decided To End The Affair Because We Are Not Able To Meet Irl Due To Our Work And Time Constraints. But When I Called It Off, She Said I Ruined Her Life And That I'll Go To Hell. Now, I Am Afraid That She Might File False Cases Of Rape Or Sexual Harassment On Me. Also, I Never Promised Her Marriage, But We Did Say To Each Other That We Want To Be Together And Don't Want This To End. Will This Count As False Promise To Marriage?",
+  "answer": "Based on the context provided, your situation does not seem to fit the legal definition of \"false promise to marry.\" The key elements of a \"false promise to marry\" are typically a clear and explicit promise to marry, made with the intention of inducing the other party to enter into a sexual relationship, and the promise being made with fraudulent intent.\n\nIn your case, you did not make a clear and explicit promise to marry the other party. You did not hold out the promise to marry her, nor did you make any promise to marry her with the intention of inducing her to engage in sexual activity. The relationship was consensual, and you did not force any sexual activity or share any nude images. You ended the affair because you could not meet in person due to work and time constraints, not because of any promise to marry.\n\nTherefore, the situation you described does not constitute a \"false promise to marry.\" However, if the other party feels wronged and decides to file a complaint, it would be important to gather and present any evidence that supports your side of the story. Consulting with a legal professional who understands Indian law would be advisable to ensure your rights are protected.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 812,
+  "eval_count": 236,
+  "answer_char_count": 1205,
+  "generation_time_seconds": 49.808,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1542__chunk_00014",
+      "source_filename": "doc_1542.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 14,
+      "distance": 0.290253,
+      "question_id": "ts2_q_058"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1542__chunk_00019",
+      "source_filename": "doc_1542.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 19,
+      "distance": 0.305272,
+      "question_id": "ts2_q_058"
+    }
+  ]
+}

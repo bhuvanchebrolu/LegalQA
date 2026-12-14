@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_022",
+  "question": "If A Juvenile(17year Old Boy) Spreads Misinformation And Causes Defamation Then What Will Be His/her Punishment As Per Law ? If The Misinformation And Defamation Is Spreaded By Using The Mobile Number Of An Adult Then, Who Will Be Accused (juvenile/adult) ?",
+  "answer": "If a juvenile (17-year-old boy) spreads misinformation and causes defamation, his punishment will depend on the specific provisions of the Indian Penal Code (IPC) and the Juvenile Justice (Care and Protection of Children) Act, 2015.\n\n### Punishment for Defamation:\nAccording to Section 499 of the IPC, anyone who makes or publishes an imputation concerning any person with the intention of harming or knowing that it will harm the person's reputation can be punished with imprisonment for a term which may extend to three years and/or a fine.\n\n### Classification of Juveniles:\nThe Juvenile Justice (Care and Protection of Children) Act, 2015, classifies juveniles as those who have not completed 18 years of age. The Act also provides for the classification of juveniles based on the offense committed. If the juvenile is found to have committed an offense, he may be classified as a delinquent or a non-delinquent juvenile, depending on the severity of the offense.\n\n### Misinformation and Defamation Using an Adult's Mobile Number:\nIf the juvenile uses an adult's mobile number to spread misinformation and defamation, the adult who provided the mobile number could be held responsible for aiding and abetting the juvenile's actions. However, the primary legal responsibility for the defamation would still lie with the juvenile.\n\n### Legal Framework:\n- **IPC Section 500**: This section deals with defamation. The juvenile would be held responsible under this section.\n- **IPC Section 153A**: This section deals with defamation that creates public mischief, which could apply if the juvenile's actions caused public disorder or fear.\n\n### Specific Provisions:\n- **Section 166A**: This section deals with sending offensive messages through communication services. If the juvenile uses an adult's mobile number, the adult could be held responsible under this section.\n- **Section 66B**: This section deals with sending offensive messages through communication services. If the juvenile uses an adult's mobile number, the adult could be held responsible under this section.\n\n### Conclusion:\n- **Juvenile's Punishment**: The juvenile would be punished under Section 499 of the IPC for defamation. The juvenile's age (17 years) would be considered in determining the punishment, which could range from a fine to imprisonment for up to three years.\n- **Adult's Responsibility**: If the adult provided the mobile number, they could be held responsible under Section 166A or Section 66B of the IPC, depending on the specific offense. However, the primary legal responsibility for the defamation would still lie with the juvenile.\n\nIn summary, the juvenile would be the primary accused for defamation, but the adult who provided the mobile number could also be held responsible for aiding and abetting the juvenile's actions.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1663,
+  "eval_count": 576,
+  "answer_char_count": 2819,
+  "generation_time_seconds": 91.98,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4425__chunk_00028",
+      "source_filename": "doc_4425.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 28,
+      "distance": 0.24115,
+      "question_id": "ts2_q_022"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5167__chunk_00004",
+      "source_filename": "doc_5167.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.291555,
+      "question_id": "ts2_q_022"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_6706__chunk_00019",
+      "source_filename": "doc_6706.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 19,
+      "distance": 0.282664,
+      "question_id": "ts2_q_022"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_1630__chunk_00063",
+      "source_filename": "doc_1630.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 63,
+      "distance": 0.286644,
+      "question_id": "ts2_q_022"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_3134__chunk_00382",
+      "source_filename": "doc_3134.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 382,
+      "distance": 0.281099,
+      "question_id": "ts2_q_022"
+    }
+  ]
+}

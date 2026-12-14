@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_025",
+  "question": "My Friend's Daughter Is Under Depression And Keeps Crying For No Reason And Performing Poorly In Exams. She's Desperately Reaching Out To Phone Even If It Was Locked Inside. She's In Relationship With Someone From Same School But We Feel She's Under Emotional Blackmail Or Threats From Him Since She's Not Opening Up To Us. We Should Go To Police Station And Raise A Complaint Against Him Or Should We Take Legal Opinion From Lawyer Or Should We Have A Discussion With Elders Since This Is Sensitive Issue With Girl Who Is Already Depressed",
+  "answer": "Given the sensitive nature of the situation and the fact that your friend's daughter is already showing signs of depression, it's important to approach this with care and sensitivity. Here are some steps you can consider:\n\n1. **Support and Communication**: First, ensure that your friend's daughter feels supported and heard. Encourage her to talk about her feelings and concerns. Sometimes, just having someone to listen can make a significant difference.\n\n2. **Safety Assessment**: Assess the safety of your friend's daughter. If there are any signs of physical or emotional abuse, it's crucial to ensure her safety. This might involve discussing with her whether she feels safe or if she needs to be in a different environment temporarily.\n\n3. **Professional Help**: Encourage your friend's daughter to seek professional help. This could be from a counselor or therapist who specializes in dealing with depression and emotional blackmail. They can provide her with the support she needs and help her navigate her situation.\n\n4. **Legal Advice**: If you decide to take legal action, consulting with a lawyer is a good idea. A lawyer can provide guidance on the best course of action and help you understand the legal process. They can also advise on the best way to protect your friend's daughter's privacy and well-being.\n\n5. **Support from Elders**: Engaging with elders or family members who can provide emotional support and guidance can be beneficial. They can offer a different perspective and help in understanding the situation better.\n\n6. **Monitoring and Reporting**: If you feel that the situation warrants it, you might consider reporting the behavior to the school authorities. However, this should be done with your friend's daughter's consent and support, ensuring that she feels safe and supported throughout the process.\n\n7. **Support Groups**: Sometimes, joining support groups for young people who are experiencing similar issues can provide your friend's daughter with a sense of community and understanding.\n\nGiven the sensitive nature of the situation, it's important to proceed with caution and ensure that your friend's daughter feels supported and safe at all times.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1629,
+  "eval_count": 412,
+  "answer_char_count": 2193,
+  "generation_time_seconds": 79.016,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7073__chunk_00012",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 12,
+      "distance": 0.2612,
+      "question_id": "ts2_q_025"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3325__chunk_00006",
+      "source_filename": "doc_3325.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.284512,
+      "question_id": "ts2_q_025"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_6478__chunk_00018",
+      "source_filename": "doc_6478.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 18,
+      "distance": 0.28969,
+      "question_id": "ts2_q_025"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2307__chunk_00001",
+      "source_filename": "doc_2307.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.279641,
+      "question_id": "ts2_q_025"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5946__chunk_00009",
+      "source_filename": "doc_5946.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.279058,
+      "question_id": "ts2_q_025"
+    }
+  ]
+}

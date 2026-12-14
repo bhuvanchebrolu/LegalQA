@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_024",
+  "question": "My Daughter Humiliated And Harrased By Two Teachers Of School Very Very Badly That She Was Ready To Suicide.. Fortunately It Won't Happened..but Both Of Them Didn't Show Any Mercy To Her As She Wore A Gold Chain Secret On Her Neck .inspite Of To Inform..me..they Took The Chain Forcibly Putting Hand Inside Her Shirt Button ..and Said They Won't Return This Chain To Her And Parents..what To Do She Is In Class 6 11 Yrs Old",
+  "answer": "Based on the information provided, it sounds like your daughter has experienced severe harassment and humiliation at the hands of two teachers, which has caused her significant distress. Here are some steps you can take to address this situation:\n\n1. **Document Everything**: Keep a detailed record of all communications, including emails, messages, and any interactions with the school. This includes any conversations with the teachers, the school administration, and any complaints you have made.\n\n2. **Seek Legal Advice**: Given the severity of the allegations, it would be prudent to consult with a legal professional who specializes in child protection and harassment cases. They can provide guidance on the legal actions you can take, such as filing a complaint with the appropriate authorities and possibly seeking a restraining order if necessary.\n\n3. **Report to the Authorities**: Continue to report the incidents to the police and the school administration. Ensure that all reports are documented and kept in a secure place. You may also consider reporting to the Child Helpline or other relevant child protection organizations.\n\n4. **Support Your Daughter**: Continue to support your daughter emotionally. Ensure she feels safe and secure. This might involve changing her school or finding a new environment where she feels more comfortable and secure.\n\n5. **School Action**: Work with the school to ensure that the teachers are held accountable. This might involve requesting a formal investigation into the allegations and ensuring that the school takes appropriate disciplinary action against the teachers involved.\n\n6. **Legal Action**: Depending on the severity of the allegations and the school's response, you might consider taking legal action. This could involve filing a complaint with the appropriate educational authorities or even considering a civil lawsuit against the school and the teachers.\n\nGiven the severity of the situation, it is important to take these steps seriously and seek professional legal advice to ensure that your daughter's rights and safety are protected.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 768,
+  "eval_count": 368,
+  "answer_char_count": 2104,
+  "generation_time_seconds": 68.129,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2307__chunk_00004",
+      "source_filename": "doc_2307.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.288952,
+      "question_id": "ts2_q_024"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2307__chunk_00001",
+      "source_filename": "doc_2307.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.314761,
+      "question_id": "ts2_q_024"
+    }
+  ]
+}

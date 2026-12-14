@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_086",
+  "question": "One Of My Female Family Member Alleged That I Abused Her On Phone Call And Threatened To Kill Her. She Has Mentioned My Phone Number In Complaint But Didn't Mention The Number On Which I Made A Call. I Have My Numbers 3 Months Call Details Where Not A Single Number Belongs To Her And Nor I Abused To Anyone. Actually I Didn't Make A Call To Her Thatswhy I Want To Make Complaint Against Her And File Defamation Case For Financial Compensation. Kindly Suggest What Could Be Done In Such Case And I Also Want To Punish Her By Court ?",
+  "answer": "Based on the information provided, it seems like you are dealing with a situation where a female family member has made a complaint against you, claiming that you abused her on a phone call and threatened to kill her. However, she did not provide the number on which you allegedly made the call, and you have no record of making such a call. Here are some steps you can consider:\n\n1. **Document Everything**: Keep a record of all communications, including emails, texts, and phone calls, related to this incident. This can be crucial for your defense.\n\n2. **Contact the Police**: You can file a complaint with the police. Provide them with all the information you have, including the fact that you have no record of making the call. The police may be able to investigate further and provide you with a statement.\n\n3. **Seek Legal Advice**: Consulting with a legal professional who specializes in family law and defamation cases can be very helpful. They can provide you with guidance on how to proceed and what evidence you might need to present.\n\n4. **Defamation Case**: If you believe you have been defamed, you can file a defamation case. However, defamation cases typically require evidence of harm to your reputation, which may be difficult to prove in this situation. You might need to provide evidence of your innocence, such as your call records.\n\n5. **Civil Remedies**: Depending on the severity of the situation, you might also consider seeking civil remedies such as an injunction to prevent further defamation or compensation for any harm to your reputation.\n\n6. **Support from Family**: It might be helpful to seek support from other family members who can vouch for your innocence and provide statements supporting your defense.\n\n7. **Avoid Contact**: Until the matter is resolved, avoid any contact with the person making the complaint, as this could be seen as an admission of guilt.\n\nGiven the complexity of the situation, it is advisable to seek legal advice to understand your rights and the best course of action.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1774,
+  "eval_count": 401,
+  "answer_char_count": 2033,
+  "generation_time_seconds": 88.476,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2049__chunk_00002",
+      "source_filename": "doc_2049.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.278822,
+      "question_id": "ts2_q_086"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5746__chunk_00016",
+      "source_filename": "doc_5746.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 16,
+      "distance": 0.288001,
+      "question_id": "ts2_q_086"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_6478__chunk_00013",
+      "source_filename": "doc_6478.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.288087,
+      "question_id": "ts2_q_086"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_7091__chunk_00006",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 6,
+      "distance": 0.292392,
+      "question_id": "ts2_q_086"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_6523__chunk_00009",
+      "source_filename": "doc_6523.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.292988,
+      "question_id": "ts2_q_086"
+    }
+  ]
+}

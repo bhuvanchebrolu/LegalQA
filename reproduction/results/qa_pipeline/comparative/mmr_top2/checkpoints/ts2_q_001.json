@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_001",
+  "question": "Dear Sir/mam Please Assist Me How And Where Should I Apply For Cancellation Of Anticipatory Bail Granted By High Court Without Hearing All Grounds",
+  "answer": "Dear Sir/Madam,\n\nI understand your concern about the cancellation of anticipatory bail granted by the High Court without hearing all the grounds. Here are some steps you can consider:\n\n1. **Review the High Court's Order**: Carefully review the order of the High Court to understand why the anticipatory bail was cancelled. Note any specific grounds mentioned in the order.\n\n2. **Seek Legal Advice**: Consult with a legal expert who specializes in criminal law. They can provide you with a thorough understanding of your rights and the legal process.\n\n3. **Draft a Petition for Review**: Based on your review of the order and consultation with a legal expert, draft a petition for review. This petition should clearly state the grounds for cancellation and the specific issues you believe were not addressed in the original order.\n\n4. **File the Petition**: File the petition for review with the High Court. Ensure that you comply with all procedural requirements, including the filing fee and any other necessary documentation.\n\n5. **Attend the Hearing**: Attend the hearing of your petition for review. Be prepared to present your arguments and evidence supporting the cancellation of the anticipatory bail.\n\n6. **Follow Up**: After the hearing, keep track of any further proceedings and ensure that you are updated on the status of your case.\n\nIt is important to act promptly and seek professional legal advice to navigate this process effectively. I hope this information is helpful. Please let me know if you need further assistance.\n\nBest regards,\n[Your Name]\n\n---\n\nIf you need more detailed guidance or assistance with drafting the petition, please let me know.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 548,
+  "eval_count": 320,
+  "answer_char_count": 1667,
+  "generation_time_seconds": 39.091,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6044__chunk_00002",
+      "source_filename": "doc_6044.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.201711,
+      "question_id": "ts2_q_001"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_824__chunk_00002",
+      "source_filename": "doc_824.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.222581,
+      "question_id": "ts2_q_001"
+    }
+  ]
+}

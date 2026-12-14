@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_046",
+  "question": "Can We File A Case Against Someone Who Has Fled To Canada After False Pretext Of Marriage ( Section 376)",
+  "answer": "Section 376 of the Indian Penal Code (IPC) deals with offenses related to sexual harassment and assault, including offenses related to abduction for the purpose of marriage. However, the specific offense of \"abduction\" (Section 366) is not applicable in this scenario. The scenario described involves the respondent's failure to fulfill a promise made to the appellant regarding a tourist visa to Canada, which led to strained relations and the appellant's subsequent legal actions.\n\nGiven the context, the appellant may be considering filing a case under Section 376 of the IPC, which deals with offenses related to abduction for the purpose of marriage. This section does not require the abduction to be illegal or forced; it only requires that the person be induced to go from one place to another with the intent to compel marriage against their will.\n\nIn the given context, the respondent did not carry the appellant off illegally or by force, but rather caused impediments to the issuance of a tourist visa. However, the respondent's actions can be seen as a form of coercion or intimidation, which could potentially constitute an offense under Section 376.\n\nTherefore, the appellant can indeed file a case under Section 376 of the IPC, alleging that the respondent induced her to go from India to Canada with the intent to compel her to marry against her will. The appellant's complaint to the Women Cell and her application for maintenance under Section 125 of the Code of Criminal Procedure (CrPC) are also valid steps she can take to address the situation.\n\nIt is important to note that the appellant should consult with a legal professional to ensure that all legal requirements are met and to understand the full implications of filing such a case.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 690,
+  "eval_count": 347,
+  "answer_char_count": 1760,
+  "generation_time_seconds": 58.457,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1582__chunk_00001",
+      "source_filename": "doc_1582.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.261689,
+      "question_id": "ts2_q_046"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_273__chunk_00005",
+      "source_filename": "doc_273.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.327915,
+      "question_id": "ts2_q_046"
+    }
+  ]
+}

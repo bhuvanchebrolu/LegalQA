@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_005",
+  "question": "Hi. I've Been Wrongly Accused For A 354 Case And I Had Applied For An Anticipatory Bail And The Court Has Granted The Same. But The Court Has Asked Me To Sign At A Police Station At 10:30 Everyday. My Work Starts At 10 And Hence I'd Be Finding It Hard To Do This. The Police Station Is 1 Hour From My Work Place. Anyway I Can Either Prepone It Or Postpone It To 1 Or Something? If So, How Can I Approach The Police Or If Not How Can I Tackle This?",
+  "answer": "Under the Indian legal system, the police are generally required to follow the directions of the court regarding bail conditions. If your anticipatory bail order specifies that you must appear at the police station at 10:30 AM, and you are having difficulty with this due to your work schedule, you have a few options:\n\n1. **Direct Approach to the Court**: You can approach the court that granted the anticipatory bail to request a modification of the bail conditions. This might include postponing the appearance time to a time more convenient for you, such as 1 PM. You should submit a written request to the court, explaining your situation and the reasons why you cannot comply with the current condition.\n\n2. **Direct Approach to the Police**: You can also approach the police station directly and explain your situation. You can request a modification of the bail condition to a time that aligns better with your work schedule. However, it is important to note that the police may not have the authority to modify the bail conditions directly. They will likely need to refer your request to the court for approval.\n\n3. **Seeking Assistance from Legal Counsel**: If you are unable to resolve this issue through the above methods, you may seek assistance from a legal counselor or advocate who can help you navigate the process and represent your interests before the court.\n\nHere is a sample letter you can use to approach the court:\n\n---\n\n**Subject: Request for Modification of Bail Condition**\n\n**To: [Name of Judge or Court]**\n\n**Dear [Judge's Name or Court's Name],**\n\nI am writing to request a modification of the bail condition imposed by the court. I have been granted anticipatory bail for the offence under Section 354 of the Indian Penal Code, and I am currently appearing at the police station at 10:30 AM every day.\n\nHowever, due to my work schedule, I am finding it difficult to comply with this condition. My work starts at 10 AM, and the police station is approximately 1 hour away from my workplace. I would like to request that the appearance time be postponed to 1 PM, or if that is not feasible, any other time that would be more convenient for me.\n\nI understand that this request may require the court's approval, and I am willing to provide any additional information or documentation that may be necessary to support my request.\n\nThank you for your attention to this matter.\n\nYours sincerely,\n\n[Your Name]\n[Your Address]\n[Your Contact Information]\n\n---\n\nIf you approach the court, ensure that you provide all necessary documentation and support your request with a clear explanation of your circumstances. The court will then decide whether to grant your request or not.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 773,
+  "eval_count": 547,
+  "answer_char_count": 2697,
+  "generation_time_seconds": 89.477,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6472__chunk_00729",
+      "source_filename": "doc_6472.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 729,
+      "distance": 0.224954,
+      "question_id": "ts2_q_005"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3354__chunk_00003",
+      "source_filename": "doc_3354.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.236996,
+      "question_id": "ts2_q_005"
+    }
+  ]
+}

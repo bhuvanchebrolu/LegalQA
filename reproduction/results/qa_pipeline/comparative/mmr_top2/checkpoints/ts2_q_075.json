@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_075",
+  "question": "I Have Lost Money In Online Scam Worth 5.9 Lakhs.also I Have Filed Fir By Cybercrime Police.the Amount Which I Was Sent To That Account Was Freezed By Cybercrime.how Do I Get My Amount After Doing All This Process And How Much Time Needed To Release Amount To My Account??",
+  "answer": "Based on the information provided, it seems that your money has been frozen under the Proceeds of Crime Act (POCA) by the CBI Special Court. The Delhi High Court has ruled that the amount in the account should be confiscated only up to the extent of the amount involved in the criminal proceeding. This means that the court will only confiscate the amount that was directly related to the crime, not the entire frozen amount.\n\nHere\u2019s what you can do next:\n\n1. **Consult with a Specialist**: Given the complexity of the situation, it is advisable to consult with a legal expert who specializes in cybercrime and proceeds of crime. They can provide you with the most accurate and up-to-date advice based on your specific circumstances.\n\n2. **Review the Court Orders**: Ensure that you have all the relevant court orders and communications. This includes the FIR, the order freezing the account, and any subsequent court rulings.\n\n3. **Follow the Court\u2019s Rulings**: The court will likely require you to provide further documentation and evidence to support your claim. Be prepared to provide details about the crime, the amount involved, and any other relevant information.\n\n4. **Wait for the Court\u2019s Decision**: The process can take some time, and the exact timeline can vary depending on the court\u2019s workload and the complexity of the case. It is important to be patient and stay in communication with the court.\n\n5. **Consider Alternative Remedies**: Depending on the court\u2019s decision, you might have other options such as seeking a refund from the bank or exploring other avenues for recovery.\n\n6. **Seek Assistance from the CBI**: If you have not already done so, you might want to seek assistance from the CBI to ensure that all procedures are followed correctly and efficiently.\n\nIn summary, the process of getting your money back after a freeze order can be lengthy and requires careful documentation and communication with the court. It is important to stay informed and engaged throughout the process.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 736,
+  "eval_count": 394,
+  "answer_char_count": 2008,
+  "generation_time_seconds": 50.708,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3707__chunk_00002",
+      "source_filename": "doc_3707.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.281678,
+      "question_id": "ts2_q_075"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_7050__chunk_00005",
+      "source_filename": "doc_7050.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 5,
+      "distance": 0.293886,
+      "question_id": "ts2_q_075"
+    }
+  ]
+}

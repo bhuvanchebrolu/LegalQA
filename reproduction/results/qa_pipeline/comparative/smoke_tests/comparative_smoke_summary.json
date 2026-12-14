@@ -1,0 +1,206 @@
+{
+  "mode": "smoke",
+  "identities": {
+    "model_name": "qwen2.5:3b",
+    "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "prompt_name": "original_stage2_rag",
+    "prompt_version": "1.0",
+    "prompt_content_hash": "de1c927ea4772d7c2e7856894bd47d0e0cef0711768627382ed8772d4da3698e"
+  },
+  "pre_integrity": {
+    "valid": true,
+    "verified_files": 8,
+    "chroma_count": 130085
+  },
+  "post_integrity": {
+    "valid": true,
+    "verified_files": 8,
+    "chroma_count": 130085
+  },
+  "configs": {
+    "cosine_top2": {
+      "generation": {
+        "run_label": "comparative_smoke_cosine_top2",
+        "config_fingerprint": "67cb762281e25a80a6180a94a1b21314834884d45acec9ae0cb3e971cbd0f320",
+        "planned_final_model": "qwen3:4b",
+        "model_used": "qwen2.5:3b",
+        "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+        "dataset": "test_set_2",
+        "num_questions": 5,
+        "retrieval_method": "cosine",
+        "context_top_k": 2,
+        "prompt_name": "original_stage2_rag",
+        "prompt_version": "1.0",
+        "prompt_is_original": true,
+        "temperature": 0.0,
+        "max_output_tokens": 1024,
+        "query_embedding_cache_hit": true,
+        "collection_count_before": 130085,
+        "collection_count_after": 130085,
+        "num_succeeded": 5,
+        "num_failed": 0,
+        "checkpoint_summary": {
+          "config_fingerprint": "67cb762281e25a80a6180a94a1b21314834884d45acec9ae0cb3e971cbd0f320",
+          "checkpoint_dir": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\smoke_tests\\cosine_top2\\checkpoints",
+          "total_questions": 5,
+          "skipped_valid_checkpoints": 0,
+          "newly_completed": 5,
+          "invalid_checkpoints_regenerated": 0,
+          "failed": 0,
+          "pending": 0
+        },
+        "total_elapsed_sec": 280.1,
+        "per_question_elapsed_sec": [
+          52.682,
+          72.565,
+          51.793,
+          35.742,
+          53.361
+        ],
+        "answers_csv": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\smoke_tests\\cosine_top2\\cosine_top2_smoke.csv",
+        "provenance_csv": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\smoke_tests\\cosine_top2\\cosine_top2_smoke_provenance.csv",
+        "errors_csv": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\smoke_tests\\cosine_top2\\cosine_top2_smoke_errors.csv",
+        "checkpoint_summary_json": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\smoke_tests\\cosine_top2\\cosine_top2_smoke_checkpoint_summary.json"
+      },
+      "evaluation": null
+    },
+    "cosine_top5": {
+      "generation": {
+        "run_label": "comparative_smoke_cosine_top5",
+        "config_fingerprint": "30aa095dd127a12c4860e90f971f3903bfb3db2833d941102faf23a07137dd54",
+        "planned_final_model": "qwen3:4b",
+        "model_used": "qwen2.5:3b",
+        "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+        "dataset": "test_set_2",
+        "num_questions": 5,
+        "retrieval_method": "cosine",
+        "context_top_k": 5,
+        "prompt_name": "original_stage2_rag",
+        "prompt_version": "1.0",
+        "prompt_is_original": true,
+        "temperature": 0.0,
+        "max_output_tokens": 1024,
+        "query_embedding_cache_hit": true,
+        "collection_count_before": 130085,
+        "collection_count_after": 130085,
+        "num_succeeded": 5,
+        "num_failed": 0,
+        "checkpoint_summary": {
+          "config_fingerprint": "30aa095dd127a12c4860e90f971f3903bfb3db2833d941102faf23a07137dd54",
+          "checkpoint_dir": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\smoke_tests\\cosine_top5\\checkpoints",
+          "total_questions": 5,
+          "skipped_valid_checkpoints": 0,
+          "newly_completed": 5,
+          "invalid_checkpoints_regenerated": 0,
+          "failed": 0,
+          "pending": 0
+        },
+        "total_elapsed_sec": 307.472,
+        "per_question_elapsed_sec": [
+          62.798,
+          59.462,
+          46.166,
+          51.154,
+          74.242
+        ],
+        "answers_csv": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\smoke_tests\\cosine_top5\\cosine_top5_smoke.csv",
+        "provenance_csv": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\smoke_tests\\cosine_top5\\cosine_top5_smoke_provenance.csv",
+        "errors_csv": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\smoke_tests\\cosine_top5\\cosine_top5_smoke_errors.csv",
+        "checkpoint_summary_json": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\smoke_tests\\cosine_top5\\cosine_top5_smoke_checkpoint_summary.json"
+      },
+      "evaluation": null
+    },
+    "mmr_top2": {
+      "generation": {
+        "run_label": "comparative_smoke_mmr_top2",
+        "config_fingerprint": "d84910cf7ed3720ca37b09d998430eadfd32067cd68d29aa7546706d1f591a74",
+        "planned_final_model": "qwen3:4b",
+        "model_used": "qwen2.5:3b",
+        "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+        "dataset": "test_set_2",
+        "num_questions": 5,
+        "retrieval_method": "mmr",
+        "context_top_k": 2,
+        "prompt_name": "original_stage2_rag",
+        "prompt_version": "1.0",
+        "prompt_is_original": true,
+        "temperature": 0.0,
+        "max_output_tokens": 1024,
+        "query_embedding_cache_hit": true,
+        "collection_count_before": 130085,
+        "collection_count_after": 130085,
+        "num_succeeded": 5,
+        "num_failed": 0,
+        "checkpoint_summary": {
+          "config_fingerprint": "d84910cf7ed3720ca37b09d998430eadfd32067cd68d29aa7546706d1f591a74",
+          "checkpoint_dir": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\smoke_tests\\mmr_top2\\checkpoints",
+          "total_questions": 5,
+          "skipped_valid_checkpoints": 0,
+          "newly_completed": 5,
+          "invalid_checkpoints_regenerated": 0,
+          "failed": 0,
+          "pending": 0
+        },
+        "total_elapsed_sec": 274.314,
+        "per_question_elapsed_sec": [
+          42.417,
+          38.662,
+          60.878,
+          40.349,
+          77.854
+        ],
+        "answers_csv": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\smoke_tests\\mmr_top2\\mmr_top2_smoke.csv",
+        "provenance_csv": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\smoke_tests\\mmr_top2\\mmr_top2_smoke_provenance.csv",
+        "errors_csv": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\smoke_tests\\mmr_top2\\mmr_top2_smoke_errors.csv",
+        "checkpoint_summary_json": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\smoke_tests\\mmr_top2\\mmr_top2_smoke_checkpoint_summary.json"
+      },
+      "evaluation": null
+    },
+    "mmr_top5": {
+      "generation": {
+        "run_label": "comparative_smoke_mmr_top5",
+        "config_fingerprint": "712d287e264970fba34a1ae45663fa8a350eae9f8b775918d739070034693dfa",
+        "planned_final_model": "qwen3:4b",
+        "model_used": "qwen2.5:3b",
+        "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+        "dataset": "test_set_2",
+        "num_questions": 5,
+        "retrieval_method": "mmr",
+        "context_top_k": 5,
+        "prompt_name": "original_stage2_rag",
+        "prompt_version": "1.0",
+        "prompt_is_original": true,
+        "temperature": 0.0,
+        "max_output_tokens": 1024,
+        "query_embedding_cache_hit": true,
+        "collection_count_before": 130085,
+        "collection_count_after": 130085,
+        "num_succeeded": 5,
+        "num_failed": 0,
+        "checkpoint_summary": {
+          "config_fingerprint": "712d287e264970fba34a1ae45663fa8a350eae9f8b775918d739070034693dfa",
+          "checkpoint_dir": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\smoke_tests\\mmr_top5\\checkpoints",
+          "total_questions": 5,
+          "skipped_valid_checkpoints": 0,
+          "newly_completed": 5,
+          "invalid_checkpoints_regenerated": 0,
+          "failed": 0,
+          "pending": 0
+        },
+        "total_elapsed_sec": 320.633,
+        "per_question_elapsed_sec": [
+          61.904,
+          40.471,
+          55.629,
+          44.345,
+          105.104
+        ],
+        "answers_csv": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\smoke_tests\\mmr_top5\\mmr_top5_smoke.csv",
+        "provenance_csv": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\smoke_tests\\mmr_top5\\mmr_top5_smoke_provenance.csv",
+        "errors_csv": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\smoke_tests\\mmr_top5\\mmr_top5_smoke_errors.csv",
+        "checkpoint_summary_json": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\smoke_tests\\mmr_top5\\mmr_top5_smoke_checkpoint_summary.json"
+      },
+      "evaluation": null
+    }
+  }
+}

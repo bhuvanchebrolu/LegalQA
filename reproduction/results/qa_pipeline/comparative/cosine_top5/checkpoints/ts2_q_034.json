@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_034",
+  "question": "On 21 August We Took Our Child To A Hospital On The Recommendation Of One Of The Doctor, They Did A Blood Test In Which Child Had 3.8 Gm Blood Only Also Cells Were Down, They Told Us To Go To Blood Bank For The Blood, Give Me A Incomplete Filled Form And One Blood Sample, But As I Reach Blood Bank They Refuses To Give Blood As In The Form It Was Not Mentioned That What Type Of Blood Is Needed(whole Blood/red Cells) , Further I Had Only One Sample Of Blood And I Was Told I Need Two Sample , Thats The First Error That Hospital Make, Further When I Came Back To Hospital , I Told The Doctor Everything And He Then Filled The Form And Said Me That We Will Provide You The Second Sample, Just Wait. In This Process Our Child Was Get 4 Injections, We Didnt Even Know What Type Of Injections They Were, And Person Who Is Giving Injection Was Merely 25 Yr Old, One Of The Staff Member, We Didnt Even Know How Educated He Was To Gave That Injection, And Then I Go Back To The Senior Doctor And He Said That Second Sample Will Be Taken Early In The Morning And Then We Will Pump Blood Into His Body In The Morning, You Can Go Home And Come Tomorrow, We Thought Everything Is Fine, Because They Gave Us Leave And After 4 To 6hr Between 2am To 3am Our Baby Lost His Life, We Want To File Case Against The Doctor, How Can We Do That, What Are The Procedure, And What We Needed To Make Our Case Strong",
+  "answer": "Based on the context provided, it seems that the child's condition was deteriorating and the family was seeking treatment for their child. However, the hospital made several errors, including not providing the necessary blood samples and not informing the parents about the type of blood needed. Additionally, the child received multiple injections from an inexperienced staff member, which could have been a contributing factor to their child's death.\n\nTo file a case against the doctor and the hospital, you would need to gather evidence and documentation to support your claims. Here are some steps you can take:\n\n1. **Documentation of the Hospital Errors**: Collect all the documents and records from the hospital, including the incomplete forms, the doctor's notes, and any other relevant medical records. These will be crucial in proving that the hospital made errors that could have contributed to the child's death.\n\n2. **Witness Statements**: Gather statements from other witnesses who can corroborate your claims. This could include other patients, medical professionals, or even the child's pediatrician. Their testimony can be very powerful in supporting your case.\n\n3. **Medical Expertise**: Consult with a medical expert who can review the medical records and provide an opinion on whether the hospital's actions could have contributed to the child's death. This can be particularly important if the medical expert can identify any negligence or errors on the part of the hospital.\n\n4. **Legal Advice**: Consult with a legal professional who specializes in medical malpractice cases. They can provide guidance on the best course of action and help you prepare your case.\n\n5. **Complaint to the Medical Council**: You can also file a complaint with the Medical Council of India, which can investigate the hospital's and the doctors' practices and take appropriate action if negligence is found.\n\n6. **Consumer Protection**: Since the hospital is a public institution, you can also file a complaint with the appropriate consumer protection body or the A.P. State Consumer Disputes Redressal Commission, as you have already done.\n\n7. **Legal Action**: If the above steps do not resolve the issue, you may need to file a lawsuit against the hospital and the doctors. This would involve filing a complaint with the appropriate court, such as the A.P. High Court, and providing all the evidence you have gathered.\n\nRemember, the key to a strong case is having clear, documented evidence and a clear understanding of the medical procedures and the potential for negligence.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 2121,
+  "eval_count": 487,
+  "answer_char_count": 2580,
+  "generation_time_seconds": 127.492,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6081__chunk_00002",
+      "source_filename": "doc_6081.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.248578,
+      "question_id": "ts2_q_034"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_286__chunk_00040",
+      "source_filename": "doc_286.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 40,
+      "distance": 0.264786,
+      "question_id": "ts2_q_034"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_3219__chunk_00031",
+      "source_filename": "doc_3219.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 31,
+      "distance": 0.27069,
+      "question_id": "ts2_q_034"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_286__chunk_00039",
+      "source_filename": "doc_286.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 39,
+      "distance": 0.27248,
+      "question_id": "ts2_q_034"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_3219__chunk_00008",
+      "source_filename": "doc_3219.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.287722,
+      "question_id": "ts2_q_034"
+    }
+  ]
+}

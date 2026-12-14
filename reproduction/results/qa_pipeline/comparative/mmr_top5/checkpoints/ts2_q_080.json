@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_080",
+  "question": "If I Get A 41a Notice From A State In North State, And I Stay In Extreme South State For Some Medical Reason I Can't Travel, Can I Approach Nearby Police Station?",
+  "answer": "If you receive a 41A Notice from a state in the North and you are staying in the extreme South for medical reasons that prevent you from traveling, you can approach the nearest police station. However, you should ensure that the notice is forwarded to the appropriate authority as per the Code of Criminal Procedure (Amendment) Act, 2010. The amendment mandates that every person arrested and articles seized under the warrant issued under Section 41 shall be forwarded without unnecessary delay to the nearest police station or an officer empowered under Section 53. \n\nGiven your situation, you should inform the nearest police station about your inability to travel due to medical reasons and request that they take the necessary measures to forward you to the nearest police station or an officer empowered under Section 53. This ensures that you are brought to the appropriate authority as soon as possible.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1278,
+  "eval_count": 176,
+  "answer_char_count": 911,
+  "generation_time_seconds": 48.278,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6969__chunk_00001",
+      "source_filename": "doc_6969.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 1,
+      "distance": 0.336339,
+      "question_id": "ts2_q_080"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_785__chunk_00090",
+      "source_filename": "doc_785.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 90,
+      "distance": 0.358056,
+      "question_id": "ts2_q_080"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_4067__chunk_00008",
+      "source_filename": "doc_4067.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.361157,
+      "question_id": "ts2_q_080"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_5970__chunk_00149",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 149,
+      "distance": 0.364406,
+      "question_id": "ts2_q_080"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_402__chunk_00123",
+      "source_filename": "doc_402.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 123,
+      "distance": 0.364395,
+      "question_id": "ts2_q_080"
+    }
+  ]
+}

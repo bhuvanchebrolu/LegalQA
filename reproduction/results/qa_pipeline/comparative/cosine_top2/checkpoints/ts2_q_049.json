@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_049",
+  "question": "I Am Aaromal 23 Years Old Living In Kodungallur. I Was Forced To Watch Pron Videos Around Age Of 11 And I Was Made To Stroke Him For So Many Days Whenever He Met And There Is One Other Relative At Age Of 8 Or 9 He Came To My Aunty House Showed The Phone And Called Me Near And Licked By Belly And Down Side . A2 Year Ago He Met Me Again And Did Same Thing Playing With My Belly And Reminded Of My Trauma .now I Am Going Through Trauma Difficult To Handle Feeling Worthlessness And No Motivation They Stole My Child Hood And Pushed Me Into Darkness And Seeking For You Assistance.thank You",
+  "answer": "I'm really sorry to hear about the experiences you've been through. It's important to know that you are not alone and that seeking help is a brave step. These experiences are deeply traumatic and have had a significant impact on your mental health and well-being. It's crucial to address these issues with the appropriate support systems.\n\nHere are some steps you can take:\n\n1. **Seek Professional Help**: Contact a counselor or therapist who specializes in trauma. They can provide you with the necessary support and guidance to process your experiences. You can find a therapist through online platforms like BetterHelp, Talkspace, or by contacting local mental health clinics.\n\n2. **Support System**: Reach out to family members or friends who can provide emotional support. Sometimes, just talking about your experiences with someone you trust can be very helpful.\n\n3. **Legal Advice**: If you feel it's necessary, you might want to consult a lawyer who can help you understand your rights and options regarding any legal issues that may have arisen from these experiences.\n\n4. **Medical Attention**: If you are experiencing physical symptoms related to your trauma, it's important to consult a healthcare provider. They can provide you with the necessary medical care and support.\n\n5. **Support Groups**: Consider joining support groups for individuals who have experienced similar traumas. These groups can provide you with a sense of community and understanding from others who have had similar experiences.\n\nRemember, it's okay to take things one step at a time. Healing from such traumatic experiences is a process, and it's important to be patient with yourself. You deserve to feel safe and supported.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 928,
+  "eval_count": 323,
+  "answer_char_count": 1712,
+  "generation_time_seconds": 71.664,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4876__chunk_00005",
+      "source_filename": "doc_4876.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.250614,
+      "question_id": "ts2_q_049"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_522__chunk_00013",
+      "source_filename": "doc_522.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.277598,
+      "question_id": "ts2_q_049"
+    }
+  ]
+}

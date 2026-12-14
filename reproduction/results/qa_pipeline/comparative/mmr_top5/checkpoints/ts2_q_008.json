@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_008",
+  "question": "Sir I Have Breakup With My Ex Boyfriend 4 Years Ago.. Now I Am Getting Married In Another Place.. My Ex Boyfriend Has Suicide Attempt And In Suicide Note My Name And My Family Name Is Written... Will We Be Jailed... Because My Father And Brother Threatened To Kill Ex Boyfriend.. And I Broke Up With Him So He Is In Depression.. Now Ex Boyfriend Is In Hospital If Anything Happens To Him What Should We Do Can There Be Jail... Is There Any Way To Avoid It",
+  "answer": "The scenario you're describing involves a complex situation with legal and emotional aspects. Here are some points to consider:\n\n1. **Legal Consequences**: In most jurisdictions, suicide attempts are not typically prosecuted as crimes, especially if the person is hospitalized and receiving medical care. However, the threat of violence and the involvement of family members can complicate the situation. It's important to understand the specific laws and regulations in your jurisdiction regarding threats and suicide attempts.\n\n2. **Threats and Violence**: Threatening violence against someone, especially if it results in hospitalization, could be considered a criminal offense. This could lead to legal consequences for you and your family members. It's crucial to seek legal advice to understand the specific laws and potential penalties.\n\n3. **Legal Advice**: Consulting with a legal professional who specializes in family law and criminal law can provide you with the most accurate guidance. They can help you understand your legal obligations and potential risks.\n\n4. **Support and Counseling**: Given the emotional distress you're experiencing, it's important to seek support from mental health professionals. Counseling can help you navigate the complex emotions and provide strategies for dealing with the situation.\n\n5. **Communication and Mediation**: If possible, try to communicate with your ex-boyfriend and his family in a calm and respectful manner. Sometimes mediation can help resolve conflicts and prevent further escalation.\n\n6. **Legal Warrant**: If there is a threat to your ex-boyfriend's life, you might need to consider a legal warrant to ensure his safety. This would typically be handled by law enforcement and not by you directly.\n\n7. **Avoiding Legal Issues**: To avoid legal issues, it's important to stay calm and avoid any actions that could be seen as threatening or violent. If you need to communicate with your ex-boyfriend, do so through a mediator or a trusted third party.\n\nGiven the complexity of your situation, it's best to seek legal advice to understand your specific rights and obligations.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1722,
+  "eval_count": 396,
+  "answer_char_count": 2136,
+  "generation_time_seconds": 137.834,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6612__chunk_00007",
+      "source_filename": "doc_6612.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.311348,
+      "question_id": "ts2_q_008"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6472__chunk_00697",
+      "source_filename": "doc_6472.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 697,
+      "distance": 0.339085,
+      "question_id": "ts2_q_008"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_4819__chunk_00025",
+      "source_filename": "doc_4819.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 25,
+      "distance": 0.347484,
+      "question_id": "ts2_q_008"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_6399__chunk_00002",
+      "source_filename": "doc_6399.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.343091,
+      "question_id": "ts2_q_008"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_777__chunk_00013",
+      "source_filename": "doc_777.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.351283,
+      "question_id": "ts2_q_008"
+    }
+  ]
+}

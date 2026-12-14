@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_031",
+  "question": "I Was Not Able To Pay School Fee As I Had Lost Job Covid School Is Not Providing 10th Class Report Card And Tc What I Can Do",
+  "answer": "The situation you're describing involves several complex issues, including financial difficulties, academic documentation, and potential legal action. Here\u2019s a general outline of what you can do:\n\n### Financial Difficulties\n1. **Contact the School Administration**: Reach out to the school administration to explain your situation. They may offer some form of financial assistance or a payment plan.\n2. **Seek Assistance from Government**: Contact local government bodies or NGOs that provide financial aid to students from low-income families.\n3. **Legal Advice**: Consult with a legal advisor to understand your rights and options. They might be able to help you negotiate with the school or provide legal advice on any potential legal action.\n\n### Academic Documentation\n1. **Lost 10th Class Report Card and TC**: If you can't get the original documents, you can try to get a certified copy from your previous school. If the school refuses, you can seek a court order to compel them to provide the documents.\n2. **Forged Documents**: If you suspect the documents are forged, you should report this to the police and seek legal advice on how to proceed.\n\n### Potential Legal Action\n1. **School Non-Payment of Fees**: If the school is not paying your fees, you can file a complaint with the local education department or the district collector. They may be able to intervene and ensure that your fees are paid.\n2. **Forged Documents**: If the documents are forged, you can file a complaint with the police under Section 468 of the Indian Penal Code (IPC) for forgery. You can also file a complaint with the court to compel the school to provide the documents.\n\n### Steps to Take\n1. **Document Everything**: Keep all communications with the school and any relevant documents. This will be crucial for any legal action.\n2. **Seek Legal Advice**: Consult with a lawyer who specializes in education law. They can provide you with the best advice and help you navigate the legal process.\n3. **Community Support**: Reach out to your community or local support groups. They might be able to provide additional assistance or support.\n\n### Summary\n- **Financial Assistance**: Look for government or NGO support.\n- **Academic Documentation**: Try to get certified copies of the documents or seek a court order.\n- **Legal Action**: File complaints with the education department and the police if necessary.\n\nConsulting with a legal professional will provide you with the most tailored and effective advice for your specific situation.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1904,
+  "eval_count": 500,
+  "answer_char_count": 2524,
+  "generation_time_seconds": 124.352,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3509__chunk_00003",
+      "source_filename": "doc_3509.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.344622,
+      "question_id": "ts2_q_031"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2901__chunk_00001",
+      "source_filename": "doc_2901.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.350409,
+      "question_id": "ts2_q_031"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_1361__chunk_00006",
+      "source_filename": "doc_1361.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.362913,
+      "question_id": "ts2_q_031"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_6591__chunk_00021",
+      "source_filename": "doc_6591.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 21,
+      "distance": 0.371214,
+      "question_id": "ts2_q_031"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4235__chunk_00005",
+      "source_filename": "doc_4235.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.376823,
+      "question_id": "ts2_q_031"
+    }
+  ]
+}

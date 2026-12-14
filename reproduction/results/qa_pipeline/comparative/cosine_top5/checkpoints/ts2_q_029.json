@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_029",
+  "question": "Due To Some Criminal Charges Police Make Me History Sheeter Criminal. And Juvenile Board Disposed All Cases Under The Juvenile Act . Now I Am Requesting For Character Certificate And Removing My Name In Criminal Records But Police Rejected My Request. Kindly Help How To Get This",
+  "answer": "I understand your concern, but I don't have enough context to provide a specific legal advice or solution. The situation you're describing involves a juvenile being tried under the Juvenile Justice Act and now facing criminal charges. The police have rejected your request for a character certificate and removal of your name from the criminal records. \n\nHere are some general steps you can take:\n\n1. **Review the Juvenile Justice Act**: Understand the specific provisions related to juvenile records and the removal of names from criminal records. The Juvenile Justice Act (Care and Protection of Children) Act, 2000, and the Juvenile Justice (Care and Protection of Children) Rules, 2007, are key documents to review.\n\n2. **Seek Legal Advice**: Consult with a legal expert who specializes in juvenile law. They can provide you with a detailed understanding of your rights and the legal process involved.\n\n3. **File a Petition**: If you believe your rights have been violated, you can file a petition with the appropriate court. This might be a High Court or a District Court, depending on the jurisdiction.\n\n4. **Document Your Case**: Keep all relevant documents and communications with the police and the juvenile board. This will be crucial for your case.\n\n5. **Appeal**: If your request is denied, you can appeal the decision. This might involve appealing to a higher court or seeking a review of the decision.\n\n6. **Seek Support**: Consider seeking support from legal aid organizations or non-governmental organizations (NGOs) that specialize in juvenile justice issues.\n\nGiven the complexity of the situation, it's important to have a clear understanding of your rights and the legal process. Consulting with a legal professional who specializes in juvenile law will be the most effective way to proceed.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1732,
+  "eval_count": 359,
+  "answer_char_count": 1811,
+  "generation_time_seconds": 65.998,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1336__chunk_00001",
+      "source_filename": "doc_1336.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.296247,
+      "question_id": "ts2_q_029"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1506__chunk_00001",
+      "source_filename": "doc_1506.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.307405,
+      "question_id": "ts2_q_029"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_1298__chunk_00014",
+      "source_filename": "doc_1298.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 14,
+      "distance": 0.314117,
+      "question_id": "ts2_q_029"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2722__chunk_00005",
+      "source_filename": "doc_2722.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.31453,
+      "question_id": "ts2_q_029"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_7089__chunk_00001",
+      "source_filename": "doc_7089.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 1,
+      "distance": 0.315362,
+      "question_id": "ts2_q_029"
+    }
+  ]
+}

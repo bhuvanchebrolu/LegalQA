@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_002",
+  "question": "Can A Person Get Bail After Being Sentenced By The Court? If The Judge Has Sentenced The Accused Then How Can He Come Out?",
+  "answer": "Based on the provided context, a person can get bail after being sentenced by the court, but the conditions and procedures for granting bail are quite specific and vary depending on the severity of the offense and the specific provisions of the law.\n\n### Can a Person Get Bail After Being Sentenced by the Court?\n\nIn general, after a person has been sentenced by the court, they can be granted bail under certain conditions. The context provided outlines the conditions under which bail can be granted, particularly in cases where an appeal is pending. Here are the key points:\n\n1. **Bail for Appeals**: If the accused is on bail and the appeal is allowed, the accused can be released on bail to serve out the remaining part of the sentence. This is contingent upon the court's decision and the specific provisions of the law.\n\n2. **Bail for Life or Death Offenses**: For offenses punishable with death or imprisonment for life, the court must give the public prosecutor an opportunity to show cause against the release on bail. This is a safeguard to ensure that the public interest is considered.\n\n3. **Bail for Life or Long-Term Offenses**: For offenses punishable with imprisonment for not less than ten years, the court must also give the public prosecutor an opportunity to show cause against the release on bail.\n\n### How Can a Person Come Out After Being Sentenced?\n\nIf the accused is on bail and the appeal is allowed, the accused can be released on bail to serve out the remaining part of the sentence. However, the conditions for granting bail are stringent and depend on the severity of the offense and the specific provisions of the law. Here are the key points:\n\n1. **Bail for Appeals**: If the appeals are allowed, the accused is directed to be taken into custody forthwith to serve out the remaining part of the sentence. This means that the accused must be brought back into custody to complete the sentence.\n\n2. **Bail for Life or Long-Term Offenses**: For offenses punishable with imprisonment for not less than ten years, the court must give the public prosecutor an opportunity to show cause against the release on bail. This is a safeguard to ensure that the public interest is considered.\n\n3. **Bail for Life or Death Offenses**: For offenses punishable with death or imprisonment for life, the court must give the public prosecutor an opportunity to show cause against the release on bail. This is a safeguard to ensure that the public interest is considered.\n\n### Summary\n\n- **Bail for Appeals**: If the appeals are allowed, the accused can be released on bail to serve out the remaining part of the sentence.\n- **Bail for Life or Long-Term Offenses**: For offenses punishable with imprisonment for not less than ten years, the court must give the public prosecutor an opportunity to show cause against the release on bail.\n- **Bail for Life or Death Offenses**: For offenses punishable with death or imprisonment for life, the court must give the public prosecutor an opportunity to show cause against the release on bail.\n\nIn summary, the accused can come out on bail to serve out the remaining part of the sentence if the appeals are allowed, but the conditions for granting bail are stringent and depend on the severity of the offense.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 444,
+  "eval_count": 652,
+  "answer_char_count": 3264,
+  "generation_time_seconds": 72.565,
+  "error_message": "",
+  "config_fingerprint": "67cb762281e25a80a6180a94a1b21314834884d45acec9ae0cb3e971cbd0f320",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4326__chunk_00014",
+      "source_filename": "doc_4326.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 14,
+      "distance": 0.245218,
+      "question_id": "ts2_q_002"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3748__chunk_00004",
+      "source_filename": "doc_3748.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.268714,
+      "question_id": "ts2_q_002"
+    }
+  ]
+}

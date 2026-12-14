@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_055",
+  "question": "My Boyfriend(24m) Took Videos Of Us Being Intimate Without My Consent And He Still Has Those Videos. I (18f) Want To Break Up With Him But Im Scared He's Going To Leak Them As Revenge. But If This Is An Illegal Act I Think He's Less Likely To Do It. I Just Want To Calm My Nerves And Learn More About Child Porn/revenge Porn Laws. Thank You So Much. Please Help Me Out",
+  "answer": "It sounds like you are in a very difficult situation. The videos your boyfriend took without your consent could potentially be considered child pornography if the person depicted in the videos is a child. However, since you are both adults, the videos would not be considered child pornography. \n\nIn India, the law against child pornography is quite strict. The relevant sections are:\n\n- Section 373 of the Indian Penal Code (IPC) prohibits the production, possession, or distribution of pornographic material involving a child.\n- Section 66A of the Information Technology Act (IT Act) prohibits the creation, transmission, or distribution of any material that is obscene or pornographic.\n\nGiven that you are both adults, the videos would not fall under these sections. However, if your boyfriend were to use these videos as a form of revenge, he could potentially be charged with extortion or harassment, depending on the circumstances.\n\nHere are some steps you can take to calm your nerves and seek legal advice:\n\n1. **Document Everything**: Keep a record of all communications, including emails, messages, and any threats. This can be helpful if you need to report the situation to the police or if you need to use this information in court.\n\n2. **Seek Legal Advice**: Consult with a lawyer who specializes in cyber crimes and harassment. They can provide you with legal advice and help you understand your rights and options.\n\n3. **Report to the Police**: If you feel threatened or if your boyfriend has already threatened to leak the videos, you can report the situation to the police. They can provide you with protection and may take legal action against your boyfriend.\n\n4. **Seek Support**: Consider speaking to a counselor or therapist who can help you cope with the emotional distress you are experiencing. They can also provide you with strategies to deal with your boyfriend's actions.\n\n5. **Protect Yourself**: If you feel unsafe, you can seek a restraining order from the court. This can prevent your boyfriend from contacting you or accessing your personal information.\n\nRemember, your safety and well-being are the most important considerations. Taking these steps can help you navigate this difficult situation and protect yourself.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1723,
+  "eval_count": 431,
+  "answer_char_count": 2250,
+  "generation_time_seconds": 75.902,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4425__chunk_00023",
+      "source_filename": "doc_4425.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 23,
+      "distance": 0.365699,
+      "question_id": "ts2_q_055"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5256__chunk_00005",
+      "source_filename": "doc_5256.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.385926,
+      "question_id": "ts2_q_055"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_7073__chunk_00005",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 5,
+      "distance": 0.405895,
+      "question_id": "ts2_q_055"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2472__chunk_00017",
+      "source_filename": "doc_2472.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 17,
+      "distance": 0.376253,
+      "question_id": "ts2_q_055"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4425__chunk_00005",
+      "source_filename": "doc_4425.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 5,
+      "distance": 0.38755,
+      "question_id": "ts2_q_055"
+    }
+  ]
+}

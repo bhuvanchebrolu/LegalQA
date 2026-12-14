@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_070",
+  "question": "Sbi Credit Card Used Fraudulently Multiple Times Consecutively In Flipkart To Order Apple Store Gift Cards. (card Was Stored In Flipkart Account) Otp Received In My Phone And Amount Directly Deducted From My Card. Sbi Customer Care Is Saying Dispute Is Not In My Favour Now. How Do I Go About This To Not Be Liable For These Transactions. Complaint Lodged On Same Day To Bank Card And Also To Flipkart. Complaint Lodged On Cybercrime Portal The Next Day",
+  "answer": "The scenario you've described involves a fraudulent use of your SBI credit card to purchase Apple Store gift cards from Flipkart, which is a significant issue. Here\u2019s a step-by-step approach to address this situation:\n\n### Step 1: Contact SBI Credit Card Customer Care\n- **Document Everything**: Keep all communication with SBI, including emails, calls, and any documents sent or received. This includes the initial complaint, any follow-up communications, and any agreements or resolutions.\n- **Explain the Situation**: Clearly state that the card was used fraudulently and that you were not aware of the transactions. Mention that the OTP was received on your phone, and the amount was directly deducted from your card.\n- **Request Dispute Resolution**: Ask for a formal dispute resolution process. SBI should have a formal procedure for such disputes, and you should request to be included in this process.\n- **Provide Evidence**: If possible, provide any evidence that can support your claim, such as screenshots of the communications, transaction details, and any other relevant documents.\n\n### Step 2: Contact Flipkart\n- **Report the Fraud**: Inform Flipkart about the fraudulent activity. They should have a fraud prevention team that can investigate and take appropriate action.\n- **Request Refund**: Ask for a refund of the fraudulent charges. If the gift cards were purchased, request that they be canceled or refunded.\n- **Document the Interaction**: Keep records of all communications with Flipkart, including emails, calls, and any agreements or resolutions.\n\n### Step 3: Report to Cybercrime Portal\n- **File a Complaint**: If you haven't already, file a complaint with the cybercrime portal. Provide all the necessary details, including the date of the transactions, the amount involved, and any evidence you have.\n- **Provide Evidence**: Include any screenshots, transaction details, and any other relevant documents.\n- **Follow Up**: Keep track of the status of your complaint and follow up with the cybercrime portal to ensure that the complaint is being processed.\n\n### Step 4: Legal Advice\n- **Consult a Legal Professional**: Given the complexity of the situation, it might be wise to consult a legal professional who specializes in cybercrime and fraud. They can provide you with legal advice and help you navigate the dispute resolution process.\n- **Understand Your Rights**: Understand your rights as a cardholder and the rights of the card issuer. This can help you better communicate with both SBI and Flipkart.\n\n### Step 5: Monitor Your Account\n- **Regularly Check Your Statements**: Keep a close eye on your SBI credit card statement and any other financial statements to ensure that no further fraudulent activity occurs.\n- **Report Any Further Issues**: If you notice any further fraudulent activity, report it immediately to SBI and Flipkart.\n\n### Summary\n- **Document Everything**: Keep all communications and evidence.\n- **Request Dispute Resolution**: Ask SBI for a formal dispute resolution process.\n- **Contact Flipkart**: Inform them of the fraudulent activity and request a refund.\n- **File a Complaint with Cybercrime Portal**: Provide all necessary details and evidence.\n- **Consult a Legal Professional**: For comprehensive legal advice.\n\nBy following these steps, you can better protect yourself from fraudulent activities and ensure that you are not held liable for the transactions.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1870,
+  "eval_count": 672,
+  "answer_char_count": 3424,
+  "generation_time_seconds": 124.428,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4615__chunk_00001",
+      "source_filename": "doc_4615.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.300526,
+      "question_id": "ts2_q_070"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6134__chunk_00009",
+      "source_filename": "doc_6134.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.305677,
+      "question_id": "ts2_q_070"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_1160__chunk_00006",
+      "source_filename": "doc_1160.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.308891,
+      "question_id": "ts2_q_070"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_34__chunk_00003",
+      "source_filename": "doc_34.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.313056,
+      "question_id": "ts2_q_070"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_1242__chunk_00002",
+      "source_filename": "doc_1242.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.315715,
+      "question_id": "ts2_q_070"
+    }
+  ]
+}

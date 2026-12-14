@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_057",
+  "question": "Hi, Sir If Some One Recorded Your Video And Blackmail For Viral . And Next You Receive A Call From Unknown Number They Say He Is An Officer From Delhi Crime Branch They Want To Know About Video. If You Not Share Information They They Make A Team For Your Arrest. Then What Can Individual Do?",
+  "answer": "In such a scenario, it is crucial to remain calm and take several steps to protect yourself and your information. Here are some steps you can take:\n\n1. **Do Not Share the Video**: Do not share the video with anyone, including the police or any other individuals. This is a common tactic used by blackmailers to create a sense of urgency and to control the situation.\n\n2. **Document Everything**: Keep a record of all communications, including the call from the unknown number. Take screenshots or note down the conversation, including the date, time, and the content of the call.\n\n3. **Report to the Police**: Inform the police about the call and the threat. Provide them with all the details you have, including the date, time, and content of the conversation. Request that they take the call seriously and investigate the matter.\n\n4. **Seek Legal Advice**: Consult a legal professional who can provide you with advice tailored to your specific situation. They can help you understand your rights and the legal steps you can take to protect yourself.\n\n5. **Do Not Meet the Person**: Do not meet the person who called you or any other individuals who may be involved in this situation. This could put you in danger.\n\n6. **Protect Your Information**: Be cautious about sharing any personal information or details about your situation with anyone, including friends, family, or other individuals. This could be used against you.\n\n7. **Document Your Statements**: If you are asked to make a statement, ensure that you have a witness present and that you document the statement. This can be useful if you need to prove that you were not involved in any wrongdoing.\n\n8. **Seek Support**: Consider seeking support from friends, family, or a support group. They can provide emotional support and help you navigate this situation.\n\nBy taking these steps, you can better protect yourself and your information from potential harm.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 766,
+  "eval_count": 381,
+  "answer_char_count": 1920,
+  "generation_time_seconds": 64.092,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5256__chunk_00005",
+      "source_filename": "doc_5256.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.279314,
+      "question_id": "ts2_q_057"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_313__chunk_00202",
+      "source_filename": "doc_313.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 202,
+      "distance": 0.302776,
+      "question_id": "ts2_q_057"
+    }
+  ]
+}

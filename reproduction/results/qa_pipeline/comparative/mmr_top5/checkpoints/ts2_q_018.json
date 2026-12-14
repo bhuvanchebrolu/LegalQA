@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_018",
+  "question": "Sir, What Is Required To Be Done To Get Anticipatory Bail Or In Ipc 354 B Case, What Is The Maximum Cost To Get Anticipatory Bail Or In How Many Days Can Anticipatory Bail Be Obtained",
+  "answer": "To get anticipatory bail under Section 438 of the Code of Criminal Procedure (CrPC), several requirements and steps are typically involved:\n\n1. **Application**: The applicant must file an application for anticipatory bail with the appropriate court. This application should contain clear and essential facts relating to the offence and why the applicant reasonably apprehends his or her arrest.\n\n2. **Reasonableness of the Threat**: The court must consider whether the threat or apprehension is reasonable and whether the gravity or seriousness of the threat justifies the granting of anticipatory bail.\n\n3. **Conditions**: The court may impose conditions on the bail, such as requiring the applicant to attend the police station, furnish a bank guarantee, or provide other security. The conditions may also include time limitations or other requirements.\n\n4. **Legal Basis**: The application should be based on concrete facts and not vague or general allegations. The applicant should have reasonable grounds for apprehending arrest.\n\n5. **Financial Considerations**: The court may require the applicant to deposit a certain amount as a bank guarantee or other form of security. The amount can vary depending on the case and the court's discretion.\n\n6. **Duration**: The duration of the anticipatory bail can vary, but it is typically granted for a specific period, such as a few weeks or months. The exact duration depends on the court's decision and the specific circumstances of the case.\n\n### Maximum Cost and Time for Anticipatory Bail\n\n- **Cost**: The cost of obtaining anticipatory bail can vary significantly depending on the complexity of the case, the court's discretion, and the specific conditions imposed. Generally, the cost can range from a few thousand to tens of thousands of rupees, including the bank guarantee and any other security required.\n\n- **Time**: The time taken to obtain anticipatory bail can also vary. In simpler cases, it might take a few weeks to a few months. However, in complex or high-profile cases, the process can take longer, sometimes up to several months or even longer.\n\n### Specific to IPC 354 Case\n\nFor a case under Section 354 (rape) of the Indian Penal Code (IPC), the process and requirements would be similar to other cases under Section 438 of CrPC. The main difference would be the specific nature of the offense and the potential impact on the victim and the accused.\n\n### Summary\n\n- **Application**: File an application with the court.\n- **Reasonableness**: Provide concrete facts and reasonable grounds for apprehension.\n- **Conditions**: Be prepared to provide security and comply with any conditions imposed.\n- **Cost**: Varies based on the case and court's discretion.\n- **Time**: Can take a few weeks to several months, depending on complexity and court workload.\n\nFor precise guidance, it is advisable to consult with a legal expert who can provide tailored advice based on the specific details of your case.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1770,
+  "eval_count": 591,
+  "answer_char_count": 2969,
+  "generation_time_seconds": 98.123,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4384__chunk_00001",
+      "source_filename": "doc_4384.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.209834,
+      "question_id": "ts2_q_018"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2356__chunk_00010",
+      "source_filename": "doc_2356.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 10,
+      "distance": 0.220323,
+      "question_id": "ts2_q_018"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_5970__chunk_00189",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 189,
+      "distance": 0.223381,
+      "question_id": "ts2_q_018"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_7053__chunk_00000",
+      "source_filename": "doc_7053.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 0,
+      "distance": 0.216836,
+      "question_id": "ts2_q_018"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_6879__chunk_00003",
+      "source_filename": "doc_6879.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.224023,
+      "question_id": "ts2_q_018"
+    }
+  ]
+}

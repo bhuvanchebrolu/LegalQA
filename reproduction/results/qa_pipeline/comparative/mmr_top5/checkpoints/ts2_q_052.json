@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_052",
+  "question": "Used To Roam With Other Girls..used To Hug And Lift Them Which Was Unknown To Girlfriend..one Day She Told This To Boyfriends Mom And He Broke Up With Her..can Victim Prove That He Cheated Broke The Promise And Left On Telling The Truth To His Mom",
+  "answer": "Based on the information provided, the victim cannot prove that the accused cheated or broke a promise. The victim's statement does not mention any specific promise of marriage or any sexual promises. The victim only stated that the accused used to taunt her to develop illicit intimacy with someone of her choice. There is no mention of a marriage promise or any sexual promises related to a specific person. Therefore, the victim's claim of cheating and breaking a promise is not supported by the evidence provided.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1816,
+  "eval_count": 97,
+  "answer_char_count": 517,
+  "generation_time_seconds": 33.856,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2387__chunk_00002",
+      "source_filename": "doc_2387.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.314844,
+      "question_id": "ts2_q_052"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1546__chunk_00007",
+      "source_filename": "doc_1546.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.346607,
+      "question_id": "ts2_q_052"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_155__chunk_00012",
+      "source_filename": "doc_155.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 12,
+      "distance": 0.33497,
+      "question_id": "ts2_q_052"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2635__chunk_00010",
+      "source_filename": "doc_2635.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 10,
+      "distance": 0.326458,
+      "question_id": "ts2_q_052"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5907__chunk_00015",
+      "source_filename": "doc_5907.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 15,
+      "distance": 0.337704,
+      "question_id": "ts2_q_052"
+    }
+  ]
+}

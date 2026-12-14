@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_084",
+  "question": "How Can We Get Early Hearing For Matter Pending In District Court, Can We File Writ Petition?",
+  "answer": "Filing a writ petition in the High Court is not typically a direct solution for obtaining an early hearing in a matter pending in a District Court. However, there are several avenues you can explore to address your concerns:\n\n1. **Direct Appeal to the High Court**: If your matter is pending in a District Court, you can file a direct appeal to the High Court. This is a more direct route to seek a faster resolution of your case. The High Court can then direct the District Court to expedite the proceedings.\n\n2. **Writ Petition**: You can file a writ petition in the High Court challenging the delay or inefficiency in the proceedings in the District Court. The High Court can then direct the District Court to take up the matter expeditiously.\n\n3. **Transfer Petition**: You can file a transfer petition in the High Court seeking the transfer of your case from the District Court to the High Court. The High Court can then direct the District Court to expedite the proceedings.\n\n4. **Interlocutory Applications**: You can file interlocutory applications in the High Court seeking directions for the District Court to expedite the proceedings. The High Court can then direct the District Court accordingly.\n\n5. **Direct Communication**: You can also directly communicate with the District Court Judge and request them to expedite the proceedings. Sometimes, a direct request can lead to quicker resolutions.\n\n6. **Legal Advice**: Consulting with a legal expert who specializes in civil litigation can provide you with more tailored advice based on your specific situation and the laws applicable in your jurisdiction.\n\nEach of these options has its own merits and can be more or less effective depending on the specific circumstances of your case. It is advisable to consult with a legal professional to determine the best course of action.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1441,
+  "eval_count": 357,
+  "answer_char_count": 1842,
+  "generation_time_seconds": 68.236,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_172__chunk_00004",
+      "source_filename": "doc_172.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.268758,
+      "question_id": "ts2_q_084"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2136__chunk_00001",
+      "source_filename": "doc_2136.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.276091,
+      "question_id": "ts2_q_084"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_5140__chunk_00008",
+      "source_filename": "doc_5140.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.297427,
+      "question_id": "ts2_q_084"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2932__chunk_00002",
+      "source_filename": "doc_2932.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.303355,
+      "question_id": "ts2_q_084"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4541__chunk_00002",
+      "source_filename": "doc_4541.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.303651,
+      "question_id": "ts2_q_084"
+    }
+  ]
+}

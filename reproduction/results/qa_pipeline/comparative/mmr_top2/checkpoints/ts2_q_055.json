@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_055",
+  "question": "My Boyfriend(24m) Took Videos Of Us Being Intimate Without My Consent And He Still Has Those Videos. I (18f) Want To Break Up With Him But Im Scared He's Going To Leak Them As Revenge. But If This Is An Illegal Act I Think He's Less Likely To Do It. I Just Want To Calm My Nerves And Learn More About Child Porn/revenge Porn Laws. Thank You So Much. Please Help Me Out",
+  "answer": "I understand your concern, and I'll try to provide you with some legal information that might help calm your nerves.\n\nIn India, the law does not specifically address \"revenge porn\" or \"child pornography\" in the same way as it does for adult pornography. However, there are laws related to the possession and distribution of pornographic material involving children, which could potentially apply to your situation.\n\nHere are some key points:\n\n1. **Child Pornography**: Section 67 of the Information Technology Act, 2000, makes it an offense to create, transmit, or possess any material that is pornographic and involves a child. This includes any material that depicts a child in a sexual context, even if the child is not explicitly shown. The punishment for such offenses can be imprisonment for up to seven years and a fine.\n\n2. **Revenge Porn**: Revenge porn is not specifically addressed by any Indian law. However, if your boyfriend is using the videos as a form of revenge, it could potentially be considered harassment or stalking under certain circumstances. The Indian Penal Code (IPC) does have provisions for harassment and stalking, which could be relevant depending on the context.\n\n3. **Consent**: The fact that your boyfriend took the videos without your consent is a significant issue. If you believe that the videos were taken without your consent, you might consider seeking legal advice to understand your rights and options. You could also consider reporting the situation to the police, as harassment and stalking are criminal offenses.\n\n4. **Legal Advice**: It's important to seek legal advice from a qualified lawyer who can provide you with a comprehensive understanding of your rights and the legal options available to you. They can also help you navigate the process of seeking a restraining order or other protective measures.\n\n5. **Cybersecurity**: If you are concerned about the possibility of your boyfriend leaking the videos, you might consider taking steps to secure your digital footprint. This could include changing passwords, securing your social media accounts, and being cautious about sharing personal information online.\n\n6. **Support**: It's also important to consider seeking support from friends, family, or a counselor who can provide emotional support during this difficult time.\n\nRemember, your safety and well-being are paramount. If you feel threatened or unsafe, it's crucial to take immediate steps to protect yourself.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 756,
+  "eval_count": 471,
+  "answer_char_count": 2472,
+  "generation_time_seconds": 83.497,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4425__chunk_00023",
+      "source_filename": "doc_4425.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 23,
+      "distance": 0.365699,
+      "question_id": "ts2_q_055"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5256__chunk_00005",
+      "source_filename": "doc_5256.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.385926,
+      "question_id": "ts2_q_055"
+    }
+  ]
+}

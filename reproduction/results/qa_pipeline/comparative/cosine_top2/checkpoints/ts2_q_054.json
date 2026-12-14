@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_054",
+  "question": "A Girl Put Fake Alligation Of Sexual Harrasment On Me.i Have All The Evidence To Prove The Alligation False",
+  "answer": "If a girl has falsely alleged sexual harassment against you, and you have evidence to prove the allegation is false, you should use that evidence to defend yourself. Here are some steps you can take:\n\n1. **Collect and Preserve Evidence**: Gather all relevant evidence that disproves the allegations. This could include witness statements, emails, texts, or any other documentation that supports your innocence.\n\n2. **Consult with Legal Counsel**: Given the seriousness of the situation, consulting with a legal professional who specializes in sexual harassment cases is crucial. They can provide you with guidance on how to proceed and what evidence to present.\n\n3. **Prepare Your Defense**: Organize your defense strategy. This might include preparing a detailed account of your interactions with the accuser, any prior conversations, and any evidence that contradicts the accuser's claims.\n\n4. **Present Your Case**: At the trial, present your evidence and testimony to counter the accuser's claims. It's important to be prepared to explain how your actions were innocent and how the accuser's allegations were false.\n\n5. **Consider Legal Proceedings**: Depending on the severity and nature of the allegations, you might need to file a counter-claim or seek other legal remedies. Consulting with a lawyer can help you understand your options and the best course of action.\n\nRemember, the burden of proof is on the accuser to prove their allegations. With strong evidence, you can effectively counter the false allegations and protect your rights.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 641,
+  "eval_count": 294,
+  "answer_char_count": 1548,
+  "generation_time_seconds": 65.187,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3430__chunk_00005",
+      "source_filename": "doc_3430.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.299745,
+      "question_id": "ts2_q_054"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6336__chunk_00011",
+      "source_filename": "doc_6336.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 11,
+      "distance": 0.302209,
+      "question_id": "ts2_q_054"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_052",
+  "question": "Used To Roam With Other Girls..used To Hug And Lift Them Which Was Unknown To Girlfriend..one Day She Told This To Boyfriends Mom And He Broke Up With Her..can Victim Prove That He Cheated Broke The Promise And Left On Telling The Truth To His Mom",
+  "answer": "Based on the information provided, the victim cannot prove that the perpetrator broke his promise or left her because the victim did not tell her mother about the incidents. The victim only told her mother about the incident where the perpetrator asked her to suck his private part, and she did not narrate the whole incident due to fear. The victim's boyfriend only told his mother about the incident where the perpetrator asked her to develop illicit intimacy, and he broke up with her. There is no mention of the victim telling her mother about the incidents where the perpetrator allegedly hugged and lifted her, or about the perpetrator breaking his promise to her. Therefore, the victim cannot prove that the perpetrator broke his promise or left her based on the information provided.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 875,
+  "eval_count": 146,
+  "answer_char_count": 791,
+  "generation_time_seconds": 43.438,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2387__chunk_00002",
+      "source_filename": "doc_2387.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.314844,
+      "question_id": "ts2_q_052"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1546__chunk_00007",
+      "source_filename": "doc_1546.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.346607,
+      "question_id": "ts2_q_052"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_077",
+  "question": "I Have Invested More Than 10000 Rupees In Get Rich Mall. Which I Came To Known As Amazon Part Time Jobs. They Told To Invest Money In Get Rich Mall. They Told To Grab An Order In The Website. After The Completion Of The Task They Told Me I Will Receive Money Along With My Commission. I Have Lost More Than 11000",
+  "answer": "Based on the information provided, it sounds like you may have been involved in a Ponzi scheme or a similar fraudulent investment scheme. The Get Rich Mall and Amazon Part Time Jobs are likely fronts for a scam where the perpetrators promise high returns but do not actually have legitimate business operations. Instead, they rely on new investors to pay off previous investors, which is a classic hallmark of a Ponzi scheme.\n\nIn such schemes, the perpetrators often use misleading information and exaggerated claims to attract new victims. They may also use tactics like creating a sense of urgency or promising unrealistic returns to make people invest their money.\n\nGiven your situation, it's important to understand that you have likely lost the money you invested, and there is a very low chance of recovering it. The perpetrators often use various tactics to prevent victims from seeking help or reporting the fraud, such as threatening legal action or intimidating victims.\n\nIf you believe you have been a victim of such a scheme, it is advisable to seek legal advice from a reputable Indian legal consultant who specializes in fraud cases. They can provide you with guidance on how to proceed and potentially help you explore any legal avenues available to you.\n\nAdditionally, reporting the fraud to the appropriate authorities, such as the Police or the Financial Intelligence Unit (FIU) in India, can also be beneficial. However, it's important to note that the authorities may not be able to recover your losses, but they can help prevent others from falling victim to the same scam.\n\nRemember, it's crucial to protect your personal and financial information and avoid sharing sensitive details with the perpetrators or anyone else involved in the scheme.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 850,
+  "eval_count": 323,
+  "answer_char_count": 1766,
+  "generation_time_seconds": 61.359,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7105__chunk_00004",
+      "source_filename": "doc_7105.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 4,
+      "distance": 0.316173,
+      "question_id": "ts2_q_077"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_313__chunk_00135",
+      "source_filename": "doc_313.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 135,
+      "distance": 0.357341,
+      "question_id": "ts2_q_077"
+    }
+  ]
+}

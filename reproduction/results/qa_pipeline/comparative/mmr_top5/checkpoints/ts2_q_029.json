@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_029",
+  "question": "Due To Some Criminal Charges Police Make Me History Sheeter Criminal. And Juvenile Board Disposed All Cases Under The Juvenile Act . Now I Am Requesting For Character Certificate And Removing My Name In Criminal Records But Police Rejected My Request. Kindly Help How To Get This",
+  "answer": "Based on the information provided, it seems that the Juvenile Board has already disposed of the cases under the Juvenile Act, which means that the accused is now considered a juvenile and may have been tried separately from other adults. However, the police have rejected your request for a character certificate and removal of your name from the criminal records.\n\nHere are some steps you can take to address this situation:\n\n1. **Appeal to the Magistrate**: You can appeal to the Magistrate who made the decision to reject your request. The Magistrate may have more discretion to consider your request, especially if you can provide compelling reasons for why you need a character certificate and why your name should be removed from the criminal records.\n\n2. **Seek Legal Advice**: Given the complexity of the situation, it might be beneficial to seek legal advice from a lawyer who specializes in criminal law and juvenile justice. They can provide you with a more tailored and comprehensive approach to your request.\n\n3. **Document Your Case**: Gather all relevant documents and evidence that support your request. This could include letters from your employer, references, or any other supportive documents that can demonstrate your good character and rehabilitation.\n\n4. **Contact the High Court**: If the Magistrate's decision is still not satisfactory, you can file a petition with the High Court. The High Court may have more authority to review the decision and consider your request.\n\n5. **Community Support**: Sometimes, community support can be crucial. You might consider reaching out to community leaders, religious leaders, or other influential figures who can vouch for your character and support your request.\n\n6. **Follow the Procedure**: Ensure that you follow the procedures correctly. If you are appealing to the Magistrate, make sure to file the appeal within the prescribed time and provide all necessary documents and evidence.\n\nRemember, the process can be lengthy and may involve multiple steps. It's important to stay persistent and gather all necessary support and documentation to strengthen your case.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1711,
+  "eval_count": 395,
+  "answer_char_count": 2133,
+  "generation_time_seconds": 80.868,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1336__chunk_00001",
+      "source_filename": "doc_1336.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.296247,
+      "question_id": "ts2_q_029"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_112__chunk_00007",
+      "source_filename": "doc_112.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.321747,
+      "question_id": "ts2_q_029"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_1298__chunk_00014",
+      "source_filename": "doc_1298.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 14,
+      "distance": 0.314117,
+      "question_id": "ts2_q_029"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_1506__chunk_00015",
+      "source_filename": "doc_1506.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 15,
+      "distance": 0.332156,
+      "question_id": "ts2_q_029"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_1854__chunk_00040",
+      "source_filename": "doc_1854.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 40,
+      "distance": 0.325334,
+      "question_id": "ts2_q_029"
+    }
+  ]
+}

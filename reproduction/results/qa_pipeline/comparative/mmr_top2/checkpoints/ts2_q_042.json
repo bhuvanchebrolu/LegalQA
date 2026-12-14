@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_042",
+  "question": "We Want To Know Whether Dna Report Made By Indian Forensic Genetics Expert & International Forensic Genetics Expert Have Same Value In Eyes Of Law Or Not ? We All Know Science Is 100% Based On Fact . But If Still Discrepancy Arises , Court Will Rely On Whom ? ... Indian Or Foreign Dna Expert ? Thank You",
+  "answer": "Based on the context provided, the court would likely rely on the DNA report made by the Indian forensic genetics expert. The context emphasizes the reliability and accuracy of the DNA report submitted by the Indian experts, and it highlights the court's endorsement of the DNA report as scientifically accurate. \n\nThe court's endorsement is based on the fact that the DNA profile generated from the blood-stained clothes of the accused is consistent with the DNA profile of the prosecutrix. Additionally, the court accepted the DNA report as an exact science, citing a previous judgment in Kamti Devi v. Poshi Ram (2001) 5 SCC 311.\n\nWhile the context does mention the expertise of international forensic genetics experts, it does not provide any specific information about their reliability or the court's stance on their reports. Therefore, based on the information given, the court would likely consider the Indian forensic genetics expert's report as having the same value in the eyes of the law. \n\nHowever, it's important to note that the court's decision is based on the specific evidence and context provided in the case, and the final decision may vary depending on the specific circumstances and additional evidence presented.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 824,
+  "eval_count": 239,
+  "answer_char_count": 1235,
+  "generation_time_seconds": 52.272,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_835__chunk_00384",
+      "source_filename": "doc_835.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 384,
+      "distance": 0.191367,
+      "question_id": "ts2_q_042"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2348__chunk_00020",
+      "source_filename": "doc_2348.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 20,
+      "distance": 0.237851,
+      "question_id": "ts2_q_042"
+    }
+  ]
+}

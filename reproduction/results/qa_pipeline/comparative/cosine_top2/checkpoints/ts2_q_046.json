@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_046",
+  "question": "Can We File A Case Against Someone Who Has Fled To Canada After False Pretext Of Marriage ( Section 376)",
+  "answer": "Section 376 of the Indian Penal Code (IPC) deals with rape and related offenses, and does not apply to the situation you've described. The scenario you've outlined involves a marriage that was entered into under false pretenses, but it does not constitute rape or any other offense covered by Section 376.\n\nSection 376 IPC is not applicable in this context because it pertains to sexual offenses, not to the breach of a marriage contract or the abandonment of a spouse who has fled to Canada. For such situations, you would need to consider other legal provisions, such as those related to matrimonial disputes, maintenance, and the rights of a spouse who has been abandoned.\n\nIn your case, the appellant (the person who has fled) has left the matrimonial home and taken all her belongings, including the joint bank account, which is a significant breach of the marriage contract. The appellant can file a case for maintenance and other relief under the Hindu Marriage Act, 1955, or the Divorce Act, 1869, depending on the specific circumstances and the nature of the relationship.\n\nAdditionally, the appellant can file a case for divorce under the Divorce Act, 1869, if the marriage has irretrievably broken down. The appellant can also seek maintenance from the respondent under Section 13(1) of the Hindu Marriage Act, 1955, if the respondent is not able to support the appellant and her child financially.\n\nGiven the complex nature of the situation, it would be advisable to consult with a legal expert who can provide tailored advice based on the specific details of the case.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 758,
+  "eval_count": 338,
+  "answer_char_count": 1581,
+  "generation_time_seconds": 83.391,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1582__chunk_00001",
+      "source_filename": "doc_1582.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.261689,
+      "question_id": "ts2_q_046"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2088__chunk_00001",
+      "source_filename": "doc_2088.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.284949,
+      "question_id": "ts2_q_046"
+    }
+  ]
+}

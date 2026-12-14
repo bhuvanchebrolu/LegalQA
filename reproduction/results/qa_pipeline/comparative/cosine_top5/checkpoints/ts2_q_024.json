@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_024",
+  "question": "My Daughter Humiliated And Harrased By Two Teachers Of School Very Very Badly That She Was Ready To Suicide.. Fortunately It Won't Happened..but Both Of Them Didn't Show Any Mercy To Her As She Wore A Gold Chain Secret On Her Neck .inspite Of To Inform..me..they Took The Chain Forcibly Putting Hand Inside Her Shirt Button ..and Said They Won't Return This Chain To Her And Parents..what To Do She Is In Class 6 11 Yrs Old",
+  "answer": "The situation you're describing is extremely distressing and concerning. It sounds like your daughter has been subjected to severe harassment and humiliation by two teachers, which has caused her significant distress and fear. Here are some steps you can take to address this situation:\n\n1. **Document Everything**: Keep a detailed record of all communications, including emails, messages, and any interactions with the school. This includes any conversations with the teachers, the school administration, and any police reports.\n\n2. **Report to the School Authorities**: Inform the school administration about the harassment. They should have a protocol in place for such incidents. If the school does not take appropriate action, you should escalate the issue to the school board or the district administration.\n\n3. **Contact the Police**: Since the harassment is severe and involves physical actions, it is important to report this to the police. You can file a complaint with the local police station. Ensure that you have all the necessary documentation and evidence ready.\n\n4. **Seek Legal Advice**: Given the severity of the situation, consulting with a legal professional who specializes in child protection and harassment cases might be beneficial. They can provide you with legal advice and help you understand your rights and options.\n\n5. **Support Your Daughter**: Ensure your daughter feels supported and safe. This might involve changing her school environment if possible. You can also seek counseling or support from a child psychologist or counselor who specializes in dealing with such traumatic experiences.\n\n6. **Document Your Daughter\u2019s Concerns**: Keep a record of your daughter\u2019s concerns and any incidents that occur. This can be used as evidence in any legal proceedings.\n\n7. **Contact the School\u2019s Anti-Bullying Committee**: If the school has an Anti-Bullying Committee, inform them of the situation. They should be able to take appropriate action to protect your daughter.\n\n8. **Seek Support from Community Groups**: Sometimes, community groups or NGOs that deal with child protection issues can provide additional support and guidance.\n\n9. **Document the Chain Incident**: If the teachers took your daughter's gold chain without her consent, document this incident as well. This can be used as evidence in any legal proceedings.\n\n10. **Consider Moving to a Different School**: If the situation does not improve, and your daughter's safety is at risk, consider moving her to a different school. Ensure that the new school has a strong anti-bullying policy and a safe environment.\n\nGiven the severity of the situation, it is crucial to take immediate and decisive action. Your daughter's well-being is paramount, and it is important to ensure that she is protected from further harm.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1658,
+  "eval_count": 525,
+  "answer_char_count": 2809,
+  "generation_time_seconds": 80.915,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2307__chunk_00004",
+      "source_filename": "doc_2307.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.288952,
+      "question_id": "ts2_q_024"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2307__chunk_00001",
+      "source_filename": "doc_2307.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.314761,
+      "question_id": "ts2_q_024"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_2307__chunk_00003",
+      "source_filename": "doc_2307.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.319289,
+      "question_id": "ts2_q_024"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_7073__chunk_00012",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 12,
+      "distance": 0.331677,
+      "question_id": "ts2_q_024"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4011__chunk_00024",
+      "source_filename": "doc_4011.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 24,
+      "distance": 0.334603,
+      "question_id": "ts2_q_024"
+    }
+  ]
+}

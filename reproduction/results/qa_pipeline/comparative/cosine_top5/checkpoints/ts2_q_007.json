@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_007",
+  "question": "My Ex-girlfriend Has Made A False Complaint Against Me That I Blackmailed The Girl And Took Private Pictures From Her...while I Didn't Blackmail The Girl...i Don't Have Any Evidence In My Defense Nor Has The Girl Given Any Evidence To The Police That I Blackmailed Her...still The Police Registered A Case Against Me...can Cyber Cell Police Recover Whatsapp Chats Of 4 Years Ago...to Prove My Innocence...the Girl Has Made Many Boyfriends And Has Also Shared Her Private Photos With Them...can I Take Any Legal Action Against The Girl",
+  "answer": "Your situation is complex and involves several legal and procedural aspects. Here are some key points to consider:\n\n1. **False Complaint**: If your ex-girlfriend has made a false complaint against you, you can file a complaint against her for making a false complaint under Section 156(3) of the Code of Criminal Procedure (CrPC). This section allows you to file a complaint against anyone who makes a false complaint against you.\n\n2. **Evidence**: Without any evidence of blackmail or taking private pictures, it will be challenging to prove your innocence. However, you can still present your side of the story and any evidence you have, such as WhatsApp chats, to support your claim.\n\n3. **WhatsApp Chats**: WhatsApp chats can be recovered, but it depends on the date and the state of the chats. WhatsApp chats older than 90 days are generally not recoverable. For chats older than 90 days, you may need to rely on other forms of evidence such as emails, text messages, or other communications.\n\n4. **Legal Action Against Your Ex-Girlfriend**: You can consider filing a defamation case against your ex-girlfriend if she has made false statements about you. Defamation cases can be filed under Section 499 of the Indian Penal Code (IPC) or Section 200 of the Evidence Act.\n\n5. **Other Legal Actions**: You can also consider filing a case under Section 313 of the CrPC, which allows you to file a case against anyone who has made a false complaint against you.\n\n6. **Consult a Lawyer**: Given the complexity of your situation, it is advisable to consult a lawyer who can provide you with a detailed legal strategy and help you navigate the legal process.\n\n7. **Witnesses and Evidence**: It might be helpful to gather more witnesses who can corroborate your story. Additionally, any evidence that supports your innocence, such as emails, text messages, or other communications, should be collected and preserved.\n\nIn summary, you can file a complaint against your ex-girlfriend for making a false complaint, and you can also consider filing defamation cases and other legal actions. However, without any evidence of blackmail or taking private pictures, it will be challenging to prove your innocence.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1829,
+  "eval_count": 457,
+  "answer_char_count": 2201,
+  "generation_time_seconds": 79.779,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4995__chunk_00014",
+      "source_filename": "doc_4995.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 14,
+      "distance": 0.286566,
+      "question_id": "ts2_q_007"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2183__chunk_00013",
+      "source_filename": "doc_2183.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.291197,
+      "question_id": "ts2_q_007"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_4269__chunk_00057",
+      "source_filename": "doc_4269.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 57,
+      "distance": 0.294334,
+      "question_id": "ts2_q_007"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_536__chunk_00057",
+      "source_filename": "doc_536.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 57,
+      "distance": 0.294334,
+      "question_id": "ts2_q_007"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_2183__chunk_00009",
+      "source_filename": "doc_2183.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.297136,
+      "question_id": "ts2_q_007"
+    }
+  ]
+}

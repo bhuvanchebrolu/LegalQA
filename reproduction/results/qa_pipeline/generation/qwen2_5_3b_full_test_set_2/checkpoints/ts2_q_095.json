@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_095",
+  "question": "Sir We Got The From Additional Metropolitan Court In Dvc Case In That Order She Did Not Prove Any Thing Regarding What She Put Allegations So We Now Can Use That Order In 498a Case To Prove Our Innocent",
+  "answer": "The context you've provided seems to be from a specific case involving a de facto complainant and the appellant in a criminal case under the N.D.P.S. Act. The de facto complainant made allegations against the appellant, claiming that he had charged exorbitant fees and withdrawn from the case. The appellant denied these allegations, stating that appropriate fees were charged for professional services rendered.\n\nThe question you've asked is about using a previous order from the Additional Metropolitan Court in a different case (498a case) to prove the appellant's innocence. This is not a valid approach. \n\nIn a criminal case, evidence must be relevant and admissible in the context of the specific case being tried. The fact that a de facto complainant made allegations in one case does not automatically make their evidence admissible in a different case, especially if the allegations are not supported by the evidence or contradicted by the complainant's own statements in previous proceedings.\n\nTo prove innocence in a 498a case, the appellant would need to present evidence that directly contradicts the allegations made by the de facto complainant. This could include proving that the fees were reasonable, that the appellant did not withdraw from the case, and that the de facto complainant's statements are unreliable due to inconsistencies or lack of evidence.\n\nIn summary, the previous order from the Additional Metropolitan Court would not be a valid basis to prove the appellant's innocence in the 498a case. The appellant would need to present new, relevant, and admissible evidence to support their claim of innocence.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 707,
+  "eval_count": 317,
+  "answer_char_count": 1637,
+  "generation_time_seconds": 52.642,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1503__chunk_00001",
+      "source_filename": "doc_1503.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.270694,
+      "question_id": "ts2_q_095"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1848__chunk_00028",
+      "source_filename": "doc_1848.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 28,
+      "distance": 0.27696,
+      "question_id": "ts2_q_095"
+    }
+  ]
+}

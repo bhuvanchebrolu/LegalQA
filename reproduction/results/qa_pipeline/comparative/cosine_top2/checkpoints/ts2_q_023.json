@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_023",
+  "question": "Due To On Going Daily Fight Between Us ( Husband And Wife) , When Ever I Try To Take Tuition For My 9 Yr Old Kid My Wife Purposely Fight And Not Allow Him To Study, Is There Any Legal Action I Can Take , Which Can Make Her Realize, ( According To Her She Says Mera Beta Nahi Padega Chalega )",
+  "answer": "The situation you're describing involves significant emotional and legal challenges. Here are some steps you can consider to address the issue of your child's education and the ongoing conflict with your wife:\n\n### Legal Action:\n1. **Child Custody and Visitation Rights:**\n   - **Court Intervention:** Given the ongoing conflict and the need for your child to continue his education, you might consider seeking a court order that mandates your wife to allow your child to attend tuition classes. This can be done by filing a petition for modification of the existing custody and visitation order.\n   - **Court Orders:** The court can issue an order requiring your wife to allow your child to attend tuition classes and to ensure that your child's education is not disrupted.\n\n2. **Parental Responsibility:**\n   - **Parental Responsibility Orders:** You can seek a court order that holds your wife responsible for ensuring your child's education. This can be done by filing a petition for modification of the existing parental responsibility order.\n   - **Legal Representation:** It might be beneficial to have legal representation to ensure that your rights are fully protected and enforced.\n\n3. **Child Support and Maintenance:**\n   - **Child Support:** Ensure that your wife is paying the agreed-upon child support. If she is not, you can seek enforcement of the child support order.\n   - **Additional Support:** You can also seek additional support for your child's education, which can be included in the child support order.\n\n### Practical Steps:\n1. **Documentation:**\n   - **Keep Records:** Maintain a record of all instances where your wife has prevented your child from attending tuition classes. This documentation can be crucial in any legal proceedings.\n   - **School Records:** Keep records of your child's attendance and any missed classes due to your wife's actions.\n\n2. **Communication:**\n   - **Mediation:** Consider mediation to try and resolve the conflict amicably. Mediation can help in finding a compromise that respects your child's education and your wife's rights.\n   - **Communication with Wife:** Engage in open and honest communication with your wife to understand her perspective and to find a mutually acceptable solution.\n\n### Emotional Support:\n1. **Support System:**\n   - **Support Network:** Build a support network of family, friends, and professionals who can provide emotional support and guidance.\n   - **Therapy:** Consider seeking therapy for yourself to help manage the stress and emotional strain.\n\n### Conclusion:\nWhile legal action can be a strong tool to ensure your child's education, it is also important to explore other avenues such as mediation and support systems. The court can provide the necessary orders to enforce your rights, but it is also important to find a way to maintain a peaceful co-parenting relationship where possible.\n\nIf you need further assistance or specific legal advice, it is recommended to consult with a legal professional who can provide tailored guidance based on your specific circumstances.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 827,
+  "eval_count": 588,
+  "answer_char_count": 3070,
+  "generation_time_seconds": 113.219,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_610__chunk_00025",
+      "source_filename": "doc_610.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 25,
+      "distance": 0.279647,
+      "question_id": "ts2_q_023"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6399__chunk_00002",
+      "source_filename": "doc_6399.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.285258,
+      "question_id": "ts2_q_023"
+    }
+  ]
+}

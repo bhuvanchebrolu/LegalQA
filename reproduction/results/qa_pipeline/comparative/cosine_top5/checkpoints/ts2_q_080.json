@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_080",
+  "question": "If I Get A 41a Notice From A State In North State, And I Stay In Extreme South State For Some Medical Reason I Can't Travel, Can I Approach Nearby Police Station?",
+  "answer": "No, you cannot approach a nearby police station. The notice of appearance under Section 41A of the Code of Criminal Procedure (CrPC) is directed to the police officer specified in the notice. If you are unable to comply with the terms of the notice due to a medical reason, you should inform the police officer who issued the notice. They will need to consider your situation and may have the authority to modify the terms of the notice or provide an extension if you are unable to comply due to a valid reason. However, you should not attempt to evade the notice by changing the place where you are supposed to appear.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1518,
+  "eval_count": 127,
+  "answer_char_count": 619,
+  "generation_time_seconds": 45.217,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6969__chunk_00001",
+      "source_filename": "doc_6969.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 1,
+      "distance": 0.336339,
+      "question_id": "ts2_q_080"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1664__chunk_00010",
+      "source_filename": "doc_1664.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 10,
+      "distance": 0.337834,
+      "question_id": "ts2_q_080"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_6472__chunk_00099",
+      "source_filename": "doc_6472.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 99,
+      "distance": 0.346301,
+      "question_id": "ts2_q_080"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_785__chunk_00090",
+      "source_filename": "doc_785.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 90,
+      "distance": 0.358056,
+      "question_id": "ts2_q_080"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_7211__chunk_00004",
+      "source_filename": "doc_7211.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 4,
+      "distance": 0.35962,
+      "question_id": "ts2_q_080"
+    }
+  ]
+}

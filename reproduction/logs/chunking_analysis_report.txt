@@ -1,0 +1,205 @@
+==================================================================================================
+AILQA REPRODUCTION — TASK 4 PARTS 3–6: CHUNKING & TOKEN TRUNCATION ANALYSIS
+==================================================================================================
+Timestamp (local)        : 2026-12-01 14:46:23
+Tokenizer model          : mixedbread-ai/mxbai-embed-large-v1 (local cache: D:\ML\huggingface\hub)
+Embedding max_seq_length : 512 tokens (including [CLS] and [SEP])
+Sample size              : 45 documents (7,521,249 chars total)
+Analysis runtime         : 212.21 s
+
+--------------------------------------------------------------------------------------------------
+1. STRATIFIED REPRESENTATIVE SAMPLE SUMMARY
+--------------------------------------------------------------------------------------------------
+  Indian Statute / Act         : 15 docs | min=  9,421 | median= 76,766 | max=  897,112 chars | sum=2,449,004 chars
+  Supreme Court Judgment       : 15 docs | min=    504 | median= 20,798 | max=2,207,983 chars | sum=4,889,997 chars
+  Legal Article                : 15 docs | min=    248 | median=  7,866 | max=   65,709 chars | sum=  182,248 chars
+
+--------------------------------------------------------------------------------------------------
+2. ORIGINAL CHUNKING CONFIGURATIONS RECOVERED FROM REPOSITORY NOTEBOOKS
+--------------------------------------------------------------------------------------------------
+  [Configuration A — Embedding Notebook: Codes/Codes/create_legal_embedding.ipynb, Cell 9]
+    Code      : CharacterTextSplitter(chunk_size=5000, chunk_overlap=150)
+    Separator : Default '\n\n' (omitted in call)
+    Pipeline  : Mixedbread mxbai-embed-large-v1 + ChromaDB (Test Set 2 RAG pipeline)
+    Findings  : (1) All 7,221 files in Dataset_For_Context contain ZERO newlines (single-line
+                    preprocessed via Helper Functions/document_preprocessing.ipynb).
+                (2) Consequently, LangChain's CharacterTextSplitter with default sep='\n\n'
+                    produces 1 unsplit chunk per document on Dataset_For_Context.
+                (3) Cell 11 of the same notebook also contains unchunked Chroma.from_documents
+                    (documents=doc_texts, ...); neither Cell 9 nor Cell 11 has a saved execution
+                    count. Meanwhile, Output_For_Test_Set_2/openai_output_with_mxbai.csv stores
+                    retrieved contexts starting with 'Summary: ...' (2 chunks totaling up to
+                    34,022 chars, median 7,545 chars), indicating the authors' Test Set 2 DB
+                    indexed summarized documents not present in Dataset_For_Context and/or
+                    chunks exceeding 5,000 chars.
+
+  [Configuration B — QA Notebook: Codes/legal_question_answering.ipynb, Cell 4]
+    Code      : CharacterTextSplitter(separator='.', chunk_size=1000, chunk_overlap=250)
+    Separator : Explicit '.' (necessary because preprocessed files have no newlines)
+    Pipeline  : OpenAI text-embedding-ada-002 + ChromaDB + text-davinci-003 (Test Set 1)
+    Note      : Other notebooks vary: question_answering_trial_opensource_instructor_embedding
+                uses CharacterTextSplitter(chunk_size=1000, chunk_overlap=250) without sep='.';
+                bm25_retrieval uses fixed 1,000-char slicing; Aalap uses chunk_size=10000/150.
+
+--------------------------------------------------------------------------------------------------
+3. OVERALL EXPERIMENTAL COMPARISON (45 REPRESENTATIVE DOCUMENTS)
+--------------------------------------------------------------------------------------------------
+Configuration   |  Chunks | Chk/Doc |  AvgChr |  AvgTok | MedTok |  MaxTok |   >512 |  %>512 | Trunc%
+-----------------------------------------------------------------------------------------------------
+Orig A (Exact)  |      45 |     1.0 | 167138.9 | 36551.8 | 4636.0 | 458,024 |     43 | 95.56% | 98.65%
+Orig A (Eff.)   |   1,603 |    35.6 |  4742.2 |  1040.2 | 1033.0 |   2,442 |  1,586 | 98.94% | 51.04%
+Orig B (Exact)  |   9,918 |   220.4 |   883.0 |   195.8 |  193.0 |     894 |     21 |  0.21% |  0.16%
+Exp C (2000)    |   4,409 |    98.0 |  1787.9 |   394.0 |  396.0 |     958 |    176 |  3.99% |  0.60%
+Exp D (1500)    |   5,996 |   133.2 |  1300.3 |   287.3 |  292.0 |     732 |     22 |  0.37% |  0.11%
+
+Detailed per-configuration metrics:
+
+  [Original A — Exact Default (sep='\n\n')]
+    Splitter                       : CharacterTextSplitter(separator='\n\n', chunk_size=5000, chunk_overlap=150)
+    Total chunks generated         : 45
+    Chunks per document            : mean=1.00 | median=1.0 | max=1
+    Characters per chunk           : mean=167,138.9 | median=20,798.0 | max=2,207,983
+    Tokens per chunk (mxbai)       : mean=36,551.8 | median=4,636.0 | p95=198,779.0 | max=458,024
+    Observed chars / token ratio   : 4.57
+    Chunks exceeding 512 tokens    : 43 / 45 (95.56%)
+    Estimated content truncated    : 98.65% of all chunk tokens (1,622,593 / 1,644,830 tokens)
+    Mean per-chunk truncation rate : 79.01% (all chunks) | 82.69% (among truncated chunks)
+
+  [Original A — Effective Split (5000/150)]
+    Splitter                       : RecursiveCharacterTextSplitter(chunk_size=5000, chunk_overlap=150)
+    Total chunks generated         : 1,603
+    Chunks per document            : mean=35.62 | median=5.0 | max=462
+    Characters per chunk           : mean=4,742.2 | median=4,892.0 | max=5,000
+    Tokens per chunk (mxbai)       : mean=1,040.2 | median=1,033.0 | p95=1,253.8 | max=2,442
+    Observed chars / token ratio   : 4.56
+    Chunks exceeding 512 tokens    : 1,586 / 1,603 (98.94%)
+    Estimated content truncated    : 51.04% of all chunk tokens (851,036 / 1,667,443 tokens)
+    Mean per-chunk truncation rate : 49.93% (all chunks) | 50.47% (among truncated chunks)
+
+  [Original B — Exact QA (sep='.', 1000/250)]
+    Splitter                       : CharacterTextSplitter(separator='.', chunk_size=1000, chunk_overlap=250)
+    Total chunks generated         : 9,918
+    Chunks per document            : mean=220.40 | median=29.0 | max=2,919
+    Characters per chunk           : mean=883.0 | median=914.5 | max=3,940
+    Tokens per chunk (mxbai)       : mean=195.8 | median=193.0 | p95=266.0 | max=894
+    Observed chars / token ratio   : 4.51
+    Chunks exceeding 512 tokens    : 21 / 9,918 (0.21%)
+    Estimated content truncated    : 0.16% of all chunk tokens (3,022 / 1,942,342 tokens)
+    Mean per-chunk truncation rate : 0.04% (all chunks) | 20.10% (among truncated chunks)
+
+  [Experimental C — 2000/200 (Sentence-Aware)]
+    Splitter                       : RecursiveCharacterTextSplitter(chunk_size=2000, chunk_overlap=200)
+    Total chunks generated         : 4,409
+    Chunks per document            : mean=97.98 | median=12.0 | max=1,262
+    Characters per chunk           : mean=1,787.9 | median=1,889.0 | max=2,000
+    Tokens per chunk (mxbai)       : mean=394.0 | median=396.0 | p95=501.0 | max=958
+    Observed chars / token ratio   : 4.54
+    Chunks exceeding 512 tokens    : 176 / 4,409 (3.99%)
+    Estimated content truncated    : 0.60% of all chunk tokens (10,446 / 1,737,241 tokens)
+    Mean per-chunk truncation rate : 0.37% (all chunks) | 9.17% (among truncated chunks)
+
+  [Experimental D — 1500/150 (Sentence-Aware)]
+    Splitter                       : RecursiveCharacterTextSplitter(chunk_size=1500, chunk_overlap=150)
+    Total chunks generated         : 5,996
+    Chunks per document            : mean=133.24 | median=16.0 | max=1,707
+    Characters per chunk           : mean=1,300.3 | median=1,388.0 | max=1,500
+    Tokens per chunk (mxbai)       : mean=287.3 | median=292.0 | p95=378.0 | max=732
+    Observed chars / token ratio   : 4.53
+    Chunks exceeding 512 tokens    : 22 / 5,996 (0.37%)
+    Estimated content truncated    : 0.11% of all chunk tokens (1,853 / 1,722,366 tokens)
+    Mean per-chunk truncation rate : 0.05% (all chunks) | 13.11% (among truncated chunks)
+
+--------------------------------------------------------------------------------------------------
+4. BREAKDOWN BY DOCUMENT CATEGORY (STATUTES vs. SUPREME COURT JUDGMENTS vs. LEGAL ARTICLES)
+--------------------------------------------------------------------------------------------------
+
+  Category: Indian Statute / Act
+  Configuration   |  Chunks | Chk/Doc |  AvgTok | MedTok |  MaxTok |  %>512 | Trunc%
+  ----------------------------------------------------------------------------------
+  Orig A (Exact)  |      15 |     1.0 | 37819.9 | 17581.0 | 203,805 | 100.00% | 98.65%
+  Orig A (Eff.)   |     529 |    35.3 |  1089.6 | 1091.0 |   2,442 | 99.62% | 53.07%
+  Orig B (Exact)  |   3,179 |   211.9 |   204.8 |  204.0 |     840 |  0.50% |  0.38%
+  Exp C (2000)    |   1,510 |   100.7 |   396.0 |  414.0 |     958 |  4.70% |  0.91%
+  Exp D (1500)    |   2,091 |   139.4 |   284.7 |  299.0 |     732 |  0.57% |  0.23%
+
+  Category: Supreme Court Judgment
+  Configuration   |  Chunks | Chk/Doc |  AvgTok | MedTok |  MaxTok |  %>512 | Trunc%
+  ----------------------------------------------------------------------------------
+  Orig A (Exact)  |      15 |     1.0 | 69393.5 | 4636.0 | 458,024 | 93.33% | 99.30%
+  Orig A (Eff.)   |   1,028 |    68.5 |  1025.3 | 1014.0 |   1,643 | 99.22% | 50.22%
+  Orig B (Exact)  |   6,494 |   432.9 |   192.1 |  190.0 |     894 |  0.08% |  0.05%
+  Exp C (2000)    |   2,790 |   186.0 |   394.5 |  393.0 |     753 |  3.76% |  0.45%
+  Exp D (1500)    |   3,761 |   250.7 |   289.5 |  290.0 |     621 |  0.27% |  0.04%
+
+  Category: Legal Article
+  Configuration   |  Chunks | Chk/Doc |  AvgTok | MedTok |  MaxTok |  %>512 | Trunc%
+  ----------------------------------------------------------------------------------
+  Orig A (Exact)  |      15 |     1.0 |  2442.0 | 1780.0 |  12,973 | 93.33% | 80.29%
+  Orig A (Eff.)   |      46 |     3.1 |   806.3 |  933.5 |   1,105 | 84.78% | 42.74%
+  Orig B (Exact)  |     245 |    16.3 |   177.9 |  180.0 |     347 |  0.00% |  0.00%
+  Exp C (2000)    |     109 |     7.3 |   354.8 |  372.0 |     470 |  0.00% |  0.00%
+  Exp D (1500)    |     144 |     9.6 |   264.9 |  275.0 |     440 |  0.00% |  0.00%
+
+--------------------------------------------------------------------------------------------------
+5. SPOTLIGHT ON LONG STATUTES & LANDMARK SUPREME COURT JUDGMENTS
+--------------------------------------------------------------------------------------------------
+
+  doc_6472.txt — Code of Criminal Procedure, 1973 (CrPC) (897,112 chars)
+    Orig A (Exact)  : chunks=    1 | avg_tok=203805.0 | max_tok=203,805 | >512=100.00% | trunc= 99.75%
+    Orig A (Eff.)   : chunks=  192 | avg_tok=  1077.8 | max_tok=  1,324 | >512=100.00% | trunc= 52.49%
+    Orig B (Exact)  : chunks=1,177 | avg_tok=   197.1 | max_tok=    615 | >512=  0.08% | trunc=  0.04%
+    Exp C (2000)    : chunks=  549 | avg_tok=   392.1 | max_tok=    579 | >512=  2.55% | trunc=  0.15%
+    Exp D (1500)    : chunks=  760 | avg_tok=   281.6 | max_tok=    446 | >512=  0.00% | trunc=  0.00%
+
+  doc_3134.txt — Indian Penal Code (IPC) (480,181 chars)
+    Orig A (Exact)  : chunks=    1 | avg_tok=112903.0 | max_tok=112,903 | >512=100.00% | trunc= 99.55%
+    Orig A (Eff.)   : chunks=  101 | avg_tok=  1134.4 | max_tok=  1,402 | >512=100.00% | trunc= 54.87%
+    Orig B (Exact)  : chunks=  651 | avg_tok=   206.7 | max_tok=    447 | >512=  0.00% | trunc=  0.00%
+    Exp C (2000)    : chunks=  282 | avg_tok=   421.6 | max_tok=    616 | >512=  7.09% | trunc=  0.50%
+    Exp D (1500)    : chunks=  391 | avg_tok=   302.9 | max_tok=    480 | >512=  0.00% | trunc=  0.00%
+
+  doc_1032.txt — Indian Evidence Act, 1872 (179,096 chars)
+    Orig A (Exact)  : chunks=    1 | avg_tok= 41369.0 | max_tok= 41,369 | >512=100.00% | trunc= 98.76%
+    Orig A (Eff.)   : chunks=   38 | avg_tok=  1107.8 | max_tok=  1,333 | >512=100.00% | trunc= 53.78%
+    Orig B (Exact)  : chunks=  235 | avg_tok=   209.8 | max_tok=    498 | >512=  0.00% | trunc=  0.00%
+    Exp C (2000)    : chunks=  104 | avg_tok=   422.3 | max_tok=    583 | >512=  2.88% | trunc=  0.35%
+    Exp D (1500)    : chunks=  142 | avg_tok=   309.4 | max_tok=    509 | >512=  0.00% | trunc=  0.00%
+
+  doc_6263.txt — Justice K.S. Puttaswamy v. UOI (2018) (2,207,983 chars)
+    Orig A (Exact)  : chunks=    1 | avg_tok=458024.0 | max_tok=458,024 | >512=100.00% | trunc= 99.89%
+    Orig A (Eff.)   : chunks=  462 | avg_tok=  1004.3 | max_tok=  1,473 | >512= 99.78% | trunc= 49.05%
+    Orig B (Exact)  : chunks=2,919 | avg_tok=   187.8 | max_tok=    894 | >512=  0.10% | trunc=  0.10%
+    Exp C (2000)    : chunks=1,262 | avg_tok=   383.8 | max_tok=    719 | >512=  0.79% | trunc=  0.14%
+    Exp D (1500)    : chunks=1,707 | avg_tok=   281.0 | max_tok=    602 | >512=  0.18% | trunc=  0.03%
+
+  doc_5640.txt — Yakub Abdul Razak Memon v. State of Maharashtra (912,667 chars)
+    Orig A (Exact)  : chunks=    1 | avg_tok=215900.0 | max_tok=215,900 | >512=100.00% | trunc= 99.76%
+    Orig A (Eff.)   : chunks=  190 | avg_tok=  1151.1 | max_tok=  1,643 | >512=100.00% | trunc= 55.52%
+    Orig B (Exact)  : chunks=1,217 | avg_tok=   215.9 | max_tok=    538 | >512=  0.08% | trunc=  0.01%
+    Exp C (2000)    : chunks=  517 | avg_tok=   442.2 | max_tok=    753 | >512= 14.89% | trunc=  1.42%
+    Exp D (1500)    : chunks=  693 | avg_tok=   326.7 | max_tok=    566 | >512=  0.43% | trunc=  0.05%
+
+  doc_7047.txt — Longest Legal Article (Business Crime 2021) (65,709 chars)
+    Orig A (Exact)  : chunks=    1 | avg_tok= 12973.0 | max_tok= 12,973 | >512=100.00% | trunc= 96.05%
+    Orig A (Eff.)   : chunks=   14 | avg_tok=   935.9 | max_tok=  1,105 | >512=100.00% | trunc= 45.29%
+    Orig B (Exact)  : chunks=   87 | avg_tok=   178.1 | max_tok=    234 | >512=  0.00% | trunc=  0.00%
+    Exp C (2000)    : chunks=   37 | avg_tok=   368.0 | max_tok=    444 | >512=  0.00% | trunc=  0.00%
+    Exp D (1500)    : chunks=   50 | avg_tok=   270.6 | max_tok=    332 | >512=  0.00% | trunc=  0.00%
+
+--------------------------------------------------------------------------------------------------
+6. FULL-CORPUS SCALE PROJECTIONS (7,221 DOCUMENTS, ~160.65 MB)
+--------------------------------------------------------------------------------------------------
+  Note: Projections extrapolate chunk density from the 168.46 MB full corpus and Task 3
+        float32 CPU timings (~1.4s for ~100-tok chunks, ~3.4-4.7s for 512-tok chunks).
+
+  Configuration   | Est. Chunks | Raw Vec MB | Est. Disk MB | Est. CPU Hours
+  --------------------------------------------------------------------------
+  Orig A (Exact)  |       7,221 |       28.2 |        231.2 |          8.8 h
+  Orig A (Eff.)   |      35,903 |      140.2 |        511.3 |         43.9 h
+  Orig B (Exact)  |     222,137 |      867.7 |       2330.0 |        134.3 h
+  Exp C (2000)    |      98,750 |      385.7 |       1125.0 |         97.9 h
+  Exp D (1500)    |     134,295 |      524.6 |       1472.1 |        105.2 h
+
+==================================================================================================
+END OF CHUNKING & TRUNCATION ANALYSIS REPORT
+==================================================================================================

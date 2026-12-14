@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_041",
+  "question": "If A Married Man Working In Central Govt. Job In The Name Of Love And Relation Do Home Sex With A Man And Ghost Him After Some Time. Then What To Do?",
+  "answer": "The scenario you've described involves serious legal and ethical issues. The behavior you're describing is not only morally reprehensible but also illegal. Here are some key points to consider:\n\n1. **Legal Framework**: In India, Section 377 of the Indian Penal Code (IPC) criminalizes \"unnatural offenses,\" which includes sexual acts between consenting adults. However, the Supreme Court of India has declared Section 377 unconstitutional, decriminalizing homosexuality. Despite this, the underlying issues of consent, coercion, and the impact on the victim's mental health remain significant.\n\n2. **Mental Health**: The impact on your mental health is severe. You have experienced emotional and psychological distress, which is a serious issue that should be addressed by seeking professional help. Counseling and therapy can be very beneficial in such situations.\n\n3. **Legal Action**: If you decide to take legal action, you should consult with a lawyer who specializes in family law and personal injury law. You can file a complaint with the police, and if there is sufficient evidence, you can also file a case in the civil court. It is important to gather all the evidence, including witness statements, medical reports, and any communications that support your case.\n\n4. **Support System**: It is crucial to have a support system. This can include friends, family, or support groups that understand your situation. Sometimes, speaking to a counselor or therapist can provide you with the necessary support to navigate through this difficult time.\n\n5. **Legal Protection**: If you decide to proceed with legal action, you might also consider seeking legal protection, such as a restraining order, to prevent further harassment or abuse.\n\n6. **Legal Advice**: Consulting with a lawyer who specializes in family law and personal injury law is highly recommended. They can provide you with legal advice tailored to your specific situation and help you navigate the legal process effectively.\n\nGiven the severity of the situation, it is important to seek professional help and support. Your mental health is paramount, and taking steps to protect yourself legally is also crucial.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 743,
+  "eval_count": 413,
+  "answer_char_count": 2182,
+  "generation_time_seconds": 92.399,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4571__chunk_00172",
+      "source_filename": "doc_4571.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 172,
+      "distance": 0.338483,
+      "question_id": "ts2_q_041"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5182__chunk_00004",
+      "source_filename": "doc_5182.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.34801,
+      "question_id": "ts2_q_041"
+    }
+  ]
+}

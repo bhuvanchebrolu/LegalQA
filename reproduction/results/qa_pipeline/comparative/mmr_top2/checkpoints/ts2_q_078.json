@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_078",
+  "question": "I Am Getting An Message N Call Fro Repaying Fraud Loans App",
+  "answer": "Based on the context provided, it sounds like you are dealing with a scam involving a fraudulent loan or vehicle financing scheme. The scammer is attempting to extort money from you by threatening to forfeit the initial application fee if you do not pay the \"installments.\" This is a common tactic used by scammers to keep victims in a state of fear and confusion, making it difficult for them to take action.\n\nHere are some steps you can take:\n\n1. **Do Not Pay**: Do not respond to any further calls or messages from the scammer. Paying the \"installments\" will only confirm to the scammer that you are still in contact and will continue to be a target.\n\n2. **Document Everything**: Keep all communications, including emails, messages, and any documents you have received, as evidence. This can be crucial for any future legal action.\n\n3. **Report the Scam**: Report the scam to the relevant authorities, such as the local police and the National Fraud Information Centre (NFIC). You can also report it to the Reserve Bank of India (RBI) if you suspect that your bank account details were used fraudulently.\n\n4. **Contact Your Bank**: If you have provided your bank account details to the scammer, contact your bank immediately to inform them of the situation. They may be able to help you recover your funds or take other steps to secure your account.\n\n5. **Seek Legal Advice**: Consult with a legal professional who specializes in fraud cases. They can provide guidance on how to proceed legally and may be able to help you take further action against the scammer.\n\n6. **Avoid Further Contact**: Do not engage with the scammer or anyone associated with the scam. This includes not responding to calls, emails, or messages from them.\n\nRemember, scammers often use fear and intimidation to get victims to pay. It's important to stay calm and take a proactive approach to protect yourself and your financial information.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 711,
+  "eval_count": 397,
+  "answer_char_count": 1919,
+  "generation_time_seconds": 58.976,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7091__chunk_00004",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 4,
+      "distance": 0.327082,
+      "question_id": "ts2_q_078"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4077__chunk_00006",
+      "source_filename": "doc_4077.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.335806,
+      "question_id": "ts2_q_078"
+    }
+  ]
+}

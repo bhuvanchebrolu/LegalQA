@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_069",
+  "question": "I Hacked A Friend's Instagram As A Prank To Show Him Later. But He Is Taking It Too Seriously. If He Presses Charges, What Are My Options?",
+  "answer": "If your friend presses charges for hacking his Instagram account as a prank, you have several options to consider:\n\n1. **Negotiate a Settlement**: You could try to negotiate a settlement with your friend. This might involve apologizing sincerely and agreeing to compensate him for any inconvenience or distress caused by your actions. It's important to be sincere and understanding in your apology.\n\n2. **Seek Legal Advice**: Consulting with a legal professional can provide you with a clearer understanding of your legal options and the potential consequences of pressing charges. They can also help you understand the legal implications of your actions and provide guidance on how to proceed.\n\n3. **Offer to Apologize Publicly**: If you feel comfortable, you could offer to apologize publicly to your friend and the community. This might help to mitigate any negative impact and show your friend that you are taking the situation seriously.\n\n4. **Consider the Severity of the Charge**: The charge of hacking is a serious one, and it could result in legal consequences. However, if you can demonstrate that it was a prank and not a serious offense, you might be able to avoid formal charges. \n\n5. **Seek Mediation**: Sometimes, mediation can help resolve disputes amicably. A neutral third party can facilitate a conversation between you and your friend, helping to find a mutually acceptable solution.\n\n6. **Avoid Further Actions**: Ensure that you do not take any further actions that could escalate the situation, such as posting about the incident or engaging in further communication that might be seen as provocative.\n\nUltimately, the best course of action will depend on the severity of the situation, your relationship with your friend, and the advice of legal counsel. It's important to act responsibly and consider the potential consequences of your actions.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1502,
+  "eval_count": 353,
+  "answer_char_count": 1869,
+  "generation_time_seconds": 72.228,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1119__chunk_00018",
+      "source_filename": "doc_1119.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 18,
+      "distance": 0.377233,
+      "question_id": "ts2_q_069"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_7073__chunk_00011",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 11,
+      "distance": 0.378295,
+      "question_id": "ts2_q_069"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_6472__chunk_00343",
+      "source_filename": "doc_6472.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 343,
+      "distance": 0.385021,
+      "question_id": "ts2_q_069"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_4425__chunk_00023",
+      "source_filename": "doc_4425.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 23,
+      "distance": 0.395899,
+      "question_id": "ts2_q_069"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_7091__chunk_00006",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 6,
+      "distance": 0.396387,
+      "question_id": "ts2_q_069"
+    }
+  ]
+}

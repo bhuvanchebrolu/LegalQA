@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_029",
+  "question": "Due To Some Criminal Charges Police Make Me History Sheeter Criminal. And Juvenile Board Disposed All Cases Under The Juvenile Act . Now I Am Requesting For Character Certificate And Removing My Name In Criminal Records But Police Rejected My Request. Kindly Help How To Get This",
+  "answer": "I understand your concern, but I don't have enough context to provide a specific legal advice or solution. The situation you're describing involves a complex legal process related to juvenile status and criminal records. Here are some general steps you might consider:\n\n1. **Review the Legal Process**: Understand the specific legal process that led to your name being removed from the criminal records by the Juvenile Board. This might involve reviewing the records and any relevant court orders.\n\n2. **Seek Legal Advice**: Consult with a legal professional who specializes in criminal law and juvenile cases. They can provide you with a detailed understanding of your rights and the legal avenues available to you.\n\n3. **File an Appeal or Petition**: If the Juvenile Board's decision was based on insufficient evidence or procedural errors, you might consider filing an appeal or a petition to challenge the decision. This could involve filing a petition with the High Court or the Supreme Court.\n\n4. **Document Your Case**: Keep all relevant documents and communications. This includes any letters from the Juvenile Board, court orders, and any correspondence with the police or legal representatives.\n\n5. **Contact the Police and Legal Authorities**: Sometimes, legal representatives can help navigate the system and advocate for your case. They can also provide guidance on what documentation you need to gather and how to present your case.\n\n6. **Consider Mediation**: In some cases, mediation can be a helpful process to resolve disputes and reach a mutually acceptable outcome.\n\nGiven the complexity of your situation, it's important to seek professional legal advice to understand your specific rights and the best course of action.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 735,
+  "eval_count": 321,
+  "answer_char_count": 1741,
+  "generation_time_seconds": 68.061,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1336__chunk_00001",
+      "source_filename": "doc_1336.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.296247,
+      "question_id": "ts2_q_029"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1506__chunk_00001",
+      "source_filename": "doc_1506.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.307405,
+      "question_id": "ts2_q_029"
+    }
+  ]
+}

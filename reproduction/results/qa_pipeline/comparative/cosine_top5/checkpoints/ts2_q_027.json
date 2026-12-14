@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_027",
+  "question": "I Had Confess My Crime In Juvenile Court And Got Punishment Of 1 Year Probation And 20000 Fine...i Want To Know That Can I Join Police Or Other Government Jobs",
+  "answer": "Based on the information provided, you have already been convicted of a crime and have served a term of imprisonment and/or a fine. In India, there are specific laws and guidelines that govern the employment of individuals who have a criminal record, particularly in the public sector such as the police force.\n\nThe Indian Penal Code (IPC) and the Indian Police Act 1861 are the primary laws governing the employment of police officers. Section 161 of the IPC, which you mentioned, deals with the acceptance of gratification, and Section 21 of the IPC defines a public servant. \n\nGiven your situation, you have already served a term of imprisonment and/or a fine. According to the Indian Penal Code, Section 820, which you mentioned, states that a public servant who accepts gratification for doing or forbearing to do any official act or for showing or forbearing to show, in the exercise of his official functions, favour or disfavour to any person, can be punished.\n\nIn terms of joining the police or other government jobs, the Indian Police Act 1861 and the Indian Police Service (IPS) Act 1956 provide guidelines. Generally, individuals who have been convicted of a crime, especially one involving corruption or bribery, are not eligible for employment in the police force or other government jobs. The Act states that a person who has been convicted of an offense involving moral turpitude, including bribery, corruption, or fraud, is not eligible for appointment to the police force.\n\nHowever, the exact eligibility criteria can vary depending on the specific job and the department. For example, the Central Bureau of Investigation (CBI) and other investigative agencies may have different criteria. \n\nGiven your situation, it is advisable to seek legal advice from a lawyer who specializes in employment law and can provide you with a detailed understanding of your eligibility for government jobs. They can also help you understand the specific implications of your conviction and the potential avenues for rehabilitation and reintegration into the workforce.\n\nIn summary, based on the information provided, you are likely not eligible for employment in the police force or other government jobs due to your conviction. However, this can vary depending on the specific job and department, and seeking legal advice is recommended.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1576,
+  "eval_count": 458,
+  "answer_char_count": 2339,
+  "generation_time_seconds": 67.142,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2226__chunk_00165",
+      "source_filename": "doc_2226.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 165,
+      "distance": 0.339716,
+      "question_id": "ts2_q_027"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2259__chunk_00005",
+      "source_filename": "doc_2259.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.341857,
+      "question_id": "ts2_q_027"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_1268__chunk_00016",
+      "source_filename": "doc_1268.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 16,
+      "distance": 0.34797,
+      "question_id": "ts2_q_027"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_4535__chunk_00008",
+      "source_filename": "doc_4535.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.35119,
+      "question_id": "ts2_q_027"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4815__chunk_00010",
+      "source_filename": "doc_4815.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 10,
+      "distance": 0.351874,
+      "question_id": "ts2_q_027"
+    }
+  ]
+}

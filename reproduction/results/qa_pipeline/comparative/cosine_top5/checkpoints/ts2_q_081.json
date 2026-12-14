@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_081",
+  "question": "I Have Filed Fir Via Magistrate. While Submitting Original Documents To Police, They Told To Bring 2 Witnesses Along With Me So They Can Witness Handover Of Documents. Is There Less Hassle And Easier Method To Do It?",
+  "answer": "There isn't a specific legal form or process for bringing witnesses to witness the handover of documents when filing a FIR. However, you can still proceed with the handover of documents as you have filed the FIR, and the witnesses can be brought along for the handover. Here\u2019s a general approach you can take:\n\n1. **Prepare a Letter**: Write a letter to the police station explaining that you have already filed the FIR and that you need to bring the witnesses for the handover of documents. Mention the names of the witnesses and their addresses.\n\n2. **Bring Witnesses**: Bring the witnesses along with you when you go to the police station to hand over the documents. Ensure that they are available and willing to be present for the handover.\n\n3. **Document the Handover**: Take photographs or videos of the handover process, and have the witnesses sign a statement confirming that they witnessed the handover. This can be useful for your records and in case of any disputes.\n\n4. **Submit the Documents**: Submit the documents to the police station as per their instructions. Make sure to keep copies of all documents and records for your records.\n\n5. **Follow Up**: After submitting the documents, follow up with the police station to ensure that they have received the documents and to confirm the date and time for the next hearing or investigation.\n\nWhile this method may not be as formal as having a specific legal form, it ensures that the witnesses are present and can confirm the handover process. If you have any specific concerns or if the police station insists on a formal process, you might need to seek clarification or guidance from them.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1706,
+  "eval_count": 329,
+  "answer_char_count": 1655,
+  "generation_time_seconds": 76.745,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_682__chunk_00013",
+      "source_filename": "doc_682.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.286971,
+      "question_id": "ts2_q_081"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5438__chunk_00015",
+      "source_filename": "doc_5438.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 15,
+      "distance": 0.293158,
+      "question_id": "ts2_q_081"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_6472__chunk_00687",
+      "source_filename": "doc_6472.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 687,
+      "distance": 0.294451,
+      "question_id": "ts2_q_081"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_6816__chunk_00002",
+      "source_filename": "doc_6816.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.295836,
+      "question_id": "ts2_q_081"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_1848__chunk_00063",
+      "source_filename": "doc_1848.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 63,
+      "distance": 0.296806,
+      "question_id": "ts2_q_081"
+    }
+  ]
+}

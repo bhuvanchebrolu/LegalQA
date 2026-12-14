@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_075",
+  "question": "I Have Lost Money In Online Scam Worth 5.9 Lakhs.also I Have Filed Fir By Cybercrime Police.the Amount Which I Was Sent To That Account Was Freezed By Cybercrime.how Do I Get My Amount After Doing All This Process And How Much Time Needed To Release Amount To My Account??",
+  "answer": "Based on the information provided, it seems that your money has been frozen under the Proceeds of Crime Act (POCA) by the CBI Special Court. The Delhi High Court has ruled that the amount in the frozen account can only be confiscated up to the extent of the amount involved in the criminal proceeding. This means that the court will only release the amount that is directly linked to the crime for which the account was frozen.\n\nHere's a general outline of what you can expect to happen next:\n\n1. **Legal Proceedings**: The court will review the case to determine if the entire amount in the frozen account can be confiscated. If the court decides that only a portion of the amount can be confiscated, then that portion will be released to you.\n\n2. **Release of Funds**: Once the court has made its decision, the funds will be released to you. The exact time frame for this process can vary depending on several factors, including the court's schedule, the complexity of the case, and administrative procedures.\n\n3. **Time Frame**: The time needed to release the funds can range from a few weeks to several months. It's important to note that the process can be delayed due to various factors such as the court's workload, the need to gather additional evidence, or other legal challenges.\n\nGiven the complexity of the situation, it would be advisable to consult with a legal expert who specializes in cybercrime and proceeds of crime cases. They can provide more detailed guidance and help navigate the legal process more effectively.\n\nIn summary, you should expect the process to take several weeks to several months, and the exact amount that will be released to you will depend on the court's decision.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 736,
+  "eval_count": 338,
+  "answer_char_count": 1706,
+  "generation_time_seconds": 50.012,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3707__chunk_00002",
+      "source_filename": "doc_3707.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.281678,
+      "question_id": "ts2_q_075"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_7050__chunk_00005",
+      "source_filename": "doc_7050.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 5,
+      "distance": 0.293886,
+      "question_id": "ts2_q_075"
+    }
+  ]
+}

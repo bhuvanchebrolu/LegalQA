@@ -1,0 +1,10 @@
+{
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "checkpoint_dir": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\cosine_top5\\checkpoints",
+  "total_questions": 100,
+  "skipped_valid_checkpoints": 51,
+  "newly_completed": 49,
+  "invalid_checkpoints_regenerated": 0,
+  "failed": 0,
+  "pending": 0
+}

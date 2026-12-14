@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_040",
+  "question": "How To Child Marage Cansilation In Not Supported Child Girl Parents His Demanding Money",
+  "answer": "Based on the context provided, it seems that the parents of the deceased girl are demanding money from the accused individuals, accusing them of continuing to harass and ill-treat their daughter after she had agreed to marry the accused. The parents are also seeking maintenance for their daughter's child, which is a common issue in such cases.\n\nHowever, the question \"How To Child Marage Cansilation In Not Supported Child Girl Parents His Demanding Money\" is not clear. It appears to be asking about how to handle a situation where the parents of a child are demanding money, but it's not clear what the specific context is or what the parents are demanding for.\n\nGiven the context, it seems the parents are demanding money for the maintenance of their daughter's child. If the parents are not supporting the child, they might be seeking maintenance for the child's upkeep and education. \n\nHere are some steps that might be taken in such a situation:\n\n1. **Legal Advice**: The parents should seek legal advice to understand their rights and the legal process for claiming maintenance. They should also understand the legal obligations of the accused individuals.\n\n2. **Documentation**: They should gather all relevant documents, including proof of their daughter's marriage, proof of the child's existence, and any previous orders or agreements regarding the child's upbringing.\n\n3. **Legal Action**: They can file a petition in court seeking maintenance for the child. They should present their case clearly, supported by evidence, and request the court to order the accused to pay maintenance.\n\n4. **Mediation**: Sometimes, mediation can be a more amicable way to resolve such disputes. The parents and the accused can try to reach a mutual agreement through mediation.\n\n5. **Support**: The parents should seek support from family, friends, or community organizations if they are facing financial difficulties or emotional distress.\n\n6. **Legal Representation**: It might be beneficial for the parents to have legal representation to ensure their rights are protected and their claims are handled appropriately.\n\nIf you need more specific legal advice or guidance, it would be best to consult with a legal professional who can provide tailored advice based on the specific details of your case.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1454,
+  "eval_count": 434,
+  "answer_char_count": 2299,
+  "generation_time_seconds": 63.461,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4227__chunk_00001",
+      "source_filename": "doc_4227.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.297936,
+      "question_id": "ts2_q_040"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_610__chunk_00025",
+      "source_filename": "doc_610.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 25,
+      "distance": 0.319925,
+      "question_id": "ts2_q_040"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_1864__chunk_00017",
+      "source_filename": "doc_1864.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 17,
+      "distance": 0.301695,
+      "question_id": "ts2_q_040"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_6018__chunk_00015",
+      "source_filename": "doc_6018.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 15,
+      "distance": 0.337324,
+      "question_id": "ts2_q_040"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_6239__chunk_00012",
+      "source_filename": "doc_6239.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 12,
+      "distance": 0.320583,
+      "question_id": "ts2_q_040"
+    }
+  ]
+}

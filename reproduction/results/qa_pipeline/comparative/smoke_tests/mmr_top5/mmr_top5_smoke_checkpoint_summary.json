@@ -1,0 +1,10 @@
+{
+  "config_fingerprint": "712d287e264970fba34a1ae45663fa8a350eae9f8b775918d739070034693dfa",
+  "checkpoint_dir": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\smoke_tests\\mmr_top5\\checkpoints",
+  "total_questions": 5,
+  "skipped_valid_checkpoints": 0,
+  "newly_completed": 5,
+  "invalid_checkpoints_regenerated": 0,
+  "failed": 0,
+  "pending": 0
+}

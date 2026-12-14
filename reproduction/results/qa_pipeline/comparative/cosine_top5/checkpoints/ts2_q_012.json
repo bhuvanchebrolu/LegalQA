@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_012",
+  "question": "My Ex Girlfriend Tried To Implicate Me In A False Case...for Which I Was Called To The Police Station...i Was Threatened And Asked For My Social Media Account's I'd Password At The Police Station...which I Told The Reason For The Police Rate..after That The Policemen Left After Giving A Warning...now I Have No Relation With My Ex Girlfriend...but When I Gave The Password Of My Social Media Account To The Police, My Ex Girlfriend's Brother Overheard It And Hacked My Password...now I Do Police Complaint In Cyber Cell...and After That What Should Be Done If The Girl Tries To Trap Again In The Same Old Case.. I Have No Contact With My Ex Girlfriend Since One Year Now Girl's Brother Has Hacked Her Social Media Account If I Complain Then Girl Back I Have Any Chance Of Getting False Case...the Old Case Was Settled In The Police Station Last Time, Now If The Girl Complains About The Same Old Case, Can The Police Take Action? Please Give Me Advise What Should I Do So That The Person Who Hacked My Id Is Punished And My Old Pea Doesn't Even Open",
+  "answer": "Based on the information provided, it seems like you have already taken some steps to address the situation, such as reporting the hacking to the Cyber Cell and giving a statement to the police. Here are some steps you can take to ensure that the person who hacked your social media account is held accountable and to prevent your ex-girlfriend from trying to implicate you in a false case again:\n\n1. **Document Everything**: Keep a record of all communications, including screenshots of messages, emails, and any other evidence. This will be crucial if you need to prove that the hacking occurred and that you were not involved in any wrongdoing.\n\n2. **Report to Cyber Crime Cells**: Since you have already reported the hacking to the Cyber Cell, continue to follow up with them. Ensure that they have all the necessary information to investigate the matter thoroughly.\n\n3. **Contact the Cyber Crime Cell**: If you haven't already, contact the Cyber Crime Cell again to inform them of the hacking and to request further action. They may need additional evidence or may want to conduct a more detailed investigation.\n\n4. **Legal Advice**: Consider seeking legal advice. A lawyer can provide you with guidance on how to proceed and what actions you can take to ensure that the hacker is held accountable. They can also help you understand your rights and the legal process.\n\n5. **Avoid Contact with Your Ex-Girlfriend**: Continue to avoid any contact with your ex-girlfriend. If she tries to contact you, inform the police immediately.\n\n6. **Report Any Further Incidents**: If your ex-girlfriend tries to implicate you in a false case again, report it to the police immediately. Make sure to provide them with all the evidence you have collected.\n\n7. **Seek Support**: Consider seeking support from friends, family, or a support group. Dealing with such situations can be emotionally draining, and having support can help you cope better.\n\n8. **Prevent Future Incidents**: To prevent your ex-girlfriend from trying to implicate you in a false case again, you might consider changing your passwords and using stronger security measures for your social media accounts.\n\n9. **Report to the IT Department**: If the hacking was related to your social media account, you might also consider reporting it to the IT department of your social media platform. They may have additional measures to protect your account and prevent future incidents.\n\n10. **Stay Informed**: Keep yourself updated on the progress of the investigation and any developments. This will help you stay proactive and ensure that you are not overlooked in the process.\n\nBy taking these steps, you can ensure that the person who hacked your social media account is held accountable and that your ex-girlfriend is not able to implicate you in a false case again.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1816,
+  "eval_count": 555,
+  "answer_char_count": 2822,
+  "generation_time_seconds": 92.673,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7073__chunk_00010",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 10,
+      "distance": 0.29256,
+      "question_id": "ts2_q_012"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5697__chunk_00043",
+      "source_filename": "doc_5697.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 43,
+      "distance": 0.293688,
+      "question_id": "ts2_q_012"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_7073__chunk_00011",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 11,
+      "distance": 0.308818,
+      "question_id": "ts2_q_012"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_6653__chunk_00006",
+      "source_filename": "doc_6653.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.310353,
+      "question_id": "ts2_q_012"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_1080__chunk_00006",
+      "source_filename": "doc_1080.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.310353,
+      "question_id": "ts2_q_012"
+    }
+  ]
+}

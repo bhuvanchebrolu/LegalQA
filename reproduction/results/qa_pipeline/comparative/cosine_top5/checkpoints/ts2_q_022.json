@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_022",
+  "question": "If A Juvenile(17year Old Boy) Spreads Misinformation And Causes Defamation Then What Will Be His/her Punishment As Per Law ? If The Misinformation And Defamation Is Spreaded By Using The Mobile Number Of An Adult Then, Who Will Be Accused (juvenile/adult) ?",
+  "answer": "If a juvenile (17-year-old boy) spreads misinformation and causes defamation, the punishment as per the law would be as follows:\n\n- The juvenile will be punished under Section 22 of the Act, which states that any person who makes false complaint or provides false information against any person, solely with the intention to humiliate, extort, threaten, or defame, shall be punished with imprisonment for a term which may extend to six months or with fine or with both.\n\nSince the juvenile is under the age of 18, the provisions of Section 22(1) will not apply to him. Therefore, the provisions of Section 22(3) will apply, which states that whoever, not being a child, makes a false complaint or provides false information against a child, knowing it to be false, thereby victimizing such child in any of the offences under this Act, shall be punished with imprisonment, which may extend to one year or with fine or with both.\n\nSo, the juvenile will be punished under Section 22(3).\n\nRegarding the accusation, if the misinformation and defamation are spread using the mobile number of an adult, the adult will be accused. The law does not differentiate between the age of the person spreading the false information and the age of the person whose information is being used. The adult will be held responsible for using the mobile number to spread the false information, and thus, they will be accused.\n\nIn summary:\n- The juvenile will be punished under Section 22(3).\n- The adult will be accused.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1504,
+  "eval_count": 318,
+  "answer_char_count": 1497,
+  "generation_time_seconds": 53.88,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4425__chunk_00028",
+      "source_filename": "doc_4425.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 28,
+      "distance": 0.24115,
+      "question_id": "ts2_q_022"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1630__chunk_00070",
+      "source_filename": "doc_1630.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 70,
+      "distance": 0.263034,
+      "question_id": "ts2_q_022"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_1630__chunk_00068",
+      "source_filename": "doc_1630.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 68,
+      "distance": 0.269542,
+      "question_id": "ts2_q_022"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_6410__chunk_00019",
+      "source_filename": "doc_6410.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 19,
+      "distance": 0.271424,
+      "question_id": "ts2_q_022"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4486__chunk_00023",
+      "source_filename": "doc_4486.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 23,
+      "distance": 0.276785,
+      "question_id": "ts2_q_022"
+    }
+  ]
+}

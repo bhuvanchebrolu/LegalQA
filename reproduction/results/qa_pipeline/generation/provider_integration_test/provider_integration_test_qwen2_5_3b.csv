@@ -1,0 +1,21 @@
+question_id,question,answer,retrieval_method,context_top_k,prompt_name,prompt_version,model_name,model_digest,temperature,max_output_tokens,generation_status,elapsed_sec,error_message
+ts2_q_001,Dear Sir/mam Please Assist Me How And Where Should I Apply For Cancellation Of Anticipatory Bail Granted By High Court Without Hearing All Grounds,"Dear Sir/Madam,
+
+I understand your concern about the cancellation of anticipatory bail granted by the High Court without hearing all the grounds. Here are some steps you can consider:
+
+1. **Review the Judgment**: Carefully review the judgment of the High Court to understand why the anticipatory bail was cancelled. Note down all the reasons provided by the court.
+
+2. **Seek Legal Advice**: Consult with a legal expert who specializes in criminal law. They can provide you with a detailed analysis of the case and guide you on the best course of action.
+
+3. **Draft a Petition for Review**: If you believe the High Court did not consider all the grounds for the cancellation, you can draft a petition for review. This petition should clearly state the grounds you believe were not considered and request the High Court to reconsider the decision.
+
+4. **File the Petition**: File the petition for review with the High Court. Ensure that you follow the procedural requirements as outlined in the High Court’s rules.
+
+5. **Prepare for Hearing**: Be prepared for a hearing where you can present your arguments and evidence. It is advisable to have all your documents and evidence ready.
+
+6. **Seek Assistance from Legal Aid**: If you are unable to afford legal representation, you can seek assistance from",mmr,2,original_stage2_rag,1.0,qwen2.5:3b,357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b,0.0,256,ok,63.338,
+ts2_q_002,Can A Person Get Bail After Being Sentenced By The Court? If The Judge Has Sentenced The Accused Then How Can He Come Out?,"No, a person cannot get bail after being sentenced by the court. Once a person is sentenced, they are bound to serve the full term of their sentence unless there are specific legal grounds for a retrial or a change in the sentence, such as an appeal being granted. If the appeals are allowed, the accused may be released on bail pending the outcome of the appeal. However, the decision to grant bail is at the discretion of the court and is based on factors such as the risk of the accused fleeing or interfering with the proceedings.
+
+In the context provided, the accused is already in custody and is being directed to be taken into custody to serve out the remaining part of their sentence. This is because the appeals have been allowed, and the accused is now in a position where the court has decided to hear the appeal, but the accused is still considered to be under sentence until the appeal is resolved.
+
+Regarding the question of whether the court can tell a person, ""We have admitted your appeal because we think you have a prima facie case, but unfortunately we have no time to hear your appeal for quite a few years and, therefore, until we hear your appeal, you must remain in jail, even though you may be innocent,"" this is not a just or fair administration",mmr,2,original_stage2_rag,1.0,qwen2.5:3b,357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b,0.0,256,ok,41.249,

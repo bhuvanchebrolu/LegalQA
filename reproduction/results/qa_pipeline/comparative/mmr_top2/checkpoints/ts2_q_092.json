@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_092",
+  "question": "I Have A Recording Of 10 Minutes Out Of Which Only The Starting 5 Mins Of The Recording Is What I Want To Provide As Evidence,rest Is Irrelevant Talk. Can It Be Accepted By Court If The Cut Audio Is Provided As Record",
+  "answer": "In the context of admissibility of tape-recorded statements, the court would generally require that the recording be a complete and accurate representation of the conversation for it to be admissible as evidence. The court expects that the recording captures the entirety of the conversation, including all relevant details and the entire duration of the conversation, unless there is a compelling reason to exclude parts of the recording.\n\nIn your case, you have a 10-minute recording, but you only want to provide the first 5 minutes as evidence. The rest of the recording is deemed irrelevant. If you can provide a clear explanation for why the rest of the recording is irrelevant and the court accepts this, it might be acceptable. However, the court may still require you to provide a complete and accurate copy of the 10-minute recording, with the understanding that only the first 5 minutes are relevant.\n\nIt is important to note that the court may also consider the reasons for excluding the rest of the recording and ensure that the remaining parts of the recording do not contain any irrelevant or prejudicial information. If the court is satisfied with your explanation and the integrity of the recording, it might still be accepted as evidence, but it would be important to document this in the court's record.\n\nIn summary, while the court may accept the cut audio provided as evidence, it is advisable to ensure that the court is fully informed about the reasons for excluding the rest of the recording and that the provided recording is complete and accurate.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 708,
+  "eval_count": 299,
+  "answer_char_count": 1573,
+  "generation_time_seconds": 56.831,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1735__chunk_00025",
+      "source_filename": "doc_1735.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 25,
+      "distance": 0.251333,
+      "question_id": "ts2_q_092"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_16__chunk_00019",
+      "source_filename": "doc_16.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 19,
+      "distance": 0.291569,
+      "question_id": "ts2_q_092"
+    }
+  ]
+}

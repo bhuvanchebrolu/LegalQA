@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_029",
+  "question": "Due To Some Criminal Charges Police Make Me History Sheeter Criminal. And Juvenile Board Disposed All Cases Under The Juvenile Act . Now I Am Requesting For Character Certificate And Removing My Name In Criminal Records But Police Rejected My Request. Kindly Help How To Get This",
+  "answer": "I understand your concern, but I don't have enough context to provide a specific legal advice or guidance regarding your situation. The information you've provided seems to be about a specific case involving the Juvenile Act and the Prohibition Act, but I don't have enough details to form a comprehensive response.\n\nTo address your request for a character certificate and removal of your name from the criminal records, here are some general steps you might consider:\n\n1. **Review the Relevant Laws and Regulations**: Understand the specific laws and regulations related to character certificates and the removal of names from criminal records in your jurisdiction. This might involve consulting with a legal expert who specializes in criminal law and juvenile justice.\n\n2. **Contact the Juvenile Board**: Since the Juvenile Board has already disposed of the cases under the Juvenile Act, you might need to contact them again to inquire about the possibility of obtaining a character certificate or having your name removed from the criminal records. They may have specific procedures or guidelines for such requests.\n\n3. **Seek Legal Advice**: Given the complexity of your situation, it might be advisable to consult with a legal professional who can provide tailored advice based on the specific laws and procedures in your jurisdiction. They can help you understand your rights and the best course of action.\n\n4. **Document Your Case**: Keep all relevant documents and communications with the Juvenile Board and the police. This can be helpful in any legal proceedings or negotiations.\n\n5. **Consider Mediation or Negotiation**: Sometimes, mediation or negotiation with the police or Juvenile Board can lead to a more favorable outcome. It might be worth exploring this option.\n\n6. **Appeal or Petition**: If your request is denied, you might consider filing an appeal or petition to a higher authority, such as a court, to have your case reviewed.\n\nGiven the complexity of your situation, it's best to seek professional legal advice to navigate the process effectively.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 765,
+  "eval_count": 386,
+  "answer_char_count": 2074,
+  "generation_time_seconds": 71.584,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1336__chunk_00001",
+      "source_filename": "doc_1336.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.296247,
+      "question_id": "ts2_q_029"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_112__chunk_00007",
+      "source_filename": "doc_112.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.321747,
+      "question_id": "ts2_q_029"
+    }
+  ]
+}

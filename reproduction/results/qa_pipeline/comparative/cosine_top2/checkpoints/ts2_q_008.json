@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_008",
+  "question": "Sir I Have Breakup With My Ex Boyfriend 4 Years Ago.. Now I Am Getting Married In Another Place.. My Ex Boyfriend Has Suicide Attempt And In Suicide Note My Name And My Family Name Is Written... Will We Be Jailed... Because My Father And Brother Threatened To Kill Ex Boyfriend.. And I Broke Up With Him So He Is In Depression.. Now Ex Boyfriend Is In Hospital If Anything Happens To Him What Should We Do Can There Be Jail... Is There Any Way To Avoid It",
+  "answer": "The scenario you've described involves several legal and ethical considerations, but it's important to clarify that the legal system typically does not jail individuals for ending a relationship or for threats made in the context of a breakup. However, the situation you're describing involves threats and potential harm, which could be addressed through legal channels.\n\n### Legal Considerations:\n\n1. **Threats and Violence**: If your father and brother have made threats to harm your ex-boyfriend, and these threats have led to your ex-boyfriend being in a hospital, it is crucial to ensure that these threats are reported to the authorities. In India, such threats can be considered criminal offenses, and the authorities can take appropriate action, including issuing restraining orders or taking legal action against the perpetrators.\n\n2. **Legal Advice**: It would be advisable to seek legal advice from a lawyer who can provide guidance specific to your situation. They can help you understand your rights and the legal options available to you. In India, you can approach a lawyer through a legal aid organization if you cannot afford legal services.\n\n3. **Protection Orders**: If your ex-boyfriend is in a hospital, you might consider seeking a protection order against your father and brother. This can be done through the courts, and a lawyer can help you draft and file the necessary documents.\n\n4. **Communication with Your Ex-Brother**: It might be beneficial to communicate with your ex-boyfriend and your brother to understand their perspectives and to ensure that everyone's safety is prioritized. However, this should be done in a calm and respectful manner.\n\n### Steps to Take:\n\n1. **Report the Threats**: Report the threats to the police. Ensure that your ex-boyfriend is in a safe environment and that the authorities are aware of the situation.\n\n2. **Seek Legal Advice**: Consult with a lawyer who can provide you with legal advice and help you navigate the legal system.\n\n3. **Protect Your Ex-Brother**: Ensure that your ex-boyfriend is in a safe place and that his health is prioritized. If necessary, seek medical assistance for your ex-boyfriend.\n\n4. **Avoid Engaging in Further Conflict**: Try to avoid any further conflict or confrontations. The situation is complex, and it's important to handle it with care and legal guidance.\n\n### Conclusion:\n\nWhile the legal system typically does not jail individuals for ending a relationship, threats and potential harm can be addressed through legal channels. It's important to seek legal advice and ensure that everyone's safety is prioritized.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 924,
+  "eval_count": 508,
+  "answer_char_count": 2615,
+  "generation_time_seconds": 73.256,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6612__chunk_00007",
+      "source_filename": "doc_6612.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.311348,
+      "question_id": "ts2_q_008"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4876__chunk_00005",
+      "source_filename": "doc_4876.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.330383,
+      "question_id": "ts2_q_008"
+    }
+  ]
+}

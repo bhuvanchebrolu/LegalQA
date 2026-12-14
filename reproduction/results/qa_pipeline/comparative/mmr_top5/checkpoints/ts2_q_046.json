@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_046",
+  "question": "Can We File A Case Against Someone Who Has Fled To Canada After False Pretext Of Marriage ( Section 376)",
+  "answer": "Section 376 of the Indian Penal Code (IPC) deals with offenses related to sexual harassment and assault, including kidnapping and inducing a woman to marry against her will. However, the scenario you've described involves a different context: someone fleeing to Canada under false pretenses of marriage, rather than a direct act of sexual assault or harassment.\n\nSection 366 of the IPC, which you mentioned, specifically addresses kidnapping, abducting, or inducing a woman to compel her marriage against her will. This section does not apply to someone who has fled to Canada under false pretenses of marriage, as the offense is committed by the person who induces the woman to marry against her will, not by the person who flees to Canada.\n\nIn your case, the respondent has fled to Canada, and the issue is not about inducing her to marry against her will, but rather about her safety and the possibility of her causing harm to herself or the applicant. Therefore, Section 376 of the IPC does not directly apply.\n\nInstead, you might consider filing a case under Section 306 of the IPC, which deals with abetment to suicide, or Section 308, which deals with abetment to murder. These sections could be applicable if the respondent's intention is to cause harm to herself or the applicant.\n\nAdditionally, you could consider filing a case under Section 324 of the IPC, which covers the offense of causing hurt, if the respondent's actions pose a risk of physical harm.\n\nHowever, given the complex nature of the situation, it would be advisable to consult with a legal expert who can provide a more tailored and comprehensive legal advice considering all the relevant factors and laws.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1608,
+  "eval_count": 347,
+  "answer_char_count": 1683,
+  "generation_time_seconds": 60.298,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1582__chunk_00001",
+      "source_filename": "doc_1582.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.261689,
+      "question_id": "ts2_q_046"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_273__chunk_00005",
+      "source_filename": "doc_273.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.327915,
+      "question_id": "ts2_q_046"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_3018__chunk_00012",
+      "source_filename": "doc_3018.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 12,
+      "distance": 0.313539,
+      "question_id": "ts2_q_046"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2088__chunk_00002",
+      "source_filename": "doc_2088.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.295548,
+      "question_id": "ts2_q_046"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_2128__chunk_00042",
+      "source_filename": "doc_2128.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 42,
+      "distance": 0.333764,
+      "question_id": "ts2_q_046"
+    }
+  ]
+}

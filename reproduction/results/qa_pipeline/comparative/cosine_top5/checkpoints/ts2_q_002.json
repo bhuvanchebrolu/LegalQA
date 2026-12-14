@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_002",
+  "question": "Can A Person Get Bail After Being Sentenced By The Court? If The Judge Has Sentenced The Accused Then How Can He Come Out?",
+  "answer": "After a person has been sentenced by the court, they generally cannot get bail. The sentence imposed by the court is the final decision, and the person is bound by it. However, there are some exceptions and procedural steps that can be taken under specific circumstances, such as:\n\n1. **Appeal**: If the accused is dissatisfied with the sentence, they can file an appeal. The appeal process allows the accused to present their case to a higher court, such as the High Court or the Supreme Court. If the appeal is successful, the higher court may direct the lower court to release the accused on bail pending the final disposal of the appeal.\n\n2. **Bail Pending Appeal**: If the accused is granted special leave to appeal and the appeal is pending, the court may release the accused on bail. This is subject to the court's discretion and the conditions set by the court. The accused must ensure that they comply with the conditions of bail and present their appeal within the stipulated time.\n\n3. **Temporary Release**: In some cases, the court may release the accused on bail for a temporary period to allow them to present their appeal. This is often done to ensure that the accused does not lose their right to appeal due to prolonged incarceration.\n\n4. **Release on Own Bond**: If the accused is granted bail, they can be released on their own bond. This means they are released without the need for a surety, but they must adhere to the conditions set by the court.\n\nIn summary, while a person cannot get bail after being sentenced, they can seek bail during the appeal process. The court may release the accused on bail pending the appeal, provided they comply with the conditions set by the court.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1298,
+  "eval_count": 346,
+  "answer_char_count": 1703,
+  "generation_time_seconds": 56.612,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4326__chunk_00014",
+      "source_filename": "doc_4326.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 14,
+      "distance": 0.245218,
+      "question_id": "ts2_q_002"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3748__chunk_00004",
+      "source_filename": "doc_3748.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.268714,
+      "question_id": "ts2_q_002"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_6491__chunk_00003",
+      "source_filename": "doc_6491.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.275417,
+      "question_id": "ts2_q_002"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_6990__chunk_00001",
+      "source_filename": "doc_6990.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 1,
+      "distance": 0.277727,
+      "question_id": "ts2_q_002"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_2167__chunk_00005",
+      "source_filename": "doc_2167.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.28209,
+      "question_id": "ts2_q_002"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_045",
+  "question": "If The Victim Is Minor So How Should I Case On That Person ... Can It Be Confidential? Without Any Noise",
+  "answer": "If the victim is a minor, the case should be handled with utmost care and confidentiality. Here are some key points to consider:\n\n1. **Court Environment**: The evidence should be recorded in a child-friendly atmosphere. This means the court should be set up in a way that is comfortable and reassuring for the child. The environment should be free from any intimidating elements.\n\n2. **Parental Presence**: The parents, guardian, or any person the child trusts should be present during the examination. This ensures the child feels supported and protected.\n\n3. **Frequent Breaks**: The child should be given frequent breaks to prevent fatigue and ensure they are comfortable and able to answer questions without feeling overwhelmed.\n\n4. **Special Court**: The Special Court should be used to handle such cases. This court is specifically designed to protect the rights and well-being of minors.\n\n5. **Questioning**: The Special Court should not permit repetitive, aggressive, or harassing questioning. The questioning should be done in a manner that is non-offensive and in a language the child can understand.\n\n6. **Video Conference**: If the victim is abroad or far away, or due to supervening circumstances is unable to physically attend, the evidence can be recorded via video conference. This ensures the victim's safety and convenience.\n\n7. **Identity Protection**: The identity of the victim, particularly their name, parentage, address, or any other details that could reveal their identity, should not be disclosed in the judgment unless it is in the child's best interest.\n\n8. **Confidentiality**: Given the sensitive nature of the case, the court should ensure that the proceedings are kept confidential. This includes not disclosing the victim's identity in the judgment unless absolutely necessary.\n\n9. **Community Concerns**: The court should take into account the community's concerns, such as the fear of social stigma and the reluctance to face the court. These factors can be addressed by ensuring the victim's privacy and by providing support and guidance to the victim and their family.\n\nBy following these guidelines, the case can be handled in a manner that respects the child's rights and ensures their safety and dignity.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 654,
+  "eval_count": 431,
+  "answer_char_count": 2245,
+  "generation_time_seconds": 76.317,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2424__chunk_00041",
+      "source_filename": "doc_2424.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 41,
+      "distance": 0.282096,
+      "question_id": "ts2_q_045"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3430__chunk_00021",
+      "source_filename": "doc_3430.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 21,
+      "distance": 0.314821,
+      "question_id": "ts2_q_045"
+    }
+  ]
+}

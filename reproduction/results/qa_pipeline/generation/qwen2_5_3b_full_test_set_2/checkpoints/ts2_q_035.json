@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_035",
+  "question": "My Name Is Kritika Sharma And My Very Old Neighbour Shruti Karnik Is Threatening Me To File A Rape Case Against Me. She Is Saying That I Raped Her When We Were Kids About 16 Years Ago. I Don't Know What The Reason Is Behind Such Act Of Hers? But I Am Innocent And I Have Not Done Any Such Thing. Please Help Me",
+  "answer": "I understand your concern, Kritika Sharma. It is concerning to hear that your very old neighbor, Shruti Karnik, is threatening to file a rape case against you. Given the information you've provided, it seems that Shruti Karnik might be acting out of revenge or to cause you harm, rather than any credible evidence of a rape incident.\n\nHere are some steps you can take to address this situation:\n\n1. **Document Everything**: Keep a record of all communications, including dates, times, and any evidence of threats. This can be crucial if you need to report the harassment to the authorities.\n\n2. **Seek Legal Advice**: Consult with a legal professional who can provide you with guidance on how to handle this situation. They can help you understand your rights and the legal options available to you.\n\n3. **Report to the Police**: If you feel that your safety is at risk, you can report the threats to the police. They can take necessary measures to protect you and investigate the matter.\n\n4. **Seek Support**: Consider seeking support from friends, family, or support groups. Sometimes, talking to someone who understands your situation can provide comfort and help you feel less alone.\n\n5. **Document Your Innocence**: Gather any evidence that can support your innocence, such as witness statements, medical records, or any other relevant documents. This can be helpful if you need to prove your innocence in court.\n\nRemember, it is important to prioritize your safety and well-being. If you feel threatened or unsafe, do not hesitate to seek help from professionals or authorities.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 854,
+  "eval_count": 317,
+  "answer_char_count": 1584,
+  "generation_time_seconds": 73.635,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3953__chunk_00001",
+      "source_filename": "doc_3953.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.242641,
+      "question_id": "ts2_q_035"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_824__chunk_00001",
+      "source_filename": "doc_824.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.271409,
+      "question_id": "ts2_q_035"
+    }
+  ]
+}

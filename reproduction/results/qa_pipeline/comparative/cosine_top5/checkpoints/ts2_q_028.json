@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_028",
+  "question": "My Question Is: I'm And 17 Year Old Boy And One Of My School's Senior Teacher Humiliates Each And Every Student For No Reason Or Just For A Really Small Problem Like Couldn't Answer The Question They Asked To Me Regarding Studies. There's A Rumour In My School That She Forced A Student To Commit Suicide A Few Years Ago, Again It's A Rumour I'm Not 100% Sure Yet. Can You Please Help Me If I Can Take Any Legal Actions For Humiliation And Mental Harrasment. Thank You",
+  "answer": "I understand your concern, but it's important to clarify that I am not a legal expert and cannot provide legal advice. However, I can offer some general guidance based on the information you've provided.\n\nThe behavior you describe\u2014being humiliated by a teacher for no reason or for a small problem related to studies\u2014can be considered bullying or harassment. In India, the Protection of Children from Sexual Offences Act (POCSO) and the Juvenile Justice (Care and Protection of Children) Act, 2000, are relevant laws that deal with child abuse and protection. However, the specific behavior you described does not seem to fall under these acts directly.\n\nFor the harassment and humiliation you're experiencing, you might consider the following steps:\n\n1. **Document Everything**: Keep a record of all incidents, including dates, times, and details of what happened. This can be useful for any future legal actions.\n\n2. **Talk to Your Parents**: If you are comfortable, discuss the situation with your parents. They can provide support and may be able to help you take further steps.\n\n3. **School Authorities**: Report the incidents to your school's administration. They should have a process for handling such complaints and can provide guidance on what steps to take.\n\n4. **Legal Advice**: Consider seeking advice from a legal professional who specializes in child protection and harassment. They can provide you with more tailored advice based on your specific situation.\n\n5. **Support Services**: Look for support from counseling services or support groups that can help you cope with the emotional impact of the situation.\n\nRemember, it's important to take care of your mental health during this time. If you're feeling overwhelmed, consider speaking to a counselor or therapist.\n\nIf you have any specific questions about the legal system or procedures in India, I can try to provide more detailed information based on the laws and practices in your country.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1581,
+  "eval_count": 381,
+  "answer_char_count": 1962,
+  "generation_time_seconds": 67.639,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2307__chunk_00001",
+      "source_filename": "doc_2307.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.266268,
+      "question_id": "ts2_q_028"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_7073__chunk_00012",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 12,
+      "distance": 0.275707,
+      "question_id": "ts2_q_028"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_7073__chunk_00000",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 0,
+      "distance": 0.312979,
+      "question_id": "ts2_q_028"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2307__chunk_00004",
+      "source_filename": "doc_2307.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.314002,
+      "question_id": "ts2_q_028"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5041__chunk_00012",
+      "source_filename": "doc_5041.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 12,
+      "distance": 0.318576,
+      "question_id": "ts2_q_028"
+    }
+  ]
+}

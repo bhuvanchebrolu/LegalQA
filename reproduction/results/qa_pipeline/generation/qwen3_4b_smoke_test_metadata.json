@@ -1,0 +1,31 @@
+{
+  "run_label": "qwen3_4b_smoke_test",
+  "planned_final_model": "qwen3:4b",
+  "model_used": "qwen3:4b",
+  "model_digest": "",
+  "dataset": "test_set_2",
+  "num_questions": 5,
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "prompt_is_original": true,
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "query_embedding_cache_hit": true,
+  "collection_count_before": 130085,
+  "collection_count_after": 130085,
+  "num_succeeded": 1,
+  "num_failed": 4,
+  "total_elapsed_sec": 888.08,
+  "per_question_elapsed_sec": [
+    0.0,
+    163.555,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "answers_csv": "reproduction\\results\\qa_pipeline\\generation\\qwen3_4b_smoke_test.csv",
+  "provenance_csv": "reproduction\\results\\qa_pipeline\\generation\\qwen3_4b_smoke_test_provenance.csv",
+  "errors_csv": "reproduction\\results\\qa_pipeline\\generation\\qwen3_4b_smoke_test_errors.csv"
+}

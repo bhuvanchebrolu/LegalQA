@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_001",
+  "question": "Dear Sir/mam Please Assist Me How And Where Should I Apply For Cancellation Of Anticipatory Bail Granted By High Court Without Hearing All Grounds",
+  "answer": "Dear Sir/Madam,\n\nI understand your concern about the anticipatory bail granted by the High Court. Here are some steps you can consider to apply for the cancellation of the anticipatory bail without hearing all grounds:\n\n1. **Direct Appeal to the High Court**: You can file a direct appeal to the High Court against the order granting anticipatory bail. This appeal should clearly state your intention to seek the cancellation of the order without hearing all grounds. You can file this appeal within the time limit prescribed by law.\n\n2. **Application for Leave to Appeal**: Before filing the direct appeal, you may also file an application seeking leave to appeal to the High Court. This application should explain why you are seeking leave to appeal without hearing all grounds and how the cancellation of the anticipatory bail is in your best interest.\n\n3. **Legal Representation**: It is advisable to seek legal representation from a qualified advocate who can guide you through the process and ensure that your application is handled correctly.\n\n4. **Documentation**: Prepare all necessary documentation, including the original order granting anticipatory bail, any relevant legal precedents, and any other supporting documents that can strengthen your case.\n\n5. **Timing**: Ensure that you file your application within the prescribed time limit. If the time limit is missed, you may need to seek an extension of time, which can be granted if the High Court deems it appropriate.\n\n6. **Legal Fees**: Be prepared to incur legal fees for the advocate who will represent you. These fees are typically paid upfront and can be recovered from the High Court if successful.\n\n7. **Follow-up**: After filing your application, keep a close eye on the progress of your case. You may need to attend hearings and provide further information as required by the High Court.\n\nI hope this information is helpful. Please feel free to contact me for further assistance.\n\nBest regards,\n[Your Name]\n\n---\n\nIf you have any specific grounds or additional information, please share them so I can provide more tailored advice.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 450,
+  "eval_count": 401,
+  "answer_char_count": 2105,
+  "generation_time_seconds": 65.62,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6044__chunk_00002",
+      "source_filename": "doc_6044.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.201711,
+      "question_id": "ts2_q_001"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5410__chunk_00004",
+      "source_filename": "doc_5410.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.204998,
+      "question_id": "ts2_q_001"
+    }
+  ]
+}

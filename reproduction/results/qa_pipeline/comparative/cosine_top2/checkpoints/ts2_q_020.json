@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_020",
+  "question": "If Police Arrests An Accused In Ipc Section 354b Case, Then In How Many Days Does He Get Bail And How Much Does It Cost To Get Bail In Ipc Section 354b Case",
+  "answer": "For a case under IPC Section 354B (which is related to sexual assault), if the accused is arrested without a warrant by an officer in charge of a police station, they are required to be released on bail. The time frame for getting bail is not specified in the given context, so I cannot provide an exact number of days. Typically, bail is granted relatively quickly in such cases to ensure the accused's attendance at the trial.\n\nRegarding the cost of bail, it is not specified in the given context. The cost of bail can vary depending on the jurisdiction and the specific bail conditions imposed by the court. In India, bail is generally provided free of cost, but there might be certain conditions attached to the bail, such as the accused having to provide sureties or furnish a bond.\n\nFor precise information, you should consult the relevant court rules or seek legal advice from a qualified lawyer who can provide guidance based on the specific circumstances of the case.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 670,
+  "eval_count": 194,
+  "answer_char_count": 976,
+  "generation_time_seconds": 45.491,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5970__chunk_00105",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 105,
+      "distance": 0.235454,
+      "question_id": "ts2_q_020"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6472__chunk_00572",
+      "source_filename": "doc_6472.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 572,
+      "distance": 0.251087,
+      "question_id": "ts2_q_020"
+    }
+  ]
+}

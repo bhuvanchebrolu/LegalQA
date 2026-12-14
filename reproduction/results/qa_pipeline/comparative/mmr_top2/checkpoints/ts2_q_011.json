@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_011",
+  "question": "I Had A Business Loan With Iifl Which Gone Default In 2020 Due To Covid-19 & Now My Business Is Shut Down. I Am Currently Unemployed Since 2years..niifl People Filed A 420 Case Against Me In Calcutta Metropolitan Court In March This Year, & I Failed To Appear Before Court Due To Traveling Issues. Now The Court Has Issued \"e/r Of Warrant\" Which Is Due For 6th Jul 2023.. Kindly Guide Me The Best Resolutions For This Matter",
+  "answer": "Given your situation, it's important to address your legal issues comprehensively. Here are some steps you can consider:\n\n1. **Consult a Legal Expert**: Since you have a default on a loan from IIFL and are facing a 420 case, it's crucial to consult with a legal expert who can provide tailored advice based on your specific circumstances. They can help you understand the legal implications and suggest the best course of action.\n\n2. **Negotiate with IIFL**: Reach out to IIFL to discuss the possibility of restructuring your loan. They might be willing to offer a restructuring plan, especially if you are facing financial difficulties due to the pandemic.\n\n3. **Seek Assistance from Financial Institutions**: If restructuring with IIFL is not feasible, you might consider reaching out to other financial institutions or microfinance institutions (MFIs) that might offer you a loan or financial assistance to tide over your current financial difficulties.\n\n4. **Seek Government Assistance**: In India, there are various government schemes and programs that provide financial assistance to individuals facing financial hardships. You can apply for these schemes to help you manage your financial situation.\n\n5. **File for Bankruptcy**: If all other options fail, you might consider filing for bankruptcy. However, this is a serious step and should be taken after consulting with a legal expert who can guide you through the process and help you understand the implications.\n\n6. **Appeal the Court Order**: Since you have already missed the court appearance due to travel issues, you might consider filing an appeal to the court. However, this should be done with the guidance of a legal expert to ensure that you are not missing any procedural steps.\n\n7. **Seek Support from NGOs and Community Groups**: There are many NGOs and community groups that provide support to individuals facing financial hardships. They might be able to offer you some assistance or connect you with other resources.\n\n8. **Maintain Good Communication with the Court**: Keep the court informed about your situation. If you have any issues with the court order, such as travel issues, you should communicate these to the court as soon as possible to avoid any further complications.\n\nGiven the complexity of your situation, it is advisable to seek professional legal advice to navigate through these issues effectively.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 728,
+  "eval_count": 456,
+  "answer_char_count": 2394,
+  "generation_time_seconds": 60.325,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4609__chunk_00009",
+      "source_filename": "doc_4609.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.259604,
+      "question_id": "ts2_q_011"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4541__chunk_00017",
+      "source_filename": "doc_4541.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 17,
+      "distance": 0.293613,
+      "question_id": "ts2_q_011"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+question_id,question,answer,retrieval_method,context_top_k,prompt_name,prompt_version,model_name,model_digest,temperature,max_output_tokens,generation_status,done_reason,prompt_eval_count,eval_count,answer_char_count,generation_time_seconds,error_message

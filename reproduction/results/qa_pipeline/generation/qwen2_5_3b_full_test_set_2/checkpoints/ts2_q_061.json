@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_061",
+  "question": "Dear Sir/ Madam I Got Scammed By An Escort Service By Paying Them Through Upi I Lost 45k In That Scam. Can I Lodge A Cheating Case Against Escort Services, I Want My Money To Be Returned, How Can I Proceed?",
+  "answer": "Based on the context provided, it seems that the complaint filed in the previous case did not contain sufficient averments about the accused's fraudulent intention at the time of entering into the MOU. The complaint did not mention \"deceive\" or \"cheat,\" and the accused's intention to deceive the complainant to pay is not inferred from the complaint. Additionally, the complaint did not specify the exact amounts involved, which is important for proceeding with a case.\n\nGiven this context, you would need to file a complaint that includes clear and specific averments about the accused's fraudulent intention and the exact amounts involved. Here is a suggestion for how you might proceed:\n\n1. **Draft a Detailed Complaint**: Write a detailed complaint that includes the following elements:\n   - The names of the accused (escort service and any relevant individuals).\n   - The exact amounts you claim were lost.\n   - The dates and details of the transactions.\n   - The fraudulent actions of the accused, such as not signing any forms or papers, using different names for cheques, and not depositing payments in the correct account.\n   - Any evidence or receipts you have that support your claims.\n\n2. **File the Complaint with the Magistrate**: Submit your detailed complaint to the Magistrate. Ensure that the complaint is clear and specific, as the previous complaint did not meet these requirements.\n\n3. **Proceed with Civil Proceedings**: Since the complaint does not meet the requirements for a criminal case, you may need to proceed with a civil suit to recover your money. You can file a civil suit in the court where the transaction took place or where the accused is located.\n\n4. **Seek Legal Advice**: It is advisable to seek legal advice from a qualified legal professional who can guide you through the process and ensure that your complaint is properly filed and supported by all necessary evidence.\n\nIn summary, you cannot directly file a cheating case against the escort service based on the complaint provided, as it lacks the necessary details. You should draft a detailed complaint and file it with the Magistrate, and then consider proceeding with a civil suit if the Magistrate's complaint is not accepted.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 760,
+  "eval_count": 429,
+  "answer_char_count": 2227,
+  "generation_time_seconds": 76.722,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6456__chunk_00018",
+      "source_filename": "doc_6456.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 18,
+      "distance": 0.313061,
+      "question_id": "ts2_q_061"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4077__chunk_00006",
+      "source_filename": "doc_4077.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.314169,
+      "question_id": "ts2_q_061"
+    }
+  ]
+}

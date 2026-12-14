@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_027",
+  "question": "I Had Confess My Crime In Juvenile Court And Got Punishment Of 1 Year Probation And 20000 Fine...i Want To Know That Can I Join Police Or Other Government Jobs",
+  "answer": "Based on the information provided, you have committed a criminal offense and have been punished accordingly. However, the specific details of your offense and the nature of your punishment are not provided in the context you've shared. \n\nIn India, there are specific laws and guidelines that govern the eligibility of individuals who have committed certain offenses to apply for government jobs, including police jobs. Generally, individuals who have been convicted of a criminal offense are barred from certain government jobs, including police, for a certain period. The duration of this bar can vary depending on the severity of the offense and the nature of the punishment.\n\nGiven that you have been punished with a term of imprisonment (1 year) and a fine (20,000), it is likely that you are barred from government jobs, including police jobs, for a period of time. The exact duration would depend on the specific provisions of the Indian Penal Code and the relevant government guidelines.\n\nTo get a definitive answer, you should consult with a legal expert who can provide you with a detailed analysis based on the specific details of your case. They can also help you understand the specific provisions of the Indian Penal Code and any relevant government guidelines that might apply to your situation.\n\nIn summary, based on the information provided, you are likely barred from government jobs, including police jobs, for a period of time. However, this is a general statement and the exact duration would need to be determined by consulting with a legal expert.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 672,
+  "eval_count": 294,
+  "answer_char_count": 1569,
+  "generation_time_seconds": 60.708,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2226__chunk_00165",
+      "source_filename": "doc_2226.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 165,
+      "distance": 0.339716,
+      "question_id": "ts2_q_027"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2259__chunk_00005",
+      "source_filename": "doc_2259.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.341857,
+      "question_id": "ts2_q_027"
+    }
+  ]
+}

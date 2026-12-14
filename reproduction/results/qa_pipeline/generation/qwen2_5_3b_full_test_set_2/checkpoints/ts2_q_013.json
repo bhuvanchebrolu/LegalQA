@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_013",
+  "question": "In How Many Days Does The Accused Get Bail In A Non-bailable Case?",
+  "answer": "In a non-bailable case, the accused does not have a right to bail as a matter of course. However, if the court is of the opinion that there are reasonable grounds to believe that the accused is not guilty of the offense, the court can release the accused on bail. This can happen at any time after the conclusion of the trial of a person accused of a non-bailable offense, before judgment is delivered. \n\nThe specific timeframe for this release is not specified in the given context. The context only states that such a release can occur \"at any time after the conclusion of the trial of a person accused of a non-bailable offense and before judgment is delivered.\" Therefore, the answer is that the accused can get bail in a non-bailable case at any time after the conclusion of the trial and before the judgment is delivered, but the exact number of days is not provided.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 604,
+  "eval_count": 180,
+  "answer_char_count": 873,
+  "generation_time_seconds": 31.876,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_9__chunk_00008",
+      "source_filename": "doc_9.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.187271,
+      "question_id": "ts2_q_013"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_7212__chunk_00002",
+      "source_filename": "doc_7212.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 2,
+      "distance": 0.248431,
+      "question_id": "ts2_q_013"
+    }
+  ]
+}

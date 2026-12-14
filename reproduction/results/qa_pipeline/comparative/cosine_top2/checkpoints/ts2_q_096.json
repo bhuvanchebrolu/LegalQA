@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_096",
+  "question": "My Friend Had Beaten A Sub Registrar Using His Hands And Legs, Also Pushed A Couple Of People Who Tried To Stop. Under What Sections Can This Case Fall? Is It Non-bailable? Also, The Other Party Is Saying They Will Keep It Under Section 307 And Non-bailable. Any Help In This Matter Is Highly Appreciated. Thanks In Advance!",
+  "answer": "Based on the information provided, it seems that your friend has engaged in physical assault and threatened others, which could potentially fall under Section 324 of the Indian Penal Code (IPC). Section 324 of IPC deals with assault or wounding with intent to cause grievous hurt, and it can be used in cases where there is an assault or wounding, even if it is not grievous.\n\nAdditionally, your friend's actions could also potentially fall under Section 307 IPC, which deals with criminal negligence. Section 307 can be used when someone causes hurt or damage to another person by doing an act which is likely to cause hurt or damage, but without the intention to cause such hurt or damage.\n\nRegarding bail, Section 452 of the IPC allows for the cancellation of bail if the accused violates the conditions of bail or if there is a reasonable apprehension that the accused may misuse the bail. If your friend has violated the conditions of bail or threatened the complainant, the court may consider Section 452 of the IPC.\n\nAs for whether the case is non-bailable, it depends on the specific circumstances and the court's discretion. If the court decides to grant bail, it can be either conditional or unconditional. If the court decides to cancel bail, it will be non-bailable.\n\nIt is important to consult with a legal expert who can provide a thorough analysis of the specific facts of your case and advise you accordingly. They can also help you understand the implications of the different sections and how they might apply in your situation.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 773,
+  "eval_count": 319,
+  "answer_char_count": 1546,
+  "generation_time_seconds": 46.765,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6159__chunk_00035",
+      "source_filename": "doc_6159.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 35,
+      "distance": 0.26082,
+      "question_id": "ts2_q_096"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_331__chunk_00002",
+      "source_filename": "doc_331.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.266534,
+      "question_id": "ts2_q_096"
+    }
+  ]
+}

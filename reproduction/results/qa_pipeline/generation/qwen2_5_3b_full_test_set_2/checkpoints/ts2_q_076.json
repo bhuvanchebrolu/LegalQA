@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_076",
+  "question": "Hello ... I M Getting Unwanted Calls In A Single Days Out Of 100 Calls They Are Abusing Me .... Harrassing Me Mentally. It's Been 3 Days I Facing Same Issue. What Should I Do For Stom Them I'm Worried. They Have My All Documents. And My All Datas",
+  "answer": "It sounds like you are in a very distressing situation. The calls you are receiving seem to be a form of harassment and abuse. Here are some steps you can take to address the situation:\n\n1. **Document Everything**: Keep a record of all the calls, including the date, time, and content. This will be important for any legal action you might take.\n\n2. **Report to the Authorities**: Contact the local police immediately. Provide them with all the details you have gathered. They can investigate the matter and take necessary actions.\n\n3. **Seek Legal Advice**: Consult with a legal professional who can provide you with advice on how to protect yourself and your property. They can help you understand your rights and the legal steps you can take.\n\n4. **Secure Your Documents**: If you have any documents that have been taken, ensure they are safe and secure. You might need to provide copies to the authorities or to your lawyer.\n\n5. **Protect Your Personal Information**: Be cautious about sharing your personal information, especially over the phone. If possible, change your phone number and set up a new SIM card.\n\n6. **Seek Support**: Consider seeking support from friends, family, or support groups who can provide emotional support and practical help.\n\n7. **Consider a Safety Plan**: If the harassment continues, you might need to consider a safety plan, which could include moving to a safer location or seeking temporary accommodation.\n\nRemember, your safety and well-being are the most important. Take immediate action to protect yourself and seek help from the authorities.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 872,
+  "eval_count": 311,
+  "answer_char_count": 1583,
+  "generation_time_seconds": 50.036,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3707__chunk_00002",
+      "source_filename": "doc_3707.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.331109,
+      "question_id": "ts2_q_076"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6399__chunk_00002",
+      "source_filename": "doc_6399.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.360375,
+      "question_id": "ts2_q_076"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_033",
+  "question": "Sir, I Am A Student That Has Been Falsely Charged For Section 307 And Arms Act. The Gun Was Not In My Possession It Was Falsely Given To The Police By The Goons Who Filed Case On Me. Sir The Case Is Still Going On. My Question Is That Can I Get The Government Job ?",
+  "answer": "I'm sorry, but I don't have enough context to provide a legal advice regarding your situation. The details you've provided seem to be related to a criminal case involving false charges and possession of a firearm. However, I don't have enough information about your specific case, including the outcome of your appeal, the nature of the false statement, and the current status of your case.\n\nRegarding your question about getting a government job, the answer would depend on several factors, including the nature of your conviction, the severity of the charges, and the specific job you're interested in. Generally, a conviction for a crime like Section 307 (attempt to murder) and Arms Act violations can have significant implications for your ability to secure government employment, as such crimes often involve serious misconduct and a risk to public safety.\n\nTo get a government job, you would need to address the conviction and any related issues, such as a criminal background check. It's advisable to seek legal advice from a qualified attorney who can provide you with specific guidance based on your case and the laws applicable in your jurisdiction. They can help you understand the implications of your conviction and what steps you might need to take to mitigate its impact on your career prospects.\n\nI recommend consulting with a legal professional who can provide you with a more detailed and personalized assessment of your situation.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 774,
+  "eval_count": 269,
+  "answer_char_count": 1450,
+  "generation_time_seconds": 58.455,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4808__chunk_00001",
+      "source_filename": "doc_4808.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.261195,
+      "question_id": "ts2_q_033"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3626__chunk_00004",
+      "source_filename": "doc_3626.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.29451,
+      "question_id": "ts2_q_033"
+    }
+  ]
+}

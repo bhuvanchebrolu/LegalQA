@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_063",
+  "question": "I Have An Advisor Who Was Asked To Leave The Company On Behavioral Issues. The Advisor Has Sent 2 Messages On Whats App Threatening To Kill Me And Finish Me",
+  "answer": "Based on the information provided, it appears that you have a serious situation involving a former advisor who has threatened violence and may have suicidal tendencies. Here are some steps you should consider taking:\n\n1. **Immediate Safety Measures**: Your safety is the most critical concern. Ensure that you are in a safe environment and avoid any contact with the advisor until you can take further action.\n\n2. **Report to Authorities**: Contact the police immediately. Threats of violence and suicide are serious matters that require immediate attention. Provide them with all the details you have, including the messages and any other relevant information.\n\n3. **Document Everything**: Keep a record of all communications, including the messages, and any other interactions with the advisor. This documentation can be crucial for legal proceedings.\n\n4. **Seek Professional Help**: Consider speaking with a mental health professional or a counselor who can provide support and guidance. They can also help you understand the situation better and provide strategies for dealing with the advisor.\n\n5. **Legal Advice**: Consult with a legal professional who specializes in workplace issues and personal safety. They can provide advice on how to proceed legally and help you understand your rights and options.\n\n6. **Company Policy**: Review your company's policies regarding harassment and threats. If the advisor was previously asked to leave the company due to behavioral issues, there may be specific procedures or protocols in place to handle such situations.\n\n7. **Support System**: Reach out to trusted colleagues, friends, or family members for support. Having a support network can be crucial during this stressful time.\n\nRemember, your safety is the top priority. Do not hesitate to take immediate action to ensure your well-being.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 790,
+  "eval_count": 332,
+  "answer_char_count": 1841,
+  "generation_time_seconds": 65.818,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6355__chunk_00002",
+      "source_filename": "doc_6355.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.338034,
+      "question_id": "ts2_q_063"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6523__chunk_00027",
+      "source_filename": "doc_6523.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 27,
+      "distance": 0.386725,
+      "question_id": "ts2_q_063"
+    }
+  ]
+}

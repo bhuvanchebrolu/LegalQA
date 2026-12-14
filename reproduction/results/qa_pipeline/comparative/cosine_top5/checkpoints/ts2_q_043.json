@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_043",
+  "question": "I Was With My Boyfriend For A Year, And He Cheated On Me. Despite That, We Got Physically Involved, And He Promised To Marry Me. I Have Evidence, And I Want To File An Fir. Will The Police Involve My Parents In This?...i Am Legally 18",
+  "answer": "Based on the context provided, it seems like you are describing a situation where you were involved with your boyfriend for a year, he cheated on you, and despite this, he promised to marry you. You have evidence that you believe supports your claim. You are asking if the police will involve your parents in filing a FIR (First Information Report).\n\nIn India, the involvement of parents in such cases is not uncommon, especially if the parents are seen as the primary caregivers or if there are concerns about the safety or well-being of the minor involved. However, the decision to involve your parents would likely depend on the specific circumstances and the advice of legal professionals.\n\nHere are some points to consider:\n\n1. **Age and Consent**: You mentioned you are legally 18, which is an adult. In India, adults are generally not required to involve their parents in legal matters unless there are specific legal or social reasons to do so.\n\n2. **Evidence**: You have evidence that you believe supports your claim. This evidence should be documented and presented to the police. The police will likely take your statement and may investigate further based on the information you provide.\n\n3. **Involvement of Parents**: The police may or may not involve your parents. It depends on the nature of the case and the advice of legal professionals. In some cases, involving parents is seen as a way to ensure the safety and well-being of the minor, especially if the minor is a child or if there are concerns about the credibility of the statement.\n\n4. **Legal Advice**: It is advisable to seek legal advice from a lawyer who can provide you with specific guidance based on your situation. They can help you understand the legal process and advise you on the best course of action.\n\nIn summary, while it is possible that your parents might be involved, it is not a given. The police will likely take your statement and investigate based on the evidence you provide. It is important to have a clear understanding of the legal process and to seek professional advice to ensure your rights are protected.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1837,
+  "eval_count": 412,
+  "answer_char_count": 2108,
+  "generation_time_seconds": 115.57,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3953__chunk_00001",
+      "source_filename": "doc_3953.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.295298,
+      "question_id": "ts2_q_043"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_273__chunk_00008",
+      "source_filename": "doc_273.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.300768,
+      "question_id": "ts2_q_043"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_5423__chunk_00002",
+      "source_filename": "doc_5423.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.302273,
+      "question_id": "ts2_q_043"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_5340__chunk_00005",
+      "source_filename": "doc_5340.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.319787,
+      "question_id": "ts2_q_043"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_2088__chunk_00014",
+      "source_filename": "doc_2088.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 14,
+      "distance": 0.32056,
+      "question_id": "ts2_q_043"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_061",
+  "question": "Dear Sir/ Madam I Got Scammed By An Escort Service By Paying Them Through Upi I Lost 45k In That Scam. Can I Lodge A Cheating Case Against Escort Services, I Want My Money To Be Returned, How Can I Proceed?",
+  "answer": "Dear Sir/Madam,\n\nBased on the information provided, it seems that you have been scammed by an escort service and have lost approximately Rs. 45,000. In India, cases of fraud and cheating are typically handled under the Indian Penal Code (IPC) and other relevant laws.\n\n**Steps to Proceed:**\n\n1. **File a Police Complaint:** You should file a complaint with the local police station. The complaint should include details of the scam, including the names of the service providers, the amount lost, and any evidence you have (such as UPI transaction details, communication records, etc.).\n\n2. **Get a Police Complaint Number:** After filing the complaint, you will receive a complaint number. Keep this number safe as it will be important for further proceedings.\n\n3. **File a FIR (First Information Report):** The police will prepare a FIR based on your complaint. Ensure that the FIR is filled out correctly and that all relevant details are provided.\n\n4. **Get a Copy of the FIR:** After the FIR is registered, you should get a copy of the FIR. This document will be important for any subsequent legal proceedings.\n\n5. **File a Criminal Complaint:** You can file a criminal complaint with the Magistrate. The complaint should be filed in the court where the FIR was registered. You will need to provide the FIR number and other details.\n\n6. **Seek Legal Advice:** It is advisable to seek legal advice from a lawyer who specializes in fraud cases. They can guide you through the process and ensure that your rights are protected.\n\n7. **Civil Suit:** If the scam involves a significant amount, you might also consider filing a civil suit against the scam artists. This can be done in a civil court, and you will need to provide the FIR and any other relevant documents.\n\n**Important Notes:**\n\n- **Evidence:** Ensure that you have all the necessary evidence, such as UPI transaction details, communication records, and any other documents that support your claim.\n- **Communication:** Keep all communication with the scam artists documented. This includes emails, messages, and any calls you make or receive.\n- **Stay Calm:** It is important to stay calm and organized throughout the process. Any emotional outburst can be counterproductive.\n\n**Conclusion:**\n\nYou can indeed lodge a cheating case against the escort services. However, it is crucial to have all the necessary evidence and to seek legal advice to ensure that your case is handled correctly and effectively. Please proceed with the steps outlined above, and I hope you are able to recover your money.\n\nBest regards,\n[Your Name]",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1640,
+  "eval_count": 528,
+  "answer_char_count": 2588,
+  "generation_time_seconds": 115.248,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6456__chunk_00018",
+      "source_filename": "doc_6456.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 18,
+      "distance": 0.313061,
+      "question_id": "ts2_q_061"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4077__chunk_00006",
+      "source_filename": "doc_4077.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.314169,
+      "question_id": "ts2_q_061"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_4077__chunk_00007",
+      "source_filename": "doc_4077.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.314908,
+      "question_id": "ts2_q_061"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_3084__chunk_00009",
+      "source_filename": "doc_3084.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.317926,
+      "question_id": "ts2_q_061"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_2073__chunk_00005",
+      "source_filename": "doc_2073.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.319103,
+      "question_id": "ts2_q_061"
+    }
+  ]
+}

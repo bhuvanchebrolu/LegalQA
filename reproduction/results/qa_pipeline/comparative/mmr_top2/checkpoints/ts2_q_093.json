@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_093",
+  "question": "Complainant Husband Submitted Theft Complaint To Local Police Station In June 2019 Against Wife & Inlaws As They Broke Lock Of House In The Absence Of Complainant And Stolen Material Worth Rs 3 Lacs. As Police Station Do Not Take Proper Cognizance Of Written Complaint, Then, Complainant Submitted Private Complaint Under Section 156(3) Before Hon. Jmfc Court In September 2019. Hon Court Called Report From Local Police Station & Local Police Station Submitted Report & Stated That There Is No Theft As It Is Done By Wife Of Complainant And She Only Took Material From The Locked House . Recently, Hon Court Disposed Of Application And Issued Order And Thereby Directed Registration Of Fir Against 03 Non Applicants (wife , Mother In Law, Father In Law) Under Section 378, 379 And 34 And Also Ordered Police Station To Submit Investigation Report To Court Within 01 Month. However, Police Station Again Submitted Similar Report In Favour Of Non Applicants And Stated That There Is No Theft Done As It Is Done By Wife Of Complaintant As She Only Took Material From The Locked House Of Complainant Husband. What To Do Next For Getting Justice In This Matter. Please Explain In Detail",
+  "answer": "Based on the information provided, it seems that the complainant has faced significant challenges in getting the police to take proper cognizance of the theft complaint. Here are some steps the complainant can consider to further pursue justice:\n\n1. **Seek Legal Advice**: Given the repeated submissions of similar reports by the police, it might be beneficial to seek legal advice from a competent lawyer who specializes in criminal law. A lawyer can provide a more detailed analysis of the situation and suggest the best course of action.\n\n2. **File an Appeal**: The complainant can file an appeal against the judgment of the Hon. JMC Court. The appeal should highlight the repeated submissions of similar reports by the police and the lack of proper investigation. The appeal can be filed with the High Court of the relevant jurisdiction.\n\n3. **Demand for a Detailed Investigation Report**: The complainant should demand a detailed investigation report from the police station. The report should include all the details of the investigation, including the findings of the police, the witnesses interviewed, and any other relevant information. The complainant should also request for a copy of the report to be provided to the court.\n\n4. **Request for a Hearing**: The complainant should request a hearing before the Hon. JMC Court to present the detailed investigation report and to argue why the police's report should not be accepted. The complainant can also request for the police to be directed to conduct a fresh investigation and submit a report based on the fresh investigation.\n\n5. **Legal Action Against the Police**: If the police continue to submit reports that do not reflect the truth, the complainant can consider filing a complaint against the police for perverting the course of justice. This can be done by filing a complaint with the appropriate police station or the local magistrate.\n\n6. **Seek Support from the Media and Public**: Sometimes, public pressure can be a powerful tool. The complainant can seek support from the media and public to bring attention to the issue. This can help in pressuring the police and the court to take the necessary actions.\n\n7. **Consult with the High Court**: The complainant can consult with the High Court to ensure that the court's orders are being followed. If the police continue to submit reports that do not reflect the truth, the complainant can request the High Court to direct the police to conduct a fresh investigation and submit a report based on the fresh investigation.\n\n8. **Consider Seeking Assistance from the CBI**: If the police continue to refuse to conduct a proper investigation, the complainant can consider seeking assistance from the Central Bureau of Investigation (CBI). The CBI can conduct a fresh investigation and provide a detailed report to the court.\n\n9. **File a Criminal Complaint Against the Accused**: If the police and the court continue to refuse to take proper action, the complainant can consider filing a criminal complaint against the accused (wife, mother-in-law, and father-in-law) under the appropriate sections of the Indian Penal Code (IPC) and other relevant laws.\n\n10. **Seek Support from Women's Rights Organizations**: Women's rights organizations can provide support and guidance in such cases. They can offer legal advice, help in filing complaints, and provide support in dealing with the police and the court.\n\nBy taking these steps, the complainant can ensure that the issue is addressed properly and that justice is served.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1068,
+  "eval_count": 679,
+  "answer_char_count": 3542,
+  "generation_time_seconds": 123.624,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_503__chunk_00003",
+      "source_filename": "doc_503.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.19067,
+      "question_id": "ts2_q_093"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1853__chunk_00002",
+      "source_filename": "doc_1853.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.216854,
+      "question_id": "ts2_q_093"
+    }
+  ]
+}

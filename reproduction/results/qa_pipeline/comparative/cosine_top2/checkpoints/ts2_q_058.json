@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_058",
+  "question": "From A Month Ago I(m31) Was In A Online Affair With A Married Woman(f42). Naturally We Got To Sexting As Well And This Was All Consensual. I Never Forced It On Her And We Never Shared Nudes. This Continued For Weeks. But I Decided To End The Affair Because We Are Not Able To Meet Irl Due To Our Work And Time Constraints. But When I Called It Off, She Said I Ruined Her Life And That I'll Go To Hell. Now, I Am Afraid That She Might File False Cases Of Rape Or Sexual Harassment On Me. Also, I Never Promised Her Marriage, But We Did Say To Each Other That We Want To Be Together And Don't Want This To End. Will This Count As False Promise To Marriage?",
+  "answer": "Based on the information provided, it does not appear that you have made a false promise to marry. The context of your relationship was primarily an online affair, and you did not make any promises of marriage. The relationship was consensual, and you ended it due to work and time constraints. The woman's reaction of feeling \"ruined\" and her threat to file false cases suggest that she may be exaggerating or misinterpreting the nature of your relationship. However, it is important to consult with a legal professional to ensure that you have a full understanding of your legal position and to seek advice on how to proceed.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 849,
+  "eval_count": 125,
+  "answer_char_count": 627,
+  "generation_time_seconds": 43.215,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1542__chunk_00014",
+      "source_filename": "doc_1542.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 14,
+      "distance": 0.290253,
+      "question_id": "ts2_q_058"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2635__chunk_00010",
+      "source_filename": "doc_2635.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 10,
+      "distance": 0.292372,
+      "question_id": "ts2_q_058"
+    }
+  ]
+}

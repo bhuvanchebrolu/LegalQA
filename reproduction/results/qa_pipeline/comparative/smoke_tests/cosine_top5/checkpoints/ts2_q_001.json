@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_001",
+  "question": "Dear Sir/mam Please Assist Me How And Where Should I Apply For Cancellation Of Anticipatory Bail Granted By High Court Without Hearing All Grounds",
+  "answer": "Dear Sir/Madam,\n\nI understand your concern regarding the cancellation of anticipatory bail granted by the High Court. Here are some steps you can consider for applying for the cancellation of anticipatory bail without hearing all grounds:\n\n1. **Consult Legal Counsel**: It is advisable to seek legal advice from a qualified advocate who can provide guidance tailored to your specific situation. They can help you understand the legal framework and the best course of action.\n\n2. **Draft a Comprehensive Application**: Based on the legal principles discussed in the judgments, you should draft a comprehensive application for the cancellation of anticipatory bail. Ensure that you address all relevant grounds and provide sufficient evidence to support your case.\n\n3. **File the Application**: File the application with the appropriate court, which in this case would be the High Court. Ensure that the application is properly formatted and includes all necessary documents and evidence.\n\n4. **Present Your Case**: During the hearing, you can present your case without going into all the grounds. Focus on the key points that support your argument, such as the termination of the prosecution in the 2G Spectrum case and the absence of any supervening circumstances that would justify the cancellation of the bail.\n\n5. **Seek Assistance from the High Court**: If you are not satisfied with the outcome, you can seek further assistance from the High Court. You can file a review petition or an appeal to the High Court to address your concerns.\n\n6. **Consider the Timing**: It is important to file your application at the right time. If the High Court has already dismissed your appeal, you may need to file a fresh application or seek a different course of action.\n\n7. **Follow the Court\u2019s Instructions**: Always follow the court\u2019s instructions and guidelines. If the court requests additional information or documents, provide them promptly.\n\nRemember, the key is to present a strong, well-argued case based on the principles discussed in the judgments. Legal advice is crucial to navigate this process effectively.\n\nBest regards,\n\n[Your Name]  \n[Your Contact Information]",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1087,
+  "eval_count": 409,
+  "answer_char_count": 2171,
+  "generation_time_seconds": 62.798,
+  "error_message": "",
+  "config_fingerprint": "30aa095dd127a12c4860e90f971f3903bfb3db2833d941102faf23a07137dd54",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6044__chunk_00002",
+      "source_filename": "doc_6044.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.20171,
+      "question_id": "ts2_q_001"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5410__chunk_00004",
+      "source_filename": "doc_5410.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.204998,
+      "question_id": "ts2_q_001"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_824__chunk_00013",
+      "source_filename": "doc_824.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.209682,
+      "question_id": "ts2_q_001"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_4384__chunk_00003",
+      "source_filename": "doc_4384.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.215744,
+      "question_id": "ts2_q_001"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5588__chunk_00005",
+      "source_filename": "doc_5588.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.21644,
+      "question_id": "ts2_q_001"
+    }
+  ]
+}

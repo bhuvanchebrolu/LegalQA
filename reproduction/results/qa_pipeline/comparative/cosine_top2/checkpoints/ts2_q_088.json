@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_088",
+  "question": "I Want A Certified Order Copy Of My Old Case Announced In April 2006",
+  "answer": "To obtain a certified order copy of your old case from April 2006, you would need to follow these steps:\n\n1. **Contact the Court Clerk**: Reach out to the court clerk who handled your case. They can provide you with the necessary information and guidance on how to obtain a certified copy of the order.\n\n2. **Fill Out the Request Form**: Courts typically require a formal request for certified copies of orders. You will need to fill out a form provided by the court. This form will likely ask for details such as the case number, the date of the order, and your personal information.\n\n3. **Provide Identification**: You will need to provide identification documents to verify your identity. This is a standard requirement for obtaining certified copies of court documents.\n\n4. **Pay the Appropriate Fees**: Courts charge for certified copies of court documents. The amount can vary depending on the court and the number of copies requested. Make sure to pay the required fees.\n\n5. **Wait for the Certified Copy**: After submitting your request and paying the fees, you will need to wait for the certified copy to be prepared and sent to you. This process can take some time, so be patient.\n\n6. **Review the Document**: Once you receive the certified copy, review it to ensure it matches the original order. If there are any discrepancies, you may need to contact the court again.\n\nIf you are unable to locate the court clerk or if you need further assistance, you might consider consulting with a legal professional who can guide you through the process.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 693,
+  "eval_count": 314,
+  "answer_char_count": 1555,
+  "generation_time_seconds": 47.777,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6151__chunk_00013",
+      "source_filename": "doc_6151.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.325672,
+      "question_id": "ts2_q_088"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6151__chunk_00012",
+      "source_filename": "doc_6151.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 12,
+      "distance": 0.326902,
+      "question_id": "ts2_q_088"
+    }
+  ]
+}

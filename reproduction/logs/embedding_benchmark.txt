@@ -1,0 +1,97 @@
+================================================================================
+AILQA REPRODUCTION — TASK 3 EMBEDDING SMOKE TEST & CPU BENCHMARK
+================================================================================
+Timestamp (local) : 2026-12-01 13:26:06
+Model identifier  : mixedbread-ai/mxbai-embed-large-v1
+HF_HOME           : D:\ML\huggingface
+HF_HUB_CACHE      : D:\ML\huggingface\hub
+PyTorch version   : 2.15.0+cpu
+CUDA available    : False
+CPU thread count  : 14
+local_files_only  : True
+Benchmark dtype   : float32
+
+[Memory] RSS at script start : 421.14 MB
+
+--------------------------------------------------------------------------------
+COMPATIBILITY CHECK: UNMODIFIED DEFAULT LOAD (CPU DTYPE DIAGNOSTIC)
+--------------------------------------------------------------------------------
+Default load param dtype  : torch.float16
+Default load time         : 2.707 s
+Default encode (1 doc)    : 23.313 s (output dtype=float16)
+[Memory] RSS (fp16 load)  : 1079.81 MB
+
+--------------------------------------------------------------------------------
+MODEL PROPERTIES
+--------------------------------------------------------------------------------
+Model loaded successfully : True
+Model loading time        : 2.576 s
+Embedding dimension       : 1024
+Maximum sequence length   : 512
+Total parameters          : 335,141,888
+Model parameter dtype     : torch.float32
+Device used               : cpu
+Resolved cache directory  : D:\ML\huggingface\hub\models--mixedbread-ai--mxbai-embed-large-v1
+Cached model disk size    : 640.29 MB
+[Memory] RSS after load   : 1739.14 MB (delta vs pre-load +1293.14 MB; vs start +1318.01 MB)
+
+--------------------------------------------------------------------------------
+REPRESENTATIVE CORPUS SAMPLE (6 DOCUMENTS)
+--------------------------------------------------------------------------------
+  1. doc_1032.txt | Indian Statute (Indian Evidence Act, 1872)       | chars=179,096 | words=32,325
+  2. doc_1630.txt | Indian Statute (Information Technology Act, 2000) | chars=130,725 | words=21,594
+  3. doc_100.txt  | Supreme Court Judgment (Short)                   | chars=  2,002 | words=   327
+  4. doc_1011.txt | Supreme Court Judgment (Medium)                  | chars=  9,649 | words= 1,637
+  5. doc_6974.txt | Legal Article (Short)                            | chars=  1,619 | words=   281
+  6. doc_6967.txt | Legal Article (Medium-Long)                      | chars=  4,748 | words=   823
+
+--------------------------------------------------------------------------------
+TARGETED SMOKE TEST (ORIGINAL ENCODING BEHAVIOR: NO PREFIX, NO NORMALIZATION)
+--------------------------------------------------------------------------------
+Raw model.encode() dtype  : float32
+embed_query() elem type   : list[float]
+1. Short legal question   : chars=  136 | time=0.745 s | dim=1024
+2. Short legal passage    : chars=  449 | time=1.392 s | dim=1024
+3. Longer legal passage   : chars=4,748 | time=4.559 s | dim=1024
+   fp16 vs fp32 (same doc): cos_sim=1.000000 | fp32 speedup=5.11x (23.31s -> 4.56s)
+
+--------------------------------------------------------------------------------
+CPU BENCHMARK — ORIGINAL SEQUENTIAL embed_documents() (6 SAMPLE DOCUMENTS)
+--------------------------------------------------------------------------------
+  doc_1032.txt | chars=179,096 | time=5.342 s | dim=1024
+  doc_1630.txt | chars=130,725 | time=4.045 s | dim=1024
+  doc_100.txt  | chars=  2,002 | time=3.514 s | dim=1024
+  doc_1011.txt | chars=  9,649 | time=2.813 s | dim=1024
+  doc_6974.txt | chars=  1,619 | time=1.915 s | dim=1024
+  doc_6967.txt | chars=  4,748 | time=2.596 s | dim=1024
+Sequential total time     : 20.226 s
+Sequential avg / document : 3.371 s
+
+--------------------------------------------------------------------------------
+CPU BENCHMARK — SMALL BATCH SIZES (1, 2, 4) ON 6 SAMPLE DOCUMENTS
+--------------------------------------------------------------------------------
+  batch_size=1 | total=33.041 s | avg/doc=5.507 s | shape=(6, 1024) | dtype=float32
+  batch_size=2 | total=28.758 s | avg/doc=4.793 s | shape=(6, 1024) | dtype=float32
+  batch_size=4 | total=28.114 s | avg/doc=4.686 s | shape=(6, 1024) | dtype=float32
+
+[Memory] RSS after benchmarks : 1717.29 MB (delta vs start +1296.15 MB)
+
+--------------------------------------------------------------------------------
+EMBEDDING VALIDATION CHECKS
+--------------------------------------------------------------------------------
+  Batch 1 validation : shape_ok=True | all_finite=True | passed=True
+  Batch 2 validation : shape_ok=True | all_finite=True | passed=True
+  Batch 4 validation : shape_ok=True | all_finite=True | passed=True
+  All embeddings same dimension (1024) : True
+  No NaN or Inf values                : True
+  Query & document dims match         : True
+  Model operates on CPU only          : True
+  Model cached on D: drive            : True
+  Query L2 norm (unnormalized check)  : 18.2090
+  Short passage L2 norm               : 17.2210
+  Long passage L2 norm                : 16.8283
+  Sanity cos_sim(question, short_doc) : 0.4776
+  Sanity cos_sim(question, long_doc)  : 0.5859
+
+OVERALL VALIDATION STATUS : PASSED
+================================================================================

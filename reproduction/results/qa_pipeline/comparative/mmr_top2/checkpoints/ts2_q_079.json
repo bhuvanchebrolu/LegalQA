@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_079",
+  "question": "I Was Asked To Transfer Rs. 2000 And Then I Got Back Rs. 2800 To My A/c. Then I More Amount , And I Did Not Get Back Amount With The Interest. Its A Authorised Push Payment",
+  "answer": "Based on the context provided, it seems like you are dealing with a financial transaction involving an overdraft or a loan, where you were asked to transfer an amount and then received a refund, but you did not receive the full amount with interest as you expected. The situation you described involves an authorized push payment, which is a common method for transferring funds electronically.\n\nHere are some key points to consider:\n\n1. **Authorized Push Payment**: This is a method where the payer authorizes the payment to be made to the payee. The payer's bank and the payee's bank must have the necessary agreements in place for this to work smoothly.\n\n2. **Overdraft**: If you are dealing with an overdraft, it means that your account balance is negative, and you are borrowing money from your bank to cover the shortfall. The bank typically charges interest on this overdraft.\n\n3. **Refund and Interest**: You mentioned that you were asked to transfer Rs. 2000 and received Rs. 2800 back, but you did not receive the full amount with interest. This suggests that the bank might have applied some fees or interest to the refund, which could be a point of contention.\n\n4. **Interest and Deductions**: If you are not receiving the full amount with interest, it could be due to various reasons such as fees, interest charges, or other deductions. It is important to understand the terms of the overdraft agreement and any applicable fees.\n\nGiven the context, here are some steps you might consider:\n\n- **Review the Terms of the Overdraft Agreement**: Ensure you understand all the terms, including any fees, interest rates, and the conditions under which the overdraft can be used.\n- **Contact the Bank**: Reach out to your bank to clarify the situation. Provide them with all the details of the transaction, including the date, amounts, and any relevant documentation.\n- **Document Everything**: Keep all communications with the bank and any relevant documents. This can be crucial if you need to escalate the issue to a higher authority or seek legal advice.\n- **Seek Legal Advice**: If you are not satisfied with the explanation or if the issue persists, it might be advisable to seek legal advice. A legal professional can help you understand your rights and the best course of action.\n\nRemember, it is important to ensure that all transactions are in accordance with the terms of the agreement and that you are not being unfairly charged or treated.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 763,
+  "eval_count": 497,
+  "answer_char_count": 2457,
+  "generation_time_seconds": 85.158,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4077__chunk_00006",
+      "source_filename": "doc_4077.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.291589,
+      "question_id": "ts2_q_079"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6701__chunk_00024",
+      "source_filename": "doc_6701.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 24,
+      "distance": 0.302568,
+      "question_id": "ts2_q_079"
+    }
+  ]
+}

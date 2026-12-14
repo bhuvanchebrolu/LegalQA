@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_064",
+  "question": "My Elder Brother Is Getting Blackmailed By Someone They Had Some Sex Chat Of Him Even When Girl Said No So They Took Screenshot And They Started Blackmailing Him And They Took 2 Lakh Something And Today They Also Called From Money So Now We Got To Know About This.so My Family Was Saying To File A Complaint But The People Who Wree Blackmailing They From Another State Will Police Will Take Action Or Not",
+  "answer": "Based on the information provided, it seems your elder brother is facing a blackmailing situation where screenshots of a previous conversation have been used to extort money. The context suggests that the blackmailers are located in another state, and your family is considering filing a complaint but is unsure about the police's ability to take action against them.\n\nIn India, the Indian Penal Code (IPC) does provide provisions for such situations. Section 372 of the IPC deals with extortion, which can be applicable in this scenario. Section 372 states that anyone who extorts money or property by threatening to disclose any matter which he knows to be a private communication or conversation, or to expose any private matter, is guilty of extortion.\n\nHowever, the effectiveness of the police's response will depend on several factors, including the availability of evidence, the distance between the accused and the complainant, and the cooperation of the accused in providing their location. If the accused is located in another state, the police may need to take the case to the appropriate state's police force, which could involve inter-state cooperation.\n\nGiven the situation, it would be advisable to file a complaint with the local police station in your area. The police will then investigate the case and take necessary steps, including possibly transferring the case to the appropriate state's police force if necessary. It's important to gather all the evidence, including the screenshots and any other relevant communications, and to provide this to the police.\n\nIf your elder brother is in immediate danger, you might also consider contacting the nearest police station or the nearest police station in the state where the accused is located. They can provide immediate assistance and guidance on how to proceed.\n\nRemember, the police's response will depend on the availability of evidence and the willingness of the accused to cooperate. It's also important to seek legal advice to understand your rights and the legal process better.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 958,
+  "eval_count": 379,
+  "answer_char_count": 2055,
+  "generation_time_seconds": 85.15,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3707__chunk_00002",
+      "source_filename": "doc_3707.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.258097,
+      "question_id": "ts2_q_064"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5533__chunk_00001",
+      "source_filename": "doc_5533.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.284974,
+      "question_id": "ts2_q_064"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_037",
+  "question": "Hi, We Went To Cwc In Bangalore And 2 Kids Are Interested In Studying 10th Grade. Both Of Them Are 17 Year Olds.. The Authorities Don't Even Let Us See The Kids Anymore. All We Want To Do Is Help And All The Kids Want Is To Study",
+  "answer": "Based on the context provided, it seems that the children are in a situation where their parents are not allowing them to continue their studies, despite their desire to do so. This is a complex issue that involves the rights of the children, the parents, and the legal system.\n\nIn India, the Juvenile Justice System (JJ) plays a crucial role in handling cases involving children. The JJ system aims to protect the rights of children and ensure that they are not treated as adults in the justice system. However, in cases where parents are not allowing their children to continue their education, the courts may intervene to ensure that the children's rights are respected.\n\nHere are some steps that can be taken:\n\n1. **Documentation**: Gather all relevant documents, including the parents' refusal to allow the children to continue their studies, the children's desire to study, and any other supporting evidence. This documentation will be crucial for presenting the case to the court.\n\n2. **Legal Advice**: Consult with a legal expert who specializes in child rights and the Juvenile Justice System. They can provide guidance on how to proceed and what legal actions can be taken.\n\n3. **Contact the Authorities**: Reach out to the Child Welfare Committee (CWC) in Bangalore, which is responsible for implementing the JJ system in the area. They can provide guidance on how to proceed and may be able to facilitate the children's access to education.\n\n4. **Court Intervention**: If the parents are not willing to allow the children to continue their studies, the CWC can file a petition in the Juvenile Court. The court will then decide whether the children should be allowed to continue their studies or not.\n\n5. **Legal Proceedings**: If the parents refuse to comply with the court's orders, the court may order the parents to return the children to the care of the CWC or may order the CWC to take the children into care.\n\n6. **Legal Aid**: If the parents are not willing to allow the children to continue their studies, the CWC can seek legal aid from the government or non-governmental organizations (NGOs) that work with children and the JJ system.\n\nIn summary, while the parents have the primary responsibility for their children's education, the legal system in India ensures that children's rights are protected. If the parents are not allowing the children to continue their studies, the CWC can intervene and seek court orders to ensure that the children's right to education is respected.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 814,
+  "eval_count": 495,
+  "answer_char_count": 2502,
+  "generation_time_seconds": 84.66,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6727__chunk_00049",
+      "source_filename": "doc_6727.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 49,
+      "distance": 0.335537,
+      "question_id": "ts2_q_037"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_241__chunk_00004",
+      "source_filename": "doc_241.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.341946,
+      "question_id": "ts2_q_037"
+    }
+  ]
+}

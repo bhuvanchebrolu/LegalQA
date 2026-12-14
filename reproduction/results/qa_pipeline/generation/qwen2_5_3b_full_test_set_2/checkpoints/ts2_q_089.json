@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_089",
+  "question": "My Mom Got 0.9 Acres Of Agricultural Land As A Dowry From My Maternal Grand Father. He Used To Work And Give Us Some Amount Per Year As Compensation. 3 Years Back My Grandfather Was Ill And He Won't Be Able To Work Anymore ( He Died 2 Months Back) . My Uncle Took Over That Land As A Lease Farmer And 1st Year He Gave Us Compensation But From Past 2 Years He Is Not Giving Any Money. We Are Having Some Financial Problem Now And Want To Sell That Land. Now My Uncle Is Threatening He Will Not Allow Us To Sell That Land And Will Not Give Any Compensation Also ( He Is Falsely Accusing My Grandfather Gave Some Money In Return He Will Keep This Land ). This Is 100% False Argument And Don't Have Any Proofs. How Can We Throw Him From My Mother's Land So That We Can Sell That Land Peace Fully ( We Have 100% Original Documents, He Has Nothing )",
+  "answer": "Based on the information provided, it seems like your mother has a legal claim to the land, and your uncle is threatening to prevent you from selling it. Here are some steps you can consider to address this situation:\n\n1. **Documentation and Evidence**: Ensure that you have all the necessary documents, including the original dowry receipt, any compensation agreements, and any correspondence or records that support your claim. Having these documents will be crucial in any legal proceedings.\n\n2. **Legal Advice**: Consult with a legal professional who specializes in property disputes and land acquisition. They can provide guidance on the legal framework and help you understand your rights and the best course of action. They can also help you draft a formal letter to your uncle, outlining your claims and the threats he is making.\n\n3. **Mediation**: Try to mediate the situation with your uncle. Sometimes, a peaceful resolution can be reached through negotiation. If mediation fails, you can proceed to formal legal action.\n\n4. **Legal Action**: If mediation does not work, you can file a legal complaint. Here are some steps you can take:\n   - **Formal Letter**: Send a formal letter to your uncle, detailing your claims and the threats he is making. Include copies of your documents and any relevant correspondence.\n   - **Legal Complaint**: File a complaint with the local court. You can file a case under the Specific Relief Act, which allows for the enforcement of specific rights, such as the right to possession of land.\n   - **Court Proceedings**: If your uncle does not comply with the court order, you can file for eviction. The court may order your uncle to vacate the land, and you can then sell the land.\n\n5. **Seek Support**: Consider seeking support from local authorities or community leaders who can help mediate the situation or provide additional support.\n\n6. **Financial Assistance**: If you are facing financial difficulties, you might consider seeking financial assistance from local NGOs or government schemes designed to help marginalized communities.\n\nHere is a sample letter you can use as a starting point:\n\n---\n\n**Subject: Urgent: Request for Immediate Action on Land Ownership**\n\n**To:** [Your Uncle's Name]\n[Your Uncle's Address]\n\nDear [Your Uncle's Name],\n\nI am writing to you regarding the land that was given to me by my maternal grandfather as a dowry. The land is located in [Location], and it has been in my possession for [number of years]. My maternal grandfather used to work on the land and provide compensation to me. However, my grandfather became ill and passed away two months ago. Since then, my uncle has not been providing the compensation as agreed upon. \n\nI have been in constant communication with my uncle regarding this issue, but he has been threatening to prevent me from selling the land. This is completely false and without any basis. I have all the necessary documents and records to support my claim. I am requesting you to immediately vacate the land and allow me to sell it, as per the agreement and the law.\n\nI am enclosing copies of the dowry receipt, the compensation agreements, and any relevant correspondence. I am also enclosing copies of the original documents that prove my ownership of the land.\n\nI am requesting you to take immediate action on this matter. I am prepared to provide any necessary documentation or evidence to support my claim.\n\nThank you for your attention to this matter.\n\nYours sincerely,\n\n[Your Name]\n[Your Address]\n[Your Contact Information]\n\n---\n\n**Note:** It is important to have all the necessary documents and evidence ready before filing any legal action. Consulting with a legal professional will help you navigate the process more effectively.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 986,
+  "eval_count": 736,
+  "answer_char_count": 3750,
+  "generation_time_seconds": 109.311,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4757__chunk_00001",
+      "source_filename": "doc_4757.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.208104,
+      "question_id": "ts2_q_089"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6588__chunk_00098",
+      "source_filename": "doc_6588.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 98,
+      "distance": 0.277676,
+      "question_id": "ts2_q_089"
+    }
+  ]
+}

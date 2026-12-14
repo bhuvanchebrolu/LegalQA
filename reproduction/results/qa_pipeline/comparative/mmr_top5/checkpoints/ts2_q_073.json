@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_073",
+  "question": "I Sent A Hii To A Number I Got From A Whatsapp Group,it Is A Dating Number...they Call Me Back And Started Threatening Me That They Have My Photo..and Give Case To Station...bt I Didnt Send Or Talk Anything Except A Hii...i Believe It Is A Honeytrap. Is There Anything I Need To Worry About?",
+  "answer": "Based on the information provided, it sounds like you may have been involved in a \"honeytrap\" scenario. In a honeytrap, individuals are lured into conversations or interactions with the promise of something positive (like a date) and then used as a means to extract information or create a situation where they can be accused of something they didn't do. This is unfortunately a common tactic used by some individuals to frame others in various situations, including cyberstalking and harassment.\n\nHere are some steps you can take to address this situation:\n\n1. **Document Everything**: Keep a record of all communications, including screenshots of messages, dates and times, and any other relevant details. This will be crucial if you need to report the incident or seek legal advice.\n\n2. **Do Not Reply**: Avoid responding to any further messages or calls. This can escalate the situation and provide more material for them to use against you.\n\n3. **Report to Authorities**: If you feel threatened or if the situation escalates, report it to the police. They can provide you with advice and guidance on how to proceed. You can also report it to the relevant social media platform (in this case, WhatsApp) if you believe they have the authority to take action.\n\n4. **Seek Legal Advice**: Consider consulting with a legal professional who specializes in cyberstalking and harassment. They can provide you with advice tailored to your specific situation and help you understand your rights and options.\n\n5. **Protect Your Privacy**: Be cautious about sharing your personal information, especially through social media. Use strong passwords and consider using a secure messaging app if you continue to use WhatsApp.\n\n6. **Monitor Your Accounts**: Keep an eye on your social media accounts and any other online presence for any suspicious activity. This can help you stay informed and take appropriate action if needed.\n\nRemember, you are not alone, and there are resources available to help you navigate this situation.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1886,
+  "eval_count": 387,
+  "answer_char_count": 2017,
+  "generation_time_seconds": 69.808,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7091__chunk_00010",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 10,
+      "distance": 0.367229,
+      "question_id": "ts2_q_073"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_7073__chunk_00008",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 8,
+      "distance": 0.3816,
+      "question_id": "ts2_q_073"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_2042__chunk_00193",
+      "source_filename": "doc_2042.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 193,
+      "distance": 0.394597,
+      "question_id": "ts2_q_073"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_4876__chunk_00005",
+      "source_filename": "doc_4876.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.38232,
+      "question_id": "ts2_q_073"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_433__chunk_00084",
+      "source_filename": "doc_433.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 84,
+      "distance": 0.395915,
+      "question_id": "ts2_q_073"
+    }
+  ]
+}

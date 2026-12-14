@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_010",
+  "question": "My Wife Is Given Dowry Case On My Family But I Was Staying Out Of My Village. So First I Can Get Anticipatory Bail,after I Getting Bail I Can Apply For My Family Members Is This Possible",
+  "answer": "Based on the information provided, it seems that your wife has been accused of demanding dowry, and your family is being implicated. The fact that you are staying out of your village suggests that you are not directly involved in the dowry demand, which is a positive factor.\n\nRegarding your question about anticipatory bail and then applying for bail for your family members, here are some points to consider:\n\n1. **Anticipatory Bail**: You can indeed file an application for anticipatory bail. This application is filed before the court to prevent you from being arrested or detained. If the court grants the anticipatory bail, it means that the court believes you are not likely to flee or interfere with the proceedings.\n\n2. **Bail for Family Members**: Once you have obtained anticipatory bail, you can then apply for bail for your family members. However, the court will consider the specific circumstances of each case. If your family members are not directly involved in the dowry demand or are not in a position to interfere with the proceedings, they may be granted bail as well.\n\n3. **Legal Advice**: It is important to consult with a legal expert who can provide you with detailed advice based on the specific facts of your case. They can also help you understand the legal process and the likelihood of success in your applications.\n\n4. **Legal Representation**: It might be beneficial to have legal representation, especially if you are facing multiple applications for bail. A lawyer can help you navigate the legal system and present your case effectively.\n\n5. **Evidence and Documentation**: Ensure that you have all the necessary evidence and documentation to support your applications. This includes any letters of support, medical reports, and any other relevant documents.\n\nIn summary, it is possible to apply for anticipatory bail and then for bail for your family members, but the court will consider the specific circumstances of each case. It is advisable to seek legal advice to understand the best course of action for your situation.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 653,
+  "eval_count": 394,
+  "answer_char_count": 2061,
+  "generation_time_seconds": 66.888,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1069__chunk_00022",
+      "source_filename": "doc_1069.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 22,
+      "distance": 0.261703,
+      "question_id": "ts2_q_010"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1664__chunk_00001",
+      "source_filename": "doc_1664.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.267022,
+      "question_id": "ts2_q_010"
+    }
+  ]
+}

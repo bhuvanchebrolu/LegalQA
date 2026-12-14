@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_095",
+  "question": "Sir We Got The From Additional Metropolitan Court In Dvc Case In That Order She Did Not Prove Any Thing Regarding What She Put Allegations So We Now Can Use That Order In 498a Case To Prove Our Innocent",
+  "answer": "The order from the Additional Metropolitan Court in the DVC (likely referring to a Domestic Violence Case) does not directly apply to the 498A case. The order in the DVC case does not prove anything regarding the allegations made; rather, it indicates that the prosecution did not prove its case in the DVC case. \n\nIn the 498A case, the prosecution must prove that the accused-appellant committed an offense under Section 498A of the Indian Penal Code (IPC). The prosecution's failure to prove this in the DVC case does not automatically mean that the accused-appellant is innocent in the 498A case. The 498A case requires its own evidence and proof.\n\nTherefore, the order from the Additional Metropolitan Court in the DVC case cannot be used to prove the innocence of the accused-appellant in the 498A case. Each case must be judged on its own merits, with the prosecution having to prove the allegations made in the 498A case.\n\nIf you need a detailed legal analysis or advice on how to proceed with the 498A case, I would need more specific details about the allegations, the evidence, and the proceedings in the 498A case.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1418,
+  "eval_count": 261,
+  "answer_char_count": 1125,
+  "generation_time_seconds": 60.956,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1503__chunk_00001",
+      "source_filename": "doc_1503.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.270694,
+      "question_id": "ts2_q_095"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1848__chunk_00028",
+      "source_filename": "doc_1848.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 28,
+      "distance": 0.27696,
+      "question_id": "ts2_q_095"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_2374__chunk_00006",
+      "source_filename": "doc_2374.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.279927,
+      "question_id": "ts2_q_095"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_5169__chunk_00022",
+      "source_filename": "doc_5169.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 22,
+      "distance": 0.27742,
+      "question_id": "ts2_q_095"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4631__chunk_00002",
+      "source_filename": "doc_4631.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.277311,
+      "question_id": "ts2_q_095"
+    }
+  ]
+}

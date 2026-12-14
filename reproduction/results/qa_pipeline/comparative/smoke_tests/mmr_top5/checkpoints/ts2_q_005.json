@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_005",
+  "question": "Hi. I've Been Wrongly Accused For A 354 Case And I Had Applied For An Anticipatory Bail And The Court Has Granted The Same. But The Court Has Asked Me To Sign At A Police Station At 10:30 Everyday. My Work Starts At 10 And Hence I'd Be Finding It Hard To Do This. The Police Station Is 1 Hour From My Work Place. Anyway I Can Either Prepone It Or Postpone It To 1 Or Something? If So, How Can I Approach The Police Or If Not How Can I Tackle This?",
+  "answer": "In India, the process of granting anticipatory bail involves the court directing the police to ensure that the accused appears before a specific officer or court at a particular time. This is typically done to ensure that the accused does not flee or evade the proceedings. The court's directive to appear at the police station at 10:30 AM every day is likely to be a condition to ensure the accused's presence during the investigation or trial.\n\nGiven your situation, you have a few options:\n\n1. **Direct Approach to the Court**: You can approach the court that granted the anticipatory bail and explain your situation. You can request a postponement of the time or a change in the location. It is advisable to have a clear and concise explanation ready, possibly supported by any relevant documentation or witnesses who can corroborate your request.\n\n2. **Direct Approach to the Police**: You can also approach the police station where you are directed to appear and explain your situation. You can request a postponement of the time or a change in the location. It is important to be polite and professional in your communication.\n\n3. **Legal Counsel**: If you have a legal advisor, you can seek their advice on how to proceed. They can provide guidance on the best course of action and help you present your case more effectively.\n\nHere is a suggested approach you can take when approaching the court or the police:\n\n---\n\n**To the Court:**\n\nSubject: Request for Postponement of Anticipatory Bail Condition\n\nDear [Name of the Judge or Court],\n\nI am writing to request a postponement of the condition to appear at the police station at 10:30 AM every day. I have been granted anticipatory bail and have been directed to appear at the police station at 10:30 AM every day. However, my work starts at 10 AM, and I am finding it difficult to comply with this condition due to the distance and the time required to commute.\n\nI have attached a copy of my work schedule for your reference. I would appreciate if you could consider postponing this condition to a more convenient time or location, or if possible, to a different day of the week.\n\nThank you for your attention to this matter.\n\nYours sincerely,\n\n[Your Name]\n\n---\n\n**To the Police Station:**\n\nSubject: Request for Postponement of Anticipatory Bail Condition\n\nDear [Name of the Officer in Charge],\n\nI am writing to request a postponement of the condition to appear at the police station at 10:30 AM every day. I have been granted anticipatory bail and have been directed to appear at the police station at 10:30 AM every day. However, my work starts at 10 AM, and I am finding it difficult to comply with this condition due to the distance and the time required to commute.\n\nI have attached a copy of my work schedule for your reference. I would appreciate if you could consider postponing this condition to a more convenient time or location, or if possible, to a different day of the week.\n\nThank you for your attention to this matter.\n\nYours sincerely,\n\n[Your Name]\n\n---\n\nIt is important to be polite and professional in your communication. If you are unable to resolve the issue directly, you can seek legal advice to ensure that your rights are protected.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1552,
+  "eval_count": 677,
+  "answer_char_count": 3217,
+  "generation_time_seconds": 105.104,
+  "error_message": "",
+  "config_fingerprint": "712d287e264970fba34a1ae45663fa8a350eae9f8b775918d739070034693dfa",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6472__chunk_00729",
+      "source_filename": "doc_6472.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 729,
+      "distance": 0.224954,
+      "question_id": "ts2_q_005"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3354__chunk_00003",
+      "source_filename": "doc_3354.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.236995,
+      "question_id": "ts2_q_005"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_778__chunk_00011",
+      "source_filename": "doc_778.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 11,
+      "distance": 0.252766,
+      "question_id": "ts2_q_005"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_5787__chunk_00004",
+      "source_filename": "doc_5787.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.246407,
+      "question_id": "ts2_q_005"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_6472__chunk_00717",
+      "source_filename": "doc_6472.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 717,
+      "distance": 0.250485,
+      "question_id": "ts2_q_005"
+    }
+  ]
+}

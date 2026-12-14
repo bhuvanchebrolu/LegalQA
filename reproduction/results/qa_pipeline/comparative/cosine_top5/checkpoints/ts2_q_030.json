@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_030",
+  "question": "Sir , After Death Of My Mother And Father My Uncle Became My Legal Guardian By Family Court Patna. Without My Knowledge He Take My Signature On Power Of Attorney , When I Was 18 Yr And 7 Month Old. After 4 Months He Sold My All Land Using That Power Of Attorney. Can I Challenge That Registered Power Of Attorney, Because Few People Saying That I Can Only Sign On Any Contract Only After 21 Yrs. Please Tell Me What Could I Do??",
+  "answer": "Based on the information provided, you have a valid legal concern regarding the validity of the power of attorney that was signed by your uncle when you were 18 years and 7 months old. Here are some steps you can consider:\n\n1. **Review Legal Advice**: It is important to consult with a legal expert who can provide tailored advice based on the specific laws and circumstances in your jurisdiction. In India, you might want to consult a lawyer who specializes in property law or guardianship issues.\n\n2. **Challenge the Power of Attorney**: You can challenge the validity of the power of attorney on the grounds that it was signed when you were not of legal age to do so. In India, the age of majority is typically 18 years, and you were 18 years and 7 months old at the time the power of attorney was signed. This could be a valid argument to contest its validity.\n\n3. **Seek Legal Proceedings**: You can file a legal proceeding to challenge the validity of the power of attorney. This might involve filing a suit in a court of law, such as a civil court, to have the power of attorney declared invalid.\n\n4. **Evidence Collection**: Gather all relevant evidence, including any communications or documents that show your age at the time the power of attorney was signed, and any evidence that the power of attorney was used improperly.\n\n5. **Consult with Guardianship Authorities**: Since your uncle was acting as your legal guardian, you might also want to consult with the guardianship authorities or the court that granted the guardianship to ensure that the actions taken by your uncle were within the scope of your guardian's authority.\n\n6. **Seek Compensation**: If the power of attorney was used improperly, you might also consider seeking compensation for any losses incurred due to the misuse of the power of attorney.\n\nGiven the complexity of the situation, it is advisable to seek professional legal advice to navigate the process effectively.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 2097,
+  "eval_count": 389,
+  "answer_char_count": 1953,
+  "generation_time_seconds": 77.141,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2550__chunk_00002",
+      "source_filename": "doc_2550.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.259903,
+      "question_id": "ts2_q_030"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4132__chunk_00004",
+      "source_filename": "doc_4132.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.262707,
+      "question_id": "ts2_q_030"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_4757__chunk_00001",
+      "source_filename": "doc_4757.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.273791,
+      "question_id": "ts2_q_030"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_1303__chunk_00021",
+      "source_filename": "doc_1303.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 21,
+      "distance": 0.273929,
+      "question_id": "ts2_q_030"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_693__chunk_00021",
+      "source_filename": "doc_693.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 21,
+      "distance": 0.273929,
+      "question_id": "ts2_q_030"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+question_id,dataset,retrieval_method,top_k,rank,chunk_id,source_filename,document_type,chunk_index,distance
+ts2_q_001,test_set_2,mmr,5,1,doc_6044__chunk_00002,doc_6044.txt,Supreme Court Judgment,2,0.20171
+ts2_q_001,test_set_2,mmr,5,2,doc_824__chunk_00002,doc_824.txt,Supreme Court Judgment,2,0.222581
+ts2_q_001,test_set_2,mmr,5,3,doc_949__chunk_00008,doc_949.txt,Supreme Court Judgment,8,0.228338
+ts2_q_001,test_set_2,mmr,5,4,doc_5586__chunk_00005,doc_5586.txt,Supreme Court Judgment,5,0.230825
+ts2_q_001,test_set_2,mmr,5,5,doc_4384__chunk_00002,doc_4384.txt,Supreme Court Judgment,2,0.223313
+ts2_q_002,test_set_2,mmr,5,1,doc_4326__chunk_00014,doc_4326.txt,Supreme Court Judgment,14,0.245218
+ts2_q_002,test_set_2,mmr,5,2,doc_5128__chunk_00007,doc_5128.txt,Supreme Court Judgment,7,0.296664
+ts2_q_002,test_set_2,mmr,5,3,doc_4046__chunk_00011,doc_4046.txt,Supreme Court Judgment,11,0.287337
+ts2_q_002,test_set_2,mmr,5,4,doc_9__chunk_00008,doc_9.txt,Supreme Court Judgment,8,0.291366
+ts2_q_002,test_set_2,mmr,5,5,doc_6990__chunk_00001,doc_6990.txt,Legal Article,1,0.277727
+ts2_q_003,test_set_2,mmr,5,1,doc_5410__chunk_00003,doc_5410.txt,Supreme Court Judgment,3,0.252198
+ts2_q_003,test_set_2,mmr,5,2,doc_6472__chunk_00697,doc_6472.txt,Indian Statute / Act,697,0.275153
+ts2_q_003,test_set_2,mmr,5,3,doc_5063__chunk_00005,doc_5063.txt,Supreme Court Judgment,5,0.262554
+ts2_q_003,test_set_2,mmr,5,4,doc_6207__chunk_00002,doc_6207.txt,Supreme Court Judgment,2,0.25711
+ts2_q_003,test_set_2,mmr,5,5,doc_2305__chunk_00019,doc_2305.txt,Supreme Court Judgment,19,0.274786
+ts2_q_004,test_set_2,mmr,5,1,doc_9__chunk_00008,doc_9.txt,Supreme Court Judgment,8,0.225428
+ts2_q_004,test_set_2,mmr,5,2,doc_3602__chunk_00008,doc_3602.txt,Supreme Court Judgment,8,0.2536
+ts2_q_004,test_set_2,mmr,5,3,doc_4589__chunk_00004,doc_4589.txt,Supreme Court Judgment,4,0.255316
+ts2_q_004,test_set_2,mmr,5,4,doc_457__chunk_00008,doc_457.txt,Supreme Court Judgment,8,0.252472
+ts2_q_004,test_set_2,mmr,5,5,doc_6605__chunk_00012,doc_6605.txt,Supreme Court Judgment,12,0.253252
+ts2_q_005,test_set_2,mmr,5,1,doc_6472__chunk_00729,doc_6472.txt,Indian Statute / Act,729,0.224954
+ts2_q_005,test_set_2,mmr,5,2,doc_3354__chunk_00003,doc_3354.txt,Supreme Court Judgment,3,0.236995
+ts2_q_005,test_set_2,mmr,5,3,doc_778__chunk_00011,doc_778.txt,Supreme Court Judgment,11,0.252766
+ts2_q_005,test_set_2,mmr,5,4,doc_5787__chunk_00004,doc_5787.txt,Supreme Court Judgment,4,0.246407
+ts2_q_005,test_set_2,mmr,5,5,doc_6472__chunk_00717,doc_6472.txt,Indian Statute / Act,717,0.250485

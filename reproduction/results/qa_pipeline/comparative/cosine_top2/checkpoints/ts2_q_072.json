@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_072",
+  "question": "Hi I Have Bought Some Membership Worth 1.50 Lakhs Via Credit Card 6 Days Back As They Said This Is Cancellable And Now No1 Is Responding Since Last 2 Days And Even Google Reviews Says Its A Fraud Company, They Have Got My Signatures On Noc And Annexure Documents Can Anything Be Done In This Case Please Suggest",
+  "answer": "The situation you're describing involves a potential scam or fraudulent activity related to the cancellation of a membership. Here are some steps you can consider:\n\n1. **Document Everything**: Keep all communications, including emails, messages, and any documents you have received or sent. This includes the signatures on the NOC (Notice of Cancellation) and any annexure documents.\n\n2. **Contact the Credit Card Issuing Bank**: Since the transaction was made via credit card, you can contact your bank to dispute the transaction. They may be able to reverse the charge or at least help you get a refund.\n\n3. **Report to the Credit Card Issuing Bank**: Inform your bank about the fraudulent activity. They might be able to take further action, such as reporting the merchant to the payment card industry (PCI) or contacting the merchant's bank.\n\n4. **Report to the Consumer Protection Department**: You can file a complaint with the Consumer Protection Department in your area. They can help you resolve the issue and may also take legal action against the merchant.\n\n5. **Contact the Credit Card Company**: Reach out to your credit card company. They might have a dedicated fraud department that can assist you in resolving the issue.\n\n6. **Seek Legal Advice**: If the merchant refuses to cooperate or if the issue is not resolved, you might need to seek legal advice. A legal consultation can provide you with more specific guidance and help you understand your rights and options.\n\n7. **Report to the Police**: If you have evidence of fraud, you can report the incident to the police. This can be a formal step if the merchant refuses to cooperate or if the issue is severe.\n\n8. **Check for Online Reviews**: Continue to monitor online reviews and forums for similar complaints. This might help you find other victims who have had similar experiences and can provide additional support.\n\n9. **File a Complaint with the Consumer Affairs Department**: If the merchant is a business entity, you can file a complaint with the Consumer Affairs Department. They can investigate the matter and take appropriate action.\n\n10. **Document Your Efforts**: Keep a record of all your communications, including emails, messages, and any documents you have received or sent. This can be useful for any legal proceedings or further communication with the merchant or authorities.\n\nGiven the nature of the issue, it's important to act quickly and document everything thoroughly. If you have any specific details or documents related to the NOC and annexure documents, sharing them could be beneficial in resolving the issue.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 686,
+  "eval_count": 506,
+  "answer_char_count": 2610,
+  "generation_time_seconds": 92.032,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4077__chunk_00006",
+      "source_filename": "doc_4077.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.280078,
+      "question_id": "ts2_q_072"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2073__chunk_00005",
+      "source_filename": "doc_2073.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.306733,
+      "question_id": "ts2_q_072"
+    }
+  ]
+}

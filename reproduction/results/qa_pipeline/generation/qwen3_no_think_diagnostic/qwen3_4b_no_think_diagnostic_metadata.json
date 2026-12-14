@@ -1,0 +1,53 @@
+{
+  "run_label": "qwen3_no_think_diagnostic",
+  "exact_original_stage2_parity": false,
+  "prompt_control": "Appended '\\n/no_think' suffix to rendered original_stage2_rag v1.0 user message; original_stage2_rag v1.0 template itself unchanged.",
+  "model_used": "qwen3:4b",
+  "model_digest": "",
+  "temperature": 0.0,
+  "num_predict": 768,
+  "timeout_sec": 300.0,
+  "retries": 0,
+  "dataset": "test_set_2",
+  "question_ids": [
+    "ts2_q_001",
+    "ts2_q_002"
+  ],
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "query_embedding_cache_hit": true,
+  "collection_count_before": 130085,
+  "collection_count_after": 130085,
+  "num_succeeded": 1,
+  "num_failed": 1,
+  "total_elapsed_sec": 377.268,
+  "per_question_summary": [
+    {
+      "question_id": "ts2_q_001",
+      "status": "error",
+      "done_reason": "",
+      "prompt_eval_count": null,
+      "eval_count": null,
+      "thinking_present": false,
+      "thinking_char_count": 0,
+      "answer_char_count": 0,
+      "generation_time_seconds": 0.0,
+      "error_message": "Ollama returned an empty final answer for model 'qwen3:4b' (thinking_present=True, done_reason=length)."
+    },
+    {
+      "question_id": "ts2_q_002",
+      "status": "ok",
+      "done_reason": "length",
+      "prompt_eval_count": 295,
+      "eval_count": 768,
+      "thinking_present": true,
+      "thinking_char_count": 3562,
+      "answer_char_count": 185,
+      "generation_time_seconds": 168.063,
+      "error_message": ""
+    }
+  ],
+  "answers_csv": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\generation\\qwen3_no_think_diagnostic\\qwen3_4b_no_think_diagnostic.csv",
+  "provenance_csv": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\generation\\qwen3_no_think_diagnostic\\qwen3_4b_no_think_diagnostic_provenance.csv",
+  "errors_csv": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\generation\\qwen3_no_think_diagnostic\\qwen3_4b_no_think_diagnostic_errors.csv"
+}

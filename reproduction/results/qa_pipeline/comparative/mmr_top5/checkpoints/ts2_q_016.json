@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_016",
+  "question": "Hello Sir Anticipatory Bail Lene K Bad Kisi Crime Me Aaropi Doshi Paya Jata Hai To Police Aaropi Ko Giraftar Kr Leti Hai Usse Bachne Ka Koi Rasta Hai Kya.... Specially Jo Crime Ki Saja Kam Se Kam 3 Saal Or Jyada Se Jyada 7 Saal Tak Ho.... Please Btaye",
+  "answer": "The question you're asking is about the possibility of anticipatory bail in India, specifically for a crime that is less serious than 7 years but more serious than 3 years. In India, anticipatory bail is a discretionary remedy that can be granted by a court if there is a reasonable apprehension that the person accused might not appear in court. However, the granting of anticipatory bail is not automatic and depends on the specific circumstances of the case.\n\nFor a crime that is less serious than 7 years but more serious than 3 years, the chances of obtaining anticipatory bail are generally lower compared to more serious crimes. The court will consider various factors such as the nature of the crime, the accused's criminal history, the likelihood of the accused absconding, and the severity of the punishment that could be imposed.\n\nIn such cases, the police may not be inclined to release the accused on anticipatory bail, as they might fear that the accused could flee the jurisdiction. However, the police cannot simply refuse to release the accused without a court order. If the accused is on bail, the court can consider granting anticipatory bail to ensure the accused's presence in court.\n\nIn summary, while there is a possibility of obtaining anticipatory bail, it is not guaranteed. The court will carefully evaluate the circumstances and may require additional security measures or conditions to ensure the accused's presence in court.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1152,
+  "eval_count": 281,
+  "answer_char_count": 1454,
+  "generation_time_seconds": 50.059,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3047__chunk_00026",
+      "source_filename": "doc_3047.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 26,
+      "distance": 0.239699,
+      "question_id": "ts2_q_016"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4555__chunk_00002",
+      "source_filename": "doc_4555.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.257363,
+      "question_id": "ts2_q_016"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_4519__chunk_00006",
+      "source_filename": "doc_4519.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.266257,
+      "question_id": "ts2_q_016"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_4140__chunk_00034",
+      "source_filename": "doc_4140.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 34,
+      "distance": 0.271582,
+      "question_id": "ts2_q_016"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5526__chunk_00026",
+      "source_filename": "doc_5526.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 26,
+      "distance": 0.253495,
+      "question_id": "ts2_q_016"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_059",
+  "question": "I Am Married. I Have In Contact Of One Person Through Instagram. In Insta His Name Is Xyz. I Have Shared My Mobile Number Through Instagram. In Talk Between Us He Said That His Name Is Xyz And I Am Residing At Hij Area Of Surat, Native Savarkundla Of Amreli District. We Had Gone To Hotel 4 Times In City Of Surat. After That I Came Into Know That His Real Name Is Abc And He Is Residing At Efg Area Of Surat, His Real Native Is Different. He Was Lying All The Things. What Legal Action Can Be Taken Against Him?",
+  "answer": "The situation you're describing involves deception and misrepresentation, which can be addressed through both civil and criminal legal remedies. Here\u2019s a summary of the legal actions that can be taken against the individual in question:\n\n### Civil Remedies:\n1. **Misrepresentation and Fraud Claim**: You can file a civil lawsuit against the individual for misrepresentation and fraud. This involves proving that the person knowingly provided false information to you, which led to your reliance on his false identity and location. You can claim damages for any losses or harm you suffered as a result of his deception.\n\n2. **Injunction**: You can seek a permanent injunction to prevent the individual from continuing to use his false identity and location. This would help protect your reputation and prevent further harm.\n\n3. **Damages**: You can also seek compensation for any losses or damages you incurred due to his deception, such as expenses related to the hotel visits or any other financial losses.\n\n### Criminal Remedies:\n1. **Fraud**: If the deception is severe enough, you can file a complaint with the police under the Indian Penal Code (IPC) for fraud. This involves proving that the individual intentionally deceived you for personal gain.\n\n2. **Impersonation**: Depending on the severity, you can also file a complaint under the Indian Penal Code for impersonation, which involves using someone else's identity or pretending to be someone else.\n\n### Steps to Take:\n1. **Document Everything**: Keep all communications, including screenshots of messages, and any evidence of the deception. This will be crucial for your legal case.\n\n2. **Seek Legal Advice**: Consult with a lawyer who specializes in civil and criminal law. They can provide guidance on the best course of action and help you prepare your case.\n\n3. **File a Complaint**: If you decide to go through the criminal route, file a complaint with the police. The police will investigate and, if necessary, register a FIR (First Information Report).\n\n4. **Civil Suit**: If you decide to go through the civil route, file a complaint with the appropriate court. You will need to provide evidence of the deception and the resulting harm.\n\n### Additional Considerations:\n- **Bank Accounts**: If the individual has opened bank accounts under his false identity, you can seek to have those accounts frozen or closed.\n- **Domain Names and Websites**: If he has registered domain names or created websites under his false identity, you can seek to have those domains and websites taken down.\n\n### Conclusion:\nBoth civil and criminal remedies are viable options. The choice between them depends on the severity of the deception and the specific legal protections you seek. Consulting with a lawyer will help you navigate the best course of action.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 784,
+  "eval_count": 541,
+  "answer_char_count": 2811,
+  "generation_time_seconds": 92.032,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7091__chunk_00006",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 6,
+      "distance": 0.245653,
+      "question_id": "ts2_q_059"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1769__chunk_00001",
+      "source_filename": "doc_1769.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.294412,
+      "question_id": "ts2_q_059"
+    }
+  ]
+}

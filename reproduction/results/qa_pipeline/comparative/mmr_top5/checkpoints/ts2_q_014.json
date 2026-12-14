@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_014",
+  "question": "A Girl Is Threatening To Implicate Me In A False Case..can I Apply For Anticipatory Bail...what Do I Need To Write In The Application For Anticipatory Bail...because I Don't Know In Which Case The Girl Is Threatening To Implicate.. That Girl Can Implicate Me In Any Non-bailable Case... Please Help Me",
+  "answer": "Given the context you've provided, you can apply for anticipatory bail, but you need to be clear and specific about your concerns. Here's a draft of what you might include in your application for anticipatory bail:\n\n---\n\n**Application for Anticipatory Bail**\n\n**To the Hon'ble [Name of the Court]**\n\n**Re: [Case Number]**\n\n**[Your Name]**\n\n**[Your Address]**\n\n**[Date]**\n\n---\n\n**1. Introduction**\n\nI, [Your Name], being a [Your Occupation] residing at [Your Address], do hereby apply for anticipatory bail under Section 438 of the Code of Criminal Procedure, 1973 (Cr. P.C.), in the above-mentioned case.\n\n---\n\n**2. Grounds for Anticipatory Bail**\n\nI have reason to believe that I may be arrested for a non-bailable offence. The grounds on which I have this belief are as follows:\n\n- The girl has threatened to implicate me in a false case.\n- The allegations are yet to be proved in the case filed by the victim.\n- The girl's statements are contradictory to the facts of the case.\n- The girl's statements appear to be motivated by ulterior motives, which could be to harm and humiliate me.\n\n---\n\n**3. Request for Anticipatory Bail**\n\nI request the court to grant anticipatory bail to me, pending the final disposal of the case, on the following conditions:\n\n- I agree to appear before the court at all times and to comply with any conditions imposed by the court.\n- I agree to furnish a surety in the amount of [Amount] and to provide a bond in the amount of [Amount] to ensure my appearance in court.\n- I agree to submit to the court's supervision and to comply with any other conditions that the court may deem necessary.\n\n---\n\n**4. Conclusion**\n\nI humbly request the court to consider the above application and grant anticipatory bail to me, pending the final disposal of the case.\n\n---\n\n**5. Signature**\n\nI hereby affix my signature below to this application.\n\n---\n\n**[Your Signature]**\n\n---\n\n**Note:** \n\n- Ensure that you provide specific details about the girl's threats and the nature of the allegations.\n- Mention that the girl's statements are contradictory to the facts of the case.\n- Emphasize that the girl's statements appear to be motivated by ulterior motives.\n- Provide a surety and bond amount that you can afford.\n\n---\n\n**Additional Points to Consider:**\n\n- If you have any specific concerns or additional information, you can include it in the application.\n- If you have any witnesses or evidence that supports your case, you can include that as well.\n- If you have any previous criminal history or any other relevant information, you can include that as well.\n\n---\n\n**Legal Advice:**\n\nIt is important to consult with a legal expert to ensure that your application is comprehensive and legally sound. The legal expert can also provide guidance on the specific case and the girl's allegations, which can help you tailor your application more effectively.\n\n---\n\nThis application should give you a good starting point. Make sure to tailor it to your specific situation and include any additional relevant information.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1642,
+  "eval_count": 656,
+  "answer_char_count": 3033,
+  "generation_time_seconds": 118.817,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5410__chunk_00003",
+      "source_filename": "doc_5410.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.224392,
+      "question_id": "ts2_q_014"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_107__chunk_00072",
+      "source_filename": "doc_107.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 72,
+      "distance": 0.26208,
+      "question_id": "ts2_q_014"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_5970__chunk_00189",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 189,
+      "distance": 0.229732,
+      "question_id": "ts2_q_014"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_107__chunk_00068",
+      "source_filename": "doc_107.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 68,
+      "distance": 0.255843,
+      "question_id": "ts2_q_014"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_1211__chunk_00003",
+      "source_filename": "doc_1211.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.26438,
+      "question_id": "ts2_q_014"
+    }
+  ]
+}

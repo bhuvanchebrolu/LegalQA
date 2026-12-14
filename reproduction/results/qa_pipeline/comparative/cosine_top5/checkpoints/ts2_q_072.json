@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_072",
+  "question": "Hi I Have Bought Some Membership Worth 1.50 Lakhs Via Credit Card 6 Days Back As They Said This Is Cancellable And Now No1 Is Responding Since Last 2 Days And Even Google Reviews Says Its A Fraud Company, They Have Got My Signatures On Noc And Annexure Documents Can Anything Be Done In This Case Please Suggest",
+  "answer": "The situation you're describing involves a potential scam or fraudulent activity, where the service provider is not responding and Google reviews indicate they are a fraud. Here are some steps you can consider:\n\n1. **Document Everything**: Keep all communication, including emails, messages, and any documents you have received or sent. This includes the credit card transaction details, the signatures on the NOC (No Objection Certificate), and any documents you have provided.\n\n2. **Contact Your Credit Card Issuer**: Since the transaction was made via credit card, you can contact your credit card issuer to dispute the transaction. They may be able to reverse the charge or at least help you resolve the issue.\n\n3. **Report to the Credit Card Issuer**: Inform your credit card issuer about the fraudulent activity. They might be able to take further action, such as reporting the merchant to the credit card network (like Visa or Mastercard) and possibly blocking the merchant's account.\n\n4. **Report to the Consumer Protection Department**: You can file a complaint with the Consumer Protection Department in your area. They can help you resolve the issue and may also take legal action against the merchant.\n\n5. **Contact the Credit Card Network**: If the merchant is not responding, you can contact the credit card network (like Visa or Mastercard) to report the fraudulent activity. They may be able to assist in recovering your funds.\n\n6. **File a Complaint with the Police**: If the merchant is not responding and you have evidence of fraud, you can file a complaint with the local police. They can investigate the matter and take necessary legal actions.\n\n7. **Seek Legal Advice**: If the merchant is not responding and you have evidence of fraud, seeking legal advice from a legal professional who specializes in consumer protection and fraud cases might be beneficial. They can provide you with legal advice and possibly help you take legal action against the merchant.\n\n8. **Report to the Better Business Bureau (BBB)**: If the merchant is not responding, you can also report the merchant to the Better Business Bureau (BBB). They can help you resolve the issue and may also take legal action against the merchant.\n\n9. **Contact the Credit Card Company**: If the merchant is not responding, you can also contact the credit card company to report the fraudulent activity. They may be able to help you recover your funds.\n\nGiven the nature of the situation, it is important to act quickly and document everything thoroughly. If you have any specific details or additional information, it would be helpful to share them so I can provide more tailored advice.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1679,
+  "eval_count": 518,
+  "answer_char_count": 2669,
+  "generation_time_seconds": 94.909,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4077__chunk_00006",
+      "source_filename": "doc_4077.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.280078,
+      "question_id": "ts2_q_072"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2073__chunk_00005",
+      "source_filename": "doc_2073.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.306733,
+      "question_id": "ts2_q_072"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_5014__chunk_00001",
+      "source_filename": "doc_5014.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.306958,
+      "question_id": "ts2_q_072"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_4615__chunk_00001",
+      "source_filename": "doc_4615.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.312262,
+      "question_id": "ts2_q_072"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_34__chunk_00003",
+      "source_filename": "doc_34.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.317967,
+      "question_id": "ts2_q_072"
+    }
+  ]
+}

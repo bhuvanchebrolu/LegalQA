@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_055",
+  "question": "My Boyfriend(24m) Took Videos Of Us Being Intimate Without My Consent And He Still Has Those Videos. I (18f) Want To Break Up With Him But Im Scared He's Going To Leak Them As Revenge. But If This Is An Illegal Act I Think He's Less Likely To Do It. I Just Want To Calm My Nerves And Learn More About Child Porn/revenge Porn Laws. Thank You So Much. Please Help Me Out",
+  "answer": "It sounds like you are in a very difficult situation. The actions your boyfriend has taken are indeed illegal and concerning. Here are some key points to consider regarding the laws and your situation:\n\n1. **Child Pornography and Revenge Porn Laws**: In India, the laws against child pornography and revenge porn are quite stringent. If your boyfriend used videos of you without your consent, he could be in violation of Section 372 of the Indian Penal Code, which deals with obscenity and indecent representation of a child. Additionally, Section 376D of the Indian Penal Code covers revenge porn, which involves the dissemination of intimate images or videos without consent, with the intent to cause harm or distress.\n\n2. **Legal Consequences**: If your boyfriend has these videos and is using them as a form of revenge, he could face severe penalties. The punishments can include imprisonment of up to seven years and a fine. If this is a second or subsequent offense, the punishment can be even harsher, with imprisonment of up to seven years and a fine.\n\n3. **Reporting the Incident**: It is important to report this to the police. You can file a complaint under Section 376D of the Indian Penal Code, which deals with revenge porn. The police will investigate the matter and take necessary legal actions.\n\n4. **Protecting Yourself**: If you are concerned about your boyfriend leaking the videos, you should take steps to protect yourself. This might include changing your passwords, securing your digital devices, and considering the use of privacy settings on social media and other platforms.\n\n5. **Seeking Support**: It is also important to seek support from friends, family, or a counselor. You might find it helpful to talk to someone who can provide emotional support and guidance.\n\n6. **Legal Advice**: It might be beneficial to consult with a legal professional who specializes in family law and cybercrime. They can provide you with more detailed advice and help you navigate the legal process.\n\nRemember, your safety and well-being are the most important considerations. Taking these steps can help you feel more secure and ensure that your rights are protected.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1713,
+  "eval_count": 430,
+  "answer_char_count": 2179,
+  "generation_time_seconds": 135.739,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4425__chunk_00023",
+      "source_filename": "doc_4425.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 23,
+      "distance": 0.365699,
+      "question_id": "ts2_q_055"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4425__chunk_00022",
+      "source_filename": "doc_4425.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 22,
+      "distance": 0.370165,
+      "question_id": "ts2_q_055"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_3134__chunk_00267",
+      "source_filename": "doc_3134.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 267,
+      "distance": 0.375842,
+      "question_id": "ts2_q_055"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2472__chunk_00017",
+      "source_filename": "doc_2472.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 17,
+      "distance": 0.376253,
+      "question_id": "ts2_q_055"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4425__chunk_00021",
+      "source_filename": "doc_4425.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 21,
+      "distance": 0.381128,
+      "question_id": "ts2_q_055"
+    }
+  ]
+}

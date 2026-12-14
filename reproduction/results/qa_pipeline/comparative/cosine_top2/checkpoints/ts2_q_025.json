@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_025",
+  "question": "My Friend's Daughter Is Under Depression And Keeps Crying For No Reason And Performing Poorly In Exams. She's Desperately Reaching Out To Phone Even If It Was Locked Inside. She's In Relationship With Someone From Same School But We Feel She's Under Emotional Blackmail Or Threats From Him Since She's Not Opening Up To Us. We Should Go To Police Station And Raise A Complaint Against Him Or Should We Take Legal Opinion From Lawyer Or Should We Have A Discussion With Elders Since This Is Sensitive Issue With Girl Who Is Already Depressed",
+  "answer": "The situation you're describing involves a sensitive and potentially dangerous scenario. Here are some steps you can consider:\n\n1. **Support and Communication**: First, ensure that your friend's daughter feels supported and heard. Encourage her to talk about her feelings and experiences. Let her know that you are there for her and that you will support her through this difficult time.\n\n2. **Safety Assessment**: Given her vulnerability and the signs of emotional blackmail or threats, it's crucial to assess her safety. If you believe she is in immediate danger, it might be advisable to take her to a safe place or seek help from a professional counselor or social worker.\n\n3. **Legal Advice**: Since this is a sensitive issue, consulting with a lawyer or a legal expert could be beneficial. They can provide guidance on how to proceed legally and ensure that your friend's daughter's rights are protected. They can also help you understand the legal options available, such as filing a complaint or seeking a restraining order.\n\n4. **Support System**: Engage with her school and teachers. They might have insights into her behavior and could be a supportive resource. Additionally, involving her school counselor or a school psychologist could be helpful in understanding her situation better.\n\n5. **Elderly Involvement**: Discuss the situation with her parents or other trusted adults. They might have valuable insights or could be in a position to provide additional support or guidance.\n\n6. **Professional Help**: Encourage her to seek professional help from a counselor or therapist who can provide her with the necessary support and guidance. They can also help her understand and process her emotions and experiences.\n\n7. **Monitoring**: Keep a close eye on her behavior and communications. If you notice any changes or if she seems to be in distress, it might be necessary to take further action.\n\nGiven the sensitive nature of the situation, it's important to proceed with caution and ensure that all actions are taken in her best interest. Consulting with a legal expert can provide you with a clearer understanding of the legal options available and help you navigate this sensitive issue.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 771,
+  "eval_count": 416,
+  "answer_char_count": 2204,
+  "generation_time_seconds": 78.615,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7073__chunk_00012",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 12,
+      "distance": 0.2612,
+      "question_id": "ts2_q_025"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2307__chunk_00003",
+      "source_filename": "doc_2307.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.267796,
+      "question_id": "ts2_q_025"
+    }
+  ]
+}

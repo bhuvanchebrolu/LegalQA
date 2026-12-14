@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_032",
+  "question": "My 15 Yrs Old Son Was Brutely Beaten By Neighbor's 23 Yrs Old Son Caused Sever Hurts On Nose Bone And Left Eye Surroundings (medical Done) , Fir Lodged And After Several Apologizes Of That Accused Parent And False Cross Complain Against Us, We Are Going To A Mutual Compromise In The View Of Neighboring Resident And Accused Career ,so That Accused Become Safe This Time Only But No Further Such Crime Could Be Arise By Him And Our Family Would Remain Harmless By All Direct-indirect Acts Through Accused Side In Future",
+  "answer": "Your situation involves a serious incident that has caused significant harm to your son. It is important to ensure that all parties involved understand the seriousness of the situation and the need for a comprehensive resolution to prevent future incidents. Here are some steps you might consider:\n\n1. **Medical Attention and Documentation**: Ensure that all medical records and reports are thoroughly documented and kept in a safe place. This will be crucial for any legal proceedings.\n\n2. **Legal Advice**: Consult with a legal professional who specializes in family law and personal injury cases. They can provide guidance on how to proceed with the mutual compromise and ensure that your son and family are protected.\n\n3. **Compromise Agreement**: Draft a detailed compromise agreement that outlines the terms of the mutual compromise. This should include:\n   - Specific actions to be taken by the accused to ensure they do not engage in similar behavior in the future.\n   - Measures to be taken to prevent any further harm to your son.\n   - A plan for regular monitoring or supervision of the accused to ensure compliance with the terms of the agreement.\n   - A mechanism for resolving any disputes that may arise in the future.\n\n4. **Witnesses and Documentation**: Have witnesses present during the signing of the compromise agreement to ensure that all parties are aware of the terms and are in agreement. Keep all documentation and records of the compromise in a secure place.\n\n5. **Community Involvement**: Consider involving the community or local authorities in the process. This can help ensure that the accused is held accountable and that the community is aware of the seriousness of the situation.\n\n6. **Support for Your Son**: Ensure that your son receives the necessary support and counseling to help him cope with the trauma of the incident. This can include support from family, friends, and professionals.\n\n7. **Legal Representation**: Consider having legal representation for your son and your family to ensure that all legal rights are protected and that the terms of the compromise are fully understood and respected.\n\n8. **Future Prevention**: Work towards preventing similar incidents in the future. This might involve community outreach programs, educational initiatives, or other preventive measures.\n\nIt is important to proceed with caution and ensure that all agreements are fair and protective of your son's well-being. Legal advice tailored to your specific situation will be invaluable in navigating this complex situation.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 885,
+  "eval_count": 463,
+  "answer_char_count": 2555,
+  "generation_time_seconds": 90.063,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2594__chunk_00005",
+      "source_filename": "doc_2594.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.286543,
+      "question_id": "ts2_q_032"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6794__chunk_00043",
+      "source_filename": "doc_6794.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 43,
+      "distance": 0.289183,
+      "question_id": "ts2_q_032"
+    }
+  ]
+}

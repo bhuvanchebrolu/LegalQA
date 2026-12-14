@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_048",
+  "question": "How To Loadge A Complaint Against Sextotarion Un-offically( Bcz On Family Concern Pooint Of View)",
+  "answer": "Based on the context provided, it seems that the main issue revolves around the legitimacy of a complaint filed against individuals for alleged harassment, particularly in the context of dowry demands and harassment related to a marriage. Here are some steps that could be taken to lodge a complaint against someone for sexual harassment, considering the context provided:\n\n1. **Understand the Legal Framework**: Familiarize yourself with the relevant laws, such as Section 315 of the Indian Penal Code (IPC) and Section 498A of the IPC, which deal with harassment related to dowry. Also, Section 341 of the IPC covers sexual harassment.\n\n2. **Identify the Offender**: Clearly identify the person or persons against whom you are lodging the complaint. In this case, the complaint seems to be against Rajesh, and possibly the appellants (likely referring to the father and mother-in-law of the complainant).\n\n3. **Gather Evidence**: Collect all relevant evidence, including any communications, documents, or witness statements. Ensure that the evidence is clear, specific, and relevant to the complaint.\n\n4. **Consult Legal Advice**: Given the complexity of the situation, it might be advisable to consult with a legal professional who can provide guidance tailored to your specific circumstances. They can help you understand the legal requirements and ensure that your complaint is properly structured.\n\n5. **File the Complaint**: If you decide to proceed, you can file a complaint with the local police station. Ensure that you provide all the necessary details and evidence. The complaint should be filed under Section 315 of the IPC, which deals with harassment related to dowry.\n\n6. **Seek Support**: Consider seeking support from family, friends, or community leaders who can provide moral and practical support. They can also help in gathering evidence and supporting your case.\n\n7. **Follow Up**: After filing the complaint, keep track of the progress of the case. Ensure that all necessary steps are taken, such as submitting statements, obtaining medical reports, and attending court hearings.\n\n8. **Legal Proceedings**: If the police investigation does not lead to any action or if you are not satisfied with the outcome, you can file a complaint with the appropriate court, such as the Magistrate's Court. Ensure that you have all the necessary documents and evidence ready.\n\n9. **Seek Legal Representation**: If you need legal representation, you can hire a lawyer who specializes in matrimonial and family law. They can help you navigate the legal process and ensure that your rights are protected.\n\n10. **Consider Mediation**: Sometimes, mediation can be a viable option to resolve disputes amicably. However, this should be considered after filing the complaint and before initiating legal proceedings.\n\nGiven the context, it appears that the complaint was initially filed against the father and mother-in-law, but the court found that the complaint was against Rajesh as well. Therefore, it is important to ensure that the complaint is clear and specific, and that all relevant parties are included.\n\nRemember, the key is to ensure that the complaint is well-founded and supported by evidence. If the complaint is not properly structured or lacks sufficient evidence, it may not be considered valid by the authorities.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1413,
+  "eval_count": 649,
+  "answer_char_count": 3335,
+  "generation_time_seconds": 125.267,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4031__chunk_00002",
+      "source_filename": "doc_4031.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.327868,
+      "question_id": "ts2_q_048"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1584__chunk_00095",
+      "source_filename": "doc_1584.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 95,
+      "distance": 0.336935,
+      "question_id": "ts2_q_048"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_4541__chunk_00022",
+      "source_filename": "doc_4541.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 22,
+      "distance": 0.343456,
+      "question_id": "ts2_q_048"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_5389__chunk_00013",
+      "source_filename": "doc_5389.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.34521,
+      "question_id": "ts2_q_048"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5484__chunk_00002",
+      "source_filename": "doc_5484.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.350712,
+      "question_id": "ts2_q_048"
+    }
+  ]
+}

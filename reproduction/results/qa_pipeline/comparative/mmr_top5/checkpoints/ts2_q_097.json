@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_097",
+  "question": "My Wife Has Filed Wrong Dvc Case 3 Years Back. In The Affidavit She Has Falsely Mentioned That She Has No Means Of Earning And Obtained Maintenance Order From The Court. I Approached Her Company And Obtained Her Experience Letter. Question: 1. Do We Need To File A Separate 193 Ipc Case Against My Wife In The Lower Court Or Can We Give A 193 Ipc Petition To The Same Dvc Case Court. 2. What Is The Time Limit Or Limitation For Filing 193 Ipc In The Lower Court. Since It Is A Criminal Case I Think There Will Be No Time Limit. Please Confirm",
+  "answer": "Based on the information provided, it seems you are dealing with a complex situation involving a divorce case and maintenance order that your wife obtained based on false statements. Here are the answers to your questions:\n\n1. **Do We Need To File A Separate 193 IPC Case Against My Wife In The Lower Court Or Can We Give A 193 IPC Petition To The Same DVC Case Court?**\n\n   - **Answer:** You can file a 193 IPC case in the same court where the divorce case and maintenance order were granted. However, it is important to note that filing a 193 IPC case in the same court might not be the most effective strategy. The 193 IPC is used to penalize someone who gives false evidence in a court, and it is typically filed in a different court from where the original case was heard. Therefore, it would be advisable to file a 193 IPC case in a different court, such as the Magistrate Court, where the false evidence was given.\n\n2. **What Is The Time Limit Or Limitation For Filing 193 IPC In The Lower Court?**\n\n   - **Answer:** The 193 IPC is a criminal offense and does not have a statute of limitations. This means that you can file a 193 IPC case at any time, provided the false evidence was given in a court proceeding. The key is to ensure that the false evidence was given in a manner that could be considered a criminal offense under the 193 IPC.\n\nIn summary, you should file a 193 IPC case in a different court, such as the Magistrate Court, and there is no statute of limitations for filing such a case.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1977,
+  "eval_count": 356,
+  "answer_char_count": 1508,
+  "generation_time_seconds": 94.654,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4233__chunk_00019",
+      "source_filename": "doc_4233.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 19,
+      "distance": 0.256968,
+      "question_id": "ts2_q_097"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4609__chunk_00014",
+      "source_filename": "doc_4609.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 14,
+      "distance": 0.280569,
+      "question_id": "ts2_q_097"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_2547__chunk_00003",
+      "source_filename": "doc_2547.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.279397,
+      "question_id": "ts2_q_097"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_6849__chunk_00005",
+      "source_filename": "doc_6849.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.28021,
+      "question_id": "ts2_q_097"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_495__chunk_00005",
+      "source_filename": "doc_495.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.286014,
+      "question_id": "ts2_q_097"
+    }
+  ]
+}

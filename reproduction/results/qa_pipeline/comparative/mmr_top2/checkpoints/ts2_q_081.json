@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_081",
+  "question": "I Have Filed Fir Via Magistrate. While Submitting Original Documents To Police, They Told To Bring 2 Witnesses Along With Me So They Can Witness Handover Of Documents. Is There Less Hassle And Easier Method To Do It?",
+  "answer": "There are a few methods you can consider to avoid bringing witnesses along when submitting original documents to the police:\n\n1. **Electronic Submission**: If your jurisdiction allows for electronic submission of documents, you can submit the documents electronically without the need for witnesses. This method is generally faster and more convenient.\n\n2. **Digital Copies**: You can prepare digital copies of the documents and have them verified by a lawyer. The lawyer can then sign the copies and ensure they are verified according to the relevant provisions of the Criminal Laws. These digital copies can then be submitted to the police.\n\n3. **Witnesses by Proxy**: If you have a trusted person who can act as a proxy witness, you can have them sign the documents and verify them. This person should be someone who is familiar with the details of the case and can attest to the authenticity of the documents.\n\n4. **Written Statement**: You can prepare a written statement from the witnesses, which can be submitted along with the documents. The police can then verify this statement and proceed with the submission.\n\n5. **Direct Submission**: If you have a good relationship with the police, you can directly submit the documents without witnesses. Sometimes, the police may be more understanding and willing to accommodate such requests.\n\nGiven that you have already filed the FIR, the most practical and likely method would be to use one of the above methods to submit the original documents. If you choose to use digital copies or a proxy witness, ensure that the process is completed as quickly and efficiently as possible to avoid any delays.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 640,
+  "eval_count": 308,
+  "answer_char_count": 1652,
+  "generation_time_seconds": 53.436,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_682__chunk_00013",
+      "source_filename": "doc_682.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.286971,
+      "question_id": "ts2_q_081"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6997__chunk_00005",
+      "source_filename": "doc_6997.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 5,
+      "distance": 0.308745,
+      "question_id": "ts2_q_081"
+    }
+  ]
+}

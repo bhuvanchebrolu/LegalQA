@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_079",
+  "question": "I Was Asked To Transfer Rs. 2000 And Then I Got Back Rs. 2800 To My A/c. Then I More Amount , And I Did Not Get Back Amount With The Interest. Its A Authorised Push Payment",
+  "answer": "Based on the context provided, it seems like you are dealing with a financial transaction issue where you were asked to transfer Rs. 2000, and after making the transfer, you received Rs. 2800 back into your account. You then made additional payments, but did not receive the amount plus interest back. This appears to be a case of unauthorized push payment, where unauthorized parties are taking advantage of your financial transactions.\n\nHere are some steps you can consider:\n\n1. **Document Everything**: Keep all your transaction records, including the dates, amounts, and any communications with the parties involved. This includes emails, text messages, and any other correspondence.\n\n2. **Contact the Bank**: Reach out to your bank to understand the process of an authorized push payment and why you did not receive the amount plus interest back. They may be able to provide you with a refund or help you resolve the issue.\n\n3. **Report to the Police**: If you suspect fraud, it might be worth reporting the incident to the police. They can investigate and provide you with guidance on how to proceed.\n\n4. **Seek Legal Advice**: Consulting with a legal professional who specializes in financial disputes can provide you with a clearer understanding of your rights and the best course of action. They can help you draft a complaint or a letter to the bank and the parties involved.\n\n5. **Document Your Financial Statements**: Keep a record of all your financial transactions and any communications with the parties involved. This can be useful for any legal proceedings.\n\n6. **Review Your Bank Account Settings**: Ensure that your bank account settings are secure and that you are aware of any changes in your account activity.\n\nGiven the complexity of the situation, it is advisable to seek professional legal advice to navigate this issue effectively.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1580,
+  "eval_count": 359,
+  "answer_char_count": 1857,
+  "generation_time_seconds": 74.506,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4077__chunk_00006",
+      "source_filename": "doc_4077.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.291589,
+      "question_id": "ts2_q_079"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3038__chunk_00007",
+      "source_filename": "doc_3038.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.292974,
+      "question_id": "ts2_q_079"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_34__chunk_00002",
+      "source_filename": "doc_34.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.29577,
+      "question_id": "ts2_q_079"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_4044__chunk_00001",
+      "source_filename": "doc_4044.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.299448,
+      "question_id": "ts2_q_079"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_6701__chunk_00024",
+      "source_filename": "doc_6701.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 24,
+      "distance": 0.302568,
+      "question_id": "ts2_q_079"
+    }
+  ]
+}

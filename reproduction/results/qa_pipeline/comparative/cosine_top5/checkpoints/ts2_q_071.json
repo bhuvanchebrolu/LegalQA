@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_071",
+  "question": "I Took Loan From 2 Apps(takamall And Upwordcapital ) And Repay All The Amount Of Them After They Harrsae Me To Repay, Can They Still Msg Me Or Not?? Or I Should Complaint About It Or Where To Complaint About It",
+  "answer": "Based on the information provided, it seems that you are dealing with a situation where you have repaid the loans from two different financial institutions (Takamall and Upwordcapital), but they are still contacting you. This behavior could be considered harassment or a violation of your right to privacy. Here are some steps you can take:\n\n1. **Document Everything**: Keep a record of all communications, including emails, messages, and any receipts or documents related to your repayments. This will be useful if you need to escalate the issue.\n\n2. **Stop Communication**: If you have not already done so, you should stop all further communication with Takamall and Upwordcapital. This includes not responding to their messages or emails.\n\n3. **Complaint to the Appropriate Authorities**: You can file a complaint with the relevant consumer protection bodies or regulatory authorities. In India, you can contact:\n   - **Consumer Helpline**: 1800-233-3434 (for general consumer complaints)\n   - **Central Consumer Protection Council (CCPC)**: 1800-11-1111 (for specific consumer complaints)\n   - **State Consumer Protection Councils**: Each state has its own consumer protection council, and you can find their contact details on the official government website.\n\n4. **Legal Advice**: If the harassment continues, you might want to seek legal advice. A lawyer can help you understand your rights and provide guidance on how to proceed. You can find a lawyer through legal directories or by contacting your local bar association.\n\n5. **Banking and Financial Institutions**: If the harassment is coming from the financial institutions themselves, you can also contact your bank or the relevant banking regulator (like the Reserve Bank of India) to report the issue.\n\n6. **Social Media and Online Platforms**: If the harassment is happening through social media or online platforms, you can report it to the platform's community guidelines and terms of service. For example, you can report it to Twitter, Facebook, or Instagram.\n\n7. **Local Police**: If the harassment is severe and you feel it is a threat to your safety, you can report it to the local police.\n\nRemember, harassment can be a serious issue, and it's important to take it seriously. By taking these steps, you can address the situation and ensure that you are treated with respect and dignity.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1947,
+  "eval_count": 486,
+  "answer_char_count": 2358,
+  "generation_time_seconds": 96.644,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1046__chunk_00015",
+      "source_filename": "doc_1046.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 15,
+      "distance": 0.333021,
+      "question_id": "ts2_q_071"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1588__chunk_00001",
+      "source_filename": "doc_1588.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.337359,
+      "question_id": "ts2_q_071"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_3188__chunk_00001",
+      "source_filename": "doc_3188.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.337359,
+      "question_id": "ts2_q_071"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_3425__chunk_00003",
+      "source_filename": "doc_3425.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.340817,
+      "question_id": "ts2_q_071"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4077__chunk_00006",
+      "source_filename": "doc_4077.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.34094,
+      "question_id": "ts2_q_071"
+    }
+  ]
+}

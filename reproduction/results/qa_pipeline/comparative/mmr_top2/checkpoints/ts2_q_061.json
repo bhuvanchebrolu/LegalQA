@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_061",
+  "question": "Dear Sir/ Madam I Got Scammed By An Escort Service By Paying Them Through Upi I Lost 45k In That Scam. Can I Lodge A Cheating Case Against Escort Services, I Want My Money To Be Returned, How Can I Proceed?",
+  "answer": "Based on the context provided, it seems that the complaint filed was not specific enough to establish the accused's fraudulent intention at the time of entering into the MOU. The complaint mentions a significant amount of money (over three crores) paid, and the accused is providing reasons for the balance. Additionally, there is a pending civil suit between the parties regarding the amounts in question.\n\nGiven this context, it appears that the complaint lacks the necessary specificity to proceed with a cheating case. The complaint should have included more details about the accused's fraudulent intention and actions, such as the use of deception or cheating to obtain the money.\n\nTo proceed with a cheating case, you would need to file a complaint that clearly states the accused's fraudulent intention and actions. Here are some steps you can take:\n\n1. **File a Complaint with the Magistrate**: Ensure that your complaint includes specific allegations of cheating and fraudulent intentions. Mention the accused's deceptive practices and how they obtained your money.\n\n2. **Seek Legal Advice**: Consult with a legal expert who can provide guidance based on the specific details of your case. They can help you draft a more detailed complaint and ensure that it meets the necessary requirements.\n\n3. **Civil Suit**: Since there is a pending civil suit, you might consider filing a complaint under Section 407 of the Indian Contract Act, 1872, which deals with fraudulent misrepresentation. This section allows for the recovery of money if the fraud is proven.\n\n4. **Evidence Collection**: Gather all relevant evidence, including bank statements, transaction records, and any communications with the accused. This evidence will be crucial in proving your case.\n\n5. **Proceed with the Civil Suit**: If the civil suit is not resolved to your satisfaction, you can proceed with the civil suit to recover the money.\n\nIn summary, while you can file a complaint, the complaint needs to be more specific about the accused's fraudulent intentions and actions. Consulting with a legal expert will be beneficial in ensuring that your complaint meets the necessary requirements.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 760,
+  "eval_count": 409,
+  "answer_char_count": 2173,
+  "generation_time_seconds": 58.395,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6456__chunk_00018",
+      "source_filename": "doc_6456.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 18,
+      "distance": 0.313061,
+      "question_id": "ts2_q_061"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4077__chunk_00006",
+      "source_filename": "doc_4077.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.314169,
+      "question_id": "ts2_q_061"
+    }
+  ]
+}

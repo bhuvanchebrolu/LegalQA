@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_006",
+  "question": "Sir Me And My Ex Girlfriend Went To A Hotel With Proper I'd In Hardcopy We Didn't Made Any Physical Relation But Now The Family Of Girl Is Making Pressure On Me And Threatening Me To File A Rape Case I've Chat And Call Proofs Now What Should I Have To Do",
+  "answer": "It sounds like you are in a very difficult and distressing situation. Here are some steps you might consider:\n\n1. **Document Everything**: Keep all communications, including chats and calls, as evidence. Document any threats or pressure you receive from your ex-girlfriend's family. This includes dates, times, and any specific threats or demands.\n\n2. **Seek Legal Advice**: Consult with a lawyer who specializes in family law and sexual assault cases. They can provide you with legal advice and help you understand your rights and options. They can also assist in preparing a case if necessary.\n\n3. **Report to the Police**: If you feel that your safety is at risk, you may want to report the threats to the police. However, it's important to have evidence and a clear understanding of the situation before doing so. Your lawyer can guide you on this.\n\n4. **Seek Support**: Consider seeking support from friends, family, or support groups. Sometimes, talking to someone who understands what you're going through can provide comfort and help you feel less alone.\n\n5. **Protect Yourself**: If you feel that your safety is threatened, consider taking steps to protect yourself, such as changing your phone number, moving to a safer location, or seeking temporary accommodation.\n\n6. **Consider a Restraining Order**: If you believe that your ex-girlfriend's family is threatening you, you might consider applying for a restraining order. This can help prevent further harassment and ensure your safety.\n\n7. **Document Your Emotional and Physical Well-being**: Keep a journal or record of your emotional state and any physical symptoms you experience. This can be helpful in any legal proceedings.\n\nGiven the complexity of your situation, it's important to have professional legal advice to navigate the best course of action.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1790,
+  "eval_count": 355,
+  "answer_char_count": 1822,
+  "generation_time_seconds": 71.638,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_824__chunk_00001",
+      "source_filename": "doc_824.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.307091,
+      "question_id": "ts2_q_006"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3955__chunk_00001",
+      "source_filename": "doc_3955.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.323191,
+      "question_id": "ts2_q_006"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_3953__chunk_00001",
+      "source_filename": "doc_3953.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.326031,
+      "question_id": "ts2_q_006"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_6478__chunk_00023",
+      "source_filename": "doc_6478.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 23,
+      "distance": 0.326559,
+      "question_id": "ts2_q_006"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_6399__chunk_00002",
+      "source_filename": "doc_6399.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.328822,
+      "question_id": "ts2_q_006"
+    }
+  ]
+}

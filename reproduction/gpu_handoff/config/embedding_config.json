@@ -1,0 +1,20 @@
+{
+  "model_name": "mixedbread-ai/mxbai-embed-large-v1",
+  "model_revision": "b33106f585b9ce46904ad7443a3b52b7a63e231c",
+  "embedding_dimension": 1024,
+  "max_seq_length": 512,
+  "output_dtype": "float32",
+  "normalize_embeddings": false,
+  "query_prefix": null,
+  "document_prefix": null,
+  "distance_metric": "cosine",
+  "chunking_configuration": {
+    "name": "exp_d_recursive_1500_150",
+    "splitter": "RecursiveCharacterTextSplitter",
+    "chunk_size": 1500,
+    "chunk_overlap": 150,
+    "separators": ["\n\n", "\n", ". ", " ", ""]
+  },
+  "chroma_collection_name": "ailqa_full_corpus_exp_d",
+  "preserve_duplicate_documents": true
+}

@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_047",
+  "question": "A Boy In My Near By Place Used To Stalked Me While My Studying 8th Standard....due To False Friendship I Too Talked With Him Unknowingly At That Tender Age...but My Parents Found Out That And Fought With His House...and We Stopped Talking...but After Two Years He Got My Contact Number Somewhere Else..and Contacted Me...at This Time ...he Spoke With Me For Some Days And Without Any Reason He Blocked Me In Social Media And All Sort Of Thhings And Went Out...the Same Thing Continue After Two Years...and In The Year Of 2021 He Joined In Indian Army ...at The Year Of 2022 In The Month Of January After Completing His Training...he Got My Number Somewhere And Used To Call Me Always Eventhough I Blocked Him...and At Once I Called Hi Back And Explained...i Dont Have Much Maturity At That Time So I Talked With You...but Now I Have Some Bit Of Maturity And Said That It Wont It Work It Out And Dont Disturb Me...but He Didnt Leave Me...he Ued To Call Again And Again Daily....and At Some Point I Too Accepted His Love...because Even After These Much Of Years He Searched And Returned Backed To Me...i Had Been Emotionally Fooled....one Day He Said That If We Have Physical Relationship No One Even Can Separate Us...but I Refused To That...he Used To Force Me For A Long Time..but I Refused All Time...one Day While We Went Out For An Outing...he Forcefully Made Me To Have An Intimate Relationship...i Cant Resist Him...as He Was Very Much Violent At That Time...now He Is Saying That I Cant Marry You As We Are Belonging To Different Community And My Family Wont Accept This...i Dont Know What To Do..since I Was Studying...i Have Been Undergoing A Sever Mental Depression And Agony",
+  "answer": "It sounds like you are going through a very difficult and distressing situation. I understand that you are in a very vulnerable and emotional state, and I'm here to provide some guidance based on the information you've provided.\n\nFirstly, it's important to recognize that you are not alone, and it's okay to seek help. Here are some steps you can consider:\n\n1. **Seek Professional Help**: It's crucial to speak with a counselor or therapist who can provide you with support and guidance. They can help you process your emotions and provide strategies to cope with the situation.\n\n2. **Legal Advice**: Given the circumstances, it might be beneficial to seek legal advice. You can consult with a lawyer who specializes in family law or personal injury law. They can help you understand your rights and options, and possibly provide you with a plan to protect yourself.\n\n3. **Document Everything**: Keep a record of all communications, including phone calls, messages, and any threats. This can be crucial for your legal and emotional support.\n\n4. **Safety Measures**: If you feel unsafe, consider taking steps to ensure your safety. This might include changing your phone number, avoiding places where you might encounter him, and informing your family and friends about the situation.\n\n5. **Support System**: Reach out to trusted friends, family members, or support groups who can offer you emotional support and practical help.\n\n6. **Mental Health**: Given the severity of the situation, it's important to prioritize your mental health. Consider taking time off from work or school if necessary, and ensure you are taking care of your physical health as well.\n\nRegarding the specific legal issues you mentioned, such as the harassment and the potential community-based marriage, it would be best to consult with a lawyer who can provide tailored advice based on the facts of your case.\n\nRemember, it's important to prioritize your safety and well-being. You are not alone, and there are people who can help you navigate this challenging situation.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 2098,
+  "eval_count": 399,
+  "answer_char_count": 2047,
+  "generation_time_seconds": 79.944,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3371__chunk_00004",
+      "source_filename": "doc_3371.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.237656,
+      "question_id": "ts2_q_047"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_313__chunk_00200",
+      "source_filename": "doc_313.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 200,
+      "distance": 0.294446,
+      "question_id": "ts2_q_047"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_173__chunk_00049",
+      "source_filename": "doc_173.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 49,
+      "distance": 0.264379,
+      "question_id": "ts2_q_047"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_4291__chunk_00018",
+      "source_filename": "doc_4291.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 18,
+      "distance": 0.293848,
+      "question_id": "ts2_q_047"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5182__chunk_00004",
+      "source_filename": "doc_5182.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.26852,
+      "question_id": "ts2_q_047"
+    }
+  ]
+}

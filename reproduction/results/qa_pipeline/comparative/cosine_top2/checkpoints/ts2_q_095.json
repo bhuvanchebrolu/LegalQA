@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_095",
+  "question": "Sir We Got The From Additional Metropolitan Court In Dvc Case In That Order She Did Not Prove Any Thing Regarding What She Put Allegations So We Now Can Use That Order In 498a Case To Prove Our Innocent",
+  "answer": "The context you've provided seems to be from a criminal case involving a rape allegation. The situation you're describing involves a previous order from the Additional Metropolitan Court in a different case, where the de facto complainant did not prove anything regarding her allegations. You're asking if this order can be used in a 498A case (which is related to offenses against women and children under the Indian Penal Code) to prove your innocence.\n\nIn India, the use of previous orders or findings in different cases is generally not permissible. Each case is considered on its own merits, and the previous order would not be admissible in a new case unless it is directly relevant and directly affects the new case. In the context of 498A cases, which are related to harassment of women, the previous order would not be relevant or admissible in a new case involving a rape allegation.\n\nMoreover, the benefit of doubt rule, as mentioned in your context, suggests that the court should consider the possibility of both guilt and innocence, and in such a scenario, the benefit of doubt goes to the accused. Therefore, the previous order would not be a valid basis to prove your innocence in the new case.\n\nIn summary, the previous order from the Additional Metropolitan Court in the different case would not be admissible or relevant in the 498A case involving the rape allegation. You would need to present your own evidence and arguments to prove your innocence in the new case.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 715,
+  "eval_count": 296,
+  "answer_char_count": 1486,
+  "generation_time_seconds": 43.2,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1503__chunk_00001",
+      "source_filename": "doc_1503.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.270694,
+      "question_id": "ts2_q_095"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2085__chunk_00002",
+      "source_filename": "doc_2085.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.270707,
+      "question_id": "ts2_q_095"
+    }
+  ]
+}

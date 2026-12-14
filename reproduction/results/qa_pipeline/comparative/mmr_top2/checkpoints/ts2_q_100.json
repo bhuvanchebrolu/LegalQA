@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_100",
+  "question": "If My Cousins And Aunt Come In My House Forcefully And Attack On My Mom And Dad Due To Land Dispute. Then How Can I Make The Case Strong So They Don't Get A Chance Of Bail",
+  "answer": "Given the context you've provided, it sounds like you are in a very difficult and dangerous situation. Here are some steps you can take to make your case strong and ensure that your family members do not get bail:\n\n1. **Document Everything**: Keep a detailed record of all incidents, including dates, times, and any witnesses. Take photos and videos if possible. Document any injuries and any threats made. This will be crucial evidence.\n\n2. **Medical Records**: If there are any injuries, ensure you have medical records. These can be used to support your claim of being attacked.\n\n3. **Witness Statements**: Gather statements from any witnesses who can confirm the attack. This could include neighbors, family members, or any other individuals who saw or heard what happened.\n\n4. **Legal Representation**: Engage the services of a legal professional who specializes in family law and personal injury cases. They can help you build a strong case and understand the legal process.\n\n5. **Legal Arguments**: Based on the legal principles you've mentioned, you can argue that the appellants (your cousins and aunt) did not have a right to the land and that they attacked your parents in an attempt to seize the land. The fact that they were unarmed and did not cause any damage or harm to your parents can be used to argue that they did not have a right of private defense.\n\n6. **Court Proceedings**: File a complaint with the police and proceed to court. Present your case with all the evidence you have gathered. Be prepared to explain the context of the dispute and the specific details of the attack.\n\n7. **Court Hearing**: During the court hearing, emphasize the lack of right of private defense and the fact that your parents were attacked in an attempt to seize the land. Highlight the vulnerability of your parents and the severity of the threats.\n\n8. **Legal Precedents**: Use the legal precedent you mentioned, where the High Court held that the right of private defense cannot be exercised against an unarmed person. This can be a strong argument in your case.\n\n9. **Support System**: Seek support from family, friends, and community organizations. They can provide emotional support and help in gathering evidence.\n\n10. **Legal Aid**: If you cannot afford legal representation, look for legal aid services or pro bono lawyers who can help you.\n\nBy presenting a strong case with all the necessary evidence and legal arguments, you can make it difficult for your cousins and aunt to get bail. It is important to act quickly and ensure that all your legal rights are protected.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 748,
+  "eval_count": 513,
+  "answer_char_count": 2583,
+  "generation_time_seconds": 112.37,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6399__chunk_00002",
+      "source_filename": "doc_6399.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.295819,
+      "question_id": "ts2_q_100"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_703__chunk_00020",
+      "source_filename": "doc_703.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 20,
+      "distance": 0.332903,
+      "question_id": "ts2_q_100"
+    }
+  ]
+}

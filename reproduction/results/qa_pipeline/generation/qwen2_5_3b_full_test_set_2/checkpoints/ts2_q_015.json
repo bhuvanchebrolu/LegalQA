@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_015",
+  "question": "After Taking Anticipatory Bail, If The Accused Is Found Guilty Of The Same Offence, Can The Police Arrest Him?if You Can Get Arrested, Is There Any Way To Avoid It?",
+  "answer": "After taking anticipatory bail, if the accused is found guilty of the same offence, the police cannot arrest them based on the anticipatory bail granted. The anticipatory bail is a temporary measure to prevent the accused from being arrested before the trial begins. Once the accused is found guilty, the anticipatory bail is no longer applicable, and the police can proceed with arresting the accused based on the regular bail conditions or the court's orders.\n\nHowever, if the accused is found guilty of a new offence that was not anticipated at the time of the anticipatory bail application, the police can arrest the accused based on the new offence. In such a case, the investigating agency can seek an order from the court under Sections 437(5) or 439(2) of the Code of Criminal Procedure (CrPC) for the arrest of the accused and his custody.\n\nTo avoid arrest in such a scenario, the accused should ensure that all the anticipated offences are addressed during the initial stages of the trial. If the accused is found guilty of the anticipated offences, the anticipatory bail can be maintained, and the police cannot arrest the accused without a court order. If the accused is found guilty of a new offence, the court can issue an order for arrest based on the new offence, and the accused can then apply for regular bail or other relief as per the court's discretion.\n\nIn summary, the police cannot arrest the accused based on the anticipatory bail once the accused is found guilty of the anticipated offences. However, if the accused is found guilty of a new offence, the police can arrest the accused based on the new offence, and the accused can seek regular bail or other relief from the court.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 738,
+  "eval_count": 345,
+  "answer_char_count": 1705,
+  "generation_time_seconds": 63.609,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1296__chunk_00052",
+      "source_filename": "doc_1296.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 52,
+      "distance": 0.167266,
+      "question_id": "ts2_q_015"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5970__chunk_00184",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 184,
+      "distance": 0.21229,
+      "question_id": "ts2_q_015"
+    }
+  ]
+}

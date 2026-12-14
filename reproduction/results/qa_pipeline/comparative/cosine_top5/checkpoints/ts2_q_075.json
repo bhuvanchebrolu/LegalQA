@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_075",
+  "question": "I Have Lost Money In Online Scam Worth 5.9 Lakhs.also I Have Filed Fir By Cybercrime Police.the Amount Which I Was Sent To That Account Was Freezed By Cybercrime.how Do I Get My Amount After Doing All This Process And How Much Time Needed To Release Amount To My Account??",
+  "answer": "Based on the information provided, it seems that your money has been frozen as part of the investigation into the online scam. The process of unfreezing the amount can be complex and may take some time. Here are the steps you can take:\n\n1. **Continue to Follow Up with the Cyber Crime Unit**: Keep in touch with the Cyber Crime Unit of the police. They are responsible for handling cybercrime cases and will be aware of the status of your case.\n\n2. **Document Everything**: Keep all your communications with the police and any relevant documents. This includes emails, letters, and any updates from the police.\n\n3. **Seek Legal Advice**: Given the complexity of the situation, it might be beneficial to seek legal advice. You can consult with a lawyer who specializes in cybercrime cases. They can provide you with more tailored advice and help you navigate the process.\n\n4. **Understand the Legal Framework**: Understand the legal framework under the Prevention of Money Laundering Act (PMLA) and the Economic Offences Wing (EOFW). This will help you understand the process and any potential challenges.\n\n5. **Consider Alternative Remedies**: Depending on the circumstances, you might consider filing a petition with the PMLA Appellate Tribunal or the High Court if you believe there has been a procedural lapse.\n\n6. **Be Patient**: The process of unfreezing the amount can take time. It may involve further investigations and legal proceedings.\n\n7. **Monitor the Process**: Keep track of the progress of your case. The police and the court will provide updates on the status of your case.\n\nGiven the complexity of the situation, it is advisable to seek professional legal advice to guide you through the process.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1639,
+  "eval_count": 347,
+  "answer_char_count": 1714,
+  "generation_time_seconds": 73.418,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3707__chunk_00002",
+      "source_filename": "doc_3707.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.281678,
+      "question_id": "ts2_q_075"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_7050__chunk_00005",
+      "source_filename": "doc_7050.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 5,
+      "distance": 0.293886,
+      "question_id": "ts2_q_075"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_6349__chunk_00002",
+      "source_filename": "doc_6349.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.29734,
+      "question_id": "ts2_q_075"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_7078__chunk_00011",
+      "source_filename": "doc_7078.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 11,
+      "distance": 0.299102,
+      "question_id": "ts2_q_075"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_7091__chunk_00005",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 5,
+      "distance": 0.299905,
+      "question_id": "ts2_q_075"
+    }
+  ]
+}

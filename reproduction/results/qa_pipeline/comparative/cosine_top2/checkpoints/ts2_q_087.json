@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_087",
+  "question": "Sir Vac Iniated Trial Case In 2015 Against Me In A Trap Case. Since I Have Got Various Docs Thro Rti In Various Dept In Support Me They Got Irritated N Intentionally Filed 2nd Fir On Me In 2016 On D Grounds That I Got It Out Of My Influence As Well Fabricated By Inserting In The File Illegally During My Suspension Period. This I Don't Know. Now In 5/2021 They Transferred This Fir To Commissioner Of Disciplinary Proceedings With Additional Corruption Demand Charges. I Know They Intentionally Foisted This Case. Can I Move To Hc To Quash This On Merit?",
+  "answer": "Based on the information provided, it seems that the FIR was initially filed in 2015, and then in 2016, a second FIR was filed with fabricated grounds, possibly under the influence of the appellant. The FIR was then transferred to the Commissioner of Disciplinary Proceedings in 2021, with additional corruption demand charges. \n\nGiven this context, you can indeed consider filing a Writ Petition (Crl.) before the Delhi High Court to quash the FIR on the grounds that it was fabricated and filed with malicious intent. However, it is important to gather all the relevant evidence and documents to support your claim. Here are some steps you might consider:\n\n1. **Collect Evidence**: Gather all the documents and evidence that support your claim that the FIR was fabricated and filed with malicious intent. This includes any RTI responses, emails, witness statements, and any other relevant documents.\n\n2. **Legal Representation**: It would be advisable to have legal representation, especially from a senior counsel who can provide a strong legal argument and ensure that your case is presented effectively.\n\n3. **Draft a Petition**: Draft a Writ Petition (Crl.) before the Delhi High Court. The petition should clearly state the grounds for quashing the FIR, including the allegations of fabrication and malicious intent. It should also include a prayer for quashing the FIR.\n\n4. **File the Petition**: File the petition with the appropriate court, ensuring that all the necessary documents are submitted.\n\n5. **Proceed with the Case**: The court will likely require you to appear for a hearing, where you can present your case and the evidence you have gathered.\n\n6. **Consider the Outcome**: The outcome of the case will depend on the evidence you can present and the arguments you make. It is possible that the court may quash the FIR, but it is also possible that the court may not agree with your claims.\n\nGiven the seriousness of the allegations and the potential seriousness of the charges, it is crucial to have strong evidence and a well-argued case. If you are unsure about any part of the process, consulting with a legal expert can be very helpful.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 890,
+  "eval_count": 441,
+  "answer_char_count": 2162,
+  "generation_time_seconds": 71.248,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3371__chunk_00009",
+      "source_filename": "doc_3371.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.235105,
+      "question_id": "ts2_q_087"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5959__chunk_00004",
+      "source_filename": "doc_5959.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.238303,
+      "question_id": "ts2_q_087"
+    }
+  ]
+}

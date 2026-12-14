@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_078",
+  "question": "I Am Getting An Message N Call Fro Repaying Fraud Loans App",
+  "answer": "Based on the context provided, it sounds like you are dealing with a scam involving a fraudulent auto financing scheme. The scammer is attempting to extort money from you by threatening to forfeit the application fee if you do not pay the \"installments.\" This is a common tactic used by fraudsters to keep victims in a state of financial distress and prevent them from reporting the scam.\n\nHere are some steps you can take:\n\n1. **Do Not Pay**: Do not respond to any further requests for payment. The scammer is likely trying to keep you in a state of financial distress to continue extorting money from you.\n\n2. **Document Everything**: Keep all communications, including emails, messages, and phone calls, as evidence. This will be important if you decide to report the scam.\n\n3. **Report the Scam**: Contact the local police and the National Fraud Information Centre (NFIC) to report the scam. You can also report it to the Reserve Bank of India (RBI) if you suspect that your bank accounts or credit cards have been compromised.\n\n4. **Seek Legal Advice**: Consult with a legal professional who specializes in fraud cases. They can provide you with guidance on how to proceed and what legal actions you can take.\n\n5. **Avoid Further Contact**: Do not engage with the scammer or anyone associated with the scam. This includes not responding to calls, messages, or emails from them.\n\n6. **Check Your Credit Report**: If you suspect that your credit report has been compromised, you should check it and report any suspicious activity to the Credit Information Companies (CICs) like Credit Information Bureau (CIBIL) or Equifax.\n\n7. **Change Your Contact Information**: If possible, change your phone number and email addresses to avoid further contact from the scammer.\n\nRemember, it's important to stay vigilant and take proactive steps to protect yourself from further financial loss.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 711,
+  "eval_count": 385,
+  "answer_char_count": 1885,
+  "generation_time_seconds": 56.593,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7091__chunk_00004",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 4,
+      "distance": 0.327082,
+      "question_id": "ts2_q_078"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4077__chunk_00006",
+      "source_filename": "doc_4077.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.335806,
+      "question_id": "ts2_q_078"
+    }
+  ]
+}

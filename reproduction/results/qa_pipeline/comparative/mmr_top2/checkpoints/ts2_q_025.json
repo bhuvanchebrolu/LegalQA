@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_025",
+  "question": "My Friend's Daughter Is Under Depression And Keeps Crying For No Reason And Performing Poorly In Exams. She's Desperately Reaching Out To Phone Even If It Was Locked Inside. She's In Relationship With Someone From Same School But We Feel She's Under Emotional Blackmail Or Threats From Him Since She's Not Opening Up To Us. We Should Go To Police Station And Raise A Complaint Against Him Or Should We Take Legal Opinion From Lawyer Or Should We Have A Discussion With Elders Since This Is Sensitive Issue With Girl Who Is Already Depressed",
+  "answer": "The situation you're describing involves a sensitive and potentially dangerous scenario. Here are some steps you can consider:\n\n1. **Support and Communication**: First, ensure that your friend's daughter feels supported and heard. Encourage her to talk about her feelings and experiences. Let her know that you are there for her and that you are concerned about her well-being.\n\n2. **Safety Assessment**: Given her behavior, it's important to assess whether she is in immediate danger. If you suspect she might be in danger, it's crucial to take steps to ensure her safety. This could involve speaking with her boyfriend to understand the situation better or seeking advice from a trusted adult or counselor.\n\n3. **Legal Advice**: Since this is a sensitive issue, consulting with a lawyer or seeking legal advice can be beneficial. A lawyer can provide guidance on the best course of action, including whether to file a complaint or take other legal steps. They can also help you understand the legal process and the potential outcomes.\n\n4. **Support System**: Engage with her elders or trusted adults in her life. They can provide emotional support and help mediate the situation. Sometimes, having a third-party involved can help in understanding her boyfriend's behavior and in ensuring her safety.\n\n5. **Professional Help**: Consider seeking help from a counselor or therapist who specializes in adolescent mental health. They can provide professional guidance and support for both your friend and her daughter.\n\n6. **Monitoring**: Keep a close eye on her behavior and communications. If you notice any changes or if she seems to be in distress, it's important to take action promptly.\n\nGiven the complexity and sensitivity of the situation, it's advisable to seek legal advice and possibly involve a counselor or therapist. This will help ensure that you are taking the most appropriate and supportive steps for your friend and her daughter.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 819,
+  "eval_count": 368,
+  "answer_char_count": 1946,
+  "generation_time_seconds": 74.343,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7073__chunk_00012",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 12,
+      "distance": 0.2612,
+      "question_id": "ts2_q_025"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3325__chunk_00006",
+      "source_filename": "doc_3325.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.284512,
+      "question_id": "ts2_q_025"
+    }
+  ]
+}

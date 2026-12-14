@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_094",
+  "question": "Respected Sir, I Have Been Lodged Under Ipc Section 420 And 66 D It Act. It Was A False Case. And I Was Acquitted From This Case By The Court. And Another I Have Been Lodged Under Ipc Section 380. It Was Also A False Case. I Was Also Acquitted From This Case Also. I Have Started Preparation Through Ilp For Upsc And State Government Examination. And I Am Constantly Facing A Dilemma And Agony Over Whether I Am Eligible For Upsc Or Not. Please Help Me Sir. And Please Tell Me What Should I Do? Is There Any Problem After Selection ?",
+  "answer": "Based on the information provided, it seems that you have been acquitted of charges under Sections 420 and 66D of the Indian Penal Code (IPC) and Section 380 of the IPC. However, it is important to note that being acquitted does not automatically disqualify you from appearing for the UPSC (Union Public Service Commission) or state government examinations. Here are some steps and considerations:\n\n1. **Legal Advice**: Since you have been acquitted, you should seek legal advice to understand the implications of your acquittals on your eligibility for UPSC and state government examinations. The acquittals might not directly affect your eligibility, but it's important to clarify any potential concerns.\n\n2. **Acquittals and Eligibility**: Generally, acquittals do not impact your eligibility for government jobs. However, it's important to understand the specific rules and guidelines of the UPSC and state government examinations. You should check the eligibility criteria and any relevant guidelines provided by the UPSC or the respective state governments.\n\n3. **Acquittals and Future Employment**: If you are concerned about future employment, you should also seek legal advice. While acquittals do not typically disqualify you from future employment, it's important to understand any potential implications.\n\n4. **Preparation**: Continue with your preparation for the UPSC and state government examinations. Your preparation is likely to be unaffected by your acquittals.\n\n5. **Documentation**: Keep all your documents and records of your acquittals and any other relevant information. This can be helpful if you need to provide any documentation to the UPSC or state government.\n\n6. **Consultation**: Consult with legal experts who specialize in government job eligibility to get a comprehensive understanding of your situation.\n\nIn summary, being acquitted does not automatically disqualify you from appearing for the UPSC or state government examinations. However, it is advisable to seek legal advice to ensure that your acquittals do not pose any issues. Continue with your preparation and keep all your documents organized.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1301,
+  "eval_count": 415,
+  "answer_char_count": 2138,
+  "generation_time_seconds": 80.77,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_273__chunk_00003",
+      "source_filename": "doc_273.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.265886,
+      "question_id": "ts2_q_094"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1749__chunk_00006",
+      "source_filename": "doc_1749.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.274966,
+      "question_id": "ts2_q_094"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_245__chunk_00017",
+      "source_filename": "doc_245.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 17,
+      "distance": 0.288811,
+      "question_id": "ts2_q_094"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_6449__chunk_00010",
+      "source_filename": "doc_6449.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 10,
+      "distance": 0.285733,
+      "question_id": "ts2_q_094"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_3205__chunk_00031",
+      "source_filename": "doc_3205.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 31,
+      "distance": 0.27034,
+      "question_id": "ts2_q_094"
+    }
+  ]
+}

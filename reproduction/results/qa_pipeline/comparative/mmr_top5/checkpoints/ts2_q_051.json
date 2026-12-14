@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_051",
+  "question": "Bf Forcefully Coming To Home After Denying By Doing Emotional Blackmails And Promises..also Emotionally Blackmailed To Masturbate On Video Call To Convince Him When He Was Angry And Upset And Broke Up When Gf Told Few Truths To His Mom..what Should She Do Now?",
+  "answer": "The scenario you've described involves a complex and emotionally charged situation. Here are some steps and considerations that the individual might take:\n\n1. **Seek Legal Advice**: Given the severity of the situation, it is crucial to seek legal advice from a professional. A lawyer can provide guidance on the best course of action, including whether to file a complaint or seek a restraining order.\n\n2. **Document Everything**: Keep a record of all communications, including text messages, emails, and any conversations with family members. This documentation can be crucial in legal proceedings.\n\n3. **Report to the Authorities**: If the behavior is threatening or abusive, it is advisable to report it to the police. This can help prevent further harm and provide a legal record.\n\n4. **Seek Support**: Consider seeking support from friends, family, or support groups. Sometimes, talking to someone who understands what you're going through can provide comfort and clarity.\n\n5. **Consider Counseling**: Speaking to a counselor or therapist can help process the emotions and provide strategies for dealing with the situation.\n\n6. **Protect Personal Information**: Be cautious about sharing personal information, especially sensitive details, online or with others. This can help prevent further exploitation.\n\n7. **Avoid Isolation**: Try to maintain social connections and avoid isolating yourself. Sometimes, talking to others can provide a sense of relief and support.\n\n8. **Consider Moving**: If the situation is becoming too dangerous or stressful, consider moving to a safer environment. This could be with friends, family, or even a temporary accommodation.\n\n9. **File a Complaint**: If the behavior is threatening or abusive, filing a complaint with the police can provide a legal record and help prevent further harm.\n\n10. **Seek a Restraining Order**: If the situation is severe, a restraining order can provide legal protection from the individual's behavior.\n\nGiven the complexity of the situation, it is important to take these steps carefully and seek professional advice to ensure your safety and well-being.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1836,
+  "eval_count": 397,
+  "answer_char_count": 2125,
+  "generation_time_seconds": 83.767,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_824__chunk_00001",
+      "source_filename": "doc_824.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.345056,
+      "question_id": "ts2_q_051"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4291__chunk_00017",
+      "source_filename": "doc_4291.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 17,
+      "distance": 0.359851,
+      "question_id": "ts2_q_051"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_4660__chunk_00034",
+      "source_filename": "doc_4660.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 34,
+      "distance": 0.366694,
+      "question_id": "ts2_q_051"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2088__chunk_00002",
+      "source_filename": "doc_2088.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.361757,
+      "question_id": "ts2_q_051"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_2049__chunk_00001",
+      "source_filename": "doc_2049.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.362901,
+      "question_id": "ts2_q_051"
+    }
+  ]
+}

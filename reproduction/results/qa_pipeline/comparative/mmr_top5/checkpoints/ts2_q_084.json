@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_084",
+  "question": "How Can We Get Early Hearing For Matter Pending In District Court, Can We File Writ Petition?",
+  "answer": "Filing a writ petition in the District Court to seek an early hearing is not typically the preferred or effective course of action. Writ petitions are generally used to challenge the validity of a law, the constitutionality of a law, or the legality of an administrative action. They are not used to seek a specific hearing date or to expedite the processing of a case.\n\nInstead, if you are seeking an early hearing for a matter pending in the District Court, you should file a Motion for an Early Hearing. This motion is used to request the court to schedule a hearing at a more convenient time for the parties involved. The court has the discretion to grant or deny such a motion based on the circumstances of the case.\n\nHere are the general steps to file a Motion for an Early Hearing:\n\n1. **Draft the Motion**: Write a formal motion stating your request for an early hearing. Clearly state the reasons why an early hearing is necessary and how it will benefit the parties.\n\n2. **File the Motion**: Submit the motion to the court where the matter is pending. Ensure that you file it in accordance with the court's rules and procedures.\n\n3. **Serve the Motion**: Serve a copy of the motion on the opposing party or parties. This is usually done by filing a Notice of Motion and Service of Process.\n\n4. **Respond to the Motion**: The opposing party will have a chance to respond to your motion. They may agree to the early hearing, request more time, or argue against it.\n\n5. **Court Hearing**: The court will schedule a hearing to consider your motion. At this hearing, you and the opposing party will present your arguments.\n\n6. **Decision**: The court will then make a decision on whether to grant your motion for an early hearing.\n\nIf you are facing a specific situation or have more details about your case, you might need to consult with a legal professional to ensure that your motion is properly prepared and filed.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1273,
+  "eval_count": 392,
+  "answer_char_count": 1924,
+  "generation_time_seconds": 73.41,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_172__chunk_00004",
+      "source_filename": "doc_172.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.268758,
+      "question_id": "ts2_q_084"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6531__chunk_00007",
+      "source_filename": "doc_6531.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.324442,
+      "question_id": "ts2_q_084"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_2015__chunk_00004",
+      "source_filename": "doc_2015.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.318146,
+      "question_id": "ts2_q_084"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2136__chunk_00001",
+      "source_filename": "doc_2136.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.276091,
+      "question_id": "ts2_q_084"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4541__chunk_00002",
+      "source_filename": "doc_4541.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.303651,
+      "question_id": "ts2_q_084"
+    }
+  ]
+}

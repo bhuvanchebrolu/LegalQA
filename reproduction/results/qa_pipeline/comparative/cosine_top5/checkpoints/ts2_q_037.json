@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_037",
+  "question": "Hi, We Went To Cwc In Bangalore And 2 Kids Are Interested In Studying 10th Grade. Both Of Them Are 17 Year Olds.. The Authorities Don't Even Let Us See The Kids Anymore. All We Want To Do Is Help And All The Kids Want Is To Study",
+  "answer": "Based on the context provided, it seems that the children are in a situation where they are being denied the opportunity to study due to the authorities' decision. However, the specific legal framework and procedures for handling such cases are not provided in the given context. \n\nIn India, the age of majority is 18 years, and children are considered minors until they reach this age. The Indian Juvenile Justice System (JJ System) is designed to handle cases involving children and juveniles. However, the JJ System does not apply to cases involving adults, such as 17-year-olds who are interested in studying.\n\nHere are some general steps that might be taken in such a situation:\n\n1. **Documentation**: Gather all relevant documents, including birth certificates, school leaving certificates, and any other evidence that supports the children's age and their right to study.\n\n2. **Legal Advice**: Consult with a legal professional who specializes in child rights and juvenile justice. They can provide guidance on the legal framework and procedures applicable to the situation.\n\n3. **Contact Authorities**: Reach out to the appropriate authorities, such as the Child Welfare Committee (CWC) in Bangalore, and explain the situation. Provide them with all the necessary documents and evidence.\n\n4. **Appeal**: If the CWC does not agree with your request, you can appeal the decision to a higher authority, such as the Child Welfare Board or the District Child Protection Committee.\n\n5. **Legal Action**: If all else fails, you might consider filing a petition in a court of law, arguing that the children should be allowed to study based on their age and the right to education.\n\nGiven the specific context and the age of the children, it is important to seek legal advice tailored to their situation. The legal system in India is designed to protect the rights of children, and there are provisions to ensure that they have access to education.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1850,
+  "eval_count": 380,
+  "answer_char_count": 1947,
+  "generation_time_seconds": 103.889,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6727__chunk_00049",
+      "source_filename": "doc_6727.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 49,
+      "distance": 0.335537,
+      "question_id": "ts2_q_037"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_241__chunk_00004",
+      "source_filename": "doc_241.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.341946,
+      "question_id": "ts2_q_037"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_4839__chunk_00001",
+      "source_filename": "doc_4839.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.343806,
+      "question_id": "ts2_q_037"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2164__chunk_00008",
+      "source_filename": "doc_2164.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.345352,
+      "question_id": "ts2_q_037"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4974__chunk_00014",
+      "source_filename": "doc_4974.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 14,
+      "distance": 0.348968,
+      "question_id": "ts2_q_037"
+    }
+  ]
+}

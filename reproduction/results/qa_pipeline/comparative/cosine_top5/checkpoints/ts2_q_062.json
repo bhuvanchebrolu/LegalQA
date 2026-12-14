@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_062",
+  "question": "Hi Initially This Company, Vision Infotech Took The Details Which Is My Aadhar Card Pic And Signature ( They Told To Put The First Letter Of My Name As The Signature). They Then Called And Asked Me On Call If If Anyone In My Family Is Earning And Told Me To Tell Them An Approx Monthly Salary Of My Family. They Also Asked Me If The Signature Is Mine Or Not. The Rules They Told Was To Fill 800 Forms With 90 Percent Accuracy In 8 Days. They Also Told Not To Login From Two Devices. I Started The Work And The Very Next Day They Say That I Logged In From Two Devices. Which Is False, Because I Have Not. They Told That They Will Call In The Next 48 Hours And Then Tell Me What To Do. They Have Not Called Me Yet For Money But Will Shortly Call. What Should I Do Sir? Also Will They Send Legal Notice? Kindly Advice And Help :(",
+  "answer": "The scenario you've described involves a potential violation of your privacy and the misuse of your Aadhaar details. Aadhaar is a unique 12-digit identification number issued by the government of India, and it is used for authentication purposes. The misuse of Aadhaar details can lead to serious legal consequences, including fines and imprisonment.\n\nHere are some steps you should consider taking:\n\n1. **Document Everything**: Keep a record of all communications, including dates, times, and details of what was said. This will be crucial if you decide to take further legal action.\n\n2. **Report to the Authorities**: Contact the UIDAI (Unique Identification Authority of India) and report the misuse of your Aadhaar details. They can take appropriate action against the individuals involved.\n\n3. **Legal Advice**: Consult with a legal professional who specializes in Aadhaar and privacy laws. They can provide you with guidance on how to proceed and what legal actions you can take.\n\n4. **Contact the UIDAI**: You can also contact the UIDAI directly to file a complaint. They have a dedicated helpline for such issues.\n\n5. **Seek Financial Advice**: If you have been asked to pay any amount, ensure that it is not related to the misuse of your Aadhaar details. If you have been asked to pay, it could be a scam or a tactic to extort money.\n\n6. **Avoid Further Communication**: Do not engage further with the individuals or entities involved. This could escalate the situation and make it harder to resolve.\n\n7. **Legal Action**: If the misuse continues or if you feel that the situation warrants it, you can consider filing a complaint with the police or seeking legal recourse through the courts.\n\nGiven the seriousness of the situation, it is advisable to seek immediate legal advice to understand your rights and the best course of action.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 2002,
+  "eval_count": 367,
+  "answer_char_count": 1845,
+  "generation_time_seconds": 101.393,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3038__chunk_00006",
+      "source_filename": "doc_3038.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.262939,
+      "question_id": "ts2_q_062"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3038__chunk_00007",
+      "source_filename": "doc_3038.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.264798,
+      "question_id": "ts2_q_062"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_6263__chunk_00085",
+      "source_filename": "doc_6263.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 85,
+      "distance": 0.272454,
+      "question_id": "ts2_q_062"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_1473__chunk_00001",
+      "source_filename": "doc_1473.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.27731,
+      "question_id": "ts2_q_062"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_3143__chunk_00004",
+      "source_filename": "doc_3143.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.288036,
+      "question_id": "ts2_q_062"
+    }
+  ]
+}

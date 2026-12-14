@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_080",
+  "question": "If I Get A 41a Notice From A State In North State, And I Stay In Extreme South State For Some Medical Reason I Can't Travel, Can I Approach Nearby Police Station?",
+  "answer": "If you receive a 41A Notice from a state in the North and you are staying in the extreme South for medical reasons, you can approach the nearest police station. However, you should also inform the police station that you are unable to travel due to your medical condition. The police station will then take appropriate measures to ensure that you comply with the Notice, possibly by arranging for you to appear at a different location or by considering your inability to travel due to your medical condition. It is advisable to provide the police station with any supporting medical documentation to facilitate this process.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 652,
+  "eval_count": 116,
+  "answer_char_count": 624,
+  "generation_time_seconds": 25.646,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6969__chunk_00001",
+      "source_filename": "doc_6969.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 1,
+      "distance": 0.336339,
+      "question_id": "ts2_q_080"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_785__chunk_00090",
+      "source_filename": "doc_785.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 90,
+      "distance": 0.358056,
+      "question_id": "ts2_q_080"
+    }
+  ]
+}

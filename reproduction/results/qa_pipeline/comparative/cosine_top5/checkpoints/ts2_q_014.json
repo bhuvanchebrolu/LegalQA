@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_014",
+  "question": "A Girl Is Threatening To Implicate Me In A False Case..can I Apply For Anticipatory Bail...what Do I Need To Write In The Application For Anticipatory Bail...because I Don't Know In Which Case The Girl Is Threatening To Implicate.. That Girl Can Implicate Me In Any Non-bailable Case... Please Help Me",
+  "answer": "Based on the information provided, you are in a precarious situation where a girl is threatening to implicate you in a false case. However, it's important to note that anticipatory bail is not granted based on mere threats or allegations, but rather on concrete facts and a specific offense. Here\u2019s what you need to consider and write in your application for anticipatory bail:\n\n### 1. **Nature and Gravity of the Accusation:**\n   - **Identify the Specific Offense:** You need to clearly state the specific offense or offenses you are accused of. This should be a non-bailable offense, as anticipatory bail is typically granted for non-bailable offenses.\n   - **Specific Accusation:** Mention the specific non-bailable offense you are accused of. For example, if you are accused of a non-bailable offense like \"attempt to murder,\" specify that.\n\n### 2. **Antecedents of the Applicant:**\n   - **Previous Imprisonment:** Mention if you have previously been convicted of any cognizable offense. If so, provide details of the offense and the court that convicted you.\n   - **Behavior:** Describe your behavior and any previous instances where you have been arrested or faced legal issues. This can be used to support your argument that you are not likely to flee.\n\n### 3. **Possibility of Fleeing from Justice:**\n   - **Current Situation:** Explain your current situation and why you believe you are not likely to flee. For example, you might be employed, have a stable residence, or have family and friends who can support you.\n   - **Support System:** Mention any support system you have, such as family, friends, or a place to stay.\n\n### 4. **Object of the Accusation:**\n   - **Threat to Implicate:** Clearly state that the girl is threatening to implicate you in a false case. Mention the specific offense she is threatening to implicate you in.\n   - **Reason for the Threat:** Explain why you believe she is making this threat. For example, she might be seeking revenge, or she might be under duress from someone else.\n\n### 5. **Reasons for Anticipatory Bail:**\n   - **Security:** Mention that you need to be released on bail to ensure your security. You can state that you need to continue your work or maintain your daily activities without fear of arrest.\n   - **Preventive Measures:** Explain that you need to be released on bail to prevent any preventive measures that might be taken against you, such as being arrested without warrant.\n\n### Sample Application for Anticipatory Bail:\n\n---\n\n**Application for Anticipatory Bail**\n\n**To the High Court or the Court of Session:**\n\n**1. Nature and Gravity of the Accusation:**\nI have reason to believe that I may be arrested on accusation of having committed a non-bailable offense, specifically \"Attempt to Murder\" (Section 302 IPC). The girl has threatened to implicate me in this false case.\n\n**2. Antecedents of the Applicant:**\nI have not been previously convicted of any cognizable offense. I am currently employed at [Your Place of Employment] and have a stable residence at [Your Address]. I have a supportive family and friends who can provide for me and ensure my presence in court.\n\n**3. Possibility of Fleeing from Justice:**\nI am not likely to flee from justice. I have a stable employment, a residence, and a support system. I am not in a position to abscond and continue to maintain my daily activities.\n\n**4. Object of the Accusation:**\nThe girl has threatened to implicate me in a false case of \"Attempt to Murder.\" She is under duress and seeking revenge. I am not in a position to flee and continue to maintain my daily activities.\n\n**5. Reasons for Anticipatory Bail:**\nI need to be released on bail to ensure my security and to prevent any preventive measures that might be taken against me. I am not in a position to abscond and continue to maintain my daily activities.\n\n**Conclusion:**\nI humbly request that the Court consider my application for anticipatory bail and grant me bail in the event of my arrest.\n\n---\n\n### Additional Notes:\n- **Consult a Legal Expert:** It is advisable to consult a legal expert who can provide more tailored advice based on your specific situation.\n- **Evidence:** If possible, gather any evidence or documents that support your application, such as witness statements or any other relevant documents.\n\nThis application should provide a clear and concise basis for your request for anticipatory bail.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1616,
+  "eval_count": 948,
+  "answer_char_count": 4406,
+  "generation_time_seconds": 143.311,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5410__chunk_00003",
+      "source_filename": "doc_5410.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.224392,
+      "question_id": "ts2_q_014"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5970__chunk_00189",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 189,
+      "distance": 0.229732,
+      "question_id": "ts2_q_014"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_107__chunk_00068",
+      "source_filename": "doc_107.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 68,
+      "distance": 0.255843,
+      "question_id": "ts2_q_014"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_5262__chunk_00005",
+      "source_filename": "doc_5262.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.258107,
+      "question_id": "ts2_q_014"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_6472__chunk_00561",
+      "source_filename": "doc_6472.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 561,
+      "distance": 0.258464,
+      "question_id": "ts2_q_014"
+    }
+  ]
+}

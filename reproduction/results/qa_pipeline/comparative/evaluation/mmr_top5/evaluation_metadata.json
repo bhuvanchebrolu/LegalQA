@@ -1,0 +1,69 @@
+{
+  "experiment_classification": "Local-model reproduction variant automated text evaluation (qwen2.5:3b, MMR top-2, original_stage2_rag v1.0)",
+  "disclaimer": "Automated lexical and semantic similarity metrics measure surface/embedding overlap with scraped Test Set 2 reference answers and do NOT establish legal correctness.",
+  "inputs": {
+    "generated_csv": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\mmr_top5\\mmr_top5.csv",
+    "generated_csv_sha256": "7e6f449b29a4827370326ed42e080382b8767ab66eea4cfb80c74b1ccc5c4d1f",
+    "reference_csv": "D:\\legalQA\\AILQA\\Test Set 2\\test_questions_100.csv",
+    "reference_csv_sha256": "3a39d830cbf8e760ded16f9394f58a8940d8d25ad7026f706fa1895e1ca1e493",
+    "provenance_csv": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\mmr_top5\\mmr_top5_provenance.csv",
+    "provenance_csv_sha256": "3c39d83575b2cc068a12cf4a83d9567bfb68c085a026fca2fdc6a9a5caddc038"
+  },
+  "join_validation": {
+    "total_rows": 100,
+    "valid_n": 96,
+    "excluded_n": 4,
+    "excluded_questions": [
+      {
+        "question_id": "ts2_q_003",
+        "category": "Anticipatory_bail",
+        "done_reason": "",
+        "reason": "Incomplete generation (hit max_output_tokens limit); excluded rather than scored as 0."
+      },
+      {
+        "question_id": "ts2_q_034",
+        "category": "Juvenile",
+        "done_reason": "length",
+        "reason": "Incomplete generation (hit max_output_tokens limit); excluded rather than scored as 0."
+      },
+      {
+        "question_id": "ts2_q_049",
+        "category": "Sex_crime",
+        "done_reason": "",
+        "reason": "Incomplete generation (hit max_output_tokens limit); excluded rather than scored as 0."
+      },
+      {
+        "question_id": "ts2_q_066",
+        "category": "Cyber_crime",
+        "done_reason": "length",
+        "reason": "Incomplete generation (hit max_output_tokens limit); excluded rather than scored as 0."
+      }
+    ]
+  },
+  "metric_configuration": {
+    "rouge": "rouge-score RougeScorer(['rouge1','rouge2','rougeL'], use_stemmer=True); F1",
+    "bleu": "NLTK corpus_bleu (primary) & sentence_bleu (secondary) with SmoothingFunction().method1 and lowercase word_tokenize",
+    "meteor": "NLTK meteor_score([reference_tokens], hypothesis_tokens) \u2014 corrects swapped-argument bug in original Codes/metric.ipynb",
+    "semantic_similarity": "sentence-transformers/all-mpnet-base-v2 (revision=e8c3b32edf5434bc2275fc9bab85f82640a19130, CPU float32, cosine similarity)"
+  },
+  "package_versions": {
+    "rouge-score": "0.1.2",
+    "nltk": "3.10.4",
+    "sentence-transformers": "6.3.0",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1"
+  },
+  "hardware": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "device": "cpu"
+  },
+  "elapsed_sec": 140.296,
+  "outputs": {
+    "evaluation_dataset": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\evaluation\\mmr_top5\\evaluation_dataset.csv",
+    "per_question_metrics": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\evaluation\\mmr_top5\\per_question_metrics.csv",
+    "overall_metrics": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\evaluation\\mmr_top5\\overall_metrics.json",
+    "category_metrics": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\evaluation\\mmr_top5\\category_metrics.csv",
+    "evaluation_report": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\evaluation\\mmr_top5\\evaluation_report.md"
+  }
+}

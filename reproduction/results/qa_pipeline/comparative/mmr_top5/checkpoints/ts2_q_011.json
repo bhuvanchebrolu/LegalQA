@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_011",
+  "question": "I Had A Business Loan With Iifl Which Gone Default In 2020 Due To Covid-19 & Now My Business Is Shut Down. I Am Currently Unemployed Since 2years..niifl People Filed A 420 Case Against Me In Calcutta Metropolitan Court In March This Year, & I Failed To Appear Before Court Due To Traveling Issues. Now The Court Has Issued \"e/r Of Warrant\" Which Is Due For 6th Jul 2023.. Kindly Guide Me The Best Resolutions For This Matter",
+  "answer": "Given your situation, it's important to address the legal issues you're facing with care and attention. Here are some steps you might consider:\n\n1. **Consult a Legal Expert**: Given the complexity of your case, it's crucial to consult with a legal expert who can provide tailored advice based on the specific details of your situation. They can help you understand the legal implications and suggest the best course of action.\n\n2. **Negotiate with the Court**: If you are unable to appear in court due to travel issues, you should try to negotiate with the court to extend the deadline for appearing. This might involve providing a valid reason for your absence and showing that you are taking steps to resolve the matter.\n\n3. **Seek Legal Aid**: If you are unable to afford legal representation, you might be eligible for legal aid. Many countries and regions offer legal aid services to those who cannot afford a lawyer. In India, you can contact the Legal Services Authorities (LSA) for assistance.\n\n4. **Address the Default on the Business Loan**: Since your business loan with IIFL has gone into default due to the pandemic, you should communicate with IIFL to explore possible solutions. They might offer restructuring options or other alternatives to avoid legal action.\n\n5. **Consider a Plea of Nemo Beneficor Respondit**: If you are unable to appear in court, you can file a plea of Nemo Beneficor Respondit, which means \"No one is bound to benefit another.\" This plea can be used if you can prove that you were not in a position to appear in court due to circumstances beyond your control.\n\n6. **Seek Support from Family and Friends**: Given your unemployment for two years, you might need support from family and friends. They can help you navigate the legal process and provide emotional support.\n\n7. **Document Everything**: Keep all your communications with the court, IIFL, and any other relevant parties in writing. This documentation can be crucial in any negotiations or legal proceedings.\n\n8. **Stay Informed**: Keep yourself updated with the progress of your case and any new developments. This can help you make informed decisions and stay proactive.\n\nConsulting with a legal expert is the most advisable step, as they can provide you with the most accurate and effective guidance based on your specific situation.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1731,
+  "eval_count": 469,
+  "answer_char_count": 2335,
+  "generation_time_seconds": 111.979,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4609__chunk_00009",
+      "source_filename": "doc_4609.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.259604,
+      "question_id": "ts2_q_011"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4541__chunk_00017",
+      "source_filename": "doc_4541.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 17,
+      "distance": 0.293613,
+      "question_id": "ts2_q_011"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_6871__chunk_00001",
+      "source_filename": "doc_6871.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.290878,
+      "question_id": "ts2_q_011"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2356__chunk_00013",
+      "source_filename": "doc_2356.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.275826,
+      "question_id": "ts2_q_011"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_3375__chunk_00016",
+      "source_filename": "doc_3375.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 16,
+      "distance": 0.296416,
+      "question_id": "ts2_q_011"
+    }
+  ]
+}

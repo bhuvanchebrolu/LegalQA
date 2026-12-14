@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_048",
+  "question": "How To Loadge A Complaint Against Sextotarion Un-offically( Bcz On Family Concern Pooint Of View)",
+  "answer": "Based on the context provided, it seems that the issue at hand is not about lodging a complaint against a sexual torturer, but rather about the maintainability of a petition. The context discusses a case where a petition was filed, and the court's decision regarding the maintainability of the petition.\n\nTo address your question about how to lodge a complaint against a sexual torturer, here are some general steps based on Indian law:\n\n1. **Identify the Offender**: Clearly identify the person or persons who are accused of the sexual offense.\n\n2. **Gather Evidence**: Collect any evidence that supports your claim, such as witness statements, medical reports, photographs, or any other relevant documents.\n\n3. **Report to the Police**: Visit the nearest police station and file a complaint. Ensure you have all necessary documents ready, including your identity proof, the evidence you have collected, and a detailed account of the incident.\n\n4. **Medical Examination**: If the victim has been physically harmed, they should undergo a medical examination to document any injuries.\n\n5. **Medical Reports**: Obtain and provide medical reports to the police, which can be crucial in substantiating the complaint.\n\n6. **Legal Advice**: Consult with a lawyer who specializes in sexual offenses. They can provide guidance on the legal process and help ensure that your complaint is handled correctly.\n\n7. **Court Proceedings**: If the police do not take the complaint seriously or if you are not satisfied with their response, you can file a complaint with the appropriate court. This is typically done through the Magistrate's Court.\n\n8. **Legal Representation**: It is advisable to have legal representation, especially if you are facing any legal challenges or if the accused is contesting the complaint.\n\n9. **Support Services**: Seek support from organizations that provide assistance to victims of sexual offenses, such as counseling services and legal aid.\n\nRemember, the legal process for sexual offenses is often complex and requires careful handling. It is important to seek professional legal advice to ensure your rights are protected and your case is handled appropriately.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 520,
+  "eval_count": 411,
+  "answer_char_count": 2183,
+  "generation_time_seconds": 79.434,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4031__chunk_00002",
+      "source_filename": "doc_4031.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.327868,
+      "question_id": "ts2_q_048"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1584__chunk_00095",
+      "source_filename": "doc_1584.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 95,
+      "distance": 0.336935,
+      "question_id": "ts2_q_048"
+    }
+  ]
+}

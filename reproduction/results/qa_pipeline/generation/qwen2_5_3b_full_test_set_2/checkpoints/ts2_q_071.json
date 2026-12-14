@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_071",
+  "question": "I Took Loan From 2 Apps(takamall And Upwordcapital ) And Repay All The Amount Of Them After They Harrsae Me To Repay, Can They Still Msg Me Or Not?? Or I Should Complaint About It Or Where To Complaint About It",
+  "answer": "Based on the information provided, it seems that you have taken loans from two different entities (Takamall and Upwordcapital) and have already repaid the amounts. The context provided does not include any details about the specific actions of Takamall and Upwordcapital after you have repaid the loans. \n\nIf Takamall and Upwordcapital are still in contact with you, it is likely that they are using their right to communicate with you, as long as they are not engaging in harassment or illegal activities. However, if they are harassing you or engaging in any illegal activities, you should report this to the appropriate authorities, such as the police or consumer protection agencies.\n\nHere are some steps you can take:\n\n1. **Document Everything**: Keep all communications with Takamall and Upwordcapital, including emails, texts, and any other forms of communication. This documentation will be crucial if you decide to take further action.\n\n2. **Report to Consumer Protection Authorities**: In India, you can report such issues to the Consumer Protection Council or the Consumer Disputes Redressal Commission. They can help resolve disputes between consumers and service providers.\n\n3. **Contact the Police**: If Takamall and Upwordcapital are harassing you, you can report them to the police. They can take necessary legal actions against them.\n\n4. **Seek Legal Advice**: Consulting a legal professional who specializes in consumer rights and disputes can provide you with more tailored advice and help you navigate the legal process.\n\n5. **File a Complaint with the Reserve Bank of India (RBI)**: If the issue involves financial institutions, you can file a complaint with the Reserve Bank of India (RBI). The RBI can investigate and take appropriate action.\n\n6. **Contact the Applicable Financial Regulatory Authority**: Depending on the nature of the loans, you might also contact the appropriate financial regulatory authority, such as the Securities and Exchange Board of India (SEBI) if it involves securities or the Insurance Regulatory and Development Authority (IRDAI) if it involves insurance products.\n\nIn summary, while they can continue to communicate with you, if they are harassing you or engaging in illegal activities, you should take appropriate steps to address the situation.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 788,
+  "eval_count": 448,
+  "answer_char_count": 2301,
+  "generation_time_seconds": 69.213,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1046__chunk_00015",
+      "source_filename": "doc_1046.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 15,
+      "distance": 0.333021,
+      "question_id": "ts2_q_071"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1588__chunk_00001",
+      "source_filename": "doc_1588.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.337359,
+      "question_id": "ts2_q_071"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_024",
+  "question": "My Daughter Humiliated And Harrased By Two Teachers Of School Very Very Badly That She Was Ready To Suicide.. Fortunately It Won't Happened..but Both Of Them Didn't Show Any Mercy To Her As She Wore A Gold Chain Secret On Her Neck .inspite Of To Inform..me..they Took The Chain Forcibly Putting Hand Inside Her Shirt Button ..and Said They Won't Return This Chain To Her And Parents..what To Do She Is In Class 6 11 Yrs Old",
+  "answer": "It sounds like your daughter has experienced a very distressing and traumatic incident. Here are some steps you can take to address the situation and ensure your daughter's safety and well-being:\n\n1. **Document Everything**: Keep a detailed record of all communications, including emails, messages, and any interactions with the school. This includes any conversations with the school authorities, the police, and any witnesses.\n\n2. **Seek Medical Attention**: Given the severity of the incident, it might be advisable to take your daughter to a doctor or a psychologist to ensure she is physically and emotionally safe. They can also provide guidance on how to proceed.\n\n3. **Report to the School Authorities**: Inform the school administration about the incident. Provide them with all the evidence you have, including the chain incident. Request that the school takes immediate action to ensure your daughter's safety and that the teachers are held accountable.\n\n4. **Contact the Police**: Since the incident involved the school, it might be appropriate to involve the police again. They can investigate the matter further and ensure that the school takes the necessary steps to prevent such incidents from happening again.\n\n5. **Legal Advice**: Given the severity of the incident, consulting with a legal professional who specializes in child protection and education law might be beneficial. They can provide you with legal advice and help you understand your rights and options.\n\n6. **Support System**: Ensure that your daughter has a strong support system. This could include talking to her teachers, counselors, or other trusted adults who can provide her with emotional support and guidance.\n\n7. **School Policy Review**: Review the school's policies and procedures regarding student safety and teacher behavior. If the school does not have adequate policies or if they are not being enforced, you might need to advocate for changes.\n\n8. **Parental Protection**: Consider seeking parental protection measures if the school is not taking adequate steps to address the issue. This could involve contacting the school board or other educational authorities.\n\nGiven the severity of the incident, it is crucial to take immediate and comprehensive action to ensure your daughter's safety and to hold the responsible parties accountable.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 757,
+  "eval_count": 423,
+  "answer_char_count": 2339,
+  "generation_time_seconds": 84.296,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2307__chunk_00004",
+      "source_filename": "doc_2307.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.288952,
+      "question_id": "ts2_q_024"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5946__chunk_00009",
+      "source_filename": "doc_5946.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.350313,
+      "question_id": "ts2_q_024"
+    }
+  ]
+}

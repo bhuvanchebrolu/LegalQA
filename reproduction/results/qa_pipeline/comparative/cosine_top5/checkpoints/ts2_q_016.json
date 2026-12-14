@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_016",
+  "question": "Hello Sir Anticipatory Bail Lene K Bad Kisi Crime Me Aaropi Doshi Paya Jata Hai To Police Aaropi Ko Giraftar Kr Leti Hai Usse Bachne Ka Koi Rasta Hai Kya.... Specially Jo Crime Ki Saja Kam Se Kam 3 Saal Or Jyada Se Jyada 7 Saal Tak Ho.... Please Btaye",
+  "answer": "The question you've posted seems to be about anticipatory bail and the handling of police misconduct, particularly in cases where the accused is in police custody for a period of 3 to 7 years. However, I don't have enough context from the provided legal documents to directly address your specific question about anticipatory bail or police misconduct. \n\nIn general, anticipatory bail is a type of bail that is granted before a person is arrested, based on the belief that they will be arrested soon and that they will not be able to appear in court in time. It is a discretionary remedy and is not guaranteed in all cases.\n\nRegarding police misconduct, India has stringent laws and guidelines to address such issues. The Prevention of Torture Act, 1994, and the Protection of Civil Rights Act, 1955, are some of the laws that deal with such issues. Additionally, there are various commissions and ombudsmen like the National Human Rights Commission and the National Commission for Women, which can investigate such cases.\n\nFor specific legal advice on anticipatory bail or police misconduct, it would be best to consult with a legal expert who can provide guidance based on the specific facts and circumstances of your case.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 910,
+  "eval_count": 247,
+  "answer_char_count": 1225,
+  "generation_time_seconds": 36.993,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3047__chunk_00026",
+      "source_filename": "doc_3047.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 26,
+      "distance": 0.239699,
+      "question_id": "ts2_q_016"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_432__chunk_00001",
+      "source_filename": "doc_432.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.241683,
+      "question_id": "ts2_q_016"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_711__chunk_00018",
+      "source_filename": "doc_711.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 18,
+      "distance": 0.246533,
+      "question_id": "ts2_q_016"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_1343__chunk_00001",
+      "source_filename": "doc_1343.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.252488,
+      "question_id": "ts2_q_016"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5526__chunk_00026",
+      "source_filename": "doc_5526.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 26,
+      "distance": 0.253495,
+      "question_id": "ts2_q_016"
+    }
+  ]
+}

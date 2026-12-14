@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_023",
+  "question": "Due To On Going Daily Fight Between Us ( Husband And Wife) , When Ever I Try To Take Tuition For My 9 Yr Old Kid My Wife Purposely Fight And Not Allow Him To Study, Is There Any Legal Action I Can Take , Which Can Make Her Realize, ( According To Her She Says Mera Beta Nahi Padega Chalega )",
+  "answer": "The situation you're describing involves domestic violence and harassment, which can be serious issues that require legal intervention. However, it's important to understand that legal actions are typically taken by the aggrieved party, not by the perpetrator. In your case, you are the aggrieved party, and you can take steps to ensure your child's education is not disrupted. Here are some steps you can consider:\n\n1. **Documentation**: Keep a record of all instances where your wife has prevented your child from attending tuition classes. Document everything, including dates, times, and any witnesses.\n\n2. **Legal Advice**: Consult with a legal professional who specializes in family law. They can provide you with guidance on the best course of action and help you understand your rights and options.\n\n3. **Court Intervention**: You can file a petition in the Family Court or the High Court seeking an order to ensure your child's education is not disrupted. You can argue that your wife's behavior is a form of domestic violence and harassment, and that it is in the best interest of your child to continue his education.\n\n4. **Parenting Plan**: Work with your legal advisor to draft a parenting plan that includes provisions for your child's education. This can help ensure that your child's education is not compromised, even if your wife tries to interfere.\n\n5. **Support Services**: Consider seeking support from local support groups or counseling services that can provide you with emotional support and strategies to handle your wife's behavior.\n\n6. **Legal Action Against Your Wife**: If your wife's behavior is severe and she is actively preventing your child from attending classes, you may consider filing a restraining order against her. This can be a powerful tool to prevent her from interfering with your child's education.\n\n7. **Child's Best Interest**: Ensure that any legal action you take is in the best interest of your child. Your primary goal should be to protect your child's education and well-being.\n\nGiven the severity of the situation, it's crucial to seek professional legal advice to navigate the legal system effectively.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1795,
+  "eval_count": 412,
+  "answer_char_count": 2157,
+  "generation_time_seconds": 72.438,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_610__chunk_00025",
+      "source_filename": "doc_610.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 25,
+      "distance": 0.279647,
+      "question_id": "ts2_q_023"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2049__chunk_00001",
+      "source_filename": "doc_2049.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.311507,
+      "question_id": "ts2_q_023"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_2307__chunk_00011",
+      "source_filename": "doc_2307.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 11,
+      "distance": 0.312596,
+      "question_id": "ts2_q_023"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_4048__chunk_00004",
+      "source_filename": "doc_4048.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.320483,
+      "question_id": "ts2_q_023"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_2751__chunk_00020",
+      "source_filename": "doc_2751.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 20,
+      "distance": 0.300853,
+      "question_id": "ts2_q_023"
+    }
+  ]
+}

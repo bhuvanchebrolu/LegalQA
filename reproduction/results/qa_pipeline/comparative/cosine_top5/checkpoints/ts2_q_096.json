@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_096",
+  "question": "My Friend Had Beaten A Sub Registrar Using His Hands And Legs, Also Pushed A Couple Of People Who Tried To Stop. Under What Sections Can This Case Fall? Is It Non-bailable? Also, The Other Party Is Saying They Will Keep It Under Section 307 And Non-bailable. Any Help In This Matter Is Highly Appreciated. Thanks In Advance!",
+  "answer": "Based on the information provided, it seems that your friend has been involved in a physical altercation where they used their hands and legs to beat another person, and also pushed others who tried to intervene. The other party is threatening to bring the case under Section 307 of the Indian Penal Code (IPC), which deals with grievous hurt caused by dangerous weapons, and they are also claiming that the case should be non-bailable.\n\n### Analysis of the Case:\n\n1. **Section 307 IPC**:\n   - **Definition**: Section 307 IPC deals with grievous hurt caused by dangerous weapons. It is applicable when someone uses a dangerous weapon to cause grievous hurt to another person.\n   - **Applicability**: If your friend used a dangerous weapon (like a knife, gun, etc.) to cause grievous hurt, then Section 307 would be applicable.\n   - **Non-Bailable**: Section 307 IPC is generally non-bailable, as it involves serious physical harm caused by dangerous means.\n\n2. **Section 304 Part II IPC**:\n   - **Definition**: Section 304 Part II IPC deals with culpable homicide not amounting to murder. It is applicable when someone causes death by doing an act which is likely to cause death but without the intention to cause death.\n   - **Applicability**: If your friend caused the grievous hurt using a dangerous weapon, and the victim died as a result, then Section 304 Part II could be applicable.\n   - **Non-Bailable**: Section 304 Part II IPC is also generally non-bailable, as it involves culpable homicide.\n\n### Recommendation:\n- **Section 307 IPC**: If your friend used a dangerous weapon to cause grievous hurt, then Section 307 IPC is the most likely section to apply. This section is non-bailable.\n- **Section 304 Part II IPC**: If the grievous hurt caused by your friend led to the victim's death, then Section 304 Part II IPC could also apply. This section is also non-bailable.\n\n### Conclusion:\n- **Section 307 IPC**: This section is more likely to apply given the use of a dangerous weapon. It is non-bailable.\n- **Section 304 Part II IPC**: This section is also applicable if the grievous hurt caused death. It is also non-bailable.\n\n### Recommendation:\n- **Non-Bailable**: Both Section 307 and Section 304 Part II are non-bailable sections. Therefore, if your friend is facing charges under either of these sections, they will not be eligible for bail.\n- **Legal Advice**: It is advisable to seek legal advice from a qualified lawyer who can review the specific details of the case and provide a more tailored opinion.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1688,
+  "eval_count": 586,
+  "answer_char_count": 2524,
+  "generation_time_seconds": 106.531,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6159__chunk_00035",
+      "source_filename": "doc_6159.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 35,
+      "distance": 0.26082,
+      "question_id": "ts2_q_096"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_331__chunk_00002",
+      "source_filename": "doc_331.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.266534,
+      "question_id": "ts2_q_096"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_5808__chunk_00009",
+      "source_filename": "doc_5808.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.27437,
+      "question_id": "ts2_q_096"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_3240__chunk_00011",
+      "source_filename": "doc_3240.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 11,
+      "distance": 0.274831,
+      "question_id": "ts2_q_096"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_768__chunk_00007",
+      "source_filename": "doc_768.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.276646,
+      "question_id": "ts2_q_096"
+    }
+  ]
+}

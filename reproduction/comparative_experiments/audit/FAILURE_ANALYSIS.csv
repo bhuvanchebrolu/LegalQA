@@ -1,0 +1,7 @@
+config,question_id,category,failure_type,generation_status,done_reason,prompt_eval_count,eval_count,generation_time_seconds,error_message
+mmr_top2,ts2_q_012,Anticipatory_bail,timeout,error,,,,0.0,Ollama request to http://localhost:11434/api/chat timed out after 180.0s.
+mmr_top2,ts2_q_066,Cyber_crime,truncated_max_tokens,ok,length,792.0,1024.0,146.803,
+mmr_top5,ts2_q_003,Anticipatory_bail,timeout,error,,,,0.0,Ollama request to http://localhost:11434/api/chat timed out after 180.0s.
+mmr_top5,ts2_q_034,Juvenile,truncated_max_tokens,ok,length,1997.0,1024.0,168.271,
+mmr_top5,ts2_q_049,Sex_crime,timeout,error,,,,0.0,Ollama request to http://localhost:11434/api/chat timed out after 180.0s.
+mmr_top5,ts2_q_066,Cyber_crime,truncated_max_tokens,ok,length,1851.0,1024.0,163.401,

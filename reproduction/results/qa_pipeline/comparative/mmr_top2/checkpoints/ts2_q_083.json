@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_083",
+  "question": "My Friend Got Served A Notice From His Local Thana Asking Him To Visit The Police Station Relating To A Fight That Took Place Between Him & His Friend A Couple Of Days Back In Drunk State. The Other Friend Registered A Case Against My Friend Since He Got Hurt And Had A Few Stiches In The Head Area. I Want To Know If A Bail Can Be Taken Before Going To The Police Station Or Is It Safe For Him To Go To Police Station And Get A Bail Afterwards. I Also Need To Know About The Possibility Of My Friend Being Arrested If He Goes To The Police Station As Per What Is Mentioned In The Notice Received",
+  "answer": "Based on the information provided, it seems your friend has been served with a notice to visit the police station regarding a fight that took place while both were in a drunk state. The other party has already registered a case against your friend, and your friend has been informed that he may be arrested.\n\nFrom the context provided, it appears that bail can be taken before going to the police station. Section 450 of the Code of Criminal Procedure (CrPC) allows for the issuance of a bailable warrant, which means that if your friend is arrested, a warrant can be issued for his release on bail. \n\nHowever, the notice your friend received does not mention any bail conditions or the possibility of a bailable warrant. Therefore, it is advisable for your friend to consult with a legal expert or a lawyer who can provide a more detailed and accurate assessment based on the specific details of the case and the notice received.\n\nIn terms of the possibility of arrest, if your friend goes to the police station, he should be prepared to give bail. If the officer in charge of the police station decides that a warrant should issue, a bailable warrant can be issued in accordance with the directions of the court under Section 450 of the CrPC.\n\nIt is important for your friend to seek legal advice to understand his rights and the specific procedures involved. Legal advice can provide clarity on whether bail can be taken before going to the police station and the potential risks associated with going to the police station.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 690,
+  "eval_count": 302,
+  "answer_char_count": 1527,
+  "generation_time_seconds": 41.791,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5970__chunk_00105",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 105,
+      "distance": 0.217127,
+      "question_id": "ts2_q_083"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4167__chunk_00001",
+      "source_filename": "doc_4167.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.244088,
+      "question_id": "ts2_q_083"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_061",
+  "question": "Dear Sir/ Madam I Got Scammed By An Escort Service By Paying Them Through Upi I Lost 45k In That Scam. Can I Lodge A Cheating Case Against Escort Services, I Want My Money To Be Returned, How Can I Proceed?",
+  "answer": "Based on the context provided, it seems that you have been scammed by an escort service and have lost a significant amount of money. Here\u2019s how you might proceed to lodge a complaint and seek legal recourse:\n\n1. **Document Everything**: Keep all your transaction records, including UPI transactions, emails, and any communications with the scammer. This will be crucial for your complaint.\n\n2. **File a Complaint with the Police**: You should file a complaint with the local police station. Mention that you were scammed through UPI transactions and that you want your money returned. The police will take a formal complaint and may register a case under the relevant laws.\n\n3. **File a Complaint with the UPI Service Provider**: You can also file a complaint with the UPI service provider (like Paytm, Google Pay, etc.). They may have specific procedures for handling such complaints.\n\n4. **File a Complaint with the Cyber Cell**: If the scam involves cybercrime, you can file a complaint with the Cyber Crime Reporting Cell of the police. They can provide guidance and help you proceed with your case.\n\n5. **File a Complaint with the Consumer Protection Council**: You can also file a complaint with the Consumer Protection Council, which can help you seek a refund or compensation.\n\n6. **Seek Legal Advice**: It might be beneficial to seek legal advice from a lawyer who specializes in consumer protection and fraud cases. They can provide you with more detailed guidance and help you understand your rights and the legal process.\n\n7. **Civil Suit**: If the scam involves a significant amount, you might consider filing a civil suit against the escort service. However, this would require substantial evidence and might be a lengthy process.\n\n8. **Report to Financial Institutions**: If the scam involves financial transactions, you should also report it to your bank and financial institutions. They may have specific procedures for handling such cases.\n\n9. **Report to the National Cyber Crime Reporting Portal**: You can also report the scam to the National Cyber Crime Reporting Portal (NCPR) for further assistance.\n\n### Sample Complaint Letter to the Police:\n\n---\n\n**Subject: Complaint of Scam Through UPI Transactions**\n\n**To:** [Name of Police Station]\n\n**From:** [Your Name]\n\n**Date:** [Date]\n\n---\n\n**Dear Sir/Madam,**\n\nI am writing to lodge a complaint regarding a scam that I have suffered from an escort service. On [Date], I made a UPI transaction to pay an escort service for my escort services. However, I have since realized that the transaction was fraudulent, and I have lost [Amount] in this scam.\n\nI have all the transaction records and communications with the scammer. I am seeking your assistance in recovering my money and in taking legal action against the escort service.\n\nPlease provide me with the necessary steps to proceed with the complaint and any further assistance you can provide.\n\nThank you for your attention to this matter.\n\n**Yours Sincerely,**\n\n[Your Name]\n\n---\n\n### Additional Steps:\n\n- **Contact the UPI Service Provider**: Reach out to your UPI service provider (Paytm, Google Pay, etc.) and inform them about the scam. They may offer assistance or refund your money.\n- **Contact the Consumer Protection Council**: Reach out to the Consumer Protection Council and inform them about the scam. They can provide you with guidance and help you seek a refund or compensation.\n- **Seek Legal Advice**: Consult a lawyer who specializes in consumer protection and fraud cases. They can provide you with more detailed guidance and help you understand your rights and the legal process.\n\nBy taking these steps, you can better protect yourself and seek justice for the loss you have suffered.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1619,
+  "eval_count": 740,
+  "answer_char_count": 3726,
+  "generation_time_seconds": 109.031,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6456__chunk_00018",
+      "source_filename": "doc_6456.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 18,
+      "distance": 0.313061,
+      "question_id": "ts2_q_061"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4077__chunk_00006",
+      "source_filename": "doc_4077.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.314169,
+      "question_id": "ts2_q_061"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_2073__chunk_00005",
+      "source_filename": "doc_2073.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.319103,
+      "question_id": "ts2_q_061"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_3378__chunk_00002",
+      "source_filename": "doc_3378.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.329482,
+      "question_id": "ts2_q_061"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_1166__chunk_00002",
+      "source_filename": "doc_1166.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.330523,
+      "question_id": "ts2_q_061"
+    }
+  ]
+}

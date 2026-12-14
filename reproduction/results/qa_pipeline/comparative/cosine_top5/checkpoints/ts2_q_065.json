@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_065",
+  "question": "I Have Got A Link While Browsing Like Women Seeking Men, And Accidentally Clicked And It Has Taken Me To Other Website. There It Shows Contact Number For Services And When I Texted Them It's A Call Girl Service. Need To Pay Some Amount To Book Service I Paid, Sent Got Location They Shared, I Went There They Asked Me To Pay The Full Amount To Let Me Know The Flat Number, After Paying She Blocked Me, I Said After Coming To Your Flat I Will Amount And They Are Saying Only After Payment And Gave The Apartment Floor Number Also But Not The Flat Number, Can I Report This To Police Will Be Punished For This",
+  "answer": "The scenario you've described involves a scam involving a call girl service. While I don't have specific legal expertise in India, I can provide some general guidance based on the information you've provided.\n\n1. **Reporting to the Police**: Yes, you should report this to the police. The police can investigate the matter and take necessary actions to recover your money and prevent further harm. It is important to provide them with all the details you have, including the contact number, the amount you paid, and any other relevant information.\n\n2. **Civil Remedies**: You can also consider filing a civil suit against the service provider. This can be done by filing a complaint with the local magistrate or a court, seeking compensation for the amount you paid and any other damages you incurred.\n\n3. **Legal Advice**: It might be beneficial to consult with a legal professional who specializes in cybercrime and fraud. They can provide you with more detailed advice and help you navigate the legal process.\n\n4. **Preventive Measures**: To prevent such incidents in the future, you should be cautious when clicking on links from unknown sources. It's also advisable to avoid sharing personal information or making payments to unknown entities.\n\n5. **Reporting to Relevant Authorities**: You can also report this to the Cyber Crime Branch of the police, which is more specialized in handling cyber-related crimes.\n\nRemember, it's important to act quickly to gather evidence and report the incident to the authorities.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1799,
+  "eval_count": 291,
+  "answer_char_count": 1521,
+  "generation_time_seconds": 75.528,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7091__chunk_00006",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 6,
+      "distance": 0.316619,
+      "question_id": "ts2_q_065"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3707__chunk_00002",
+      "source_filename": "doc_3707.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.324213,
+      "question_id": "ts2_q_065"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_7091__chunk_00005",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 5,
+      "distance": 0.332652,
+      "question_id": "ts2_q_065"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2352__chunk_00004",
+      "source_filename": "doc_2352.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.338822,
+      "question_id": "ts2_q_065"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_2073__chunk_00005",
+      "source_filename": "doc_2073.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.339739,
+      "question_id": "ts2_q_065"
+    }
+  ]
+}

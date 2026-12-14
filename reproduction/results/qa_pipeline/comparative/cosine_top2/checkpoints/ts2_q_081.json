@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_081",
+  "question": "I Have Filed Fir Via Magistrate. While Submitting Original Documents To Police, They Told To Bring 2 Witnesses Along With Me So They Can Witness Handover Of Documents. Is There Less Hassle And Easier Method To Do It?",
+  "answer": "There are a few methods you can consider to ensure the process is smoother and less stressful:\n\n1. **Direct Submission of Documents**: If the police station allows it, you can directly submit the original documents to them without bringing witnesses. This is often the most straightforward method and can save you time and effort.\n\n2. **Witnesses for Verification**: If you must bring witnesses, ensure they are available and willing to come. It's important that the witnesses are reliable and can vouch for the authenticity of the documents. If they are not available, you might need to reschedule the submission.\n\n3. **Alternative Witnesses**: If you cannot bring the witnesses, you might consider finding alternative ways to verify the documents. This could involve taking photographs or videos of the documents, or having a trusted person vouch for the authenticity of the documents.\n\n4. **Contact the Magistrate**: If you are still unsure, you can contact the magistrate who issued the FIR. They might have specific instructions or can guide you on the best course of action.\n\n5. **Documentation**: Keep all communications and any agreements you make with the police in writing. This can be helpful in case of any disputes or misunderstandings.\n\nUltimately, the most important thing is to ensure that the documents are correctly submitted and that the authenticity of the documents is not compromised.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 715,
+  "eval_count": 266,
+  "answer_char_count": 1406,
+  "generation_time_seconds": 42.166,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_682__chunk_00013",
+      "source_filename": "doc_682.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.286971,
+      "question_id": "ts2_q_081"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5438__chunk_00015",
+      "source_filename": "doc_5438.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 15,
+      "distance": 0.293158,
+      "question_id": "ts2_q_081"
+    }
+  ]
+}

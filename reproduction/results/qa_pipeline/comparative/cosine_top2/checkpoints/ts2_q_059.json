@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_059",
+  "question": "I Am Married. I Have In Contact Of One Person Through Instagram. In Insta His Name Is Xyz. I Have Shared My Mobile Number Through Instagram. In Talk Between Us He Said That His Name Is Xyz And I Am Residing At Hij Area Of Surat, Native Savarkundla Of Amreli District. We Had Gone To Hotel 4 Times In City Of Surat. After That I Came Into Know That His Real Name Is Abc And He Is Residing At Efg Area Of Surat, His Real Native Is Different. He Was Lying All The Things. What Legal Action Can Be Taken Against Him?",
+  "answer": "The scenario you've described involves a situation where one party is engaging in deception by providing false information about their identity and location. This behavior can be considered fraud or impersonation, depending on the specific details and the extent of the deception. Here are some steps you can take to address this situation legally:\n\n1. **Document Everything**: Keep a record of all communications, including screenshots of messages, dates, times, and any other relevant details. This documentation will be crucial for any legal action.\n\n2. **Report to the Police**: If you believe that the deception is serious enough to warrant legal action, you can file a complaint with the local police station. The crime of impersonation or fraud can be reported under the Indian Penal Code (IPC). The police will investigate the matter and may register a case if they find sufficient evidence.\n\n3. **Civil Remedies**: You can also file a civil suit against the individual for fraud or impersonation. This can be done by filing a complaint with a Magistrate under Section 156(3) of the Code of Criminal Procedure (CrPC). The court can issue a permanent injunction to stop the impersonation and protect your reputation and goodwill.\n\n4. **Seek Legal Advice**: Consulting with a legal professional who specializes in civil and criminal law can provide you with more tailored advice and help you navigate the legal process effectively.\n\n5. **Protect Your Social Media Accounts**: Consider changing your Instagram account details, including your profile picture, bio, and any other personal information. This can help prevent further impersonation attempts.\n\n6. **Notify Relevant Entities**: Inform your bank, social media platforms, and any other relevant entities about the impersonation. They may take necessary steps to protect your accounts and prevent further misuse.\n\n7. **Monitor Your Reputation**: Keep an eye on your online presence and reputation. You might need to take additional steps to mitigate any damage to your reputation and goodwill.\n\nGiven the specific details you provided, it seems clear that the individual is engaging in deception. The legal action you can take includes reporting to the police and filing a civil suit. Consulting with a legal professional will provide you with the best guidance based on the specific circumstances and legal framework in India.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 897,
+  "eval_count": 444,
+  "answer_char_count": 2389,
+  "generation_time_seconds": 90.121,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7091__chunk_00006",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 6,
+      "distance": 0.245653,
+      "question_id": "ts2_q_059"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3371__chunk_00023",
+      "source_filename": "doc_3371.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 23,
+      "distance": 0.258396,
+      "question_id": "ts2_q_059"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_067",
+  "question": "Fraudulently A Sum Of Rs 39500 Has Been Taken Away From My Paytm Postpaid Wallet.it Seems The Fraudster Called Me Up And Online Hacked My Paytm Account. I Reported The Matter To Paytm Via Mail The Same Day And Registered A Complaint With Gurgaon Cyber Cell The Next Day. Since It Was A Post Paid Account. Paytm Has Raised A Bill Now. What Is My Liability To Pay This Amount Of Rs 39500/-",
+  "answer": "Based on the information provided, it appears that you have reported the fraud to Paytm and registered a complaint with the Gurgaon Cyber Cell. Since the account is a post-paid account, Paytm has raised a bill for the amount of Rs 39500. \n\nIn India, the Indian Penal Code (IPC) does not directly address the issue of fraudulent transactions from a post-paid mobile wallet. However, the primary liability for such fraud would typically be with the fraudster, not the account holder. The fraudster would be responsible for reimbursing the amount stolen.\n\nYour liability would be to pay the amount as per the bill raised by Paytm, as the post-paid nature of the account means you are responsible for the charges incurred. \n\nIt is advisable to continue to liaise with Paytm and the Gurgaon Cyber Cell to ensure that the fraudster is identified and held accountable for the stolen amount. If the fraudster is not identified and the amount is not reimbursed, you may need to seek legal advice to understand your rights and options further.\n\nPlease note that this is a general legal advice and the specific legal implications may vary based on the details of your case and the laws in your jurisdiction.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 904,
+  "eval_count": 248,
+  "answer_char_count": 1196,
+  "generation_time_seconds": 51.842,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2570__chunk_00013",
+      "source_filename": "doc_2570.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.308837,
+      "question_id": "ts2_q_067"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3707__chunk_00002",
+      "source_filename": "doc_3707.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.340534,
+      "question_id": "ts2_q_067"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_018",
+  "question": "Sir, What Is Required To Be Done To Get Anticipatory Bail Or In Ipc 354 B Case, What Is The Maximum Cost To Get Anticipatory Bail Or In How Many Days Can Anticipatory Bail Be Obtained",
+  "answer": "Based on the context provided, here are the key points regarding anticipatory bail under Section 438 of the Code of Criminal Procedure, 1973 (Cr.P.C.):\n\n1. **Eligibility for Anticipatory Bail**: Anticipatory bail is granted by the Sessions Court before the filing of an FIR or before the charge sheet is filed. It can be applied for at any of these stages.\n\n2. **Cost of Anticipatory Bail**: The cost of anticipatory bail is Rs. 5,000/- with two sureties, each of Rs. 2,500/-. One of the sureties must be a local resident.\n\n3. **Conditions of Anticipatory Bail**: The appellant was required to attend the police station once in a week for eight weeks. The Sessions Judge also imposed usual conditions as laid down in Section 438(2) Cr.P.C.\n\n4. **Duration of Anticipatory Bail**: The maximum duration of anticipatory bail is not explicitly stated in the context provided. However, it is generally understood that the duration is not fixed and can be extended or revoked by the court.\n\n5. **Procedure for Obtaining Anticipatory Bail**: The procedure involves filing an application before the Sessions Court. The application is heard by the court, and if granted, the court may impose certain conditions.\n\n6. **Implications of High Court's Order**: The High Court's order cancelling the anticipatory bail means that the appellant is not currently entitled to such bail. The Sessions Judge's order remains in effect until further orders.\n\n### Summary for Your Question:\n\n**What is required to get anticipatory bail?**\n- You need to file an application before the Sessions Court.\n- The court will hear your application and may grant anticipatory bail if satisfied that you are not likely to abscond.\n- You will need to pay a deposit of Rs. 5,000/- and provide two sureties, each of Rs. 2,500/-. One of the sureties must be a local resident.\n- The court may impose certain conditions, such as attending the police station once a week.\n\n**What is the maximum cost to get anticipatory bail?**\n- The maximum cost is Rs. 5,000/-. This includes the deposit and the cost of the sureties.\n\n**How many days can anticipatory bail be obtained?**\n- The time taken to obtain anticipatory bail can vary. It depends on the court's schedule and the complexity of the case. There is no fixed timeframe, but it is generally not expected to take more than a few days if the application is straightforward.\n\nPlease note that these are general guidelines based on the information provided. The specific procedures and costs can vary depending on the jurisdiction and the individual case.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 798,
+  "eval_count": 576,
+  "answer_char_count": 2561,
+  "generation_time_seconds": 98.444,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4384__chunk_00001",
+      "source_filename": "doc_4384.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.209834,
+      "question_id": "ts2_q_018"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5970__chunk_00023",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 23,
+      "distance": 0.21223,
+      "question_id": "ts2_q_018"
+    }
+  ]
+}

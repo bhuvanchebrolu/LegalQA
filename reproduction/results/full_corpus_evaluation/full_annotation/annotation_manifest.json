@@ -1,0 +1,88 @@
+{
+  "workflow": "AILQA Full-Corpus Human Retrieval Evaluation (Test Set 2)",
+  "status": "prepared_for_independent_human_annotation",
+  "counts": {
+    "num_questions": 100,
+    "master_template_rows": 768,
+    "unique_candidate_ids": 768,
+    "candidate_pool_rows": 768,
+    "provenance_rows": 1000,
+    "annotator_1_rows": 768,
+    "annotator_2_rows": 768
+  },
+  "identity_checks": {
+    "annotator_files_identical": true,
+    "all_candidate_ids_unique": true,
+    "all_annotation_fields_blank": true,
+    "blinding_verified_no_leaked_columns": true
+  },
+  "schemas": {
+    "annotation_columns": [
+      "question_id",
+      "candidate_id",
+      "question",
+      "reference_answer",
+      "source_filename",
+      "document_type",
+      "chunk_text",
+      "relevance_score",
+      "evidence_support",
+      "annotator_id",
+      "annotation_notes"
+    ],
+    "annotation_value_columns": [
+      "relevance_score",
+      "evidence_support",
+      "annotator_id",
+      "annotation_notes"
+    ],
+    "forbidden_blinded_columns": [
+      "chunk_id",
+      "configuration",
+      "configurations",
+      "cosine_distance",
+      "cosine_similarity",
+      "distance",
+      "provenance_configurations",
+      "provenance_count",
+      "rank",
+      "retrieval_method"
+    ],
+    "pool_columns": [
+      "question_id",
+      "orig_row_idx",
+      "question",
+      "category",
+      "reference_answer",
+      "candidate_id",
+      "source_filename",
+      "document_id",
+      "document_type",
+      "chunk_index",
+      "chunk_text",
+      "provenance_configurations",
+      "provenance_count"
+    ],
+    "provenance_columns": [
+      "question_id",
+      "candidate_id",
+      "configuration",
+      "rank",
+      "cosine_distance",
+      "cosine_similarity",
+      "chunk_id",
+      "document_id",
+      "source_filename",
+      "document_type",
+      "chunk_index"
+    ]
+  },
+  "file_hashes_sha256": {
+    "human_annotation_template.csv": "0831e970088ba8b43663e5d24f0ca91cfbf5bcb9fe86ddfd885f810ca6a1a896",
+    "retrieval_candidate_pool.csv": "a5ae05a8166ee8c61eae4ccdb7604e4768f2814a25bcb9c95488fd2bdd27b1de",
+    "candidate_provenance.csv": "0df8eaa876ef58612326ce4282688ca1b36f65d66872888a6a878bafc3741d28",
+    "annotator_1_full.csv": "0831e970088ba8b43663e5d24f0ca91cfbf5bcb9fe86ddfd885f810ca6a1a896",
+    "annotator_2_full.csv": "0831e970088ba8b43663e5d24f0ca91cfbf5bcb9fe86ddfd885f810ca6a1a896",
+    "annotation_guidelines.md": "bacc29eb93c297cd07fd7832ddfcd67f2b8c8791d7503e633d48c1d9165a1454"
+  }
+}

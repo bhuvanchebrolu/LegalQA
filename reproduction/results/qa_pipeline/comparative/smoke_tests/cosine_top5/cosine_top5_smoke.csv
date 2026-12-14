@@ -1,0 +1,85 @@
+question_id,question,answer,retrieval_method,context_top_k,prompt_name,prompt_version,model_name,model_digest,temperature,max_output_tokens,generation_status,done_reason,prompt_eval_count,eval_count,answer_char_count,generation_time_seconds,error_message
+ts2_q_001,Dear Sir/mam Please Assist Me How And Where Should I Apply For Cancellation Of Anticipatory Bail Granted By High Court Without Hearing All Grounds,"Dear Sir/Madam,
+
+I understand your concern regarding the cancellation of anticipatory bail granted by the High Court. Here are some steps you can consider for applying for the cancellation of anticipatory bail without hearing all grounds:
+
+1. **Consult Legal Counsel**: It is advisable to seek legal advice from a qualified advocate who can provide guidance tailored to your specific situation. They can help you understand the legal framework and the best course of action.
+
+2. **Draft a Comprehensive Application**: Based on the legal principles discussed in the judgments, you should draft a comprehensive application for the cancellation of anticipatory bail. Ensure that you address all relevant grounds and provide sufficient evidence to support your case.
+
+3. **File the Application**: File the application with the appropriate court, which in this case would be the High Court. Ensure that the application is properly formatted and includes all necessary documents and evidence.
+
+4. **Present Your Case**: During the hearing, you can present your case without going into all the grounds. Focus on the key points that support your argument, such as the termination of the prosecution in the 2G Spectrum case and the absence of any supervening circumstances that would justify the cancellation of the bail.
+
+5. **Seek Assistance from the High Court**: If you are not satisfied with the outcome, you can seek further assistance from the High Court. You can file a review petition or an appeal to the High Court to address your concerns.
+
+6. **Consider the Timing**: It is important to file your application at the right time. If the High Court has already dismissed your appeal, you may need to file a fresh application or seek a different course of action.
+
+7. **Follow the Court’s Instructions**: Always follow the court’s instructions and guidelines. If the court requests additional information or documents, provide them promptly.
+
+Remember, the key is to present a strong, well-argued case based on the principles discussed in the judgments. Legal advice is crucial to navigate this process effectively.
+
+Best regards,
+
+[Your Name]  
+[Your Contact Information]",cosine,5,original_stage2_rag,1.0,qwen2.5:3b,357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b,0.0,1024,ok,stop,1087,409,2171,62.798,
+ts2_q_002,Can A Person Get Bail After Being Sentenced By The Court? If The Judge Has Sentenced The Accused Then How Can He Come Out?,"After a person has been sentenced by the court, they generally cannot get bail. The sentence imposed by the court is the final decision, and the person is bound by it. However, there are some exceptions and procedural steps that can be taken under specific circumstances, such as:
+
+1. **Appeal**: If the accused is dissatisfied with the sentence, they can file an appeal. The appeal process allows the accused to present their case to a higher court, such as the High Court or the Supreme Court. If the appeal is successful, the higher court may direct the lower court to release the accused on bail pending the final disposal of the appeal.
+
+2. **Bail Pending Appeal**: If the accused is granted special leave to appeal and the appeal is pending, the court may release the accused on bail. This is subject to the court's discretion and the conditions set by the court. The accused must ensure that they comply with the conditions of bail and present their appeal within the stipulated time.
+
+3. **Temporary Release**: In some cases, the court may release the accused on bail for a temporary period to allow them to present their appeal. This is often done to ensure that the accused does not lose their right to appeal due to prolonged incarceration.
+
+4. **Release on Own Bond**: If the accused is granted bail, they can be released on their own bond. This means they are released without the need for a surety, but they must adhere to the conditions set by the court.
+
+In summary, while a person cannot get bail after being sentenced, they can seek bail during the appeal process. The court may release the accused on bail pending the appeal, provided they comply with the conditions set by the court.",cosine,5,original_stage2_rag,1.0,qwen2.5:3b,357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b,0.0,1024,ok,stop,1298,346,1703,59.462,
+ts2_q_003,My Sister Filed A False Fir Of Torture Against My Parents And Me. She Has Been Mentally Unstable After Her Divorce And Refuses Treatment. She Has Claimed That We Are Torturing Her Using Supernatural Powers. I Have Applied For Anticipatory Bail At District Court. After The Application I Was Handed A Surrender Slip And Asked To Submit It In The Police Station. What Does This Mean? Also The Next Date After 6 Months Is Mentioned In The Slip,"Based on the information provided, it seems that your sister has filed a false FIR (First Information Report) against your parents and you, claiming that you are torturing her using supernatural powers. She has also been diagnosed as mentally unstable and has refused treatment. 
+
+You have applied for anticipatory bail at the District Court, and after your application, you were given a ""surrender slip"" and were instructed to submit it at the police station. This ""surrender slip"" is a document that requires you to surrender yourself to the police, which is a requirement for regular bail. 
+
+The mention of a next date after 6 months in the slip suggests that the court has scheduled a hearing for 6 months from the date of the slip. This hearing is likely to be for the regular bail application, not the anticipatory bail application.
+
+In summary, the ""surrender slip"" means you need to appear at the police station to surrender yourself to the police, which is a requirement for regular bail. The next hearing is for the regular bail application, not the anticipatory bail application.",cosine,5,original_stage2_rag,1.0,qwen2.5:3b,357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b,0.0,1024,ok,stop,1632,222,1090,46.166,
+ts2_q_004,My Relative Is In Judicial Custody In A False Case And Today Was Bail Hearing The Magistrate Gave One More Date Of 12 Oct.he Is In Custody Since 1 Week.will The Magistrate Give Bail In Next Hearing Or He Will Give More Dates,"Based on the information provided, it seems that your relative has been in judicial custody for about a week and has had a bail hearing where the magistrate has given another date of October 12th for the next hearing. The key points to consider are:
+
+1. **Current Status**: Your relative is in judicial custody and has been for about a week.
+2. **Previous Hearing**: A bail hearing was held, and the magistrate has given another date of October 12th for the next hearing.
+3. **Legal Framework**: The legal framework you've provided indicates that if the trial is not concluded within 60 days from the first date fixed for taking evidence, the person should be released on bail. Additionally, if the court believes there are reasonable grounds for believing the accused is not guilty, the accused should be released on bail.
+4. **Current Situation**: Given that your relative has been in custody for about a week, and the magistrate has given another date for the next hearing, it is likely that the magistrate will consider granting bail in the next hearing. However, this is not a guarantee, as the magistrate's decision will depend on the evidence presented and the grounds for release.
+
+Given the context, it is reasonable to expect that the magistrate will consider granting bail in the next hearing. However, the final decision will depend on the specific circumstances of the case and the magistrate's discretion. It would be advisable to consult with a legal expert or your relative's legal counsel for a more definitive answer.",cosine,5,original_stage2_rag,1.0,qwen2.5:3b,357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b,0.0,1024,ok,stop,1372,304,1535,51.154,
+ts2_q_005,"Hi. I've Been Wrongly Accused For A 354 Case And I Had Applied For An Anticipatory Bail And The Court Has Granted The Same. But The Court Has Asked Me To Sign At A Police Station At 10:30 Everyday. My Work Starts At 10 And Hence I'd Be Finding It Hard To Do This. The Police Station Is 1 Hour From My Work Place. Anyway I Can Either Prepone It Or Postpone It To 1 Or Something? If So, How Can I Approach The Police Or If Not How Can I Tackle This?","Given the context, you have already been granted an anticipatory bail by the court, which means you are not under arrest and should be released. However, the court has imposed a condition that you must appear at the police station at 10:30 AM every day. Since your work starts at 10 AM, you are indeed facing difficulty in complying with this condition.
+
+Here are some steps you can take:
+
+1. **Contact the Police Station**: You can directly contact the police station where you are required to appear. Explain your situation and the difficulty you are facing due to your work schedule. They may be able to provide some flexibility or alternative arrangements.
+
+2. **Contact the Court**: You can also contact the court that granted the anticipatory bail. Explain your situation to them and request a modification of the condition. They may be able to provide a reasonable alternative or postpone the time.
+
+3. **Seek Legal Advice**: If you are unable to resolve this issue through the police or the court, it might be helpful to seek legal advice. An experienced lawyer can provide guidance and potentially help you negotiate a solution.
+
+Here is a sample letter you can use to approach the police station:
+
+---
+
+**Subject: Request for Modification of Anticipatory Bail Condition**
+
+Dear [Name of Police Station],
+
+I hope this letter finds you well. I am [Your Name], and I am currently under anticipatory bail granted by the [Name of Court] on [Date of Bail Grant]. I have been granted the condition to appear at your station at 10:30 AM every day. However, due to my work schedule, I am finding it difficult to comply with this condition.
+
+I would like to request a modification of this condition. I am available to appear at the police station at 10:00 AM instead, as my work starts at 10 AM. I believe this would be more convenient for me and would allow me to comply with the court's condition.
+
+Please let me know if this is feasible and if there are any further steps I need to take. I appreciate your understanding and cooperation.
+
+Thank you for your attention to this matter.
+
+Best regards,
+
+[Your Name]
+[Your Contact Information]
+
+---
+
+If you are unable to resolve this issue, you can also seek legal advice to understand your rights and options further.",cosine,5,original_stage2_rag,1.0,qwen2.5:3b,357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b,0.0,1024,ok,stop,1565,473,2265,74.242,

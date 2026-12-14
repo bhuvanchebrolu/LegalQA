@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_040",
+  "question": "How To Child Marage Cansilation In Not Supported Child Girl Parents His Demanding Money",
+  "answer": "The scenario you've described involves a complex situation where a child, likely a girl, is being subjected to harassment and demands for additional dowry by her parents. The parents are also threatening to disown her if she does not comply with their demands. This situation is indeed concerning and raises serious legal and ethical issues.\n\nIn India, the legal framework for handling such situations is primarily governed by the Hindu Marriage Act, 1955, and the Indian Succession Act, 1925. However, the specific issue of child marriage and the demand for dowry is more directly addressed by the Dowry Prohibition Act, 1961, and the Protection of Women from Domestic Violence Act, 2005.\n\nHere are some steps that can be taken to address this situation:\n\n1. **Report to the Police**: The first step is to report the situation to the police. The police can take necessary legal action and may also intervene to ensure the girl's safety.\n\n2. **Seek Legal Advice**: Consulting a legal expert who specializes in family law and women's rights is crucial. They can provide guidance on the legal rights of the girl and her parents, and help draft a petition if necessary.\n\n3. **Seek Support from Social Workers**: Organizations that work with women and children, such as the National Commission for Women (NCW) or local NGOs, can provide support and help in navigating the legal system.\n\n4. **Legal Action**: If the girl is below the legal age of marriage (usually 18 years for girls), the parents can be charged under the Dowry Prohibition Act. The girl herself can also seek a court order to prevent her from being forced into marriage.\n\n5. **Child Marriage Prohibition**: If the marriage is found to be child marriage, it can be legally annulled. The girl and her parents can approach a court to seek a decree for the annulment of the marriage. The court will consider the welfare of the girl and the circumstances of the marriage.\n\n6. **Dowry Prohibition**: The girl and her parents can also seek a court order to prohibit the demand for dowry. The court can order the parents to pay compensation to the girl for the dowry they have already given.\n\n7. **Protection from Domestic Violence**: If the girl is already married, she can seek protection under the Protection of Women from Domestic Violence Act, 2005. This act provides for the protection of women from domestic violence, including harassment and demands for dowry.\n\nGiven the complexity of the situation, it is advisable to seek professional legal advice to understand the specific legal steps that can be taken in your case.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1624,
+  "eval_count": 542,
+  "answer_char_count": 2584,
+  "generation_time_seconds": 113.13,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4227__chunk_00001",
+      "source_filename": "doc_4227.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.297936,
+      "question_id": "ts2_q_040"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1864__chunk_00017",
+      "source_filename": "doc_1864.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 17,
+      "distance": 0.301695,
+      "question_id": "ts2_q_040"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_50__chunk_00002",
+      "source_filename": "doc_50.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.303477,
+      "question_id": "ts2_q_040"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_6853__chunk_00085",
+      "source_filename": "doc_6853.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 85,
+      "distance": 0.309752,
+      "question_id": "ts2_q_040"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_507__chunk_00085",
+      "source_filename": "doc_507.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 85,
+      "distance": 0.309752,
+      "question_id": "ts2_q_040"
+    }
+  ]
+}

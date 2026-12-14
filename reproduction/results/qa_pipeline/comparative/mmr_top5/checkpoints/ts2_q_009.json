@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_009",
+  "question": "I Have 498a Only And Dp 3 & 4 Only, 1) Is Anticipatory Bail Mandatory In 498a Case After Issuing 41a Notice?, 2) If The Bail Condition Says, That The Person Should Not Leave The Jurisdiction Without Prior Notice, Then Should I Have To Inform The Police Every Time I Travel To Another City For Work. 3) What Document Are Required By The Police To Arrest The Person On 498a",
+  "answer": "Based on the information provided, here are my answers to your questions:\n\n1) **Is Anticipatory Bail Mandatory In 498a Case After Issuing 41a Notice?**\n\n   - **Answer:** Anticipatory bail is not mandatory in a 498a case after issuing a 41a notice. The 41a notice is a procedural step where the police are required to inform the accused of their arrest and the reasons for it. However, the granting of anticipatory bail is a discretionary power of the court. The court can grant or deny anticipatory bail based on the facts and circumstances of the case. The mere issuance of a 41a notice does not necessitate the grant of anticipatory bail.\n\n2) **If The Bail Condition Says, That The Person Should Not Leave The Jurisdiction Without Prior Notice, Then Should I Have To Inform The Police Every Time I Travel To Another City For Work?**\n\n   - **Answer:** If the bail condition requires the person to inform the police before leaving the jurisdiction, then you should comply with this condition. This means you should inform the police every time you travel to another city for work. Failure to do so could be a violation of the bail conditions and could lead to legal consequences.\n\n3) **What Document Are Required By The Police To Arrest The Person On 498a?**\n\n   - **Answer:** The document required by the police to arrest someone under Section 498a IPC (Indian Penal Code) is typically the 41a notice. This notice is issued by the police to inform the accused of their arrest and the reasons for it. However, the specific documents required for arrest can vary based on local laws and procedures. It is advisable to consult the local law enforcement guidelines or seek legal advice for the most accurate and up-to-date information.\n\nPlease note that these answers are based on general principles and legal practices. For specific guidance, it is advisable to consult with a legal expert or a lawyer who is familiar with the local laws and procedures.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1703,
+  "eval_count": 419,
+  "answer_char_count": 1951,
+  "generation_time_seconds": 94.614,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5970__chunk_00189",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 189,
+      "distance": 0.218632,
+      "question_id": "ts2_q_009"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1664__chunk_00011",
+      "source_filename": "doc_1664.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 11,
+      "distance": 0.243651,
+      "question_id": "ts2_q_009"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_5970__chunk_00178",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 178,
+      "distance": 0.235848,
+      "question_id": "ts2_q_009"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_5970__chunk_00076",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 76,
+      "distance": 0.239277,
+      "question_id": "ts2_q_009"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_1296__chunk_00009",
+      "source_filename": "doc_1296.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.242735,
+      "question_id": "ts2_q_009"
+    }
+  ]
+}

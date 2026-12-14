@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_049",
+  "question": "I Am Aaromal 23 Years Old Living In Kodungallur. I Was Forced To Watch Pron Videos Around Age Of 11 And I Was Made To Stroke Him For So Many Days Whenever He Met And There Is One Other Relative At Age Of 8 Or 9 He Came To My Aunty House Showed The Phone And Called Me Near And Licked By Belly And Down Side . A2 Year Ago He Met Me Again And Did Same Thing Playing With My Belly And Reminded Of My Trauma .now I Am Going Through Trauma Difficult To Handle Feeling Worthlessness And No Motivation They Stole My Child Hood And Pushed Me Into Darkness And Seeking For You Assistance.thank You",
+  "answer": "I'm really sorry to hear about the experiences you're describing. These are very serious allegations of abuse, and I understand that you're seeking support and guidance. It's important to know that you are not alone, and there are resources available to help you. \n\nGiven the sensitive and serious nature of the allegations you're describing, it's crucial to seek professional help from a legal expert who can provide you with the appropriate advice and support. You should also consider speaking with a counselor or therapist who specializes in dealing with abuse and trauma.\n\nI strongly recommend that you contact the authorities, such as the police, to report these incidents. They can provide you with the necessary support and guidance, and they can also help you seek justice and protection.\n\nIf you need immediate support or guidance, please contact local authorities or organizations that specialize in helping victims of abuse. They can provide you with the necessary resources and support.\n\nRemember, it's important to take care of your mental health during this difficult time. You are not alone, and there are people who can help you.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 937,
+  "eval_count": 213,
+  "answer_char_count": 1146,
+  "generation_time_seconds": 54.402,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4876__chunk_00005",
+      "source_filename": "doc_4876.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.250614,
+      "question_id": "ts2_q_049"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_522__chunk_00014",
+      "source_filename": "doc_522.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 14,
+      "distance": 0.31166,
+      "question_id": "ts2_q_049"
+    }
+  ]
+}

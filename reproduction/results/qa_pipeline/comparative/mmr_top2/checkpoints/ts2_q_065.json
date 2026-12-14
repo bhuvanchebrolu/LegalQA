@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_065",
+  "question": "I Have Got A Link While Browsing Like Women Seeking Men, And Accidentally Clicked And It Has Taken Me To Other Website. There It Shows Contact Number For Services And When I Texted Them It's A Call Girl Service. Need To Pay Some Amount To Book Service I Paid, Sent Got Location They Shared, I Went There They Asked Me To Pay The Full Amount To Let Me Know The Flat Number, After Paying She Blocked Me, I Said After Coming To Your Flat I Will Amount And They Are Saying Only After Payment And Gave The Apartment Floor Number Also But Not The Flat Number, Can I Report This To Police Will Be Punished For This",
+  "answer": "The scenario you've described involves a situation where you've been contacted by individuals claiming to be part of a call girl service, and you've been asked to pay a significant amount of money. This is clearly a scam, and you should report it to the police. Here\u2019s how you can proceed:\n\n1. **Report to the Police**: You should report this to the local police station. The police can take the necessary steps to investigate the matter and take appropriate action against the perpetrators. Reporting the scam is a crucial step in preventing further harm and in helping the authorities to identify and apprehend the scammers.\n\n2. **Document Everything**: Keep all the communication records, including the text messages, the website URL, and any other relevant details. This documentation will be helpful for the police investigation.\n\n3. **Do Not Pay**: Do not pay any amount to the scammers. This is a clear indication that you are dealing with fraudsters. If you do pay, it will be difficult to recover the money, and you might be at risk of further exploitation.\n\n4. **Avoid Further Contact**: Do not engage with the scammers further. Avoid providing any more personal or financial information, and do not meet them under any circumstances.\n\n5. **Inform Your Bank**: If you have already transferred any money, inform your bank immediately. They may be able to assist in recovering the funds or at least alert you to any potential issues.\n\n6. **Seek Legal Advice**: While the police investigation is ongoing, you might want to seek legal advice to understand your rights and options. You may need to consider filing a complaint with the police and possibly a civil suit if you have suffered financial loss.\n\nIn summary, you should report the scam to the police and take steps to protect your financial security. It is important to stay vigilant and avoid any further contact with the scammers.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 828,
+  "eval_count": 375,
+  "answer_char_count": 1896,
+  "generation_time_seconds": 60.929,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7091__chunk_00006",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 6,
+      "distance": 0.316619,
+      "question_id": "ts2_q_065"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4077__chunk_00006",
+      "source_filename": "doc_4077.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.368484,
+      "question_id": "ts2_q_065"
+    }
+  ]
+}

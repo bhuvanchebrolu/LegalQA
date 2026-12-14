@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_054",
+  "question": "A Girl Put Fake Alligation Of Sexual Harrasment On Me.i Have All The Evidence To Prove The Alligation False",
+  "answer": "Based on the context provided, it seems that the witness is being questioned about a false allegation of sexual harassment or assault that she made against the accused. The witness is attempting to clear her name and assert that she did not make such allegations. Here are some key points to consider:\n\n1. **False Allegation**: The witness is trying to establish that she did not make a false allegation of sexual harassment or assault against the accused. She is providing evidence to support her claim that she did not make such allegations.\n\n2. **Evidence**: The witness is presenting evidence to prove that the allegations are false. This could include statements from her family members, neighbors, and other witnesses who can attest to her character and the truthfulness of her statements.\n\n3. **Consistency**: The witness is emphasizing the consistency of her statements over time. She is pointing out that she has always maintained her innocence and has not made such allegations before.\n\n4. **Family Support**: The witness is highlighting the support she has received from her family, including her husband and her daughter. She is also mentioning that her husband and daughter have reported the accused to the police and neighbors.\n\n5. **Medical Evidence**: The witness is also likely to present medical evidence to support her claim that she was not sexually assaulted. This could include medical records or reports that contradict the allegations.\n\n6. **Legal Defense**: The witness is likely to argue that the allegations are baseless and that she has been victimized by the accused and his family. She is also likely to argue that the allegations are part of a vendetta or personal vendetta.\n\nGiven these points, the witness is attempting to establish her innocence and provide evidence to refute the false allegations. She is also likely to argue that the allegations are part of a broader issue of harassment or retaliation rather than a genuine accusation of sexual assault.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1615,
+  "eval_count": 370,
+  "answer_char_count": 1991,
+  "generation_time_seconds": 61.847,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3430__chunk_00005",
+      "source_filename": "doc_3430.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.299745,
+      "question_id": "ts2_q_054"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2767__chunk_00009",
+      "source_filename": "doc_2767.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.312277,
+      "question_id": "ts2_q_054"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_6336__chunk_00011",
+      "source_filename": "doc_6336.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 11,
+      "distance": 0.302209,
+      "question_id": "ts2_q_054"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_6523__chunk_00009",
+      "source_filename": "doc_6523.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.312124,
+      "question_id": "ts2_q_054"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5340__chunk_00005",
+      "source_filename": "doc_5340.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.310099,
+      "question_id": "ts2_q_054"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_063",
+  "question": "I Have An Advisor Who Was Asked To Leave The Company On Behavioral Issues. The Advisor Has Sent 2 Messages On Whats App Threatening To Kill Me And Finish Me",
+  "answer": "Based on the context provided, it sounds like you are in a very serious and potentially dangerous situation. The messages you received from your advisor are extremely concerning and threatening. Here are some steps you should consider taking:\n\n1. **Do Not Respond**: Do not respond to any further messages or communications from your advisor. Responding could be interpreted as engaging with the threat, which could escalate the situation.\n\n2. **Document Everything**: Keep a record of all communications, including screenshots or copies of messages. This documentation can be crucial for any legal or investigative process.\n\n3. **Report to Authorities**: Inform your employer or the relevant authorities (e.g., Human Resources, Police) about the threats. They can take appropriate action to ensure your safety and prevent any further escalation.\n\n4. **Seek Professional Help**: Consider speaking with a mental health professional who can provide support and guidance. They can also help you understand the implications of the threats and provide strategies for dealing with them.\n\n5. **Safety Measures**: Ensure your personal safety. This might include changing your routine, avoiding places where you might encounter your advisor, and possibly seeking temporary accommodation if necessary.\n\n6. **Legal Advice**: Consult with a legal professional who can provide advice on how to handle the situation legally and protect your rights. They can also advise on any potential legal actions you might take.\n\n7. **Support System**: Reach out to trusted friends, family members, or colleagues for support. Having a support network can be crucial during such stressful times.\n\nGiven the severity of the threats, it is important to take immediate and decisive action to ensure your safety and well-being.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 770,
+  "eval_count": 325,
+  "answer_char_count": 1796,
+  "generation_time_seconds": 80.37,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6355__chunk_00002",
+      "source_filename": "doc_6355.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.338034,
+      "question_id": "ts2_q_063"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5618__chunk_00022",
+      "source_filename": "doc_5618.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 22,
+      "distance": 0.35436,
+      "question_id": "ts2_q_063"
+    }
+  ]
+}

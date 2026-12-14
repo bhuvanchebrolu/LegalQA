@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_090",
+  "question": "I Love A Married Women. She Also Love Me. We Are In Relationship. We Have Physical Relation Also. Her Husband Know This. Can Her Husband Take Legal Action Against Me ? What Should I Do",
+  "answer": "Based on the information provided, your situation involves multiple complex legal issues. Here's a summary and some advice:\n\n1. **Legal Action Against You**: Her husband can take legal action against you. Section 497 of the Indian Penal Code (IPC) criminalizes adultery, which is defined as sexual intercourse between a man and a woman who is the wife of another man. Since your wife is married, her husband can file a case against you for adultery. \n\n2. **Your Legal Options**:\n   - **Defend Yourself**: You can defend yourself by arguing that you had her consent or connivance, or that she was not married. However, as per the law, the consent or connivance of the wife is irrelevant to the offense.\n   - **Seek Legal Advice**: Consult a lawyer who can provide you with a comprehensive understanding of your legal position and advise you on the best course of action. They can also help you prepare a defense or negotiate with the prosecution.\n   - **Consider the Consequences**: Adultery can have severe legal and social consequences, including fines, imprisonment, and damage to your reputation. It can also affect your relationship with your wife and her family.\n\n3. **Your Wife's Position**:\n   - **Her Husband's Action**: Her husband can take legal action against her for adultery. She can be charged with adultery, which is a criminal offense in India.\n   - **Her Position**: She can also be charged with abetment of adultery if she is found to have connived at or encouraged the act. However, her husband cannot take legal action against her for adultery, as the law only allows the husband to initiate such proceedings.\n\n4. **Other Considerations**:\n   - **Property and Financial Issues**: If you have any property or financial dealings with her, her husband can also take legal action against you related to those matters.\n   - **Family and Social Impact**: Adultery can have significant impacts on your family and social life. It's important to consider these factors as well.\n\n**Recommendation**:\nGiven the serious nature of the legal issues involved, it is crucial to seek legal advice from a qualified lawyer who can provide you with tailored advice based on the specific details of your case. They can help you understand your legal rights and obligations, and guide you through the legal process.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1567,
+  "eval_count": 477,
+  "answer_char_count": 2313,
+  "generation_time_seconds": 88.23,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2049__chunk_00001",
+      "source_filename": "doc_2049.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.302499,
+      "question_id": "ts2_q_090"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4571__chunk_00171",
+      "source_filename": "doc_4571.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 171,
+      "distance": 0.320363,
+      "question_id": "ts2_q_090"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_7071__chunk_00002",
+      "source_filename": "doc_7071.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 2,
+      "distance": 0.320862,
+      "question_id": "ts2_q_090"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_4571__chunk_00158",
+      "source_filename": "doc_4571.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 158,
+      "distance": 0.325884,
+      "question_id": "ts2_q_090"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5591__chunk_00009",
+      "source_filename": "doc_5591.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.326345,
+      "question_id": "ts2_q_090"
+    }
+  ]
+}

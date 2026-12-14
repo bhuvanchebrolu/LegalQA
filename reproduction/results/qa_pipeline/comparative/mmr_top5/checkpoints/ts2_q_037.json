@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_037",
+  "question": "Hi, We Went To Cwc In Bangalore And 2 Kids Are Interested In Studying 10th Grade. Both Of Them Are 17 Year Olds.. The Authorities Don't Even Let Us See The Kids Anymore. All We Want To Do Is Help And All The Kids Want Is To Study",
+  "answer": "Based on the context provided, it seems like you are dealing with a situation where your children are being denied access to educational opportunities, specifically for studying in the 10th grade. The issue appears to be related to a child welfare center (CWC) in Bangalore where the authorities are not allowing you to see your children, despite your desire to help them.\n\nHere are some steps you might consider:\n\n1. **Understand Your Rights**: The Juvenile Justice (Care and Protection of Children) Act, 2000, provides for the care and protection of children. Section 7A of this Act allows for the release of a child from a Borstal School if they are deemed to be a juvenile. This might be applicable if your children are indeed minors (under 18 years of age).\n\n2. **Seek Legal Advice**: Given the situation, it might be advisable to seek legal advice from a qualified legal professional who specializes in child welfare and juvenile justice. They can provide guidance on your rights and the best course of action.\n\n3. **Contact the Authorities**: You can approach the authorities at the CWC in Bangalore to explain your situation. Provide them with any relevant documents, such as your children's birth certificates, to prove their age. It might also be helpful to have a lawyer present during this meeting to advocate for your children's rights.\n\n4. **File a Complaint**: If the authorities continue to deny you access to your children, you can file a complaint with the Child Welfare Committee (CWC) or the Child Protection Unit (CPU) in Bangalore. They are responsible for ensuring the welfare and protection of children and can help resolve your issue.\n\n5. **Seek Support**: Consider seeking support from other organizations that work with children and families, such as NGOs, community groups, or support networks. They might be able to provide additional assistance or resources.\n\n6. **Document Everything**: Keep a record of all communications, meetings, and any documents you receive or submit. This can be useful for your legal and administrative processes.\n\nRemember, your children's right to education is important, and it's crucial to ensure they have access to the necessary support and resources to continue their studies.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1745,
+  "eval_count": 445,
+  "answer_char_count": 2239,
+  "generation_time_seconds": 75.439,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6727__chunk_00049",
+      "source_filename": "doc_6727.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 49,
+      "distance": 0.335537,
+      "question_id": "ts2_q_037"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2307__chunk_00004",
+      "source_filename": "doc_2307.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.359003,
+      "question_id": "ts2_q_037"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_241__chunk_00004",
+      "source_filename": "doc_241.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.341946,
+      "question_id": "ts2_q_037"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2722__chunk_00005",
+      "source_filename": "doc_2722.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.352199,
+      "question_id": "ts2_q_037"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_6680__chunk_00025",
+      "source_filename": "doc_6680.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 25,
+      "distance": 0.360302,
+      "question_id": "ts2_q_037"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_003",
+  "question": "My Sister Filed A False Fir Of Torture Against My Parents And Me. She Has Been Mentally Unstable After Her Divorce And Refuses Treatment. She Has Claimed That We Are Torturing Her Using Supernatural Powers. I Have Applied For Anticipatory Bail At District Court. After The Application I Was Handed A Surrender Slip And Asked To Submit It In The Police Station. What Does This Mean? Also The Next Date After 6 Months Is Mentioned In The Slip",
+  "answer": "Based on the information provided, it seems that your sister has filed a false FIR (First Information Report) against your parents and you, claiming that you are torturing her using supernatural powers. She has also been mentally unstable after her divorce and has refused treatment. \n\nYou have applied for anticipatory bail at the District Court, and after your application, you were handed a surrender slip. This means that the police have accepted your application for anticipatory bail and have asked you to surrender yourself at the police station. The next date mentioned in the slip is likely the date when you are required to appear before the court to finalize the bail application.\n\nHere are some steps you can take:\n\n1. **Review the Surrender Slip**: Ensure that the slip clearly states the date and time you are required to appear at the police station. If there are any discrepancies or if you feel the slip is incomplete, you should seek clarification from the court or the police station.\n\n2. **Prepare for Your Appearance**: Gather all the necessary documents and evidence that support your case. This might include your application for anticipatory bail, any medical reports, and any other relevant documents.\n\n3. **Consult a Legal Advisor**: Given the complexity of the situation, it might be beneficial to consult a legal advisor who can provide you with more tailored advice and support.\n\n4. **Consider Your Next Steps**: If you are not satisfied with the terms of the anticipatory bail or if you believe your application was improperly handled, you may need to file an appeal or seek further legal remedies.\n\n5. **Seek Medical Assistance**: Given your sister's mental health issues, it might be advisable to seek medical assistance and support for her, as her condition could affect her ability to provide a fair and accurate account of the situation.\n\nRemember, your primary concern should be to ensure your safety and the proper handling of your legal application.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 683,
+  "eval_count": 377,
+  "answer_char_count": 1987,
+  "generation_time_seconds": 51.465,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5410__chunk_00003",
+      "source_filename": "doc_5410.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.252198,
+      "question_id": "ts2_q_003"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6472__chunk_00697",
+      "source_filename": "doc_6472.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 697,
+      "distance": 0.275153,
+      "question_id": "ts2_q_003"
+    }
+  ]
+}

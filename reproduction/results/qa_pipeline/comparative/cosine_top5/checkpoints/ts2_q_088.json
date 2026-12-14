@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_088",
+  "question": "I Want A Certified Order Copy Of My Old Case Announced In April 2006",
+  "answer": "To obtain a certified order copy of your old case that was announced in April 2006, you would need to follow these steps:\n\n1. **File a Petition for Certified Copy**: You should file a petition with the High Court where your case was heard. In this petition, you should request the court to produce a certified copy of the order dated April 2006.\n\n2. **Production of Original Order**: The court will likely require you to produce the original order or judgment that was issued in April 2006. If you no longer have the original, you may need to provide a certified copy of the original order.\n\n3. **Certification by Court**: The court will then produce a certified copy of the order. This certified copy will be a true and correct copy of the original order, with a certificate appended at the foot stating that it is a true copy.\n\n4. **Legal Fees and Time**: There may be legal fees involved in this process, and it can take some time for the court to produce the certified copy. The court may also need to review the original order or judgment to ensure its correctness.\n\n5. **Legal Representation**: It might be advisable to have legal representation to guide you through this process, especially if you are not familiar with the procedures of the High Court.\n\n6. **Timing**: The process can vary depending on the court's schedule and the availability of the court staff. It is advisable to file your petition as soon as possible to avoid delays.\n\nBy following these steps, you should be able to obtain a certified copy of the order from April 2006.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1628,
+  "eval_count": 332,
+  "answer_char_count": 1550,
+  "generation_time_seconds": 75.544,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6151__chunk_00013",
+      "source_filename": "doc_6151.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.325672,
+      "question_id": "ts2_q_088"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6151__chunk_00012",
+      "source_filename": "doc_6151.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 12,
+      "distance": 0.326902,
+      "question_id": "ts2_q_088"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_4121__chunk_00026",
+      "source_filename": "doc_4121.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 26,
+      "distance": 0.341146,
+      "question_id": "ts2_q_088"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_6151__chunk_00002",
+      "source_filename": "doc_6151.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.348366,
+      "question_id": "ts2_q_088"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_6151__chunk_00017",
+      "source_filename": "doc_6151.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 17,
+      "distance": 0.358,
+      "question_id": "ts2_q_088"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_042",
+  "question": "We Want To Know Whether Dna Report Made By Indian Forensic Genetics Expert & International Forensic Genetics Expert Have Same Value In Eyes Of Law Or Not ? We All Know Science Is 100% Based On Fact . But If Still Discrepancy Arises , Court Will Rely On Whom ? ... Indian Or Foreign Dna Expert ? Thank You",
+  "answer": "Based on the context provided, the value of a DNA report made by an Indian forensic genetics expert and an international forensic genetics expert would be considered equal in the eyes of the law. The context emphasizes the reliability and scientific accuracy of DNA testing, regardless of the expert's nationality. \n\nThe judgment in Bhagwan Das v. State of Rajasthan and other related cases have consistently upheld the admissibility and reliability of DNA reports, irrespective of the expert's origin. The court has repeatedly held that DNA reports are scientifically accurate and should be accepted unless there is evidence of tampering or quality control issues.\n\nIn cases where discrepancies arise, the court will rely on the expert whose report is more credible and supported by evidence. If both reports are equally reliable and supported by evidence, the court will consider both reports and may choose to accept both or weigh them as part of the overall evidence.\n\nIn summary, the court will not favor a report from an Indian expert over an international expert based solely on their nationality. The validity of the DNA report will depend on the quality of the evidence and the credibility of the expert's testimony.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1738,
+  "eval_count": 223,
+  "answer_char_count": 1225,
+  "generation_time_seconds": 64.856,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_835__chunk_00384",
+      "source_filename": "doc_835.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 384,
+      "distance": 0.191367,
+      "question_id": "ts2_q_042"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_835__chunk_00163",
+      "source_filename": "doc_835.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 163,
+      "distance": 0.192475,
+      "question_id": "ts2_q_042"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_1694__chunk_00027",
+      "source_filename": "doc_1694.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 27,
+      "distance": 0.211838,
+      "question_id": "ts2_q_042"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2804__chunk_00027",
+      "source_filename": "doc_2804.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 27,
+      "distance": 0.211838,
+      "question_id": "ts2_q_042"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_835__chunk_00170",
+      "source_filename": "doc_835.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 170,
+      "distance": 0.218819,
+      "question_id": "ts2_q_042"
+    }
+  ]
+}

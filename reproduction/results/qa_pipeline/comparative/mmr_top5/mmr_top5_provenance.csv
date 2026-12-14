@@ -1,0 +1,501 @@
+question_id,dataset,retrieval_method,top_k,rank,chunk_id,source_filename,document_type,chunk_index,distance
+ts2_q_001,test_set_2,mmr,5,1,doc_6044__chunk_00002,doc_6044.txt,Supreme Court Judgment,2,0.201711
+ts2_q_001,test_set_2,mmr,5,2,doc_824__chunk_00002,doc_824.txt,Supreme Court Judgment,2,0.222581
+ts2_q_001,test_set_2,mmr,5,3,doc_949__chunk_00008,doc_949.txt,Supreme Court Judgment,8,0.228338
+ts2_q_001,test_set_2,mmr,5,4,doc_5586__chunk_00005,doc_5586.txt,Supreme Court Judgment,5,0.230825
+ts2_q_001,test_set_2,mmr,5,5,doc_4384__chunk_00002,doc_4384.txt,Supreme Court Judgment,2,0.223313
+ts2_q_002,test_set_2,mmr,5,1,doc_4326__chunk_00014,doc_4326.txt,Supreme Court Judgment,14,0.245218
+ts2_q_002,test_set_2,mmr,5,2,doc_5128__chunk_00007,doc_5128.txt,Supreme Court Judgment,7,0.296664
+ts2_q_002,test_set_2,mmr,5,3,doc_4046__chunk_00011,doc_4046.txt,Supreme Court Judgment,11,0.287337
+ts2_q_002,test_set_2,mmr,5,4,doc_9__chunk_00008,doc_9.txt,Supreme Court Judgment,8,0.291366
+ts2_q_002,test_set_2,mmr,5,5,doc_6990__chunk_00001,doc_6990.txt,Legal Article,1,0.277727
+ts2_q_003,test_set_2,mmr,5,1,doc_5410__chunk_00003,doc_5410.txt,Supreme Court Judgment,3,0.252198
+ts2_q_003,test_set_2,mmr,5,2,doc_6472__chunk_00697,doc_6472.txt,Indian Statute / Act,697,0.275153
+ts2_q_003,test_set_2,mmr,5,3,doc_5063__chunk_00005,doc_5063.txt,Supreme Court Judgment,5,0.262554
+ts2_q_003,test_set_2,mmr,5,4,doc_6207__chunk_00002,doc_6207.txt,Supreme Court Judgment,2,0.25711
+ts2_q_003,test_set_2,mmr,5,5,doc_2305__chunk_00019,doc_2305.txt,Supreme Court Judgment,19,0.274786
+ts2_q_004,test_set_2,mmr,5,1,doc_9__chunk_00008,doc_9.txt,Supreme Court Judgment,8,0.225428
+ts2_q_004,test_set_2,mmr,5,2,doc_3602__chunk_00008,doc_3602.txt,Supreme Court Judgment,8,0.2536
+ts2_q_004,test_set_2,mmr,5,3,doc_4589__chunk_00004,doc_4589.txt,Supreme Court Judgment,4,0.255316
+ts2_q_004,test_set_2,mmr,5,4,doc_457__chunk_00008,doc_457.txt,Supreme Court Judgment,8,0.252472
+ts2_q_004,test_set_2,mmr,5,5,doc_6605__chunk_00012,doc_6605.txt,Supreme Court Judgment,12,0.253252
+ts2_q_005,test_set_2,mmr,5,1,doc_6472__chunk_00729,doc_6472.txt,Indian Statute / Act,729,0.224954
+ts2_q_005,test_set_2,mmr,5,2,doc_3354__chunk_00003,doc_3354.txt,Supreme Court Judgment,3,0.236996
+ts2_q_005,test_set_2,mmr,5,3,doc_778__chunk_00011,doc_778.txt,Supreme Court Judgment,11,0.252766
+ts2_q_005,test_set_2,mmr,5,4,doc_5787__chunk_00004,doc_5787.txt,Supreme Court Judgment,4,0.246407
+ts2_q_005,test_set_2,mmr,5,5,doc_6472__chunk_00717,doc_6472.txt,Indian Statute / Act,717,0.250485
+ts2_q_006,test_set_2,mmr,5,1,doc_824__chunk_00001,doc_824.txt,Supreme Court Judgment,1,0.307091
+ts2_q_006,test_set_2,mmr,5,2,doc_6399__chunk_00002,doc_6399.txt,Supreme Court Judgment,2,0.328822
+ts2_q_006,test_set_2,mmr,5,3,doc_4664__chunk_00022,doc_4664.txt,Supreme Court Judgment,22,0.345038
+ts2_q_006,test_set_2,mmr,5,4,doc_4291__chunk_00019,doc_4291.txt,Supreme Court Judgment,19,0.350192
+ts2_q_006,test_set_2,mmr,5,5,doc_2049__chunk_00002,doc_2049.txt,Supreme Court Judgment,2,0.339943
+ts2_q_007,test_set_2,mmr,5,1,doc_4995__chunk_00014,doc_4995.txt,Supreme Court Judgment,14,0.286566
+ts2_q_007,test_set_2,mmr,5,2,doc_1848__chunk_00028,doc_1848.txt,Supreme Court Judgment,28,0.30979
+ts2_q_007,test_set_2,mmr,5,3,doc_6979__chunk_00003,doc_6979.txt,Legal Article,3,0.302883
+ts2_q_007,test_set_2,mmr,5,4,doc_536__chunk_00057,doc_536.txt,Supreme Court Judgment,57,0.294334
+ts2_q_007,test_set_2,mmr,5,5,doc_3378__chunk_00002,doc_3378.txt,Supreme Court Judgment,2,0.308237
+ts2_q_008,test_set_2,mmr,5,1,doc_6612__chunk_00007,doc_6612.txt,Supreme Court Judgment,7,0.311348
+ts2_q_008,test_set_2,mmr,5,2,doc_6472__chunk_00697,doc_6472.txt,Indian Statute / Act,697,0.339085
+ts2_q_008,test_set_2,mmr,5,3,doc_4819__chunk_00025,doc_4819.txt,Supreme Court Judgment,25,0.347484
+ts2_q_008,test_set_2,mmr,5,4,doc_6399__chunk_00002,doc_6399.txt,Supreme Court Judgment,2,0.343091
+ts2_q_008,test_set_2,mmr,5,5,doc_777__chunk_00013,doc_777.txt,Supreme Court Judgment,13,0.351283
+ts2_q_009,test_set_2,mmr,5,1,doc_5970__chunk_00189,doc_5970.txt,Supreme Court Judgment,189,0.218632
+ts2_q_009,test_set_2,mmr,5,2,doc_1664__chunk_00011,doc_1664.txt,Supreme Court Judgment,11,0.243651
+ts2_q_009,test_set_2,mmr,5,3,doc_5970__chunk_00178,doc_5970.txt,Supreme Court Judgment,178,0.235848
+ts2_q_009,test_set_2,mmr,5,4,doc_5970__chunk_00076,doc_5970.txt,Supreme Court Judgment,76,0.239277
+ts2_q_009,test_set_2,mmr,5,5,doc_1296__chunk_00009,doc_1296.txt,Supreme Court Judgment,9,0.242735
+ts2_q_010,test_set_2,mmr,5,1,doc_1069__chunk_00022,doc_1069.txt,Supreme Court Judgment,22,0.261703
+ts2_q_010,test_set_2,mmr,5,2,doc_1664__chunk_00001,doc_1664.txt,Supreme Court Judgment,1,0.267022
+ts2_q_010,test_set_2,mmr,5,3,doc_5970__chunk_00003,doc_5970.txt,Supreme Court Judgment,3,0.296126
+ts2_q_010,test_set_2,mmr,5,4,doc_2987__chunk_00014,doc_2987.txt,Supreme Court Judgment,14,0.264653
+ts2_q_010,test_set_2,mmr,5,5,doc_1574__chunk_00009,doc_1574.txt,Supreme Court Judgment,9,0.28429
+ts2_q_011,test_set_2,mmr,5,1,doc_4609__chunk_00009,doc_4609.txt,Supreme Court Judgment,9,0.259604
+ts2_q_011,test_set_2,mmr,5,2,doc_4541__chunk_00017,doc_4541.txt,Supreme Court Judgment,17,0.293613
+ts2_q_011,test_set_2,mmr,5,3,doc_6871__chunk_00001,doc_6871.txt,Supreme Court Judgment,1,0.290878
+ts2_q_011,test_set_2,mmr,5,4,doc_2356__chunk_00013,doc_2356.txt,Supreme Court Judgment,13,0.275826
+ts2_q_011,test_set_2,mmr,5,5,doc_3375__chunk_00016,doc_3375.txt,Supreme Court Judgment,16,0.296416
+ts2_q_012,test_set_2,mmr,5,1,doc_7073__chunk_00010,doc_7073.txt,Legal Article,10,0.29256
+ts2_q_012,test_set_2,mmr,5,2,doc_6653__chunk_00006,doc_6653.txt,Supreme Court Judgment,6,0.310353
+ts2_q_012,test_set_2,mmr,5,3,doc_5697__chunk_00043,doc_5697.txt,Supreme Court Judgment,43,0.293688
+ts2_q_012,test_set_2,mmr,5,4,doc_3275__chunk_00003,doc_3275.txt,Supreme Court Judgment,3,0.324955
+ts2_q_012,test_set_2,mmr,5,5,doc_3707__chunk_00002,doc_3707.txt,Supreme Court Judgment,2,0.31955
+ts2_q_013,test_set_2,mmr,5,1,doc_9__chunk_00008,doc_9.txt,Supreme Court Judgment,8,0.187271
+ts2_q_013,test_set_2,mmr,5,2,doc_7212__chunk_00002,doc_7212.txt,Legal Article,2,0.248431
+ts2_q_013,test_set_2,mmr,5,3,doc_6472__chunk_00555,doc_6472.txt,Indian Statute / Act,555,0.26663
+ts2_q_013,test_set_2,mmr,5,4,doc_1854__chunk_00039,doc_1854.txt,Supreme Court Judgment,39,0.243469
+ts2_q_013,test_set_2,mmr,5,5,doc_949__chunk_00004,doc_949.txt,Supreme Court Judgment,4,0.230519
+ts2_q_014,test_set_2,mmr,5,1,doc_5410__chunk_00003,doc_5410.txt,Supreme Court Judgment,3,0.224392
+ts2_q_014,test_set_2,mmr,5,2,doc_107__chunk_00072,doc_107.txt,Supreme Court Judgment,72,0.26208
+ts2_q_014,test_set_2,mmr,5,3,doc_5970__chunk_00189,doc_5970.txt,Supreme Court Judgment,189,0.229732
+ts2_q_014,test_set_2,mmr,5,4,doc_107__chunk_00068,doc_107.txt,Supreme Court Judgment,68,0.255843
+ts2_q_014,test_set_2,mmr,5,5,doc_1211__chunk_00003,doc_1211.txt,Supreme Court Judgment,3,0.26438
+ts2_q_015,test_set_2,mmr,5,1,doc_1296__chunk_00052,doc_1296.txt,Supreme Court Judgment,52,0.167266
+ts2_q_015,test_set_2,mmr,5,2,doc_5970__chunk_00184,doc_5970.txt,Supreme Court Judgment,184,0.21229
+ts2_q_015,test_set_2,mmr,5,3,doc_107__chunk_00010,doc_107.txt,Supreme Court Judgment,10,0.183245
+ts2_q_015,test_set_2,mmr,5,4,doc_1004__chunk_00016,doc_1004.txt,Supreme Court Judgment,16,0.207279
+ts2_q_015,test_set_2,mmr,5,5,doc_6472__chunk_00561,doc_6472.txt,Indian Statute / Act,561,0.186962
+ts2_q_016,test_set_2,mmr,5,1,doc_3047__chunk_00026,doc_3047.txt,Supreme Court Judgment,26,0.239699
+ts2_q_016,test_set_2,mmr,5,2,doc_4555__chunk_00002,doc_4555.txt,Supreme Court Judgment,2,0.257363
+ts2_q_016,test_set_2,mmr,5,3,doc_4519__chunk_00006,doc_4519.txt,Supreme Court Judgment,6,0.266257
+ts2_q_016,test_set_2,mmr,5,4,doc_4140__chunk_00034,doc_4140.txt,Supreme Court Judgment,34,0.271582
+ts2_q_016,test_set_2,mmr,5,5,doc_5526__chunk_00026,doc_5526.txt,Supreme Court Judgment,26,0.253495
+ts2_q_017,test_set_2,mmr,5,1,doc_1296__chunk_00052,doc_1296.txt,Supreme Court Judgment,52,0.250429
+ts2_q_017,test_set_2,mmr,5,2,doc_3354__chunk_00006,doc_3354.txt,Supreme Court Judgment,6,0.277246
+ts2_q_017,test_set_2,mmr,5,3,doc_5970__chunk_00149,doc_5970.txt,Supreme Court Judgment,149,0.281863
+ts2_q_017,test_set_2,mmr,5,4,doc_5410__chunk_00003,doc_5410.txt,Supreme Court Judgment,3,0.25477
+ts2_q_017,test_set_2,mmr,5,5,doc_5970__chunk_00044,doc_5970.txt,Supreme Court Judgment,44,0.281521
+ts2_q_018,test_set_2,mmr,5,1,doc_4384__chunk_00001,doc_4384.txt,Supreme Court Judgment,1,0.209834
+ts2_q_018,test_set_2,mmr,5,2,doc_2356__chunk_00010,doc_2356.txt,Supreme Court Judgment,10,0.220323
+ts2_q_018,test_set_2,mmr,5,3,doc_5970__chunk_00189,doc_5970.txt,Supreme Court Judgment,189,0.223381
+ts2_q_018,test_set_2,mmr,5,4,doc_7053__chunk_00000,doc_7053.txt,Legal Article,0,0.216836
+ts2_q_018,test_set_2,mmr,5,5,doc_6879__chunk_00003,doc_6879.txt,Supreme Court Judgment,3,0.224023
+ts2_q_019,test_set_2,mmr,5,1,doc_1656__chunk_00018,doc_1656.txt,Supreme Court Judgment,18,0.278517
+ts2_q_019,test_set_2,mmr,5,2,doc_1664__chunk_00005,doc_1664.txt,Supreme Court Judgment,5,0.309581
+ts2_q_019,test_set_2,mmr,5,3,doc_84__chunk_00030,doc_84.txt,Supreme Court Judgment,30,0.297122
+ts2_q_019,test_set_2,mmr,5,4,doc_1296__chunk_00045,doc_1296.txt,Supreme Court Judgment,45,0.31504
+ts2_q_019,test_set_2,mmr,5,5,doc_6991__chunk_00001,doc_6991.txt,Legal Article,1,0.304667
+ts2_q_020,test_set_2,mmr,5,1,doc_5970__chunk_00105,doc_5970.txt,Supreme Court Judgment,105,0.235454
+ts2_q_020,test_set_2,mmr,5,2,doc_6872__chunk_00001,doc_6872.txt,Supreme Court Judgment,1,0.257834
+ts2_q_020,test_set_2,mmr,5,3,doc_2354__chunk_00031,doc_2354.txt,Supreme Court Judgment,31,0.262128
+ts2_q_020,test_set_2,mmr,5,4,doc_5042__chunk_00013,doc_5042.txt,Supreme Court Judgment,13,0.262304
+ts2_q_020,test_set_2,mmr,5,5,doc_6472__chunk_00572,doc_6472.txt,Indian Statute / Act,572,0.251087
+ts2_q_021,test_set_2,mmr,5,1,doc_1506__chunk_00001,doc_1506.txt,Supreme Court Judgment,1,0.174055
+ts2_q_021,test_set_2,mmr,5,2,doc_7089__chunk_00001,doc_7089.txt,Legal Article,1,0.197679
+ts2_q_021,test_set_2,mmr,5,3,doc_924__chunk_00010,doc_924.txt,Supreme Court Judgment,10,0.194246
+ts2_q_021,test_set_2,mmr,5,4,doc_758__chunk_00001,doc_758.txt,Supreme Court Judgment,1,0.194371
+ts2_q_021,test_set_2,mmr,5,5,doc_3645__chunk_00011,doc_3645.txt,Supreme Court Judgment,11,0.195346
+ts2_q_022,test_set_2,mmr,5,1,doc_4425__chunk_00028,doc_4425.txt,Indian Statute / Act,28,0.24115
+ts2_q_022,test_set_2,mmr,5,2,doc_5167__chunk_00004,doc_5167.txt,Supreme Court Judgment,4,0.291555
+ts2_q_022,test_set_2,mmr,5,3,doc_6706__chunk_00019,doc_6706.txt,Supreme Court Judgment,19,0.282664
+ts2_q_022,test_set_2,mmr,5,4,doc_1630__chunk_00063,doc_1630.txt,Indian Statute / Act,63,0.286644
+ts2_q_022,test_set_2,mmr,5,5,doc_3134__chunk_00382,doc_3134.txt,Indian Statute / Act,382,0.281099
+ts2_q_023,test_set_2,mmr,5,1,doc_610__chunk_00025,doc_610.txt,Supreme Court Judgment,25,0.279647
+ts2_q_023,test_set_2,mmr,5,2,doc_2049__chunk_00001,doc_2049.txt,Supreme Court Judgment,1,0.311507
+ts2_q_023,test_set_2,mmr,5,3,doc_2307__chunk_00011,doc_2307.txt,Supreme Court Judgment,11,0.312596
+ts2_q_023,test_set_2,mmr,5,4,doc_4048__chunk_00004,doc_4048.txt,Supreme Court Judgment,4,0.320483
+ts2_q_023,test_set_2,mmr,5,5,doc_2751__chunk_00020,doc_2751.txt,Supreme Court Judgment,20,0.300853
+ts2_q_024,test_set_2,mmr,5,1,doc_2307__chunk_00004,doc_2307.txt,Supreme Court Judgment,4,0.288952
+ts2_q_024,test_set_2,mmr,5,2,doc_5946__chunk_00009,doc_5946.txt,Supreme Court Judgment,9,0.350313
+ts2_q_024,test_set_2,mmr,5,3,doc_7161__chunk_00000,doc_7161.txt,Legal Article,0,0.366067
+ts2_q_024,test_set_2,mmr,5,4,doc_515__chunk_00028,doc_515.txt,Supreme Court Judgment,28,0.361256
+ts2_q_024,test_set_2,mmr,5,5,doc_7073__chunk_00012,doc_7073.txt,Legal Article,12,0.331677
+ts2_q_025,test_set_2,mmr,5,1,doc_7073__chunk_00012,doc_7073.txt,Legal Article,12,0.2612
+ts2_q_025,test_set_2,mmr,5,2,doc_3325__chunk_00006,doc_3325.txt,Supreme Court Judgment,6,0.284512
+ts2_q_025,test_set_2,mmr,5,3,doc_6478__chunk_00018,doc_6478.txt,Supreme Court Judgment,18,0.28969
+ts2_q_025,test_set_2,mmr,5,4,doc_2307__chunk_00001,doc_2307.txt,Supreme Court Judgment,1,0.279641
+ts2_q_025,test_set_2,mmr,5,5,doc_5946__chunk_00009,doc_5946.txt,Supreme Court Judgment,9,0.279058
+ts2_q_026,test_set_2,mmr,5,1,doc_1670__chunk_00025,doc_1670.txt,Supreme Court Judgment,25,0.338024
+ts2_q_026,test_set_2,mmr,5,2,doc_3124__chunk_00002,doc_3124.txt,Supreme Court Judgment,2,0.362936
+ts2_q_026,test_set_2,mmr,5,3,doc_3134__chunk_00300,doc_3134.txt,Indian Statute / Act,300,0.368919
+ts2_q_026,test_set_2,mmr,5,4,doc_4165__chunk_00025,doc_4165.txt,Supreme Court Judgment,25,0.37817
+ts2_q_026,test_set_2,mmr,5,5,doc_5907__chunk_00012,doc_5907.txt,Supreme Court Judgment,12,0.353646
+ts2_q_027,test_set_2,mmr,5,1,doc_2226__chunk_00165,doc_2226.txt,Supreme Court Judgment,165,0.339716
+ts2_q_027,test_set_2,mmr,5,2,doc_4199__chunk_00015,doc_4199.txt,Supreme Court Judgment,15,0.358232
+ts2_q_027,test_set_2,mmr,5,3,doc_2646__chunk_00006,doc_2646.txt,Supreme Court Judgment,6,0.363416
+ts2_q_027,test_set_2,mmr,5,4,doc_1002__chunk_00009,doc_1002.txt,Supreme Court Judgment,9,0.365048
+ts2_q_027,test_set_2,mmr,5,5,doc_4104__chunk_00018,doc_4104.txt,Supreme Court Judgment,18,0.359432
+ts2_q_028,test_set_2,mmr,5,1,doc_2307__chunk_00001,doc_2307.txt,Supreme Court Judgment,1,0.266268
+ts2_q_028,test_set_2,mmr,5,2,doc_7073__chunk_00012,doc_7073.txt,Legal Article,12,0.275707
+ts2_q_028,test_set_2,mmr,5,3,doc_7161__chunk_00000,doc_7161.txt,Legal Article,0,0.322546
+ts2_q_028,test_set_2,mmr,5,4,doc_2768__chunk_00039,doc_2768.txt,Supreme Court Judgment,39,0.359638
+ts2_q_028,test_set_2,mmr,5,5,doc_5041__chunk_00012,doc_5041.txt,Supreme Court Judgment,12,0.318576
+ts2_q_029,test_set_2,mmr,5,1,doc_1336__chunk_00001,doc_1336.txt,Supreme Court Judgment,1,0.296247
+ts2_q_029,test_set_2,mmr,5,2,doc_112__chunk_00007,doc_112.txt,Supreme Court Judgment,7,0.321747
+ts2_q_029,test_set_2,mmr,5,3,doc_1298__chunk_00014,doc_1298.txt,Supreme Court Judgment,14,0.314117
+ts2_q_029,test_set_2,mmr,5,4,doc_1506__chunk_00015,doc_1506.txt,Supreme Court Judgment,15,0.332156
+ts2_q_029,test_set_2,mmr,5,5,doc_1854__chunk_00040,doc_1854.txt,Supreme Court Judgment,40,0.325334
+ts2_q_030,test_set_2,mmr,5,1,doc_2550__chunk_00002,doc_2550.txt,Supreme Court Judgment,2,0.259903
+ts2_q_030,test_set_2,mmr,5,2,doc_2786__chunk_00002,doc_2786.txt,Supreme Court Judgment,2,0.29022
+ts2_q_030,test_set_2,mmr,5,3,doc_1303__chunk_00021,doc_1303.txt,Supreme Court Judgment,21,0.273929
+ts2_q_030,test_set_2,mmr,5,4,doc_5624__chunk_00016,doc_5624.txt,Supreme Court Judgment,16,0.2741
+ts2_q_030,test_set_2,mmr,5,5,doc_904__chunk_00028,doc_904.txt,Supreme Court Judgment,28,0.29007
+ts2_q_031,test_set_2,mmr,5,1,doc_3509__chunk_00003,doc_3509.txt,Supreme Court Judgment,3,0.344622
+ts2_q_031,test_set_2,mmr,5,2,doc_1037__chunk_00009,doc_1037.txt,Supreme Court Judgment,9,0.3901
+ts2_q_031,test_set_2,mmr,5,3,doc_6727__chunk_00049,doc_6727.txt,Supreme Court Judgment,49,0.385677
+ts2_q_031,test_set_2,mmr,5,4,doc_6595__chunk_00009,doc_6595.txt,Supreme Court Judgment,9,0.390832
+ts2_q_031,test_set_2,mmr,5,5,doc_3018__chunk_00019,doc_3018.txt,Supreme Court Judgment,19,0.387673
+ts2_q_032,test_set_2,mmr,5,1,doc_2594__chunk_00005,doc_2594.txt,Supreme Court Judgment,5,0.286543
+ts2_q_032,test_set_2,mmr,5,2,doc_3845__chunk_00046,doc_3845.txt,Supreme Court Judgment,46,0.307431
+ts2_q_032,test_set_2,mmr,5,3,doc_6794__chunk_00043,doc_6794.txt,Supreme Court Judgment,43,0.289183
+ts2_q_032,test_set_2,mmr,5,4,doc_1072__chunk_00008,doc_1072.txt,Supreme Court Judgment,8,0.303533
+ts2_q_032,test_set_2,mmr,5,5,doc_4580__chunk_00035,doc_4580.txt,Supreme Court Judgment,35,0.2984
+ts2_q_033,test_set_2,mmr,5,1,doc_4808__chunk_00001,doc_4808.txt,Supreme Court Judgment,1,0.261195
+ts2_q_033,test_set_2,mmr,5,2,doc_3626__chunk_00004,doc_3626.txt,Supreme Court Judgment,4,0.29451
+ts2_q_033,test_set_2,mmr,5,3,doc_4199__chunk_00022,doc_4199.txt,Supreme Court Judgment,22,0.292773
+ts2_q_033,test_set_2,mmr,5,4,doc_4529__chunk_00201,doc_4529.txt,Supreme Court Judgment,201,0.286746
+ts2_q_033,test_set_2,mmr,5,5,doc_1107__chunk_00007,doc_1107.txt,Supreme Court Judgment,7,0.277269
+ts2_q_034,test_set_2,mmr,5,1,doc_6081__chunk_00002,doc_6081.txt,Supreme Court Judgment,2,0.248578
+ts2_q_034,test_set_2,mmr,5,2,doc_4602__chunk_00070,doc_4602.txt,Supreme Court Judgment,70,0.29212
+ts2_q_034,test_set_2,mmr,5,3,doc_6104__chunk_00017,doc_6104.txt,Supreme Court Judgment,17,0.305874
+ts2_q_034,test_set_2,mmr,5,4,doc_3310__chunk_00008,doc_3310.txt,Supreme Court Judgment,8,0.30057
+ts2_q_034,test_set_2,mmr,5,5,doc_3219__chunk_00031,doc_3219.txt,Supreme Court Judgment,31,0.27069
+ts2_q_035,test_set_2,mmr,5,1,doc_3953__chunk_00001,doc_3953.txt,Supreme Court Judgment,1,0.242641
+ts2_q_035,test_set_2,mmr,5,2,doc_824__chunk_00001,doc_824.txt,Supreme Court Judgment,1,0.271409
+ts2_q_035,test_set_2,mmr,5,3,doc_4876__chunk_00005,doc_4876.txt,Supreme Court Judgment,5,0.254811
+ts2_q_035,test_set_2,mmr,5,4,doc_1531__chunk_00008,doc_1531.txt,Supreme Court Judgment,8,0.242894
+ts2_q_035,test_set_2,mmr,5,5,doc_6368__chunk_00012,doc_6368.txt,Supreme Court Judgment,12,0.274743
+ts2_q_036,test_set_2,mmr,5,1,doc_7073__chunk_00012,doc_7073.txt,Legal Article,12,0.270346
+ts2_q_036,test_set_2,mmr,5,2,doc_3740__chunk_00016,doc_3740.txt,Supreme Court Judgment,16,0.339438
+ts2_q_036,test_set_2,mmr,5,3,doc_6680__chunk_00012,doc_6680.txt,Supreme Court Judgment,12,0.333966
+ts2_q_036,test_set_2,mmr,5,4,doc_3845__chunk_00046,doc_3845.txt,Supreme Court Judgment,46,0.349024
+ts2_q_036,test_set_2,mmr,5,5,doc_2307__chunk_00001,doc_2307.txt,Supreme Court Judgment,1,0.326421
+ts2_q_037,test_set_2,mmr,5,1,doc_6727__chunk_00049,doc_6727.txt,Supreme Court Judgment,49,0.335537
+ts2_q_037,test_set_2,mmr,5,2,doc_2307__chunk_00004,doc_2307.txt,Supreme Court Judgment,4,0.359003
+ts2_q_037,test_set_2,mmr,5,3,doc_241__chunk_00004,doc_241.txt,Supreme Court Judgment,4,0.341946
+ts2_q_037,test_set_2,mmr,5,4,doc_2722__chunk_00005,doc_2722.txt,Supreme Court Judgment,5,0.352199
+ts2_q_037,test_set_2,mmr,5,5,doc_6680__chunk_00025,doc_6680.txt,Supreme Court Judgment,25,0.360302
+ts2_q_038,test_set_2,mmr,5,1,doc_5805__chunk_00001,doc_5805.txt,Supreme Court Judgment,1,0.259288
+ts2_q_038,test_set_2,mmr,5,2,doc_4846__chunk_00002,doc_4846.txt,Supreme Court Judgment,2,0.272675
+ts2_q_038,test_set_2,mmr,5,3,doc_795__chunk_00023,doc_795.txt,Supreme Court Judgment,23,0.266149
+ts2_q_038,test_set_2,mmr,5,4,doc_372__chunk_00006,doc_372.txt,Supreme Court Judgment,6,0.284956
+ts2_q_038,test_set_2,mmr,5,5,doc_4680__chunk_00014,doc_4680.txt,Supreme Court Judgment,14,0.278585
+ts2_q_039,test_set_2,mmr,5,1,doc_2307__chunk_00001,doc_2307.txt,Supreme Court Judgment,1,0.282791
+ts2_q_039,test_set_2,mmr,5,2,doc_6410__chunk_00015,doc_6410.txt,Supreme Court Judgment,15,0.311304
+ts2_q_039,test_set_2,mmr,5,3,doc_1323__chunk_00029,doc_1323.txt,Supreme Court Judgment,29,0.28965
+ts2_q_039,test_set_2,mmr,5,4,doc_5946__chunk_00009,doc_5946.txt,Supreme Court Judgment,9,0.316901
+ts2_q_039,test_set_2,mmr,5,5,doc_6478__chunk_00018,doc_6478.txt,Supreme Court Judgment,18,0.322866
+ts2_q_040,test_set_2,mmr,5,1,doc_4227__chunk_00001,doc_4227.txt,Supreme Court Judgment,1,0.297936
+ts2_q_040,test_set_2,mmr,5,2,doc_610__chunk_00025,doc_610.txt,Supreme Court Judgment,25,0.319925
+ts2_q_040,test_set_2,mmr,5,3,doc_1864__chunk_00017,doc_1864.txt,Supreme Court Judgment,17,0.301695
+ts2_q_040,test_set_2,mmr,5,4,doc_6018__chunk_00015,doc_6018.txt,Supreme Court Judgment,15,0.337324
+ts2_q_040,test_set_2,mmr,5,5,doc_6239__chunk_00012,doc_6239.txt,Supreme Court Judgment,12,0.320583
+ts2_q_041,test_set_2,mmr,5,1,doc_4571__chunk_00172,doc_4571.txt,Supreme Court Judgment,172,0.338483
+ts2_q_041,test_set_2,mmr,5,2,doc_825__chunk_00016,doc_825.txt,Supreme Court Judgment,16,0.363871
+ts2_q_041,test_set_2,mmr,5,3,doc_605__chunk_00021,doc_605.txt,Supreme Court Judgment,21,0.359595
+ts2_q_041,test_set_2,mmr,5,4,doc_3328__chunk_00006,doc_3328.txt,Supreme Court Judgment,6,0.359479
+ts2_q_041,test_set_2,mmr,5,5,doc_6959__chunk_00006,doc_6959.txt,Legal Article,6,0.368882
+ts2_q_042,test_set_2,mmr,5,1,doc_835__chunk_00384,doc_835.txt,Supreme Court Judgment,384,0.191367
+ts2_q_042,test_set_2,mmr,5,2,doc_2348__chunk_00020,doc_2348.txt,Supreme Court Judgment,20,0.237851
+ts2_q_042,test_set_2,mmr,5,3,doc_4658__chunk_00025,doc_4658.txt,Supreme Court Judgment,25,0.250495
+ts2_q_042,test_set_2,mmr,5,4,doc_6015__chunk_00012,doc_6015.txt,Supreme Court Judgment,12,0.231973
+ts2_q_042,test_set_2,mmr,5,5,doc_1694__chunk_00027,doc_1694.txt,Supreme Court Judgment,27,0.211838
+ts2_q_043,test_set_2,mmr,5,1,doc_3953__chunk_00001,doc_3953.txt,Supreme Court Judgment,1,0.295298
+ts2_q_043,test_set_2,mmr,5,2,doc_5062__chunk_00020,doc_5062.txt,Supreme Court Judgment,20,0.329897
+ts2_q_043,test_set_2,mmr,5,3,doc_6961__chunk_00002,doc_6961.txt,Legal Article,2,0.325985
+ts2_q_043,test_set_2,mmr,5,4,doc_4032__chunk_00003,doc_4032.txt,Supreme Court Judgment,3,0.34139
+ts2_q_043,test_set_2,mmr,5,5,doc_6472__chunk_00314,doc_6472.txt,Indian Statute / Act,314,0.341152
+ts2_q_044,test_set_2,mmr,5,1,doc_1074__chunk_00008,doc_1074.txt,Supreme Court Judgment,8,0.256598
+ts2_q_044,test_set_2,mmr,5,2,doc_2760__chunk_00007,doc_2760.txt,Supreme Court Judgment,7,0.289036
+ts2_q_044,test_set_2,mmr,5,3,doc_5328__chunk_00004,doc_5328.txt,Supreme Court Judgment,4,0.285582
+ts2_q_044,test_set_2,mmr,5,4,doc_5062__chunk_00003,doc_5062.txt,Supreme Court Judgment,3,0.264636
+ts2_q_044,test_set_2,mmr,5,5,doc_6018__chunk_00007,doc_6018.txt,Supreme Court Judgment,7,0.300476
+ts2_q_045,test_set_2,mmr,5,1,doc_2424__chunk_00041,doc_2424.txt,Supreme Court Judgment,41,0.282096
+ts2_q_045,test_set_2,mmr,5,2,doc_3430__chunk_00021,doc_3430.txt,Supreme Court Judgment,21,0.314821
+ts2_q_045,test_set_2,mmr,5,3,doc_2387__chunk_00002,doc_2387.txt,Supreme Court Judgment,2,0.283949
+ts2_q_045,test_set_2,mmr,5,4,doc_3845__chunk_00049,doc_3845.txt,Supreme Court Judgment,49,0.310828
+ts2_q_045,test_set_2,mmr,5,5,doc_2424__chunk_00009,doc_2424.txt,Supreme Court Judgment,9,0.305968
+ts2_q_046,test_set_2,mmr,5,1,doc_1582__chunk_00001,doc_1582.txt,Supreme Court Judgment,1,0.261689
+ts2_q_046,test_set_2,mmr,5,2,doc_273__chunk_00005,doc_273.txt,Supreme Court Judgment,5,0.327915
+ts2_q_046,test_set_2,mmr,5,3,doc_3018__chunk_00012,doc_3018.txt,Supreme Court Judgment,12,0.313539
+ts2_q_046,test_set_2,mmr,5,4,doc_2088__chunk_00002,doc_2088.txt,Supreme Court Judgment,2,0.295548
+ts2_q_046,test_set_2,mmr,5,5,doc_2128__chunk_00042,doc_2128.txt,Supreme Court Judgment,42,0.333764
+ts2_q_047,test_set_2,mmr,5,1,doc_3371__chunk_00004,doc_3371.txt,Supreme Court Judgment,4,0.237656
+ts2_q_047,test_set_2,mmr,5,2,doc_313__chunk_00200,doc_313.txt,Supreme Court Judgment,200,0.294446
+ts2_q_047,test_set_2,mmr,5,3,doc_173__chunk_00049,doc_173.txt,Supreme Court Judgment,49,0.264379
+ts2_q_047,test_set_2,mmr,5,4,doc_4291__chunk_00018,doc_4291.txt,Supreme Court Judgment,18,0.293848
+ts2_q_047,test_set_2,mmr,5,5,doc_5182__chunk_00004,doc_5182.txt,Supreme Court Judgment,4,0.26852
+ts2_q_048,test_set_2,mmr,5,1,doc_4031__chunk_00002,doc_4031.txt,Supreme Court Judgment,2,0.327868
+ts2_q_048,test_set_2,mmr,5,2,doc_2049__chunk_00001,doc_2049.txt,Supreme Court Judgment,1,0.359374
+ts2_q_048,test_set_2,mmr,5,3,doc_4541__chunk_00022,doc_4541.txt,Supreme Court Judgment,22,0.343456
+ts2_q_048,test_set_2,mmr,5,4,doc_5389__chunk_00015,doc_5389.txt,Supreme Court Judgment,15,0.365552
+ts2_q_048,test_set_2,mmr,5,5,doc_1531__chunk_00005,doc_1531.txt,Supreme Court Judgment,5,0.352031
+ts2_q_049,test_set_2,mmr,5,1,doc_4876__chunk_00005,doc_4876.txt,Supreme Court Judgment,5,0.250614
+ts2_q_049,test_set_2,mmr,5,2,doc_522__chunk_00014,doc_522.txt,Supreme Court Judgment,14,0.31166
+ts2_q_049,test_set_2,mmr,5,3,doc_2049__chunk_00001,doc_2049.txt,Supreme Court Judgment,1,0.292668
+ts2_q_049,test_set_2,mmr,5,4,doc_1754__chunk_00002,doc_1754.txt,Supreme Court Judgment,2,0.305004
+ts2_q_049,test_set_2,mmr,5,5,doc_6399__chunk_00002,doc_6399.txt,Supreme Court Judgment,2,0.297269
+ts2_q_050,test_set_2,mmr,5,1,doc_522__chunk_00013,doc_522.txt,Supreme Court Judgment,13,0.354458
+ts2_q_050,test_set_2,mmr,5,2,doc_7091__chunk_00006,doc_7091.txt,Legal Article,6,0.386557
+ts2_q_050,test_set_2,mmr,5,3,doc_3038__chunk_00008,doc_3038.txt,Supreme Court Judgment,8,0.384567
+ts2_q_050,test_set_2,mmr,5,4,doc_3370__chunk_00002,doc_3370.txt,Supreme Court Judgment,2,0.388861
+ts2_q_050,test_set_2,mmr,5,5,doc_3707__chunk_00002,doc_3707.txt,Supreme Court Judgment,2,0.357305
+ts2_q_051,test_set_2,mmr,5,1,doc_824__chunk_00001,doc_824.txt,Supreme Court Judgment,1,0.345056
+ts2_q_051,test_set_2,mmr,5,2,doc_4291__chunk_00017,doc_4291.txt,Supreme Court Judgment,17,0.359851
+ts2_q_051,test_set_2,mmr,5,3,doc_4660__chunk_00034,doc_4660.txt,Supreme Court Judgment,34,0.366694
+ts2_q_051,test_set_2,mmr,5,4,doc_2088__chunk_00002,doc_2088.txt,Supreme Court Judgment,2,0.361757
+ts2_q_051,test_set_2,mmr,5,5,doc_2049__chunk_00001,doc_2049.txt,Supreme Court Judgment,1,0.362901
+ts2_q_052,test_set_2,mmr,5,1,doc_2387__chunk_00002,doc_2387.txt,Supreme Court Judgment,2,0.314844
+ts2_q_052,test_set_2,mmr,5,2,doc_1546__chunk_00007,doc_1546.txt,Supreme Court Judgment,7,0.346607
+ts2_q_052,test_set_2,mmr,5,3,doc_155__chunk_00012,doc_155.txt,Supreme Court Judgment,12,0.33497
+ts2_q_052,test_set_2,mmr,5,4,doc_2635__chunk_00010,doc_2635.txt,Supreme Court Judgment,10,0.326458
+ts2_q_052,test_set_2,mmr,5,5,doc_5907__chunk_00015,doc_5907.txt,Supreme Court Judgment,15,0.337704
+ts2_q_053,test_set_2,mmr,5,1,doc_4291__chunk_00019,doc_4291.txt,Supreme Court Judgment,19,0.407375
+ts2_q_053,test_set_2,mmr,5,2,doc_1656__chunk_00022,doc_1656.txt,Supreme Court Judgment,22,0.434182
+ts2_q_053,test_set_2,mmr,5,3,doc_5738__chunk_00002,doc_5738.txt,Supreme Court Judgment,2,0.442379
+ts2_q_053,test_set_2,mmr,5,4,doc_2049__chunk_00001,doc_2049.txt,Supreme Court Judgment,1,0.43873
+ts2_q_053,test_set_2,mmr,5,5,doc_1211__chunk_00001,doc_1211.txt,Supreme Court Judgment,1,0.437497
+ts2_q_054,test_set_2,mmr,5,1,doc_3430__chunk_00005,doc_3430.txt,Supreme Court Judgment,5,0.299745
+ts2_q_054,test_set_2,mmr,5,2,doc_2767__chunk_00009,doc_2767.txt,Supreme Court Judgment,9,0.312277
+ts2_q_054,test_set_2,mmr,5,3,doc_6336__chunk_00011,doc_6336.txt,Supreme Court Judgment,11,0.302209
+ts2_q_054,test_set_2,mmr,5,4,doc_6523__chunk_00009,doc_6523.txt,Supreme Court Judgment,9,0.312124
+ts2_q_054,test_set_2,mmr,5,5,doc_5340__chunk_00005,doc_5340.txt,Supreme Court Judgment,5,0.310099
+ts2_q_055,test_set_2,mmr,5,1,doc_4425__chunk_00023,doc_4425.txt,Indian Statute / Act,23,0.365699
+ts2_q_055,test_set_2,mmr,5,2,doc_5256__chunk_00005,doc_5256.txt,Supreme Court Judgment,5,0.385926
+ts2_q_055,test_set_2,mmr,5,3,doc_7073__chunk_00005,doc_7073.txt,Legal Article,5,0.405895
+ts2_q_055,test_set_2,mmr,5,4,doc_2472__chunk_00017,doc_2472.txt,Supreme Court Judgment,17,0.376253
+ts2_q_055,test_set_2,mmr,5,5,doc_4425__chunk_00005,doc_4425.txt,Indian Statute / Act,5,0.38755
+ts2_q_056,test_set_2,mmr,5,1,doc_4664__chunk_00022,doc_4664.txt,Supreme Court Judgment,22,0.335011
+ts2_q_056,test_set_2,mmr,5,2,doc_6399__chunk_00002,doc_6399.txt,Supreme Court Judgment,2,0.381657
+ts2_q_056,test_set_2,mmr,5,3,doc_1656__chunk_00030,doc_1656.txt,Supreme Court Judgment,30,0.384283
+ts2_q_056,test_set_2,mmr,5,4,doc_1546__chunk_00007,doc_1546.txt,Supreme Court Judgment,7,0.381668
+ts2_q_056,test_set_2,mmr,5,5,doc_4487__chunk_00019,doc_4487.txt,Supreme Court Judgment,19,0.388075
+ts2_q_057,test_set_2,mmr,5,1,doc_5256__chunk_00005,doc_5256.txt,Supreme Court Judgment,5,0.279314
+ts2_q_057,test_set_2,mmr,5,2,doc_313__chunk_00202,doc_313.txt,Supreme Court Judgment,202,0.302776
+ts2_q_057,test_set_2,mmr,5,3,doc_3738__chunk_00001,doc_3738.txt,Supreme Court Judgment,1,0.299389
+ts2_q_057,test_set_2,mmr,5,4,doc_938__chunk_00097,doc_938.txt,Supreme Court Judgment,97,0.311933
+ts2_q_057,test_set_2,mmr,5,5,doc_84__chunk_00030,doc_84.txt,Supreme Court Judgment,30,0.308804
+ts2_q_058,test_set_2,mmr,5,1,doc_1542__chunk_00014,doc_1542.txt,Supreme Court Judgment,14,0.290253
+ts2_q_058,test_set_2,mmr,5,2,doc_1542__chunk_00019,doc_1542.txt,Supreme Court Judgment,19,0.305272
+ts2_q_058,test_set_2,mmr,5,3,doc_834__chunk_00016,doc_834.txt,Supreme Court Judgment,16,0.305442
+ts2_q_058,test_set_2,mmr,5,4,doc_1542__chunk_00017,doc_1542.txt,Supreme Court Judgment,17,0.304244
+ts2_q_058,test_set_2,mmr,5,5,doc_3870__chunk_00008,doc_3870.txt,Supreme Court Judgment,8,0.305042
+ts2_q_059,test_set_2,mmr,5,1,doc_7091__chunk_00006,doc_7091.txt,Legal Article,6,0.245653
+ts2_q_059,test_set_2,mmr,5,2,doc_1769__chunk_00001,doc_1769.txt,Supreme Court Judgment,1,0.294412
+ts2_q_059,test_set_2,mmr,5,3,doc_438__chunk_00018,doc_438.txt,Supreme Court Judgment,18,0.291954
+ts2_q_059,test_set_2,mmr,5,4,doc_4191__chunk_00008,doc_4191.txt,Supreme Court Judgment,8,0.291381
+ts2_q_059,test_set_2,mmr,5,5,doc_7073__chunk_00009,doc_7073.txt,Legal Article,9,0.285252
+ts2_q_060,test_set_2,mmr,5,1,doc_3371__chunk_00007,doc_3371.txt,Supreme Court Judgment,7,0.307125
+ts2_q_060,test_set_2,mmr,5,2,doc_7073__chunk_00008,doc_7073.txt,Legal Article,8,0.342712
+ts2_q_060,test_set_2,mmr,5,3,doc_313__chunk_00194,doc_313.txt,Supreme Court Judgment,194,0.334252
+ts2_q_060,test_set_2,mmr,5,4,doc_5876__chunk_00001,doc_5876.txt,Supreme Court Judgment,1,0.323876
+ts2_q_060,test_set_2,mmr,5,5,doc_6523__chunk_00009,doc_6523.txt,Supreme Court Judgment,9,0.32017
+ts2_q_061,test_set_2,mmr,5,1,doc_6456__chunk_00018,doc_6456.txt,Supreme Court Judgment,18,0.313061
+ts2_q_061,test_set_2,mmr,5,2,doc_4077__chunk_00006,doc_4077.txt,Supreme Court Judgment,6,0.314169
+ts2_q_061,test_set_2,mmr,5,3,doc_2073__chunk_00005,doc_2073.txt,Supreme Court Judgment,5,0.319103
+ts2_q_061,test_set_2,mmr,5,4,doc_3378__chunk_00002,doc_3378.txt,Supreme Court Judgment,2,0.329482
+ts2_q_061,test_set_2,mmr,5,5,doc_1166__chunk_00002,doc_1166.txt,Supreme Court Judgment,2,0.330523
+ts2_q_062,test_set_2,mmr,5,1,doc_3038__chunk_00006,doc_3038.txt,Supreme Court Judgment,6,0.262939
+ts2_q_062,test_set_2,mmr,5,2,doc_6263__chunk_01108,doc_6263.txt,Supreme Court Judgment,1108,0.298093
+ts2_q_062,test_set_2,mmr,5,3,doc_6263__chunk_01611,doc_6263.txt,Supreme Court Judgment,1611,0.295785
+ts2_q_062,test_set_2,mmr,5,4,doc_1473__chunk_00001,doc_1473.txt,Supreme Court Judgment,1,0.27731
+ts2_q_062,test_set_2,mmr,5,5,doc_5692__chunk_00001,doc_5692.txt,Supreme Court Judgment,1,0.297875
+ts2_q_063,test_set_2,mmr,5,1,doc_6355__chunk_00002,doc_6355.txt,Supreme Court Judgment,2,0.338034
+ts2_q_063,test_set_2,mmr,5,2,doc_6523__chunk_00027,doc_6523.txt,Supreme Court Judgment,27,0.386725
+ts2_q_063,test_set_2,mmr,5,3,doc_6399__chunk_00002,doc_6399.txt,Supreme Court Judgment,2,0.36247
+ts2_q_063,test_set_2,mmr,5,4,doc_5618__chunk_00022,doc_5618.txt,Supreme Court Judgment,22,0.35436
+ts2_q_063,test_set_2,mmr,5,5,doc_1830__chunk_00002,doc_1830.txt,Supreme Court Judgment,2,0.361296
+ts2_q_064,test_set_2,mmr,5,1,doc_3707__chunk_00002,doc_3707.txt,Supreme Court Judgment,2,0.258097
+ts2_q_064,test_set_2,mmr,5,2,doc_6523__chunk_00009,doc_6523.txt,Supreme Court Judgment,9,0.285097
+ts2_q_064,test_set_2,mmr,5,3,doc_2719__chunk_00010,doc_2719.txt,Supreme Court Judgment,10,0.299572
+ts2_q_064,test_set_2,mmr,5,4,doc_1051__chunk_00001,doc_1051.txt,Supreme Court Judgment,1,0.29218
+ts2_q_064,test_set_2,mmr,5,5,doc_3738__chunk_00001,doc_3738.txt,Supreme Court Judgment,1,0.289321
+ts2_q_065,test_set_2,mmr,5,1,doc_7091__chunk_00006,doc_7091.txt,Legal Article,6,0.316619
+ts2_q_065,test_set_2,mmr,5,2,doc_4077__chunk_00006,doc_4077.txt,Supreme Court Judgment,6,0.368484
+ts2_q_065,test_set_2,mmr,5,3,doc_2073__chunk_00005,doc_2073.txt,Supreme Court Judgment,5,0.339739
+ts2_q_065,test_set_2,mmr,5,4,doc_2183__chunk_00014,doc_2183.txt,Supreme Court Judgment,14,0.373091
+ts2_q_065,test_set_2,mmr,5,5,doc_3707__chunk_00002,doc_3707.txt,Supreme Court Judgment,2,0.324213
+ts2_q_066,test_set_2,mmr,5,1,doc_3038__chunk_00006,doc_3038.txt,Supreme Court Judgment,6,0.358023
+ts2_q_066,test_set_2,mmr,5,2,doc_7091__chunk_00008,doc_7091.txt,Legal Article,8,0.39617
+ts2_q_066,test_set_2,mmr,5,3,doc_2352__chunk_00004,doc_2352.txt,Supreme Court Judgment,4,0.405074
+ts2_q_066,test_set_2,mmr,5,4,doc_7091__chunk_00000,doc_7091.txt,Legal Article,0,0.37261
+ts2_q_066,test_set_2,mmr,5,5,doc_295__chunk_00003,doc_295.txt,Supreme Court Judgment,3,0.408956
+ts2_q_067,test_set_2,mmr,5,1,doc_2570__chunk_00013,doc_2570.txt,Supreme Court Judgment,13,0.308837
+ts2_q_067,test_set_2,mmr,5,2,doc_3707__chunk_00002,doc_3707.txt,Supreme Court Judgment,2,0.340534
+ts2_q_067,test_set_2,mmr,5,3,doc_6134__chunk_00009,doc_6134.txt,Supreme Court Judgment,9,0.321144
+ts2_q_067,test_set_2,mmr,5,4,doc_3378__chunk_00002,doc_3378.txt,Supreme Court Judgment,2,0.337855
+ts2_q_067,test_set_2,mmr,5,5,doc_2073__chunk_00005,doc_2073.txt,Supreme Court Judgment,5,0.340057
+ts2_q_068,test_set_2,mmr,5,1,doc_5624__chunk_00021,doc_5624.txt,Supreme Court Judgment,21,0.302878
+ts2_q_068,test_set_2,mmr,5,2,doc_375__chunk_00001,doc_375.txt,Supreme Court Judgment,1,0.328795
+ts2_q_068,test_set_2,mmr,5,3,doc_1480__chunk_00018,doc_1480.txt,Supreme Court Judgment,18,0.330029
+ts2_q_068,test_set_2,mmr,5,4,doc_1289__chunk_00006,doc_1289.txt,Supreme Court Judgment,6,0.304561
+ts2_q_068,test_set_2,mmr,5,5,doc_5416__chunk_00003,doc_5416.txt,Supreme Court Judgment,3,0.32663
+ts2_q_069,test_set_2,mmr,5,1,doc_1119__chunk_00018,doc_1119.txt,Supreme Court Judgment,18,0.377233
+ts2_q_069,test_set_2,mmr,5,2,doc_7073__chunk_00011,doc_7073.txt,Legal Article,11,0.378295
+ts2_q_069,test_set_2,mmr,5,3,doc_3134__chunk_00217,doc_3134.txt,Indian Statute / Act,217,0.413338
+ts2_q_069,test_set_2,mmr,5,4,doc_7091__chunk_00006,doc_7091.txt,Legal Article,6,0.396387
+ts2_q_069,test_set_2,mmr,5,5,doc_6472__chunk_00343,doc_6472.txt,Indian Statute / Act,343,0.385021
+ts2_q_070,test_set_2,mmr,5,1,doc_4615__chunk_00001,doc_4615.txt,Supreme Court Judgment,1,0.300526
+ts2_q_070,test_set_2,mmr,5,2,doc_2073__chunk_00005,doc_2073.txt,Supreme Court Judgment,5,0.321347
+ts2_q_070,test_set_2,mmr,5,3,doc_2570__chunk_00005,doc_2570.txt,Supreme Court Judgment,5,0.32415
+ts2_q_070,test_set_2,mmr,5,4,doc_6853__chunk_00045,doc_6853.txt,Supreme Court Judgment,45,0.323704
+ts2_q_070,test_set_2,mmr,5,5,doc_4454__chunk_00006,doc_4454.txt,Supreme Court Judgment,6,0.32557
+ts2_q_071,test_set_2,mmr,5,1,doc_1046__chunk_00015,doc_1046.txt,Supreme Court Judgment,15,0.333021
+ts2_q_071,test_set_2,mmr,5,2,doc_1588__chunk_00001,doc_1588.txt,Supreme Court Judgment,1,0.337359
+ts2_q_071,test_set_2,mmr,5,3,doc_4077__chunk_00006,doc_4077.txt,Supreme Court Judgment,6,0.34094
+ts2_q_071,test_set_2,mmr,5,4,doc_2073__chunk_00005,doc_2073.txt,Supreme Court Judgment,5,0.346051
+ts2_q_071,test_set_2,mmr,5,5,doc_1588__chunk_00008,doc_1588.txt,Supreme Court Judgment,8,0.360931
+ts2_q_072,test_set_2,mmr,5,1,doc_4077__chunk_00006,doc_4077.txt,Supreme Court Judgment,6,0.280078
+ts2_q_072,test_set_2,mmr,5,2,doc_7091__chunk_00010,doc_7091.txt,Legal Article,10,0.329435
+ts2_q_072,test_set_2,mmr,5,3,doc_2073__chunk_00005,doc_2073.txt,Supreme Court Judgment,5,0.306733
+ts2_q_072,test_set_2,mmr,5,4,doc_5014__chunk_00001,doc_5014.txt,Supreme Court Judgment,1,0.306958
+ts2_q_072,test_set_2,mmr,5,5,doc_2238__chunk_00005,doc_2238.txt,Supreme Court Judgment,5,0.328549
+ts2_q_073,test_set_2,mmr,5,1,doc_7091__chunk_00010,doc_7091.txt,Legal Article,10,0.367229
+ts2_q_073,test_set_2,mmr,5,2,doc_7073__chunk_00008,doc_7073.txt,Legal Article,8,0.3816
+ts2_q_073,test_set_2,mmr,5,3,doc_2042__chunk_00193,doc_2042.txt,Supreme Court Judgment,193,0.394597
+ts2_q_073,test_set_2,mmr,5,4,doc_4876__chunk_00005,doc_4876.txt,Supreme Court Judgment,5,0.38232
+ts2_q_073,test_set_2,mmr,5,5,doc_433__chunk_00084,doc_433.txt,Supreme Court Judgment,84,0.395915
+ts2_q_074,test_set_2,mmr,5,1,doc_422__chunk_00037,doc_422.txt,Supreme Court Judgment,37,0.37513
+ts2_q_074,test_set_2,mmr,5,2,doc_313__chunk_00132,doc_313.txt,Supreme Court Judgment,132,0.41232
+ts2_q_074,test_set_2,mmr,5,3,doc_3378__chunk_00002,doc_3378.txt,Supreme Court Judgment,2,0.387232
+ts2_q_074,test_set_2,mmr,5,4,doc_1473__chunk_00001,doc_1473.txt,Supreme Court Judgment,1,0.422577
+ts2_q_074,test_set_2,mmr,5,5,doc_5182__chunk_00004,doc_5182.txt,Supreme Court Judgment,4,0.41735
+ts2_q_075,test_set_2,mmr,5,1,doc_3707__chunk_00002,doc_3707.txt,Supreme Court Judgment,2,0.281678
+ts2_q_075,test_set_2,mmr,5,2,doc_7050__chunk_00005,doc_7050.txt,Legal Article,5,0.293886
+ts2_q_075,test_set_2,mmr,5,3,doc_7106__chunk_00002,doc_7106.txt,Legal Article,2,0.307817
+ts2_q_075,test_set_2,mmr,5,4,doc_6227__chunk_00003,doc_6227.txt,Supreme Court Judgment,3,0.313336
+ts2_q_075,test_set_2,mmr,5,5,doc_7091__chunk_00005,doc_7091.txt,Legal Article,5,0.299905
+ts2_q_076,test_set_2,mmr,5,1,doc_3707__chunk_00002,doc_3707.txt,Supreme Court Judgment,2,0.331109
+ts2_q_076,test_set_2,mmr,5,2,doc_6399__chunk_00002,doc_6399.txt,Supreme Court Judgment,2,0.360375
+ts2_q_076,test_set_2,mmr,5,3,doc_2183__chunk_00030,doc_2183.txt,Supreme Court Judgment,30,0.375843
+ts2_q_076,test_set_2,mmr,5,4,doc_7091__chunk_00000,doc_7091.txt,Legal Article,0,0.374518
+ts2_q_076,test_set_2,mmr,5,5,doc_5273__chunk_00001,doc_5273.txt,Supreme Court Judgment,1,0.380016
+ts2_q_077,test_set_2,mmr,5,1,doc_7105__chunk_00004,doc_7105.txt,Legal Article,4,0.316173
+ts2_q_077,test_set_2,mmr,5,2,doc_313__chunk_00135,doc_313.txt,Supreme Court Judgment,135,0.357341
+ts2_q_077,test_set_2,mmr,5,3,doc_1495__chunk_00025,doc_1495.txt,Supreme Court Judgment,25,0.352389
+ts2_q_077,test_set_2,mmr,5,4,doc_2238__chunk_00005,doc_2238.txt,Supreme Court Judgment,5,0.345198
+ts2_q_077,test_set_2,mmr,5,5,doc_422__chunk_00029,doc_422.txt,Supreme Court Judgment,29,0.350009
+ts2_q_078,test_set_2,mmr,5,1,doc_7091__chunk_00004,doc_7091.txt,Legal Article,4,0.327082
+ts2_q_078,test_set_2,mmr,5,2,doc_4077__chunk_00006,doc_4077.txt,Supreme Court Judgment,6,0.335806
+ts2_q_078,test_set_2,mmr,5,3,doc_7091__chunk_00010,doc_7091.txt,Legal Article,10,0.354406
+ts2_q_078,test_set_2,mmr,5,4,doc_2352__chunk_00043,doc_2352.txt,Supreme Court Judgment,43,0.397614
+ts2_q_078,test_set_2,mmr,5,5,doc_7028__chunk_00002,doc_7028.txt,Legal Article,2,0.37776
+ts2_q_079,test_set_2,mmr,5,1,doc_4077__chunk_00006,doc_4077.txt,Supreme Court Judgment,6,0.291589
+ts2_q_079,test_set_2,mmr,5,2,doc_6701__chunk_00024,doc_6701.txt,Supreme Court Judgment,24,0.302568
+ts2_q_079,test_set_2,mmr,5,3,doc_34__chunk_00002,doc_34.txt,Supreme Court Judgment,2,0.29577
+ts2_q_079,test_set_2,mmr,5,4,doc_5366__chunk_00022,doc_5366.txt,Supreme Court Judgment,22,0.31553
+ts2_q_079,test_set_2,mmr,5,5,doc_2298__chunk_00072,doc_2298.txt,Supreme Court Judgment,72,0.322023
+ts2_q_080,test_set_2,mmr,5,1,doc_6969__chunk_00001,doc_6969.txt,Legal Article,1,0.336339
+ts2_q_080,test_set_2,mmr,5,2,doc_785__chunk_00090,doc_785.txt,Indian Statute / Act,90,0.358056
+ts2_q_080,test_set_2,mmr,5,3,doc_4067__chunk_00008,doc_4067.txt,Supreme Court Judgment,8,0.361157
+ts2_q_080,test_set_2,mmr,5,4,doc_5970__chunk_00149,doc_5970.txt,Supreme Court Judgment,149,0.364406
+ts2_q_080,test_set_2,mmr,5,5,doc_402__chunk_00123,doc_402.txt,Supreme Court Judgment,123,0.364395
+ts2_q_081,test_set_2,mmr,5,1,doc_682__chunk_00013,doc_682.txt,Supreme Court Judgment,13,0.286971
+ts2_q_081,test_set_2,mmr,5,2,doc_6997__chunk_00005,doc_6997.txt,Legal Article,5,0.308745
+ts2_q_081,test_set_2,mmr,5,3,doc_2932__chunk_00006,doc_2932.txt,Supreme Court Judgment,6,0.309358
+ts2_q_081,test_set_2,mmr,5,4,doc_1848__chunk_00063,doc_1848.txt,Supreme Court Judgment,63,0.296806
+ts2_q_081,test_set_2,mmr,5,5,doc_6472__chunk_00690,doc_6472.txt,Indian Statute / Act,690,0.30767
+ts2_q_082,test_set_2,mmr,5,1,doc_5876__chunk_00006,doc_5876.txt,Supreme Court Judgment,6,0.330147
+ts2_q_082,test_set_2,mmr,5,2,doc_313__chunk_00202,doc_313.txt,Supreme Court Judgment,202,0.367306
+ts2_q_082,test_set_2,mmr,5,3,doc_938__chunk_00111,doc_938.txt,Supreme Court Judgment,111,0.385868
+ts2_q_082,test_set_2,mmr,5,4,doc_433__chunk_00117,doc_433.txt,Supreme Court Judgment,117,0.388073
+ts2_q_082,test_set_2,mmr,5,5,doc_112__chunk_00007,doc_112.txt,Supreme Court Judgment,7,0.354745
+ts2_q_083,test_set_2,mmr,5,1,doc_5970__chunk_00105,doc_5970.txt,Supreme Court Judgment,105,0.217127
+ts2_q_083,test_set_2,mmr,5,2,doc_4167__chunk_00001,doc_4167.txt,Supreme Court Judgment,1,0.244088
+ts2_q_083,test_set_2,mmr,5,3,doc_3354__chunk_00003,doc_3354.txt,Supreme Court Judgment,3,0.236359
+ts2_q_083,test_set_2,mmr,5,4,doc_11__chunk_00004,doc_11.txt,Supreme Court Judgment,4,0.245644
+ts2_q_083,test_set_2,mmr,5,5,doc_1664__chunk_00011,doc_1664.txt,Supreme Court Judgment,11,0.24688
+ts2_q_084,test_set_2,mmr,5,1,doc_172__chunk_00004,doc_172.txt,Supreme Court Judgment,4,0.268758
+ts2_q_084,test_set_2,mmr,5,2,doc_6531__chunk_00007,doc_6531.txt,Supreme Court Judgment,7,0.324442
+ts2_q_084,test_set_2,mmr,5,3,doc_2015__chunk_00004,doc_2015.txt,Supreme Court Judgment,4,0.318146
+ts2_q_084,test_set_2,mmr,5,4,doc_2136__chunk_00001,doc_2136.txt,Supreme Court Judgment,1,0.276091
+ts2_q_084,test_set_2,mmr,5,5,doc_4541__chunk_00002,doc_4541.txt,Supreme Court Judgment,2,0.303651
+ts2_q_085,test_set_2,mmr,5,1,doc_6523__chunk_00009,doc_6523.txt,Supreme Court Judgment,9,0.24835
+ts2_q_085,test_set_2,mmr,5,2,doc_7073__chunk_00009,doc_7073.txt,Legal Article,9,0.260986
+ts2_q_085,test_set_2,mmr,5,3,doc_1248__chunk_00002,doc_1248.txt,Supreme Court Judgment,2,0.287985
+ts2_q_085,test_set_2,mmr,5,4,doc_3134__chunk_00382,doc_3134.txt,Indian Statute / Act,382,0.290726
+ts2_q_085,test_set_2,mmr,5,5,doc_7166__chunk_00006,doc_7166.txt,Legal Article,6,0.273739
+ts2_q_086,test_set_2,mmr,5,1,doc_2049__chunk_00002,doc_2049.txt,Supreme Court Judgment,2,0.278822
+ts2_q_086,test_set_2,mmr,5,2,doc_7091__chunk_00006,doc_7091.txt,Legal Article,6,0.292392
+ts2_q_086,test_set_2,mmr,5,3,doc_6478__chunk_00013,doc_6478.txt,Supreme Court Judgment,13,0.288087
+ts2_q_086,test_set_2,mmr,5,4,doc_2183__chunk_00007,doc_2183.txt,Supreme Court Judgment,7,0.300303
+ts2_q_086,test_set_2,mmr,5,5,doc_4331__chunk_00016,doc_4331.txt,Supreme Court Judgment,16,0.305226
+ts2_q_087,test_set_2,mmr,5,1,doc_3371__chunk_00009,doc_3371.txt,Supreme Court Judgment,9,0.235105
+ts2_q_087,test_set_2,mmr,5,2,doc_418__chunk_00045,doc_418.txt,Supreme Court Judgment,45,0.261615
+ts2_q_087,test_set_2,mmr,5,3,doc_4381__chunk_00009,doc_4381.txt,Supreme Court Judgment,9,0.247657
+ts2_q_087,test_set_2,mmr,5,4,doc_5069__chunk_00026,doc_5069.txt,Supreme Court Judgment,26,0.258623
+ts2_q_087,test_set_2,mmr,5,5,doc_4203__chunk_00005,doc_4203.txt,Supreme Court Judgment,5,0.251535
+ts2_q_088,test_set_2,mmr,5,1,doc_6151__chunk_00013,doc_6151.txt,Supreme Court Judgment,13,0.325672
+ts2_q_088,test_set_2,mmr,5,2,doc_5800__chunk_00004,doc_5800.txt,Supreme Court Judgment,4,0.380775
+ts2_q_088,test_set_2,mmr,5,3,doc_2183__chunk_00026,doc_2183.txt,Supreme Court Judgment,26,0.384604
+ts2_q_088,test_set_2,mmr,5,4,doc_4121__chunk_00026,doc_4121.txt,Supreme Court Judgment,26,0.341146
+ts2_q_088,test_set_2,mmr,5,5,doc_6472__chunk_00687,doc_6472.txt,Indian Statute / Act,687,0.379253
+ts2_q_089,test_set_2,mmr,5,1,doc_4757__chunk_00001,doc_4757.txt,Supreme Court Judgment,1,0.208104
+ts2_q_089,test_set_2,mmr,5,2,doc_6588__chunk_00098,doc_6588.txt,Supreme Court Judgment,98,0.277676
+ts2_q_089,test_set_2,mmr,5,3,doc_1189__chunk_00001,doc_1189.txt,Supreme Court Judgment,1,0.265674
+ts2_q_089,test_set_2,mmr,5,4,doc_7071__chunk_00002,doc_7071.txt,Legal Article,2,0.257761
+ts2_q_089,test_set_2,mmr,5,5,doc_3038__chunk_00007,doc_3038.txt,Supreme Court Judgment,7,0.240979
+ts2_q_090,test_set_2,mmr,5,1,doc_2049__chunk_00001,doc_2049.txt,Supreme Court Judgment,1,0.302499
+ts2_q_090,test_set_2,mmr,5,2,doc_4571__chunk_00158,doc_4571.txt,Supreme Court Judgment,158,0.325884
+ts2_q_090,test_set_2,mmr,5,3,doc_7071__chunk_00002,doc_7071.txt,Legal Article,2,0.320862
+ts2_q_090,test_set_2,mmr,5,4,doc_5591__chunk_00009,doc_5591.txt,Supreme Court Judgment,9,0.326345
+ts2_q_090,test_set_2,mmr,5,5,doc_5747__chunk_00014,doc_5747.txt,Supreme Court Judgment,14,0.337107
+ts2_q_091,test_set_2,mmr,5,1,doc_2183__chunk_00013,doc_2183.txt,Supreme Court Judgment,13,0.368942
+ts2_q_091,test_set_2,mmr,5,2,doc_624__chunk_00007,doc_624.txt,Supreme Court Judgment,7,0.406155
+ts2_q_091,test_set_2,mmr,5,3,doc_6646__chunk_00001,doc_6646.txt,Supreme Court Judgment,1,0.406966
+ts2_q_091,test_set_2,mmr,5,4,doc_5062__chunk_00022,doc_5062.txt,Supreme Court Judgment,22,0.389406
+ts2_q_091,test_set_2,mmr,5,5,doc_2042__chunk_00186,doc_2042.txt,Supreme Court Judgment,186,0.382517
+ts2_q_092,test_set_2,mmr,5,1,doc_1735__chunk_00025,doc_1735.txt,Supreme Court Judgment,25,0.251333
+ts2_q_092,test_set_2,mmr,5,2,doc_16__chunk_00019,doc_16.txt,Supreme Court Judgment,19,0.291569
+ts2_q_092,test_set_2,mmr,5,3,doc_2472__chunk_00058,doc_2472.txt,Supreme Court Judgment,58,0.281753
+ts2_q_092,test_set_2,mmr,5,4,doc_1735__chunk_00023,doc_1735.txt,Supreme Court Judgment,23,0.269249
+ts2_q_092,test_set_2,mmr,5,5,doc_7048__chunk_00004,doc_7048.txt,Legal Article,4,0.281374
+ts2_q_093,test_set_2,mmr,5,1,doc_503__chunk_00003,doc_503.txt,Supreme Court Judgment,3,0.19067
+ts2_q_093,test_set_2,mmr,5,2,doc_1853__chunk_00002,doc_1853.txt,Supreme Court Judgment,2,0.216854
+ts2_q_093,test_set_2,mmr,5,3,doc_4398__chunk_00017,doc_4398.txt,Supreme Court Judgment,17,0.19246
+ts2_q_093,test_set_2,mmr,5,4,doc_1587__chunk_00002,doc_1587.txt,Supreme Court Judgment,2,0.216477
+ts2_q_093,test_set_2,mmr,5,5,doc_1531__chunk_00025,doc_1531.txt,Supreme Court Judgment,25,0.204301
+ts2_q_094,test_set_2,mmr,5,1,doc_273__chunk_00003,doc_273.txt,Supreme Court Judgment,3,0.265886
+ts2_q_094,test_set_2,mmr,5,2,doc_1749__chunk_00006,doc_1749.txt,Supreme Court Judgment,6,0.274966
+ts2_q_094,test_set_2,mmr,5,3,doc_245__chunk_00017,doc_245.txt,Supreme Court Judgment,17,0.288811
+ts2_q_094,test_set_2,mmr,5,4,doc_6449__chunk_00010,doc_6449.txt,Supreme Court Judgment,10,0.285733
+ts2_q_094,test_set_2,mmr,5,5,doc_3205__chunk_00031,doc_3205.txt,Supreme Court Judgment,31,0.27034
+ts2_q_095,test_set_2,mmr,5,1,doc_1503__chunk_00001,doc_1503.txt,Supreme Court Judgment,1,0.270694
+ts2_q_095,test_set_2,mmr,5,2,doc_1848__chunk_00028,doc_1848.txt,Supreme Court Judgment,28,0.27696
+ts2_q_095,test_set_2,mmr,5,3,doc_2374__chunk_00006,doc_2374.txt,Supreme Court Judgment,6,0.279927
+ts2_q_095,test_set_2,mmr,5,4,doc_5169__chunk_00022,doc_5169.txt,Supreme Court Judgment,22,0.27742
+ts2_q_095,test_set_2,mmr,5,5,doc_4631__chunk_00002,doc_4631.txt,Supreme Court Judgment,2,0.277311
+ts2_q_096,test_set_2,mmr,5,1,doc_6159__chunk_00035,doc_6159.txt,Supreme Court Judgment,35,0.26082
+ts2_q_096,test_set_2,mmr,5,2,doc_2617__chunk_00011,doc_2617.txt,Supreme Court Judgment,11,0.28699
+ts2_q_096,test_set_2,mmr,5,3,doc_331__chunk_00002,doc_331.txt,Supreme Court Judgment,2,0.266534
+ts2_q_096,test_set_2,mmr,5,4,doc_4520__chunk_00015,doc_4520.txt,Supreme Court Judgment,15,0.281014
+ts2_q_096,test_set_2,mmr,5,5,doc_5344__chunk_00002,doc_5344.txt,Supreme Court Judgment,2,0.280301
+ts2_q_097,test_set_2,mmr,5,1,doc_4233__chunk_00019,doc_4233.txt,Supreme Court Judgment,19,0.256968
+ts2_q_097,test_set_2,mmr,5,2,doc_4609__chunk_00014,doc_4609.txt,Supreme Court Judgment,14,0.280569
+ts2_q_097,test_set_2,mmr,5,3,doc_2547__chunk_00003,doc_2547.txt,Supreme Court Judgment,3,0.279397
+ts2_q_097,test_set_2,mmr,5,4,doc_6849__chunk_00005,doc_6849.txt,Supreme Court Judgment,5,0.28021
+ts2_q_097,test_set_2,mmr,5,5,doc_495__chunk_00005,doc_495.txt,Supreme Court Judgment,5,0.286014
+ts2_q_098,test_set_2,mmr,5,1,doc_7073__chunk_00009,doc_7073.txt,Legal Article,9,0.321598
+ts2_q_098,test_set_2,mmr,5,2,doc_3252__chunk_00046,doc_3252.txt,Supreme Court Judgment,46,0.337262
+ts2_q_098,test_set_2,mmr,5,3,doc_3134__chunk_00217,doc_3134.txt,Indian Statute / Act,217,0.353305
+ts2_q_098,test_set_2,mmr,5,4,doc_6263__chunk_01260,doc_6263.txt,Supreme Court Judgment,1260,0.363402
+ts2_q_098,test_set_2,mmr,5,5,doc_3184__chunk_00191,doc_3184.txt,Supreme Court Judgment,191,0.384744
+ts2_q_099,test_set_2,mmr,5,1,doc_4861__chunk_00003,doc_4861.txt,Supreme Court Judgment,3,0.26869
+ts2_q_099,test_set_2,mmr,5,2,doc_291__chunk_00007,doc_291.txt,Supreme Court Judgment,7,0.298361
+ts2_q_099,test_set_2,mmr,5,3,doc_3917__chunk_00016,doc_3917.txt,Supreme Court Judgment,16,0.282461
+ts2_q_099,test_set_2,mmr,5,4,doc_3424__chunk_00006,doc_3424.txt,Supreme Court Judgment,6,0.286119
+ts2_q_099,test_set_2,mmr,5,5,doc_3465__chunk_00008,doc_3465.txt,Supreme Court Judgment,8,0.287595
+ts2_q_100,test_set_2,mmr,5,1,doc_6399__chunk_00002,doc_6399.txt,Supreme Court Judgment,2,0.295819
+ts2_q_100,test_set_2,mmr,5,2,doc_703__chunk_00020,doc_703.txt,Supreme Court Judgment,20,0.332903
+ts2_q_100,test_set_2,mmr,5,3,doc_4013__chunk_00003,doc_4013.txt,Supreme Court Judgment,3,0.329131
+ts2_q_100,test_set_2,mmr,5,4,doc_5414__chunk_00001,doc_5414.txt,Supreme Court Judgment,1,0.319679
+ts2_q_100,test_set_2,mmr,5,5,doc_2594__chunk_00005,doc_2594.txt,Supreme Court Judgment,5,0.320036

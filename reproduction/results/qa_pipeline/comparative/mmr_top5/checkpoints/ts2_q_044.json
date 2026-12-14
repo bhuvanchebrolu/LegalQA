@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_044",
+  "question": "My Name Is Shushant Verma,i Am In Relationship With A Girl Since One Year, Girl Promised To Marry With Me,but After Physical Relationship She Is Refusing To Marry With Me,can I Take Legal Action On This Please Suggest Me",
+  "answer": "Based on the information provided, it seems that you are in a situation where your girlfriend has broken off a relationship and refused to marry you after having physical relations. This situation does not appear to fit within the legal framework of \"relationship in the nature of marriage\" as defined in Section 2(f) of the Dowry Prohibition Act (DV Act), which typically covers situations where a woman is coerced into marriage due to dowry demands.\n\nThe legal issues you are facing are more aligned with the concept of breach of promise to marry, which is a common law concept that deals with situations where a man promises to marry a woman but then reneges on that promise. However, the specific legal remedies available to you would depend on the jurisdiction and the specific circumstances of your relationship.\n\nHere are some steps you might consider:\n\n1. **Seek Legal Advice**: Consulting with a lawyer who specializes in matrimonial and family law would be the best course of action. They can provide you with a thorough understanding of your legal rights and options.\n\n2. **Consider a Civil Suit**: You might be able to file a suit for breach of promise to marry. This would involve proving that you had a valid promise to marry and that your girlfriend reneged on that promise. You would need to show that you relied on this promise and suffered damages as a result.\n\n3. **Dowry Prohibition Act**: If you believe that your girlfriend was coerced into the relationship due to dowry demands, you might be able to use the Dowry Prohibition Act to seek legal action. However, this would depend on the specific facts of your case.\n\n4. **Domestic Violence Act**: If you believe that your girlfriend's refusal to marry you is part of a pattern of domestic violence, you might be able to use the Domestic Violence Act to seek legal action. This act covers a broader range of domestic abuse issues.\n\n5. **Mediation**: Sometimes, mediation can help resolve disputes without going to court. A mediator can facilitate a conversation between you and your girlfriend to try and resolve the issue amicably.\n\n6. **Counseling**: Sometimes, counseling can help both parties understand each other's perspectives and work towards a resolution.\n\nGiven the complexity of your situation, it is crucial to seek professional legal advice to understand your options and the best course of action.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1734,
+  "eval_count": 474,
+  "answer_char_count": 2382,
+  "generation_time_seconds": 82.421,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1074__chunk_00008",
+      "source_filename": "doc_1074.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.256598,
+      "question_id": "ts2_q_044"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2760__chunk_00007",
+      "source_filename": "doc_2760.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.289036,
+      "question_id": "ts2_q_044"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_5328__chunk_00004",
+      "source_filename": "doc_5328.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.285582,
+      "question_id": "ts2_q_044"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_5062__chunk_00003",
+      "source_filename": "doc_5062.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.264636,
+      "question_id": "ts2_q_044"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_6018__chunk_00007",
+      "source_filename": "doc_6018.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.300476,
+      "question_id": "ts2_q_044"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_028",
+  "question": "My Question Is: I'm And 17 Year Old Boy And One Of My School's Senior Teacher Humiliates Each And Every Student For No Reason Or Just For A Really Small Problem Like Couldn't Answer The Question They Asked To Me Regarding Studies. There's A Rumour In My School That She Forced A Student To Commit Suicide A Few Years Ago, Again It's A Rumour I'm Not 100% Sure Yet. Can You Please Help Me If I Can Take Any Legal Actions For Humiliation And Mental Harrasment. Thank You",
+  "answer": "Based on the information provided, it seems that you are experiencing harassment and mental harassment from a senior teacher at your school. However, taking legal action requires a solid foundation of evidence and a clear understanding of the legal framework in India. Here are some steps you can consider:\n\n1. **Document Everything**: Keep a record of all instances of humiliation and harassment. Note the date, time, and details of each incident. This will be crucial if you decide to take legal action.\n\n2. **Report to the School Authorities**: Inform the school management about the incidents. They should have a code of conduct and anti-harassment policy in place. If the school does not address the issue, you can escalate it to the Principal or the Anti-Bullying Committee.\n\n3. **Seek Support from Parents**: Inform your parents about the situation. They can provide support and may also consider taking the matter to the school management or even to the authorities.\n\n4. **Legal Advice**: Consult with a legal professional who specializes in harassment cases. They can provide you with legal advice and guide you on the best course of action. In India, you can seek help from a lawyer who specializes in harassment cases or a lawyer who handles family law cases, as harassment cases often fall under the domain of family law.\n\n5. **Report to the Police**: If you have concrete evidence that the teacher has committed a crime, such as threatening suicide, you can report the matter to the police. The police can investigate and take the necessary legal actions.\n\n6. **Report to the Cyber Crime Cell**: If the harassment involves online bullying or cyber harassment, you can report it to the cyber crime cell. They can investigate and take necessary legal actions.\n\n7. **Seek Support from the Juvenile Justice Board**: If the harassment involves minors, you can report it to the Juvenile Justice Board. They can conduct an inquiry and take necessary actions.\n\n8. **Seek Support from the School Management**: If the school management does not take adequate action, you can seek support from the school management or the Board of School Education (BSE) to ensure that the school complies with its anti-harassment policy.\n\nGiven the nature of the harassment, it is important to have a clear understanding of the legal framework and the specific laws that apply to harassment cases in India. The **Protection of Children from Sexual Offences Act (POCSO)** and the **Juvenile Justice (Care and Protection of Children) Act, 2000** are relevant laws that might apply to your situation. However, consulting with a legal expert is crucial to understand your rights and the best course of action.\n\nRemember, taking legal action is a serious step and should be taken after thorough consideration and with the support of legal professionals.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 733,
+  "eval_count": 559,
+  "answer_char_count": 2835,
+  "generation_time_seconds": 100.876,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2307__chunk_00001",
+      "source_filename": "doc_2307.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.266268,
+      "question_id": "ts2_q_028"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_7073__chunk_00012",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 12,
+      "distance": 0.275707,
+      "question_id": "ts2_q_028"
+    }
+  ]
+}

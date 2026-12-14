@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_073",
+  "question": "I Sent A Hii To A Number I Got From A Whatsapp Group,it Is A Dating Number...they Call Me Back And Started Threatening Me That They Have My Photo..and Give Case To Station...bt I Didnt Send Or Talk Anything Except A Hii...i Believe It Is A Honeytrap. Is There Anything I Need To Worry About?",
+  "answer": "Based on the information provided, it sounds like you may have been a victim of a honeytrap scam. In a honeytrap scam, scammers often use fake dating profiles to lure victims into conversations, and then use the conversations as a pretext to request personal information or engage in other fraudulent activities. The fact that they are threatening you with having your photo and giving a case to the police suggests that they are trying to create a sense of urgency and fear to manipulate you into complying with their demands.\n\nHere are some steps you can take to address this situation:\n\n1. **Do Not Comply with Their Demands**: Do not send any more messages, provide any personal information, or engage in any further conversations. This could escalate the situation and make it more difficult to resolve.\n\n2. **Report the Incident**: Report the incident to the relevant authorities, such as the police, and provide them with all the details you have. You can also report it to the Indian National Cyber Crime Reporting Portal (https://nccrp.gov.in/).\n\n3. **Block the Number**: Block the number from your phone to prevent further communication.\n\n4. **Document Everything**: Keep a record of all communications, including screenshots and timestamps. This can be useful for any future legal actions or reporting.\n\n5. **Seek Legal Advice**: Given the nature of the scam, it might be advisable to seek legal advice from a qualified legal professional who can provide you with specific guidance and support.\n\n6. **Be Wary of Future Contacts**: Be cautious about any future contacts from the number or any other similar numbers. If you receive any further messages, do not respond and report them to the authorities.\n\nRemember, it's important to stay vigilant and not engage with the scammers. If you have any specific questions or need further assistance, feel free to ask.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 878,
+  "eval_count": 368,
+  "answer_char_count": 1871,
+  "generation_time_seconds": 71.03,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7091__chunk_00010",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 10,
+      "distance": 0.367229,
+      "question_id": "ts2_q_073"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5348__chunk_00162",
+      "source_filename": "doc_5348.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 162,
+      "distance": 0.373676,
+      "question_id": "ts2_q_073"
+    }
+  ]
+}

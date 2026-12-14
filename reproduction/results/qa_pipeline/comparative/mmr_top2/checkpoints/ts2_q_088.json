@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_088",
+  "question": "I Want A Certified Order Copy Of My Old Case Announced In April 2006",
+  "answer": "Based on the context provided, it seems you are dealing with a situation where you want a certified copy of a judgment or order from a case that was announced in April 2006. The context suggests that the appellate court may require a certified copy of the judgment or order before proceeding with the appeal. \n\nHere\u2019s what you can do:\n\n1. **Obtain the Original Judgment/Order**: First, you need to obtain the original judgment or order from the court. If you have not already obtained it, you should request it from the court.\n\n2. **Get a Certified Copy**: Once you have the original judgment or order, you should get it certified. This process usually involves paying a fee and having the document verified by the court. The certified copy will be a legal document that is officially recognized and can be used in legal proceedings.\n\n3. **Present the Certified Copy to the Appellate Court**: After obtaining the certified copy, you should present it to the appellate court. The court may require you to file the certified copy along with your appeal petition.\n\n4. **Follow the Court\u2019s Procedures**: Depending on the court\u2019s procedures, you might need to file the certified copy along with your appeal petition. The court may also require you to provide additional information or evidence to support your appeal.\n\nIf you need further assistance or specific guidance on how to proceed, it would be best to consult with a legal professional who can provide more tailored advice based on your specific situation and jurisdiction.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 749,
+  "eval_count": 301,
+  "answer_char_count": 1526,
+  "generation_time_seconds": 57.225,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6151__chunk_00013",
+      "source_filename": "doc_6151.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.325672,
+      "question_id": "ts2_q_088"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5800__chunk_00004",
+      "source_filename": "doc_5800.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.380775,
+      "question_id": "ts2_q_088"
+    }
+  ]
+}

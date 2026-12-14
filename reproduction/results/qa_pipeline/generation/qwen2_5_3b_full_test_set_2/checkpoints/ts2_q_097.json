@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_097",
+  "question": "My Wife Has Filed Wrong Dvc Case 3 Years Back. In The Affidavit She Has Falsely Mentioned That She Has No Means Of Earning And Obtained Maintenance Order From The Court. I Approached Her Company And Obtained Her Experience Letter. Question: 1. Do We Need To File A Separate 193 Ipc Case Against My Wife In The Lower Court Or Can We Give A 193 Ipc Petition To The Same Dvc Case Court. 2. What Is The Time Limit Or Limitation For Filing 193 Ipc In The Lower Court. Since It Is A Criminal Case I Think There Will Be No Time Limit. Please Confirm",
+  "answer": "Based on the information provided, it seems you are dealing with a situation where your wife has obtained a maintenance order from a Domestic Violence Court (DVC) based on a false affidavit claiming she has no means of earning. You have obtained her experience letter, which contradicts her claim. \n\n### 1. Filing a Separate IPC Case:\nYou do not need to file a separate case under Section 406 of the Indian Penal Code (IPC) in the lower court. The DVC case is already in the system, and you can use the existing case to challenge the validity of the maintenance order. You can file a petition under Section 406 of the IPC within the same DVC court, which is a criminal case and thus not subject to the limitation period specified in Section 468(3) of the Code of Criminal Procedure (CrPC).\n\n### 2. Time Limit for Filing Section 406 IPC:\nThere is no specific time limit for filing a Section 406 IPC case. The limitation period for Section 406 IPC is three years from the date of the act constituting the offense. Since the act of filing a false affidavit occurred in October, 1986, and the maintenance order was obtained in September, 1990, you can file the Section 406 IPC case at any time within the next three years from September, 1990.\n\n### Steps to Take:\n1. **File a Petition under Section 406 IPC**: You can file a petition under Section 406 IPC in the same DVC court where the maintenance order was obtained. This petition will challenge the validity of the maintenance order based on the false affidavit.\n2. **Present the Evidence**: Include the experience letter obtained from your wife's company as evidence to support your claim.\n3. **Proceed with the Case**: The court will consider the evidence and decide whether the maintenance order should be quashed or modified.\n\n### Conclusion:\nYou do not need to file a separate case under Section 406 IPC. You can file a petition within the existing DVC case, and there is no specific time limit for filing such a petition.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 948,
+  "eval_count": 453,
+  "answer_char_count": 1977,
+  "generation_time_seconds": 68.775,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4233__chunk_00019",
+      "source_filename": "doc_4233.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 19,
+      "distance": 0.256968,
+      "question_id": "ts2_q_097"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4609__chunk_00014",
+      "source_filename": "doc_4609.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 14,
+      "distance": 0.280569,
+      "question_id": "ts2_q_097"
+    }
+  ]
+}

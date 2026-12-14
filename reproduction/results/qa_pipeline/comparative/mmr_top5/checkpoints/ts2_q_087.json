@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_087",
+  "question": "Sir Vac Iniated Trial Case In 2015 Against Me In A Trap Case. Since I Have Got Various Docs Thro Rti In Various Dept In Support Me They Got Irritated N Intentionally Filed 2nd Fir On Me In 2016 On D Grounds That I Got It Out Of My Influence As Well Fabricated By Inserting In The File Illegally During My Suspension Period. This I Don't Know. Now In 5/2021 They Transferred This Fir To Commissioner Of Disciplinary Proceedings With Additional Corruption Demand Charges. I Know They Intentionally Foisted This Case. Can I Move To Hc To Quash This On Merit?",
+  "answer": "Based on the information provided, it seems that the second FIR was filed with the intention of creating a new case against you, possibly to circumvent the original case or to add additional charges. This behavior is highly unethical and could be considered a misuse of the legal system. \n\nGiven that you have various documents from RTI applications in support of your case, and you suspect that the second FIR was fabricated and inserted during your suspension period, you have grounds to challenge the validity of the FIR. \n\nHere are some steps you can consider:\n\n1. **Seek Legal Advice**: It is crucial to consult with a legal expert who can provide you with a detailed analysis of your case and guide you on the best course of action. They can help you understand the legal framework and the best strategies to pursue.\n\n2. **File a Writ Petition**: You can file a Writ Petition (Crl.) before the High Court of Delhi to quash the FIR. The High Court has the power to quash FIRs that are frivolous, vexatious, or have been filed with malafide intentions.\n\n3. **Document Everything**: Keep all your documents, including RTI applications, emails, and any other relevant evidence. This will be crucial in supporting your case.\n\n4. **Examine the FIR**: Review the FIR thoroughly to identify any inconsistencies or irregularities. If you can provide evidence that the FIR was fabricated, this will strengthen your case.\n\n5. **Consult with the Disciplinary Authority**: Since the FIR has been transferred to the Commissioner of Disciplinary Proceedings, you can also seek their advice on how to proceed. They may have additional insights into the case.\n\n6. **Consider the Additional Charges**: If the additional corruption charges are also fabricated, you can also challenge these in your Writ Petition.\n\n7. **Prepare a Strong Case**: Present your case in a clear and organized manner. Highlight the inconsistencies and the malicious intent behind the second FIR.\n\nGiven the nature of the allegations and the potential misuse of the legal system, it is advisable to seek legal assistance to ensure that your case is handled appropriately and effectively.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1947,
+  "eval_count": 430,
+  "answer_char_count": 2150,
+  "generation_time_seconds": 92.748,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3371__chunk_00009",
+      "source_filename": "doc_3371.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.235105,
+      "question_id": "ts2_q_087"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_418__chunk_00045",
+      "source_filename": "doc_418.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 45,
+      "distance": 0.261615,
+      "question_id": "ts2_q_087"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_4381__chunk_00009",
+      "source_filename": "doc_4381.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.247657,
+      "question_id": "ts2_q_087"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_5069__chunk_00026",
+      "source_filename": "doc_5069.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 26,
+      "distance": 0.258623,
+      "question_id": "ts2_q_087"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4203__chunk_00005",
+      "source_filename": "doc_4203.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.251535,
+      "question_id": "ts2_q_087"
+    }
+  ]
+}

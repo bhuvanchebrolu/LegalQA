@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_018",
+  "question": "Sir, What Is Required To Be Done To Get Anticipatory Bail Or In Ipc 354 B Case, What Is The Maximum Cost To Get Anticipatory Bail Or In How Many Days Can Anticipatory Bail Be Obtained",
+  "answer": "To get anticipatory bail under Section 438 of the Code of Criminal Procedure (CrPC), several steps and considerations are involved:\n\n1. **Application**: The person who seeks anticipatory bail must file an application before the Sessions Court. This application should be supported by affidavits and other relevant documents.\n\n2. **Reasons for Anticipatory Bail**: The application must be based on reasonable grounds that the person is not likely to abscond or misuse their liberty while on bail. This could be due to the nature of the case, the person's social status, or other compelling reasons.\n\n3. **Conditions**: The court may impose certain conditions along with the bail. These conditions could include regular attendance at the police station, payment of bail money, and sometimes, the presence of sureties.\n\n4. **Costs**: The cost of obtaining anticipatory bail can vary. Generally, the cost includes the application fee, court fees, and any other associated costs. The exact amount can depend on the court and the specific circumstances of the case.\n\n5. **Time Frame**: The time frame for obtaining anticipatory bail can vary. In some cases, it might take a few days, while in others, it could take several weeks or even months. The exact time frame depends on the court's workload and the complexity of the case.\n\nIn the context of IPC 354 (which deals with rape), the process and requirements would be similar to other cases under Section 438 of the CrPC. The court would consider the nature of the offense, the person's social status, and other relevant factors to decide on the grant of anticipatory bail.\n\n**Summary**:\n- **Application**: File an application before the Sessions Court.\n- **Reasons**: Provide reasonable grounds for not absconding or misusing bail.\n- **Conditions**: Court may impose conditions.\n- **Costs**: Varies, depending on the court and case specifics.\n- **Time Frame**: Can take a few days to several months.\n\nFor a specific case, it is advisable to consult with a legal expert or the court directly to get a more precise answer.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1687,
+  "eval_count": 435,
+  "answer_char_count": 2067,
+  "generation_time_seconds": 71.102,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4384__chunk_00001",
+      "source_filename": "doc_4384.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.209834,
+      "question_id": "ts2_q_018"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5970__chunk_00023",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 23,
+      "distance": 0.21223,
+      "question_id": "ts2_q_018"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_5970__chunk_00005",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.216083,
+      "question_id": "ts2_q_018"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_7053__chunk_00000",
+      "source_filename": "doc_7053.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 0,
+      "distance": 0.216836,
+      "question_id": "ts2_q_018"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5970__chunk_00003",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.219326,
+      "question_id": "ts2_q_018"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_030",
+  "question": "Sir , After Death Of My Mother And Father My Uncle Became My Legal Guardian By Family Court Patna. Without My Knowledge He Take My Signature On Power Of Attorney , When I Was 18 Yr And 7 Month Old. After 4 Months He Sold My All Land Using That Power Of Attorney. Can I Challenge That Registered Power Of Attorney, Because Few People Saying That I Can Only Sign On Any Contract Only After 21 Yrs. Please Tell Me What Could I Do??",
+  "answer": "Based on the information provided, you have a valid legal concern regarding the unauthorized use of your signature on the power of attorney. Here are some steps you can consider taking:\n\n1. **Review the Power of Attorney**: You should review the power of attorney to see if it contains any provisions that would allow it to be used after your 21st birthday. If such provisions exist, you may have grounds to challenge its validity.\n\n2. **Consult a Legal Advisor**: Given the complexity of the situation, consulting with a legal advisor who specializes in property and contracts would be beneficial. They can provide you with a more detailed analysis and advice tailored to your specific circumstances.\n\n3. **Seek Legal Advice on Voidness**: You can seek legal advice on whether the power of attorney is void due to the unauthorized use of your signature. In India, a power of attorney can be considered void if it is signed without the consent of the person who is supposed to be the principal (in this case, you).\n\n4. **File a Suit**: If you decide to proceed, you can file a suit in a court of competent jurisdiction. The suit could be for the declaration that the power of attorney is void and for the recovery of the property sold using the power of attorney.\n\n5. **Evidence Collection**: Collect all relevant documents, including the power of attorney, any correspondence with your uncle, and any other evidence that supports your claim. This might include medical records, school records, or any other documentation that shows your age at the time the power of attorney was signed.\n\n6. **Legal Representation**: It might be advisable to have legal representation, especially if you are not comfortable handling the legal process yourself. A lawyer can help you navigate the legal system and ensure that your rights are protected.\n\nGiven the circumstances, it is important to act promptly to preserve your rights and to prevent further loss of your property.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 939,
+  "eval_count": 380,
+  "answer_char_count": 1963,
+  "generation_time_seconds": 83.01,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2550__chunk_00002",
+      "source_filename": "doc_2550.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.259903,
+      "question_id": "ts2_q_030"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4132__chunk_00004",
+      "source_filename": "doc_4132.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.262707,
+      "question_id": "ts2_q_030"
+    }
+  ]
+}

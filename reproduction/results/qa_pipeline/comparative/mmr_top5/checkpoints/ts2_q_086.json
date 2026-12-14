@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_086",
+  "question": "One Of My Female Family Member Alleged That I Abused Her On Phone Call And Threatened To Kill Her. She Has Mentioned My Phone Number In Complaint But Didn't Mention The Number On Which I Made A Call. I Have My Numbers 3 Months Call Details Where Not A Single Number Belongs To Her And Nor I Abused To Anyone. Actually I Didn't Make A Call To Her Thatswhy I Want To Make Complaint Against Her And File Defamation Case For Financial Compensation. Kindly Suggest What Could Be Done In Such Case And I Also Want To Punish Her By Court ?",
+  "answer": "Based on the information provided, it seems that your female family member has made a complaint against you, alleging that you abused her on a phone call and threatened to kill her. However, she did not mention the number on which you allegedly made the call. Here are some steps you can consider:\n\n1. **Review Your Call Logs**: Since you have your call logs for the past three months, review them to see if you made any calls to the number mentioned in the complaint. If you did not make any calls to that number, you can use this as evidence to support your claim that you did not make the call.\n\n2. **Contact the Police**: If you have not already done so, you should contact the police to file a complaint. Provide them with your call logs and any other evidence that you have. The police will investigate the complaint and may need to speak with your family member to clarify the situation.\n\n3. **File a Counter-Complaint**: If you have evidence that you did not make the call, you can file a counter-complaint against your family member. This can be done through the legal system, and you can seek compensation for any damages or injuries you may have suffered.\n\n4. **Seek Legal Advice**: It is advisable to seek legal advice from a lawyer who specializes in family law or personal injury cases. They can provide you with guidance on how to proceed and what evidence you need to gather.\n\n5. **Document Everything**: Keep all communications, including emails, text messages, and any other interactions, as they may be useful in your defense.\n\n6. **Avoid Contact**: Until the matter is resolved, avoid any contact with your family member to prevent any further escalation of the situation.\n\n7. **Consider a Mediation**: Sometimes, mediation can be a helpful way to resolve disputes without going to court. A neutral third party can help both sides understand each other's perspectives and find a mutually acceptable solution.\n\nRemember, it is important to act promptly and provide clear, factual evidence to support your claims.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1845,
+  "eval_count": 409,
+  "answer_char_count": 2031,
+  "generation_time_seconds": 87.662,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2049__chunk_00002",
+      "source_filename": "doc_2049.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.278822,
+      "question_id": "ts2_q_086"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_7091__chunk_00006",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 6,
+      "distance": 0.292392,
+      "question_id": "ts2_q_086"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_6478__chunk_00013",
+      "source_filename": "doc_6478.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.288087,
+      "question_id": "ts2_q_086"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2183__chunk_00007",
+      "source_filename": "doc_2183.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.300303,
+      "question_id": "ts2_q_086"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4331__chunk_00016",
+      "source_filename": "doc_4331.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 16,
+      "distance": 0.305226,
+      "question_id": "ts2_q_086"
+    }
+  ]
+}

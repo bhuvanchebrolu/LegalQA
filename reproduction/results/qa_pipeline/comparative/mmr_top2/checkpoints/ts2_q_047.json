@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_047",
+  "question": "A Boy In My Near By Place Used To Stalked Me While My Studying 8th Standard....due To False Friendship I Too Talked With Him Unknowingly At That Tender Age...but My Parents Found Out That And Fought With His House...and We Stopped Talking...but After Two Years He Got My Contact Number Somewhere Else..and Contacted Me...at This Time ...he Spoke With Me For Some Days And Without Any Reason He Blocked Me In Social Media And All Sort Of Thhings And Went Out...the Same Thing Continue After Two Years...and In The Year Of 2021 He Joined In Indian Army ...at The Year Of 2022 In The Month Of January After Completing His Training...he Got My Number Somewhere And Used To Call Me Always Eventhough I Blocked Him...and At Once I Called Hi Back And Explained...i Dont Have Much Maturity At That Time So I Talked With You...but Now I Have Some Bit Of Maturity And Said That It Wont It Work It Out And Dont Disturb Me...but He Didnt Leave Me...he Ued To Call Again And Again Daily....and At Some Point I Too Accepted His Love...because Even After These Much Of Years He Searched And Returned Backed To Me...i Had Been Emotionally Fooled....one Day He Said That If We Have Physical Relationship No One Even Can Separate Us...but I Refused To That...he Used To Force Me For A Long Time..but I Refused All Time...one Day While We Went Out For An Outing...he Forcefully Made Me To Have An Intimate Relationship...i Cant Resist Him...as He Was Very Much Violent At That Time...now He Is Saying That I Cant Marry You As We Are Belonging To Different Community And My Family Wont Accept This...i Dont Know What To Do..since I Was Studying...i Have Been Undergoing A Sever Mental Depression And Agony",
+  "answer": "It sounds like you are in a very difficult and distressing situation. It is important to seek legal and psychological support to navigate this complex and sensitive issue.\n\nFrom the information you provided, it seems like you have been subjected to harassment and physical abuse by someone who has been stalking you. This is a serious matter and you should take immediate steps to protect yourself and seek help.\n\nHere are some steps you can take:\n\n1. **Seek Legal Advice**: Contact a lawyer who specializes in family law and harassment cases. They can provide you with legal advice and help you understand your rights and options. They can also help you file a complaint with the police and the local authorities.\n\n2. **Document Everything**: Keep a record of all communications, including calls, messages, and any threats. This documentation can be crucial in any legal proceedings.\n\n3. **Seek Psychological Support**: Given the emotional and psychological impact of this situation, it is important to seek help from a psychologist or counselor who can provide you with support and guidance.\n\n4. **Report to Authorities**: Report the harassment and abuse to the police. This can help prevent further harm and may lead to legal action against the perpetrator.\n\n5. **Protect Yourself**: If you feel unsafe, consider changing your phone number, using a burner phone, and avoiding places where you might encounter him.\n\n6. **Legal Advice on Marriage**: Regarding your concern about marriage, it is important to understand the legal implications. Different communities have different views on marriage, and it is advisable to consult with a family law expert who can provide you with a clear understanding of the legal aspects.\n\n7. **Support from Family and Friends**: Lean on your support system. It might be helpful to talk to trusted friends or family members who can provide you with emotional support and help you navigate this situation.\n\nRemember, you are not alone, and there are resources available to help you. It is important to prioritize your safety and well-being.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1118,
+  "eval_count": 390,
+  "answer_char_count": 2075,
+  "generation_time_seconds": 75.451,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3371__chunk_00004",
+      "source_filename": "doc_3371.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.237656,
+      "question_id": "ts2_q_047"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_313__chunk_00200",
+      "source_filename": "doc_313.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 200,
+      "distance": 0.294446,
+      "question_id": "ts2_q_047"
+    }
+  ]
+}

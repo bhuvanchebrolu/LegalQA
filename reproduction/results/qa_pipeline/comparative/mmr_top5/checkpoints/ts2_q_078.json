@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_078",
+  "question": "I Am Getting An Message N Call Fro Repaying Fraud Loans App",
+  "answer": "Based on the context provided, it sounds like you are dealing with a scam related to a loan or financial fraud. The scammer is likely using various tactics to make you believe you owe money for a loan that you never received or that you never applied for. They might be using fake bank accounts, changing contact information, and even altering the details of the loan to make it seem like you are responsible for the repayment.\n\nHere are some steps you can take:\n\n1. **Do Not Pay**: Do not send any money to the scammer. They are likely using the money you send to cover their own expenses or to continue the scam.\n\n2. **Report the Scam**: Report the scam to the relevant authorities. In India, you can report it to the National Financial Reporting Authority (NFRA) or the local police. In the United States, you can report it to the Federal Trade Commission (FTC).\n\n3. **Contact the Lender**: If you believe you have a legitimate loan, contact the lender directly to verify the details. Do not use the contact information provided by the scammer.\n\n4. **Document Everything**: Keep all communications with the scammer and any evidence of the scam. This can be helpful for reporting the scam and for any legal action you might take.\n\n5. **Seek Legal Advice**: If you believe you have been defrauded, consider seeking legal advice. A lawyer can help you understand your rights and options, and may be able to assist in recovering any funds or in taking legal action against the scammer.\n\n6. **Be Wary of Further Contact**: The scammer may try to contact you again. If you receive any further messages or calls, do not respond. Instead, report them to the authorities.\n\nRemember, it's important to stay vigilant and not to engage with the scammer in any way.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1673,
+  "eval_count": 374,
+  "answer_char_count": 1755,
+  "generation_time_seconds": 75.912,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7091__chunk_00004",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 4,
+      "distance": 0.327082,
+      "question_id": "ts2_q_078"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4077__chunk_00006",
+      "source_filename": "doc_4077.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.335806,
+      "question_id": "ts2_q_078"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_7091__chunk_00010",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 10,
+      "distance": 0.354406,
+      "question_id": "ts2_q_078"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2352__chunk_00043",
+      "source_filename": "doc_2352.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 43,
+      "distance": 0.397614,
+      "question_id": "ts2_q_078"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_7028__chunk_00002",
+      "source_filename": "doc_7028.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 2,
+      "distance": 0.37776,
+      "question_id": "ts2_q_078"
+    }
+  ]
+}

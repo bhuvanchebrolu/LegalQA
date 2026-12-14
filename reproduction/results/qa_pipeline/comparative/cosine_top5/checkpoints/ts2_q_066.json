@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_066",
+  "question": "Hi, I Took A Loan From One Of The Loan Lending Apps, And Now They Spied On My Mobile And Got Access To My Father Number Which Is Not Even On My Contact List How Can I Report This",
+  "answer": "I'm sorry, but I don't have enough context to provide a specific legal response to your situation. The scenario you've described involves privacy violations and potential misuse of personal information, which could be a violation of privacy laws and data protection regulations. However, I don't have enough details about the specific laws or regulations in India that would apply to this situation, or the terms of service of the loan lending app you used.\n\nHere are some general steps you can take:\n\n1. **Document Everything**: Keep a record of all communications, including dates, times, and details of the conversations. This includes screenshots of messages, emails, and any other relevant documents.\n\n2. **Contact the App**: Reach out to the loan lending app directly to report the issue. They may have internal procedures to handle such complaints.\n\n3. **Report to the App's Regulatory Body**: If the app is registered with any regulatory body, you can file a complaint with them. In India, the Reserve Bank of India (RBI) regulates many financial institutions, including loan lending apps.\n\n4. **Report to the App's Regulatory Body**: If the app is registered with any regulatory body, you can file a complaint with them. In India, the Reserve Bank of India (RBI) regulates many financial institutions, including loan lending apps.\n\n5. **Report to the App's Regulatory Body**: If the app is registered with any regulatory body, you can file a complaint with them. In India, the Reserve Bank of India (RBI) regulates many financial institutions, including loan lending apps.\n\n6. **Report to the App's Regulatory Body**: If the app is registered with any regulatory body, you can file a complaint with them. In India, the Reserve Bank of India (RBI) regulates many financial institutions, including loan lending apps.\n\n7. **Report to the App's Regulatory Body**: If the app is registered with any regulatory body, you can file a complaint with them. In India, the Reserve Bank of India (RBI) regulates many financial institutions, including loan lending apps.\n\n8. **Seek Legal Advice**: If the app does not resolve the issue, you may want to seek legal advice. A lawyer can provide guidance on your rights and the best course of action.\n\nRemember, it's important to have evidence and documentation to support your complaint. If you need more specific legal advice, you should consult with a lawyer who specializes in consumer protection and privacy laws.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1777,
+  "eval_count": 495,
+  "answer_char_count": 2460,
+  "generation_time_seconds": 98.0,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3038__chunk_00006",
+      "source_filename": "doc_3038.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.358023,
+      "question_id": "ts2_q_066"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3378__chunk_00002",
+      "source_filename": "doc_3378.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.364107,
+      "question_id": "ts2_q_066"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_7091__chunk_00000",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 0,
+      "distance": 0.37261,
+      "question_id": "ts2_q_066"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_4077__chunk_00006",
+      "source_filename": "doc_4077.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.382568,
+      "question_id": "ts2_q_066"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_3707__chunk_00002",
+      "source_filename": "doc_3707.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.384352,
+      "question_id": "ts2_q_066"
+    }
+  ]
+}

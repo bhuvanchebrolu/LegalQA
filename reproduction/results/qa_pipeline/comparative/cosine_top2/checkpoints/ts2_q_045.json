@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_045",
+  "question": "If The Victim Is Minor So How Should I Case On That Person ... Can It Be Confidential? Without Any Noise",
+  "answer": "If the victim is a minor, the case should be handled with utmost care and sensitivity, ensuring that the proceedings are conducted in a child-friendly atmosphere. The identity of the victim, particularly their name, parentage, address, or any other particulars that may reveal their identity, should not be disclosed in the judgment unless such disclosure is in the interest of the child.\n\nFor minors, confidentiality is crucial. The court should ensure that the evidence is recorded in a manner that is child-friendly and respectful, with frequent breaks to prevent repetitive, aggressive, or harassing questioning. The Special Court should also consider the victim's comfort and well-being throughout the process.\n\nIn cases where the victim is abroad or unable to physically attend the court due to supervening circumstances, the court may use video conferencing to record the evidence. The court should ensure that the questioning is conducted in a language comprehensible to the victim and in a decent and non-offensive manner.\n\nGiven these guidelines, the case should be handled confidentially, without revealing the victim's identity, and in a manner that respects their dignity and well-being.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 610,
+  "eval_count": 220,
+  "answer_char_count": 1200,
+  "generation_time_seconds": 53.443,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2424__chunk_00041",
+      "source_filename": "doc_2424.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 41,
+      "distance": 0.282096,
+      "question_id": "ts2_q_045"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_550__chunk_00041",
+      "source_filename": "doc_550.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 41,
+      "distance": 0.283342,
+      "question_id": "ts2_q_045"
+    }
+  ]
+}

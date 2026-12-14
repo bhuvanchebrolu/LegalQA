@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_058",
+  "question": "From A Month Ago I(m31) Was In A Online Affair With A Married Woman(f42). Naturally We Got To Sexting As Well And This Was All Consensual. I Never Forced It On Her And We Never Shared Nudes. This Continued For Weeks. But I Decided To End The Affair Because We Are Not Able To Meet Irl Due To Our Work And Time Constraints. But When I Called It Off, She Said I Ruined Her Life And That I'll Go To Hell. Now, I Am Afraid That She Might File False Cases Of Rape Or Sexual Harassment On Me. Also, I Never Promised Her Marriage, But We Did Say To Each Other That We Want To Be Together And Don't Want This To End. Will This Count As False Promise To Marriage?",
+  "answer": "Based on the information provided, it does not seem that you have made a false promise to marry. The context of your conversation with the woman was an online affair, and there was no intention to marry her. You mentioned that you never promised her marriage, and you both expressed a desire to be together but not to continue the affair. Therefore, there is no basis for a case of false promise to marry.\n\nHowever, if you are concerned about potential legal action, it is important to consult with a legal professional who can provide guidance based on the specific laws and circumstances in your jurisdiction. They can help you understand your rights and obligations, and provide advice on how to proceed.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1634,
+  "eval_count": 136,
+  "answer_char_count": 707,
+  "generation_time_seconds": 65.062,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1542__chunk_00014",
+      "source_filename": "doc_1542.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 14,
+      "distance": 0.290253,
+      "question_id": "ts2_q_058"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2635__chunk_00010",
+      "source_filename": "doc_2635.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 10,
+      "distance": 0.292372,
+      "question_id": "ts2_q_058"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_5062__chunk_00014",
+      "source_filename": "doc_5062.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 14,
+      "distance": 0.295116,
+      "question_id": "ts2_q_058"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_5062__chunk_00016",
+      "source_filename": "doc_5062.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 16,
+      "distance": 0.29739,
+      "question_id": "ts2_q_058"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_834__chunk_00013",
+      "source_filename": "doc_834.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.298575,
+      "question_id": "ts2_q_058"
+    }
+  ]
+}

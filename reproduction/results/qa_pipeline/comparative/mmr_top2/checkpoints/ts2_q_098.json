@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_098",
+  "question": "Is It Illegal Or Crime To Use Someone Else Profile Picture As My Profile My Profile Picture In Social Media Although The Image Of That Person Can Be Downloaded Over Internet",
+  "answer": "Using someone else's profile picture as your own profile picture on social media, even if the image can be downloaded from the internet, is generally not considered illegal or a crime. However, it is a violation of the terms of service for most social media platforms. These platforms have strict policies against impersonation and unauthorized use of images.\n\nIf you are using someone else's image without their consent, you could be violating their privacy and potentially breaching their terms of service. This could lead to legal issues if the platform's terms of service are breached, and the platform may take action against you, such as removing your account or imposing penalties.\n\nAdditionally, if you are using someone else's image in a way that could be considered harassment or defamation, depending on the context and the specific platform's policies, you could also be in violation of their community guidelines.\n\nIt is important to respect others' privacy and not use their images without their permission, even if the image is available online.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 764,
+  "eval_count": 196,
+  "answer_char_count": 1060,
+  "generation_time_seconds": 32.907,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7073__chunk_00009",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 9,
+      "distance": 0.321598,
+      "question_id": "ts2_q_098"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3252__chunk_00046",
+      "source_filename": "doc_3252.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 46,
+      "distance": 0.337262,
+      "question_id": "ts2_q_098"
+    }
+  ]
+}

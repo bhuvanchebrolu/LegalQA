@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_004",
+  "question": "My Relative Is In Judicial Custody In A False Case And Today Was Bail Hearing The Magistrate Gave One More Date Of 12 Oct.he Is In Custody Since 1 Week.will The Magistrate Give Bail In Next Hearing Or He Will Give More Dates",
+  "answer": "Based on the information provided, your relative is in judicial custody for a false case and has been in custody for a week. The relevant provisions from the context are:\n\n(6) If the trial is not concluded within sixty days from the first date fixed for taking evidence, the person shall be released on bail to the satisfaction of the Magistrate, unless the Magistrate otherwise directs.\n\n(7) If, after the conclusion of the trial and before judgment is delivered, the Court is of opinion that there are reasonable grounds for believing that the accused is not guilty, the accused shall be released on the execution of a bond without sureties for his appearance to hear judgment delivered.\n\nGiven that the trial has not concluded within sixty days, the Magistrate should release your relative on bail to the satisfaction of the Magistrate, unless there are specific reasons to the contrary. Since your relative has been in custody for a week, the Magistrate is likely to consider granting bail at the next hearing.\n\nHowever, the Magistrate may also consider granting more dates for the trial if he believes that the current date is too soon. The final decision will depend on the specific circumstances of the case and the Magistrate's discretion.\n\nIn summary, the Magistrate is likely to grant bail at the next hearing, but he may also give more dates for the trial if necessary.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 514,
+  "eval_count": 270,
+  "answer_char_count": 1380,
+  "generation_time_seconds": 37.183,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5291__chunk_00008",
+      "source_filename": "doc_5291.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.225428,
+      "question_id": "ts2_q_004"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_9__chunk_00008",
+      "source_filename": "doc_9.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.225428,
+      "question_id": "ts2_q_004"
+    }
+  ]
+}

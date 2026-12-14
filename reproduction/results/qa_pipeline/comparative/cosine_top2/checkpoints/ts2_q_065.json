@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_065",
+  "question": "I Have Got A Link While Browsing Like Women Seeking Men, And Accidentally Clicked And It Has Taken Me To Other Website. There It Shows Contact Number For Services And When I Texted Them It's A Call Girl Service. Need To Pay Some Amount To Book Service I Paid, Sent Got Location They Shared, I Went There They Asked Me To Pay The Full Amount To Let Me Know The Flat Number, After Paying She Blocked Me, I Said After Coming To Your Flat I Will Amount And They Are Saying Only After Payment And Gave The Apartment Floor Number Also But Not The Flat Number, Can I Report This To Police Will Be Punished For This",
+  "answer": "In this scenario, you have encountered a situation where you were tricked into paying for a service that turned out to be a scam involving a call girl service. Here are some steps you can take to address this issue:\n\n1. **Document Everything**: Keep a record of all communications, including the text messages, call logs, and any other relevant details. This documentation can be crucial for any legal action you might take.\n\n2. **Report to the Police**: Yes, you can report this to the police. The Indian Penal Code (IPC) includes provisions for fraud and extortion, which can be applicable in this situation. The police can investigate the matter and take necessary actions.\n\n3. **Civil Remedies**: You can also consider filing a civil suit against the service provider. This can include seeking compensation for the amount you paid and for any inconvenience caused. You can also seek an order for the return of your personal information and any other relevant remedies.\n\n4. **Contact the Relevant Authorities**: Inform the relevant authorities such as the Telecom Regulatory Authority of India (TRAI) and the National Crime Records Bureau (NCRB). They can help in identifying the service provider and taking necessary actions.\n\n5. **Report to the Internet Service Provider (ISP)**: Inform your internet service provider about the scam. They can help in blocking the scammer's contact number and IP address.\n\n6. **Report to the Cyber Crime Cell**: You can also report this to the Cyber Crime Cell of your local police station. They have specific protocols and resources to handle such cases.\n\n7. **Avoid Further Communication**: Do not engage further with the scammer. Avoid sharing any more personal information or making any more payments.\n\n8. **Stay Informed**: Keep yourself updated about such scams and be cautious while browsing the internet. Use security measures like two-factor authentication and be wary of suspicious links and requests.\n\nBy taking these steps, you can help prevent such scams from affecting others and ensure that the authorities take appropriate action against the perpetrators.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 899,
+  "eval_count": 404,
+  "answer_char_count": 2109,
+  "generation_time_seconds": 81.184,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7091__chunk_00006",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 6,
+      "distance": 0.316619,
+      "question_id": "ts2_q_065"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3707__chunk_00002",
+      "source_filename": "doc_3707.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.324213,
+      "question_id": "ts2_q_065"
+    }
+  ]
+}

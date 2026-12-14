@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_022",
+  "question": "If A Juvenile(17year Old Boy) Spreads Misinformation And Causes Defamation Then What Will Be His/her Punishment As Per Law ? If The Misinformation And Defamation Is Spreaded By Using The Mobile Number Of An Adult Then, Who Will Be Accused (juvenile/adult) ?",
+  "answer": "If a juvenile (17-year-old boy) spreads misinformation and causes defamation, his punishment will depend on the specific provisions of the Indian Penal Code (IPC) and the specific circumstances of the case. However, based on the information provided, we can infer the following:\n\n### Punishment for the Juvenile:\n- **Sub-section (1) of Section 22** states that any person who makes a false complaint or provides false information against any person solely with the intention to humiliate, extort, threaten, or defame shall be punished with imprisonment for a term which may extend to six months or with fine or with both.\n- **Sub-section (3) of Section 22** states that if a false complaint or false information is made by a child, no punishment shall be imposed on such child. \n\nGiven that the juvenile is spreading misinformation and causing defamation, and assuming this is not done by a child, the juvenile would be punished under Sub-section (3) of Section 22. Therefore, the juvenile will be punished with imprisonment which may extend to one year or with fine or with both.\n\n### Accuser:\n- If the misinformation and defamation are spread using the mobile number of an adult, the adult will be accused of making a false complaint or providing false information against the juvenile. The adult will be punished under Sub-section (1) of Section 22.\n\n### Summary:\n- **Juvenile's Punishment:** The juvenile will be punished with imprisonment which may extend to one year or with fine or with both.\n- **Accuser's Punishment:** The adult who uses the mobile number of an adult to spread the misinformation and defamation will be punished with imprisonment which may extend to six months or with fine or with both.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 735,
+  "eval_count": 355,
+  "answer_char_count": 1713,
+  "generation_time_seconds": 71.515,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4425__chunk_00028",
+      "source_filename": "doc_4425.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 28,
+      "distance": 0.24115,
+      "question_id": "ts2_q_022"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1630__chunk_00070",
+      "source_filename": "doc_1630.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 70,
+      "distance": 0.263034,
+      "question_id": "ts2_q_022"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_041",
+  "question": "If A Married Man Working In Central Govt. Job In The Name Of Love And Relation Do Home Sex With A Man And Ghost Him After Some Time. Then What To Do?",
+  "answer": "The scenario you've described involves serious legal and ethical issues. Here are some key points to consider:\n\n1. **Legal Framework**: The Indian Penal Code (IPC) does not recognize consensual same-sex relationships as a valid reason for marriage or sexual relations. Section 377 of the IPC criminalizes \"carnal intercourse against the order of nature,\" which includes same-sex sexual acts. This section has been repealed in several states, but it remains in force in some parts of India.\n\n2. **Consent and Capacity**: The consent of the individuals involved is crucial. If the individuals involved are of legal age and mentally competent, their consent is legally binding. However, the legality of their relationship and the act itself is questionable under current Indian law.\n\n3. **Reporting to Authorities**: If you have evidence that the man has ghosted the individual after engaging in consensual same-sex relations, it would be advisable to report the incident to the police. The police can investigate the matter and take appropriate legal action if necessary.\n\n4. **Legal Protection**: If the man is a public servant working in the Central Government, his actions could potentially be investigated under the Indian Penal Code or other relevant laws. However, the legality of his actions would still be questionable under Section 377.\n\n5. **Seeking Legal Advice**: Consulting with a legal expert who specializes in LGBTQ+ rights and criminal law would be beneficial. They can provide guidance on the best course of action and the legal protections available.\n\n6. **Support and Counseling**: Given the emotional and psychological impact of such incidents, seeking support from counseling services or support groups for LGBTQ+ individuals could also be beneficial.\n\nIn summary, while the legality of the act itself is questionable under current Indian law, reporting the incident to the police and seeking legal advice would be the most appropriate course of action.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1820,
+  "eval_count": 372,
+  "answer_char_count": 1973,
+  "generation_time_seconds": 69.09,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4571__chunk_00172",
+      "source_filename": "doc_4571.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 172,
+      "distance": 0.338483,
+      "question_id": "ts2_q_041"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_825__chunk_00016",
+      "source_filename": "doc_825.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 16,
+      "distance": 0.363871,
+      "question_id": "ts2_q_041"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_605__chunk_00021",
+      "source_filename": "doc_605.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 21,
+      "distance": 0.359595,
+      "question_id": "ts2_q_041"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_3328__chunk_00006",
+      "source_filename": "doc_3328.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.359479,
+      "question_id": "ts2_q_041"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_6959__chunk_00006",
+      "source_filename": "doc_6959.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 6,
+      "distance": 0.368882,
+      "question_id": "ts2_q_041"
+    }
+  ]
+}

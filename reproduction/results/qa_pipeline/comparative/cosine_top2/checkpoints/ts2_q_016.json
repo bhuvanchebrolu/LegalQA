@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_016",
+  "question": "Hello Sir Anticipatory Bail Lene K Bad Kisi Crime Me Aaropi Doshi Paya Jata Hai To Police Aaropi Ko Giraftar Kr Leti Hai Usse Bachne Ka Koi Rasta Hai Kya.... Specially Jo Crime Ki Saja Kam Se Kam 3 Saal Or Jyada Se Jyada 7 Saal Tak Ho.... Please Btaye",
+  "answer": "The question you've posted seems to be a mix of Hindi and English, and it appears to be asking about anticipatory bail in the context of a crime, particularly in relation to police brutality. However, the context provided earlier does not relate to the question you've asked. \n\nThe earlier context discusses a case related to a person in police custody who was assaulted, and the court's decision regarding the punishment for such an offense. \n\nRegarding your question about anticipatory bail, it is a legal remedy that allows a person to be released on bail before a court decides whether they should be held in custody. The availability and conditions of anticipatory bail depend on the specific laws and judicial discretion of the country, and in India, it is governed by the Code of Criminal Procedure (CrPC).\n\nIn cases involving police brutality, the law does provide for certain safeguards. For instance, the Prevention of Torture Act, 1994, and the Code of Criminal Procedure (CrPC) do provide for certain protections and remedies for victims of police misconduct. However, the specific availability and conditions of anticipatory bail in such cases would need to be determined by a court based on the facts of the case and the specific provisions of the law.\n\nFor a precise legal opinion, it would be best to consult with a legal expert or a lawyer who can provide guidance based on the specific facts of your case.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 490,
+  "eval_count": 281,
+  "answer_char_count": 1423,
+  "generation_time_seconds": 46.33,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3047__chunk_00026",
+      "source_filename": "doc_3047.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 26,
+      "distance": 0.239699,
+      "question_id": "ts2_q_016"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_432__chunk_00001",
+      "source_filename": "doc_432.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.241683,
+      "question_id": "ts2_q_016"
+    }
+  ]
+}

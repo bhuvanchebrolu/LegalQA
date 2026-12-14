@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_043",
+  "question": "I Was With My Boyfriend For A Year, And He Cheated On Me. Despite That, We Got Physically Involved, And He Promised To Marry Me. I Have Evidence, And I Want To File An Fir. Will The Police Involve My Parents In This?...i Am Legally 18",
+  "answer": "Based on the information provided, it seems like you are in a complex situation involving a false FIR that was filed against your father. However, your question seems to be about filing a FIR related to a different set of circumstances involving your boyfriend.\n\nIn your current situation, if you are legally 18 years old and you have evidence that your boyfriend cheated on you and promised to marry you, you can certainly file a FIR. The police will not involve your parents in this case, as you are an adult and the FIR is related to your personal relationship with your boyfriend.\n\nHere are some steps you can take:\n\n1. **Gather Evidence**: Collect all the evidence that supports your claims, such as messages, emails, or any other communications that show your boyfriend's cheating and his promise to marry you.\n\n2. **Write a Statement**: Prepare a detailed statement of the events, including dates, times, and any witnesses who can support your claims.\n\n3. **Visit the Police Station**: Go to the nearest police station and file a complaint. You can file the FIR yourself, as you are an adult.\n\n4. **Provide Evidence**: When you file the FIR, you can provide the evidence you have collected to support your claims.\n\n5. **Follow Up**: After filing the FIR, you can follow up with the police to ensure that the case is being handled properly and that your evidence is being considered.\n\nRemember, the police will not involve your parents in this case, as you are an adult and the FIR is related to your personal relationship with your boyfriend. Your parents will not be involved in this matter unless they are also accused of something related to the case.\n\nIf you need further assistance or have more questions, feel free to ask.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 790,
+  "eval_count": 350,
+  "answer_char_count": 1735,
+  "generation_time_seconds": 56.383,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3953__chunk_00001",
+      "source_filename": "doc_3953.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.295298,
+      "question_id": "ts2_q_043"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5062__chunk_00020",
+      "source_filename": "doc_5062.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 20,
+      "distance": 0.329897,
+      "question_id": "ts2_q_043"
+    }
+  ]
+}

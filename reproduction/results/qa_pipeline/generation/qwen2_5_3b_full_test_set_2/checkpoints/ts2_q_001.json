@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_001",
+  "question": "Dear Sir/mam Please Assist Me How And Where Should I Apply For Cancellation Of Anticipatory Bail Granted By High Court Without Hearing All Grounds",
+  "answer": "Dear Sir/Madam,\n\nI understand your concern about the cancellation of anticipatory bail granted by the High Court without hearing all the grounds. Here are some steps you can consider:\n\n1. **Review the Judgment**: Carefully review the judgment of the High Court to understand why the anticipatory bail was cancelled. Note down all the reasons provided by the court.\n\n2. **Seek Legal Advice**: Consult with a legal expert who specializes in criminal law. They can provide you with a detailed analysis of the case and guide you on the best course of action.\n\n3. **Draft a Petition for Review**: If you believe the High Court did not consider all the grounds for the cancellation, you can draft a petition for review. This petition should clearly state the grounds you believe were not considered and request the High Court to reconsider the decision.\n\n4. **File the Petition**: File the petition for review with the High Court. Ensure that you follow the procedural requirements as outlined in the High Court\u2019s rules.\n\n5. **Prepare for Hearing**: Be prepared for a hearing where you can present your arguments and evidence. It is advisable to have all your documents and evidence ready.\n\n6. **Seek Assistance from Legal Aid**: If you are unable to afford legal representation, you can seek assistance from legal aid organizations or pro bono services provided by law firms.\n\n7. **Follow Up**: Keep track of the progress of your petition and be prepared to attend hearings as required.\n\nRemember, the High Court has the discretion to review its own decisions, and you may have a chance to present your case. However, it is crucial to ensure that your arguments are well-structured and supported by evidence.\n\nPlease let me know if you need further assistance with drafting the petition or any other aspect of the process.\n\nBest regards,\n[Your Name]\n\n---\n\nIf you have any specific grounds or additional information, feel free to share, and I can provide more tailored advice.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 548,
+  "eval_count": 389,
+  "answer_char_count": 1970,
+  "generation_time_seconds": 77.219,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6044__chunk_00002",
+      "source_filename": "doc_6044.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.201711,
+      "question_id": "ts2_q_001"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_824__chunk_00002",
+      "source_filename": "doc_824.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.222581,
+      "question_id": "ts2_q_001"
+    }
+  ]
+}

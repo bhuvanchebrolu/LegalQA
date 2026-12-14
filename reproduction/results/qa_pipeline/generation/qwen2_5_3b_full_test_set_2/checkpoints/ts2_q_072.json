@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_072",
+  "question": "Hi I Have Bought Some Membership Worth 1.50 Lakhs Via Credit Card 6 Days Back As They Said This Is Cancellable And Now No1 Is Responding Since Last 2 Days And Even Google Reviews Says Its A Fraud Company, They Have Got My Signatures On Noc And Annexure Documents Can Anything Be Done In This Case Please Suggest",
+  "answer": "The situation you're describing involves a potential scam related to the cancellation of a membership. Given the context, it sounds like you may have been involved in a fraudulent transaction. Here are some steps you can consider:\n\n1. **Document Everything**: Keep all communications, including emails, messages, and any documents you have received or sent. This includes the signatures on the NOC (Notice of Cancellation) and any annexure documents.\n\n2. **Contact the Authorities**: Since you have received negative feedback from Google reviews and the company is not responding, it might be worth contacting the Better Business Bureau (BBB) or the Consumer Protection Department in your area. They can help investigate the company and provide guidance on how to proceed.\n\n3. **Legal Advice**: Given the nature of the communication and the lack of response, it might be advisable to seek legal advice. You can contact a legal professional who specializes in consumer protection or fraud cases. They can provide you with legal advice and possibly help you file a complaint with the relevant authorities.\n\n4. **Bank Inquiries**: If you have made payments via credit card, you might want to contact your bank to see if they can assist in recovering the funds. They may be able to dispute the transaction or provide you with further assistance.\n\n5. **Reporting to Credit Bureaus**: If you have used your credit card for this transaction, you might want to report it to the credit bureaus (like Equifax, TransUnion, etc.) to ensure your credit report is updated correctly.\n\n6. **Seek Support from Financial Advisors**: Sometimes, financial advisors or credit counselors can provide additional support and guidance on how to handle such situations.\n\nRemember, it's important to stay vigilant and document all communications and transactions. If you have any specific legal questions or need further assistance, it's best to consult with a legal professional who can provide tailored advice based on your specific situation.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 879,
+  "eval_count": 383,
+  "answer_char_count": 2018,
+  "generation_time_seconds": 73.129,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4077__chunk_00006",
+      "source_filename": "doc_4077.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.280078,
+      "question_id": "ts2_q_072"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_7091__chunk_00010",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 10,
+      "distance": 0.329435,
+      "question_id": "ts2_q_072"
+    }
+  ]
+}

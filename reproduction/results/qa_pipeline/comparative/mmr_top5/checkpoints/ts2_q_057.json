@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_057",
+  "question": "Hi, Sir If Some One Recorded Your Video And Blackmail For Viral . And Next You Receive A Call From Unknown Number They Say He Is An Officer From Delhi Crime Branch They Want To Know About Video. If You Not Share Information They They Make A Team For Your Arrest. Then What Can Individual Do?",
+  "answer": "In such a scenario, the individual should remain calm and not share any information with the caller. Here are some steps they can take:\n\n1. **Do Not Share Information**: Do not provide any details about the video or any other information to the caller. This could be a tactic to create a sense of urgency and fear.\n\n2. **Report to the Police**: Immediately report the incident to the police. They can take necessary steps to investigate and protect the individual.\n\n3. **Document Everything**: Keep a record of all communications, including the call from the unknown number. This can be useful for the police investigation.\n\n4. **Seek Legal Advice**: Consult a legal professional who can provide guidance on how to proceed and what legal actions can be taken to protect the individual's rights and interests.\n\n5. **Do Not Meet**: Do not meet with the caller or any other individuals they may contact. This could put the individual in danger.\n\n6. **Contact Family and Friends**: Inform trusted family members or friends about the situation. They can provide support and help in contacting the police or legal professionals.\n\n7. **Use a Neutral Contact**: If possible, use a neutral contact (like a lawyer or a trusted friend) to communicate with the police or other authorities.\n\nBy taking these steps, the individual can ensure that their rights are protected and that they receive the necessary assistance from the authorities.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1873,
+  "eval_count": 278,
+  "answer_char_count": 1428,
+  "generation_time_seconds": 57.68,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5256__chunk_00005",
+      "source_filename": "doc_5256.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.279314,
+      "question_id": "ts2_q_057"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_313__chunk_00202",
+      "source_filename": "doc_313.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 202,
+      "distance": 0.302776,
+      "question_id": "ts2_q_057"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_3738__chunk_00001",
+      "source_filename": "doc_3738.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.299389,
+      "question_id": "ts2_q_057"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_938__chunk_00097",
+      "source_filename": "doc_938.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 97,
+      "distance": 0.311933,
+      "question_id": "ts2_q_057"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_84__chunk_00030",
+      "source_filename": "doc_84.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 30,
+      "distance": 0.308804,
+      "question_id": "ts2_q_057"
+    }
+  ]
+}

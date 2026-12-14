@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_033",
+  "question": "Sir, I Am A Student That Has Been Falsely Charged For Section 307 And Arms Act. The Gun Was Not In My Possession It Was Falsely Given To The Police By The Goons Who Filed Case On Me. Sir The Case Is Still Going On. My Question Is That Can I Get The Government Job ?",
+  "answer": "I'm sorry, but I don't have enough context to provide a legal opinion on your situation regarding a government job application. The details you've provided seem to be related to a criminal case, and I don't have enough information about your specific case, including the outcome of your trial and the nature of the charges against you. \n\nRegarding your question about getting a government job, the answer would depend on various factors such as the nature of your conviction, the severity of the charges, and the specific requirements for government jobs. Generally, if you have been falsely charged and your case is still ongoing, it's important to continue to pursue the resolution of your case. \n\nIf you have been cleared of the charges and your conviction is overturned, you would then need to check the eligibility criteria for government jobs, which can vary significantly depending on the type of job and the department. You should also consider seeking legal advice to understand your rights and options in the context of your specific situation.\n\nI recommend consulting with a legal professional who can provide you with more tailored advice based on your case details and the current laws and regulations.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 856,
+  "eval_count": 224,
+  "answer_char_count": 1215,
+  "generation_time_seconds": 50.155,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4808__chunk_00001",
+      "source_filename": "doc_4808.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.261195,
+      "question_id": "ts2_q_033"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3626__chunk_00001",
+      "source_filename": "doc_3626.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.27576,
+      "question_id": "ts2_q_033"
+    }
+  ]
+}

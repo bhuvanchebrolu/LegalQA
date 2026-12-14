@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_077",
+  "question": "I Have Invested More Than 10000 Rupees In Get Rich Mall. Which I Came To Known As Amazon Part Time Jobs. They Told To Invest Money In Get Rich Mall. They Told To Grab An Order In The Website. After The Completion Of The Task They Told Me I Will Receive Money Along With My Commission. I Have Lost More Than 11000",
+  "answer": "Based on the context provided, it sounds like you may have been involved in a Ponzi scheme or a similar fraudulent investment scheme. The Get Rich Mall appears to be a fraudulent platform that promised high returns on investment, but these were not real and were likely fabricated to lure unsuspecting investors.\n\nIn such schemes, the promoters typically recruit new investors by offering them the opportunity to \"grab an order\" and receive money along with a commission. However, the money promised to investors is often fictitious and intended to attract more investors, rather than being real profits from legitimate business operations.\n\nThe key indicators of a fraudulent scheme include:\n\n1. High-pressure sales tactics.\n2. Promises of quick and substantial returns.\n3. Lack of transparency regarding how the promised returns are generated.\n4. Difficulty in verifying the legitimacy of the platform or the promoters.\n5. The promoters often disappear or run away with the money after a certain point.\n\nGiven the information you've provided, it seems like you may have fallen victim to such a scheme. It's important to understand that in such fraudulent activities, the promoters often take the money from new investors and use it to pay off earlier investors, creating a cycle of deception. This is why it's crucial to avoid such schemes and to be cautious about any investment opportunities that promise unrealistic returns.\n\nIf you suspect you have been a victim of fraud, it's advisable to seek legal advice to understand your rights and options. You may also want to report the fraud to the relevant authorities, such as the police or the Financial Intelligence Unit (FIU) in India, to help prevent further fraud and to assist in recovering any lost funds if possible.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1947,
+  "eval_count": 334,
+  "answer_char_count": 1776,
+  "generation_time_seconds": 78.49,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7105__chunk_00004",
+      "source_filename": "doc_7105.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 4,
+      "distance": 0.316173,
+      "question_id": "ts2_q_077"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_313__chunk_00135",
+      "source_filename": "doc_313.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 135,
+      "distance": 0.357341,
+      "question_id": "ts2_q_077"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_1495__chunk_00025",
+      "source_filename": "doc_1495.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 25,
+      "distance": 0.352389,
+      "question_id": "ts2_q_077"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2238__chunk_00005",
+      "source_filename": "doc_2238.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.345198,
+      "question_id": "ts2_q_077"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_422__chunk_00029",
+      "source_filename": "doc_422.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 29,
+      "distance": 0.350009,
+      "question_id": "ts2_q_077"
+    }
+  ]
+}

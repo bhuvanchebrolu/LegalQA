@@ -1,0 +1,19 @@
+# Virtual environment & caches
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Large binary vector databases, model caches, and NLTK data
+vector_db/
+model_cache/
+nltk_data/
+
+# Large GPU handoff archives & numpy embedding arrays
+gpu_handoff/friend_package/
+gpu_handoff/received_packages/
+*.zip
+*.npy
+*.npz
+*.sqlite3
+*.bin

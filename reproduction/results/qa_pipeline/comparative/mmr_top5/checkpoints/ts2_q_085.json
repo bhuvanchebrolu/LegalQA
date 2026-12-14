@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_085",
+  "question": "Madam/sir! Some People Are Spreading A Rumor About Me That I Grabbed A Girl Child With Wrong Intention, Since Last 4 Months. They Extend This Rumor To Each And Every One, With Whom They See Me Talking Or Meeting. These People, Who Are Brainwashed By The Rumors, Pass Some Comments Indirectly Indicating The Rumor, While Talking To Me. I Have Some Video Recordings. When I Asked One Rumor-spreader, He Accepted That He Spread That Rumor Because He Had Heard So From Someone Else. I Have The Audio Recording Of This Argument. This They Are Defaming, Mentally Torturing And Provoking To Commit Suicide. Now, I Want To Ask You What Legal Steps I Can Take Against These People. Does Their Offense Amount To A Crime Under Ipc For Which I Can File Fir? Can I File A Criminal Defamation Case? Please Help Me ?",
+  "answer": "Based on the information provided, it sounds like you are facing a serious situation involving defamation, harassment, and possibly criminal intimidation. Here are some steps you can take to address the situation:\n\n1. **File a Complaint with the Police:**\n   - **Defamation:** Section 500 and Section 509 of the Indian Penal Code (IPC) can be applicable if someone is defaming you by spreading false rumors.\n   - **Criminal Intimidation:** Section 507 of the IPC can be applicable if someone is intimidating you by spreading false rumors.\n   - **Mental Torture:** Section 354A of the IPC can be applicable if someone is causing mental torture by spreading false rumors.\n\n2. **File a Complaint with the Police:**\n   - **Section 354A (Sexual Harassment):** If the rumors are related to sexual harassment, you can file a complaint under this section.\n   - **Section 354D (Stalking):** If the rumors are related to stalking, you can file a complaint under this section.\n   - **Section 398 (Molesting a child):** If the rumors are related to molesting a child, you can file a complaint under this section.\n\n3. **File a Criminal Defamation Case:**\n   - **Section 502 of the IPC:** This section deals with criminal defamation, which can be applicable if someone is defaming you by spreading false rumors.\n\n4. **Document Everything:**\n   - Keep all your evidence, including video recordings, audio recordings, and any other relevant documents.\n   - Document all interactions with the rumor-spreading individuals, including dates, times, and details of conversations.\n\n5. **Seek Legal Advice:**\n   - Consult with a legal expert who can provide you with a more detailed analysis of your situation and guide you on the best course of action.\n   - They can help you prepare a FIR (First Information Report) and guide you through the legal process.\n\n6. **Report to the Authorities:**\n   - Report the incident to your local police station and file a complaint.\n   - Ensure that all relevant details are provided, including the names of the individuals involved and any witnesses.\n\n7. **Seek Support:**\n   - Consider seeking support from family, friends, or professional counselors to help you cope with the situation.\n   - You might also consider seeking support from organizations that deal with cases of harassment and defamation.\n\n8. **Legal Proceedings:**\n   - If the police investigation does not lead to any action, you can consider filing a private complaint with the court under Section 482 of the Code of Criminal Procedure (CrPC) if you believe the police investigation is inadequate.\n   - You can also consider filing a criminal defamation case in court.\n\nGiven the severity of the situation, it is crucial to take immediate legal action. Consulting with a legal expert will provide you with the best guidance tailored to your specific circumstances.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1819,
+  "eval_count": 610,
+  "answer_char_count": 2847,
+  "generation_time_seconds": 130.292,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6523__chunk_00009",
+      "source_filename": "doc_6523.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.24835,
+      "question_id": "ts2_q_085"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_7073__chunk_00009",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 9,
+      "distance": 0.260986,
+      "question_id": "ts2_q_085"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_1248__chunk_00002",
+      "source_filename": "doc_1248.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.287985,
+      "question_id": "ts2_q_085"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_3134__chunk_00382",
+      "source_filename": "doc_3134.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 382,
+      "distance": 0.290726,
+      "question_id": "ts2_q_085"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_7166__chunk_00006",
+      "source_filename": "doc_7166.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 6,
+      "distance": 0.273739,
+      "question_id": "ts2_q_085"
+    }
+  ]
+}

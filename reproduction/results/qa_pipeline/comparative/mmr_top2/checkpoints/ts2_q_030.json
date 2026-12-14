@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_030",
+  "question": "Sir , After Death Of My Mother And Father My Uncle Became My Legal Guardian By Family Court Patna. Without My Knowledge He Take My Signature On Power Of Attorney , When I Was 18 Yr And 7 Month Old. After 4 Months He Sold My All Land Using That Power Of Attorney. Can I Challenge That Registered Power Of Attorney, Because Few People Saying That I Can Only Sign On Any Contract Only After 21 Yrs. Please Tell Me What Could I Do??",
+  "answer": "Based on the information provided, you have a valid concern regarding the validity of the power of attorney that was signed by your uncle when you were 18 years and 7 months old. Here are some steps you could consider taking:\n\n1. **Review the Legal Age for Signing Documents**: In India, the legal age for signing documents is typically 18 years. However, the specific age at which a person can sign a power of attorney can vary depending on the state and the specific circumstances. In some cases, a power of attorney can be valid if the person has the mental capacity to understand the implications of the document.\n\n2. **Consult a Lawyer**: Given the complexity of the situation, it would be advisable to consult with a lawyer who specializes in family law or property law. They can provide you with a thorough understanding of your rights and the legal options available to you.\n\n3. **Seek Legal Advice**: Your lawyer can help you understand whether the power of attorney is valid based on the age at which you signed it and whether you had the mental capacity to understand the document. They can also advise you on whether you can challenge the validity of the power of attorney.\n\n4. **File a Suit**: If you decide to challenge the power of attorney, you can file a suit in the court. The court will consider the age at which you signed the document and whether you had the mental capacity to understand the implications. If you can prove that you did not have the mental capacity or that the power of attorney was signed under duress, the court may invalidate the power of attorney.\n\n5. **Seek Support from Elders**: Since your uncle is your legal guardian, you might consider seeking support from other family members or elders who can help you navigate this situation.\n\n6. **Document Everything**: Keep all relevant documents and communications related to this matter. This will be helpful in any legal proceedings.\n\nGiven the complexity of the situation, it is crucial to seek professional legal advice to understand your rights and the best course of action.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 782,
+  "eval_count": 408,
+  "answer_char_count": 2069,
+  "generation_time_seconds": 73.106,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2550__chunk_00002",
+      "source_filename": "doc_2550.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.259903,
+      "question_id": "ts2_q_030"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2786__chunk_00002",
+      "source_filename": "doc_2786.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.29022,
+      "question_id": "ts2_q_030"
+    }
+  ]
+}

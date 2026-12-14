@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_009",
+  "question": "I Have 498a Only And Dp 3 & 4 Only, 1) Is Anticipatory Bail Mandatory In 498a Case After Issuing 41a Notice?, 2) If The Bail Condition Says, That The Person Should Not Leave The Jurisdiction Without Prior Notice, Then Should I Have To Inform The Police Every Time I Travel To Another City For Work. 3) What Document Are Required By The Police To Arrest The Person On 498a",
+  "answer": "Based on the context provided, here are my answers to your questions:\n\n1) **Is Anticipatory Bail Mandatory in 498a Case After Issuing 41a Notice?**\n\n   - **Answer:** Anticipatory bail is not mandatory in a 498a case after issuing a 41a notice. The 498a case pertains to offenses related to cruelty against women, and the 41a notice is related to the arrest of an accused. The 498a case does not specifically address the need for anticipatory bail. The court's decision on anticipatory bail would depend on the specific facts and circumstances of the case, including the threat of arrest and the gravity of the offense. The 41a notice is a procedural step to ensure compliance with the terms of the notice, and it does not address the need for anticipatory bail.\n\n2) **If the Bail Condition Says, That the Person Should Not Leave the Jurisdiction Without Prior Notice, Then Should I Have to Inform the Police Every Time I Travel to Another City for Work?**\n\n   - **Answer:** If the bail condition requires the person to inform the police before leaving the jurisdiction, then you should comply with this condition. The police may require prior notice before allowing the person to leave the jurisdiction. Therefore, you should inform the police every time you travel to another city for work, as this is a condition of the bail. Failure to comply with this condition could result in the police arresting the person, as per the provisions of Section 41(1) of the CrPC.\n\n3) **What Document Are Required by the Police to Arrest the Person on 498a?**\n\n   - **Answer:** The police do not require a specific document to arrest a person under Section 498a of the Indian Penal Code (IPC). The arrest can be made based on the 41a notice and the terms of the bail condition. However, the arrest must be made in accordance with the provisions of Section 41(1) of the CrPC, which states that the police officer can arrest an accused without an order from a Magistrate and without a warrant if the accused is not in custody and the arrest is necessary for reasons to be recorded. The police must have reasonable grounds to believe that the accused has committed an offense and that the arrest is necessary to prevent the commission of further offenses or to prevent the accused from fleeing.\n\nPlease note that these answers are based on the general provisions of the Indian Penal Code and Criminal Procedure Code. The specific application of these provisions may vary based on the individual case and the specific facts and circumstances. It is advisable to consult with a legal expert for a detailed and personalized assessment.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 786,
+  "eval_count": 560,
+  "answer_char_count": 2615,
+  "generation_time_seconds": 100.851,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5970__chunk_00189",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 189,
+      "distance": 0.218632,
+      "question_id": "ts2_q_009"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1664__chunk_00011",
+      "source_filename": "doc_1664.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 11,
+      "distance": 0.243651,
+      "question_id": "ts2_q_009"
+    }
+  ]
+}

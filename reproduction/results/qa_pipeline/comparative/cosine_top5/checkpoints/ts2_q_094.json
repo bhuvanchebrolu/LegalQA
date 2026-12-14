@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_094",
+  "question": "Respected Sir, I Have Been Lodged Under Ipc Section 420 And 66 D It Act. It Was A False Case. And I Was Acquitted From This Case By The Court. And Another I Have Been Lodged Under Ipc Section 380. It Was Also A False Case. I Was Also Acquitted From This Case Also. I Have Started Preparation Through Ilp For Upsc And State Government Examination. And I Am Constantly Facing A Dilemma And Agony Over Whether I Am Eligible For Upsc Or Not. Please Help Me Sir. And Please Tell Me What Should I Do? Is There Any Problem After Selection ?",
+  "answer": "Your situation is quite complex and requires careful consideration. Let's break down the key points:\n\n1. **Section 420 and Section 66-D IPC**: You were acquitted in this case. Section 420 of the Indian Penal Code (IPC) is indeed a false statement case, and Section 66-D of the Information Technology Act (IT Act) is a provision that deals with cyber crimes. Being acquitted in this case does not affect your eligibility for UPSC or state government examinations, as these cases are not related to your academic or professional background.\n\n2. **Section 380 IPC**: You were also acquitted in this case. Section 380 of the IPC is related to cheating and fraud, which is also a false statement case. Similar to Section 420, being acquitted in this case does not affect your eligibility for UPSC or state government examinations.\n\n3. **Acquittal and Eligibility**: Being acquitted in these cases means that the courts have found no evidence to support the charges against you. This is a positive outcome and does not impact your eligibility for UPSC or state government examinations.\n\n4. **Preparation for UPSC and State Government Examinations**: You are preparing through ILP (Indian Leadership Programme) for UPSC and state government examinations. This is a commendable effort. The fact that you have been acquitted in your previous cases does not affect your eligibility for these examinations.\n\n5. **Selection Process**: After selection, you will need to ensure that your background and qualifications meet the requirements of the position you are applying for. If you have any concerns about your background, you can seek advice from your ILP mentors or the examination authorities.\n\n**Recommendations**:\n- Continue with your ILP preparation.\n- Ensure that you have all the necessary documents and qualifications required for the examinations.\n- If you have any specific concerns or doubts, you can seek advice from your ILP mentors or the examination authorities.\n\nIn summary, being acquitted in false cases does not affect your eligibility for UPSC or state government examinations. Continue with your preparation and seek advice if needed.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1819,
+  "eval_count": 431,
+  "answer_char_count": 2145,
+  "generation_time_seconds": 89.637,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_273__chunk_00003",
+      "source_filename": "doc_273.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.265886,
+      "question_id": "ts2_q_094"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3205__chunk_00031",
+      "source_filename": "doc_3205.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 31,
+      "distance": 0.27034,
+      "question_id": "ts2_q_094"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_5014__chunk_00025",
+      "source_filename": "doc_5014.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 25,
+      "distance": 0.271897,
+      "question_id": "ts2_q_094"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_4239__chunk_00049",
+      "source_filename": "doc_4239.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 49,
+      "distance": 0.272748,
+      "question_id": "ts2_q_094"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_3035__chunk_00019",
+      "source_filename": "doc_3035.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 19,
+      "distance": 0.273688,
+      "question_id": "ts2_q_094"
+    }
+  ]
+}

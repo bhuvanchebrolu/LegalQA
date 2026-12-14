@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_041",
+  "question": "If A Married Man Working In Central Govt. Job In The Name Of Love And Relation Do Home Sex With A Man And Ghost Him After Some Time. Then What To Do?",
+  "answer": "The scenario you've described involves serious legal and ethical issues. The act of engaging in sexual relations with another man and then ghosting them after some time is not only morally reprehensible but also illegal. In India, such behavior could potentially be addressed under various sections of the Indian Penal Code, particularly Section 372 (Unnatural offences) and Section 376 (Sexual harassment and rape).\n\nHowever, the specific scenario you've described involves a married man who is working in the central government and is ghosting another man. This situation is complex and would likely require a nuanced legal approach. Here are some steps that could be considered:\n\n1. **Reporting to the Authorities**: The man who was ghosted could report the incident to the police. The police can investigate and file a complaint under Section 372 (Unnatural offences) or Section 376 (Sexual harassment and rape) if the act constitutes such offenses.\n\n2. **Legal Advice**: The man who was ghosted should seek legal advice. He may need to consult with a lawyer who specializes in matrimonial and criminal law. The lawyer can provide guidance on the best course of action, including whether to file a complaint with the police or seek a restraining order.\n\n3. **Restraining Orders**: If the man who was ghosted can prove that he was ghosted and that the act was against his will, he might be able to obtain a restraining order from the court. This could prevent the man from contacting him in the future.\n\n4. **Legal Proceedings**: Depending on the severity of the act, the man who was ghosted might consider filing a criminal case against the man who engaged in the act. This could involve filing a complaint with the police and potentially proceeding to court.\n\n5. **Civil Proceedings**: In addition to criminal proceedings, the man who was ghosted might also consider filing a civil case against the man who engaged in the act. This could involve seeking damages for emotional distress or other forms of compensation.\n\n6. **Legal Representation**: Given the complexity of the situation, it would be advisable for the man who was ghosted to have legal representation. A lawyer can provide guidance on the best course of action and help navigate the legal system.\n\nIt's important to note that the specific legal actions would depend on the details of the situation, including the nature of the act, the relationship between the parties, and any other relevant factors. Consulting with a legal professional is crucial in such cases.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1695,
+  "eval_count": 502,
+  "answer_char_count": 2533,
+  "generation_time_seconds": 107.998,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4571__chunk_00172",
+      "source_filename": "doc_4571.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 172,
+      "distance": 0.338483,
+      "question_id": "ts2_q_041"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5182__chunk_00004",
+      "source_filename": "doc_5182.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.34801,
+      "question_id": "ts2_q_041"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_7167__chunk_00000",
+      "source_filename": "doc_7167.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 0,
+      "distance": 0.350283,
+      "question_id": "ts2_q_041"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_3134__chunk_00369",
+      "source_filename": "doc_3134.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 369,
+      "distance": 0.351179,
+      "question_id": "ts2_q_041"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_1186__chunk_00004",
+      "source_filename": "doc_1186.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.352652,
+      "question_id": "ts2_q_041"
+    }
+  ]
+}

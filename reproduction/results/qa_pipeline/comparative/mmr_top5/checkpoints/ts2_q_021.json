@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_021",
+  "question": "I Am A Government Job Aspirant, And In A Property Dispute, An Fir Under Sections 447, 341, 323, 354, 379, 504, 506, And 34 Of The Indian Penal Code Was Lodged Against My Father, My Uncle, And Me By My Aunt On May 30, 2019. Since My Date Of Birth Is January 2, 2002, My Age At The Time Of The Alleged Incident Was 17 Years, 4 Months, And 28 Days, Making Me A Juvenile. Due To A Lack Of Legal Awareness, I Was Unaware Of The Existence Of Any Juvenile Justice Act. The Concerned Court Granted Anticipatory Bail On July 3, 2019, And Since Then, We Have Been On Bail. It's Worth Noting That None Of The Offences Specified In These Sections Of The Indian Penal Code Carry Punishments Considered Heinous Under The Juvenile Justice (care And Protection Of Children) Act, 2015, As None Of The Punishments Exceeds Or Equals 7 Years Of Imprisonment. My Questions And Concerns: \u25cf My Advocate Lied About My Age In Court And Portrayed Me As An Adult. He Also Told Me To Say That I Was Uneducated When Asked By The Judge. Luckily, The Judge Did Not Ask About My Education. I Don\u2019t Know Why He Did It Or What Consequences It May Have For My Case Now. \u25cf Despite Being Above The Age Of 16 At The Time Of The Alleged Incident, I Want My Case To Be Tried By The Juvenile Justice Board And Not A Children\u2019s Court, As None Of The Offences Are Considered Heinous. How Can I Do It? How Can I Transfer My Case From A District Court, Where It Is Pending, To The Juvenile Justice Board? \u25cf Since The Fir Was Filed By My Very Own Aunt, She Now Regrets Filing This False Fir In The Heat Of The Moment And Wants To Retract It. However, Since Section 354 Is Non-compoundable, It Must Be Contested. She Can Testify In Court That Nothing Of This Sort Has Happened, But Then Again, I Will Likely Be Acquitted Due To The Benefit Of The Doubt. So, Will Section 24 Of The Juvenile Justice (care And Protection Of Children) Act, 2015 Apply? Will My Records Be Deleted, And Will I Not Suffer From Any Sort Of Disqualification?",
+  "answer": "Based on the information provided, here are the answers to your questions:\n\n### 1. Advocate Lied About Your Age in Court:\nIt is not uncommon for advocates to misrepresent their clients' ages or other details to avoid potential legal issues. However, if your advocate lied about your age, it could potentially harm your case. The judge's decision not to ask about your education might have been a strategic move to avoid any potential issues related to your age. If you believe your advocate's misrepresentation could have adverse consequences, you should discuss this with your advocate and consider seeking legal advice to understand the potential implications.\n\n### 2. Transfer Your Case to the Juvenile Justice Board:\nTo transfer your case from a district court to the Juvenile Justice Board, you need to file a petition with the district court. Here are the steps you can follow:\n\n- **File a Petition with the District Court:** You should file a petition with the district court where your case is pending. The petition should state that you are a juvenile and should be tried by the Juvenile Justice Board. You can file this petition in writing, and it should be supported by any relevant documents, including your birth certificate and any other evidence that supports your claim of being a juvenile.\n\n- **Support Your Petition:** Provide all the necessary documents and evidence to support your claim. This includes your birth certificate, school records, and any other documents that can prove your age.\n\n- **Attend the Court Hearing:** After filing the petition, you will need to attend the court hearing. Be prepared to explain your case and the reasons why you believe you should be tried by the Juvenile Justice Board.\n\n- **Obtain a Decision:** The court will review your petition and decide whether to transfer your case to the Juvenile Justice Board. If the court decides in your favor, your case will be transferred to the Juvenile Justice Board.\n\n### 3. Aunt's Statement and Section 24 of the Juvenile Justice Act:\nSection 24 of the Juvenile Justice (Care and Protection of Children) Act, 2015, deals with the transfer of cases from the Juvenile Justice Board to the district court. However, this section does not apply in your case because the offense does not fall under the category of offenses that are considered heinous under the Act. Therefore, Section 24 will not apply.\n\n### 4. Deleting Your Records and Disqualification:\nSection 24 of the Juvenile Justice Act does not delete your records or prevent you from suffering any sort of disqualification. The Act aims to protect juveniles from the adult criminal justice system, but it does not erase your criminal record. If you are found guilty, you will still have a criminal record, and you may face legal consequences. However, the Act does provide for the protection of juveniles and the possibility of early release if they are found not to be juveniles.\n\n### 5. Retracting the FIR:\nYour aunt can retract the FIR if she can provide evidence that the FIR was filed in error. However, since Section 354 is non-compoundable, she cannot retract the FIR. Instead, she can testify that the FIR was filed in error and that no such incident occurred. This can be used to challenge the FIR in court.\n\n### Conclusion:\n- **Advocate's Misrepresentation:** Discuss this with your advocate and seek legal advice to understand the potential implications.\n- **Transfer Case:** File a petition with the district court to transfer your case to the Juvenile Justice Board.\n- **Aunt's Statement:** Your aunt can retract the FIR, but she cannot change the fact that the offense is non-compoundable.\n- **Records and Disqualification:** Your criminal record will remain, but the Act aims to protect juveniles from the adult criminal justice system.\n\nIt is advisable to seek legal advice to navigate these issues effectively.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 2394,
+  "eval_count": 789,
+  "answer_char_count": 3878,
+  "generation_time_seconds": 149.207,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1506__chunk_00001",
+      "source_filename": "doc_1506.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.174055,
+      "question_id": "ts2_q_021"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_7089__chunk_00001",
+      "source_filename": "doc_7089.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 1,
+      "distance": 0.197679,
+      "question_id": "ts2_q_021"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_924__chunk_00010",
+      "source_filename": "doc_924.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 10,
+      "distance": 0.194246,
+      "question_id": "ts2_q_021"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_758__chunk_00001",
+      "source_filename": "doc_758.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.194371,
+      "question_id": "ts2_q_021"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_3645__chunk_00011",
+      "source_filename": "doc_3645.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 11,
+      "distance": 0.195346,
+      "question_id": "ts2_q_021"
+    }
+  ]
+}

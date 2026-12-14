@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_062",
+  "question": "Hi Initially This Company, Vision Infotech Took The Details Which Is My Aadhar Card Pic And Signature ( They Told To Put The First Letter Of My Name As The Signature). They Then Called And Asked Me On Call If If Anyone In My Family Is Earning And Told Me To Tell Them An Approx Monthly Salary Of My Family. They Also Asked Me If The Signature Is Mine Or Not. The Rules They Told Was To Fill 800 Forms With 90 Percent Accuracy In 8 Days. They Also Told Not To Login From Two Devices. I Started The Work And The Very Next Day They Say That I Logged In From Two Devices. Which Is False, Because I Have Not. They Told That They Will Call In The Next 48 Hours And Then Tell Me What To Do. They Have Not Called Me Yet For Money But Will Shortly Call. What Should I Do Sir? Also Will They Send Legal Notice? Kindly Advice And Help :(",
+  "answer": "Based on the information provided, it seems like you are dealing with a situation where your personal information, including your Aadhaar details, has been misused. Here are some steps you can take:\n\n1. **Document Everything**: Keep a record of all communications, including dates, times, and details of what was said. This will be crucial if you need to report the issue or seek legal advice.\n\n2. **Report to UIDAI**: Since your Aadhaar details were used without your consent, you should report this to UIDAI. They can verify the authenticity of your Aadhaar details and take appropriate action if necessary.\n\n3. **Contact the Enrolling Agency**: Reach out to Vision Infotech and inform them about the misuse of your Aadhaar details. Request them to provide you with a written statement confirming that your Aadhaar details were used without your consent.\n\n4. **Seek Legal Advice**: Given the situation, it might be wise to seek legal advice. You could consult a lawyer who specializes in data protection and privacy issues. They can provide you with guidance on how to proceed and whether you should consider filing a complaint with the relevant authorities.\n\n5. **Avoid Further Engagement**: Do not provide any more information or sign any documents without your explicit consent. This could lead to further misuse of your personal data.\n\n6. **Monitor Your Accounts**: Keep a close eye on your bank accounts and other financial transactions to ensure that no unauthorized transactions are taking place.\n\n7. **Report to the Authorities**: If you feel that the situation is serious, you might consider reporting the misuse to the local police or relevant authorities.\n\nRemember, your Aadhaar details are sensitive and should be handled with care. Unauthorized use of your Aadhaar details can lead to serious consequences, including financial loss and identity theft. Taking these steps will help you address the issue and protect your rights.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 956,
+  "eval_count": 372,
+  "answer_char_count": 1943,
+  "generation_time_seconds": 62.63,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3038__chunk_00006",
+      "source_filename": "doc_3038.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.262939,
+      "question_id": "ts2_q_062"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6263__chunk_01108",
+      "source_filename": "doc_6263.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1108,
+      "distance": 0.298093,
+      "question_id": "ts2_q_062"
+    }
+  ]
+}

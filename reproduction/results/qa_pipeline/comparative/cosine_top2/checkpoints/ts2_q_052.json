@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_052",
+  "question": "Used To Roam With Other Girls..used To Hug And Lift Them Which Was Unknown To Girlfriend..one Day She Told This To Boyfriends Mom And He Broke Up With Her..can Victim Prove That He Cheated Broke The Promise And Left On Telling The Truth To His Mom",
+  "answer": "Based on the information provided, the victim cannot prove that the accused cheated or broke a promise. The victim's statement to her mother does not constitute a breach of a promise of marriage, as the victim explicitly stated that she was raped and against her wishes. The victim's version of the events does not support the claim that she consented to the sexual acts due to a promise of marriage. Therefore, the defense's argument that the accused broke a promise and left her after she told the truth to her mother does not hold up in court. \n\nHowever, the accused is still found guilty of the offense under Section 376 of the Indian Penal Code (IPC) for rape. The accused is also found guilty of the offense under Section 468 of the IPC for cheating. \n\nFor the offense of cheating, the evidence is considered to be of a poor quality and not believable. The victim's statement that she was raped and against her wishes undermines the defense's theory that she consented to the sexual acts due to a promise of marriage. Therefore, the defense's argument that the accused broke a promise and left her after she told the truth to her mother does not hold up in court.\n\nIn summary, the accused is found guilty of rape and cheating, but the defense's argument about cheating is not supported by the evidence.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 831,
+  "eval_count": 269,
+  "answer_char_count": 1308,
+  "generation_time_seconds": 63.078,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2387__chunk_00002",
+      "source_filename": "doc_2387.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.314844,
+      "question_id": "ts2_q_052"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2635__chunk_00010",
+      "source_filename": "doc_2635.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 10,
+      "distance": 0.326458,
+      "question_id": "ts2_q_052"
+    }
+  ]
+}

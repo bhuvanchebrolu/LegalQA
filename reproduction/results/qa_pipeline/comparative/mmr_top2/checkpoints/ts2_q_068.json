@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_068",
+  "question": "How To Reopen A Case In Which Judgement Was Given In 2012 In Consumer Court In2012",
+  "answer": "To reopen a case in which a judgment was given in 2012 in a Consumer Court, you would typically need to follow the procedures outlined by the Consumer Courts Act and the specific rules of the court in which the case was originally heard. Here are the general steps you might consider:\n\n1. **Review the Judgment**: Understand the grounds on which the judgment was given. If there are significant errors or if new evidence has emerged, you may have grounds to seek reopening.\n\n2. **Consult Legal Advice**: Consult with a legal expert who specializes in consumer law. They can provide guidance on whether the case meets the criteria for reopening and can help you prepare the necessary documents.\n\n3. **File a Writ Petition**: If you believe the case should be reopened, you can file a Writ Petition in the High Court. The petition should clearly state the reasons why the case should be reopened, including any new evidence or errors in the original judgment.\n\n4. **Prepare the Petition**: The petition should include:\n   - A statement of the facts of the case.\n   - A detailed explanation of why the case should be reopened.\n   - Any new evidence or documents that support your case.\n   - A request for the High Court to direct the Consumer Court to reopen the case.\n\n5. **Submit the Petition**: Submit the petition to the High Court along with the necessary fees and any supporting documents.\n\n6. **Await the Court's Decision**: The High Court will review your petition and may request additional information or evidence. They will then decide whether to order the Consumer Court to reopen the case.\n\n7. **Follow the Court's Orders**: If the High Court orders the Consumer Court to reopen the case, you will need to follow the court's instructions and proceed with the reopening process.\n\nIt's important to note that reopening a case can be a complex and time-consuming process, and the outcome is not guaranteed. It's advisable to seek professional legal advice to navigate this process effectively.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 818,
+  "eval_count": 402,
+  "answer_char_count": 2000,
+  "generation_time_seconds": 69.559,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5624__chunk_00021",
+      "source_filename": "doc_5624.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 21,
+      "distance": 0.302878,
+      "question_id": "ts2_q_068"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_375__chunk_00001",
+      "source_filename": "doc_375.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.328795,
+      "question_id": "ts2_q_068"
+    }
+  ]
+}

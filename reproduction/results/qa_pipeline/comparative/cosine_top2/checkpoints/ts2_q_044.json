@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_044",
+  "question": "My Name Is Shushant Verma,i Am In Relationship With A Girl Since One Year, Girl Promised To Marry With Me,but After Physical Relationship She Is Refusing To Marry With Me,can I Take Legal Action On This Please Suggest Me",
+  "answer": "Based on the information provided, it seems that you are in a situation where your girlfriend has broken off the engagement and is refusing to marry you after having had physical relations. This situation can be complex and may involve various legal considerations, such as breach of contract, breach of promise, or even claims of harassment or abuse. Here are some steps and considerations you might want to take:\n\n1. **Review the Engagement Agreement**: If you have an engagement agreement, it's important to review it. Engagement agreements can cover various aspects, including the terms of the engagement, the conditions for breaking the engagement, and the consequences of breaking the engagement. If the agreement is clear and legally binding, you may have grounds to take legal action.\n\n2. **Consult a Lawyer**: Engaging a legal professional who specializes in matrimonial law or contract law can be very helpful. They can provide you with a thorough understanding of your rights and options, and help you navigate the legal process. They can also advise you on the best course of action, whether it's seeking a court order, filing a complaint, or pursuing other legal remedies.\n\n3. **Documentation**: Gather all relevant documents, including any communications, emails, or messages that support your claim. Documentation can be crucial in proving your case and can help in building a strong legal argument.\n\n4. **Consider the Relationship Dynamics**: It's important to understand the dynamics of your relationship. If there are signs of abuse, harassment, or coercion, you might want to consider seeking help from a counselor or a legal professional who can provide support and advice.\n\n5. **Legal Remedies**: Depending on the specifics of your situation, you might consider filing a complaint with the police, seeking a restraining order, or pursuing a legal remedy such as a divorce or annulment. Each of these options has its own legal process and requirements.\n\n6. **Seek Support**: It's important to seek support from friends, family, or support groups. Dealing with such situations can be emotionally challenging, and having a support system can make a significant difference.\n\nGiven the complexity of your situation, it's advisable to seek professional legal advice to understand your rights and options fully.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 791,
+  "eval_count": 438,
+  "answer_char_count": 2325,
+  "generation_time_seconds": 101.93,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1074__chunk_00008",
+      "source_filename": "doc_1074.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.256598,
+      "question_id": "ts2_q_044"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5062__chunk_00003",
+      "source_filename": "doc_5062.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.264636,
+      "question_id": "ts2_q_044"
+    }
+  ]
+}

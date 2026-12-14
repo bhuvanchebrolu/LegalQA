@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_044",
+  "question": "My Name Is Shushant Verma,i Am In Relationship With A Girl Since One Year, Girl Promised To Marry With Me,but After Physical Relationship She Is Refusing To Marry With Me,can I Take Legal Action On This Please Suggest Me",
+  "answer": "Based on the information provided, it seems that you are in a situation where your girlfriend has broken off the engagement and is refusing to marry you despite your assurances. This situation is complex and involves several legal and emotional considerations. Here are some points to consider:\n\n1. **Legal Action**: In India, the legal system generally does not recognize pre-nuptial agreements or promises to marry as legally binding. The Hindu Marriage Act, 1955, does not provide for such agreements. Therefore, taking legal action based on a promise to marry may not be effective.\n\n2. **Counseling and Mediation**: It might be beneficial to seek the help of a counselor or mediator to understand the reasons behind your girlfriend's decision and to explore possible solutions. Sometimes, communication and understanding can help resolve such issues.\n\n3. **Legal Advice**: Consulting with a legal professional who specializes in family law can provide you with a clearer understanding of your rights and options. They can help you understand the legal landscape and suggest appropriate courses of action.\n\n4. **Emotional Support**: Given the emotional nature of the situation, seeking support from friends, family, or support groups can be beneficial. Emotional support can help you navigate this challenging time.\n\n5. **Documentation**: Keep all communications and agreements in writing. This can be useful for documentation and in case of any disputes in the future.\n\n6. **Future Planning**: Consider planning for your future, including financial and legal arrangements, which might be necessary if you decide to pursue legal action or if you need to support yourself and your children.\n\nGiven the complexity of the situation, it is advisable to seek professional legal and emotional support to navigate this challenging period.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1668,
+  "eval_count": 339,
+  "answer_char_count": 1834,
+  "generation_time_seconds": 81.874,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1074__chunk_00008",
+      "source_filename": "doc_1074.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.256598,
+      "question_id": "ts2_q_044"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5062__chunk_00003",
+      "source_filename": "doc_5062.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.264636,
+      "question_id": "ts2_q_044"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_824__chunk_00012",
+      "source_filename": "doc_824.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 12,
+      "distance": 0.269594,
+      "question_id": "ts2_q_044"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_834__chunk_00029",
+      "source_filename": "doc_834.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 29,
+      "distance": 0.270993,
+      "question_id": "ts2_q_044"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_6925__chunk_00002",
+      "source_filename": "doc_6925.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.283009,
+      "question_id": "ts2_q_044"
+    }
+  ]
+}

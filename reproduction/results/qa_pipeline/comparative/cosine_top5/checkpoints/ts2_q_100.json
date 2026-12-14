@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_100",
+  "question": "If My Cousins And Aunt Come In My House Forcefully And Attack On My Mom And Dad Due To Land Dispute. Then How Can I Make The Case Strong So They Don't Get A Chance Of Bail",
+  "answer": "To make your case strong in such a scenario, you should gather and present all the evidence that supports your claim, including any witnesses, medical reports, and any documents related to the land dispute. Here are some steps you can take:\n\n1. **Medical Evidence**: Ensure you have medical reports from the injuries sustained by your mother and father. These can be crucial in proving the severity of the attack.\n\n2. **Witnesses**: Collect statements from any witnesses who can testify to the attack and the presence of your cousins and aunt. Their testimonies can be very powerful.\n\n3. **Documented Evidence**: Have any documents or records related to the land dispute, such as the deed of conveyance, any previous disputes, and any attempts to resolve the issue through legal means.\n\n4. **Photographs and Videos**: If possible, gather photographs or videos of the attack and the injuries sustained by your parents. These can be compelling evidence.\n\n5. **Legal Representation**: Hire a competent lawyer who can help you build a strong case. They can also help you understand the legal process and ensure that all necessary steps are taken.\n\n6. **Legal Proceedings**: File a complaint with the police and ensure that the case is registered. Follow up with the local police station and ensure that all evidence is properly documented and preserved.\n\n7. **Court Proceedings**: If the case goes to court, present your evidence and testimony in a clear and organized manner. Be prepared to cross-examine any witnesses who might challenge your claims.\n\n8. **Legal Arguments**: Use the law to your advantage. In cases of assault, the law often favors the victim. You can argue that the attack was premeditated and that your parents were not at fault.\n\n9. **Legal Orders**: If necessary, seek restraining orders or other legal measures to prevent further harm.\n\n10. **Support**: Seek support from family, friends, and community organizations. They can provide emotional support and help in gathering evidence.\n\nBy presenting a strong, well-documented case, you can make it difficult for your cousins and aunt to get a chance of bail. It's important to act quickly and ensure that all necessary steps are taken to protect your parents and your rights.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1743,
+  "eval_count": 444,
+  "answer_char_count": 2245,
+  "generation_time_seconds": 91.688,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6399__chunk_00002",
+      "source_filename": "doc_6399.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.295819,
+      "question_id": "ts2_q_100"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5955__chunk_00001",
+      "source_filename": "doc_5955.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.299945,
+      "question_id": "ts2_q_100"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_5628__chunk_00009",
+      "source_filename": "doc_5628.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.308675,
+      "question_id": "ts2_q_100"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2013__chunk_00004",
+      "source_filename": "doc_2013.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.315688,
+      "question_id": "ts2_q_100"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4126__chunk_00001",
+      "source_filename": "doc_4126.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.316996,
+      "question_id": "ts2_q_100"
+    }
+  ]
+}

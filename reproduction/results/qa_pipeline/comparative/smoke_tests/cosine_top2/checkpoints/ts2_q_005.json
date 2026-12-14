@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_005",
+  "question": "Hi. I've Been Wrongly Accused For A 354 Case And I Had Applied For An Anticipatory Bail And The Court Has Granted The Same. But The Court Has Asked Me To Sign At A Police Station At 10:30 Everyday. My Work Starts At 10 And Hence I'd Be Finding It Hard To Do This. The Police Station Is 1 Hour From My Work Place. Anyway I Can Either Prepone It Or Postpone It To 1 Or Something? If So, How Can I Approach The Police Or If Not How Can I Tackle This?",
+  "answer": "Given the situation you've described, it seems you are facing a challenge in complying with the bail conditions due to your work schedule. Here are some steps you can consider:\n\n1. **Contact the Court**: Since the court has already granted the anticipatory bail, you should first contact the court directly to discuss your situation. Explain to the court that your work schedule makes it difficult for you to comply with the bail conditions as they are currently set. The court may be willing to adjust the conditions to accommodate your work schedule.\n\n2. **Draft a Request**: Prepare a formal request to the court, detailing your work schedule and the difficulty you are facing in complying with the bail conditions. Include any relevant documentation or evidence that supports your request, such as your work schedule or any other supporting documents.\n\n3. **Seek Assistance from Legal Counsel**: If you are not confident in drafting the request yourself, consider seeking assistance from a legal advisor. They can help you draft a more formal and persuasive request, which might increase the likelihood of the court considering your request.\n\n4. **Discuss with the Police**: Inform the police about your situation. They may be able to assist you in finding a solution, such as adjusting the time of your appearance. However, it is important to approach this with the court's approval, as the police cannot unilaterally change the bail conditions.\n\n5. **Consider Other Options**: If the court and police are not able to find a solution, you might need to consider other options. For example, you could seek a variation of the bail conditions, such as a different day or time for your appearance, or even explore the possibility of a different type of bail, such as a personal bond or surety.\n\nRemember, the court's decision is ultimately based on ensuring your appearance and the integrity of the bail process. It is important to present your case clearly and professionally to the court and the police.\n\nIf you need further assistance drafting your request or need guidance on how to approach the court, I recommend consulting with a legal professional who can provide more tailored advice.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 687,
+  "eval_count": 416,
+  "answer_char_count": 2194,
+  "generation_time_seconds": 53.361,
+  "error_message": "",
+  "config_fingerprint": "67cb762281e25a80a6180a94a1b21314834884d45acec9ae0cb3e971cbd0f320",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6472__chunk_00729",
+      "source_filename": "doc_6472.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 729,
+      "distance": 0.224954,
+      "question_id": "ts2_q_005"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5970__chunk_00149",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 149,
+      "distance": 0.228343,
+      "question_id": "ts2_q_005"
+    }
+  ]
+}

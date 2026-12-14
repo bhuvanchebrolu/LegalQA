@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_077",
+  "question": "I Have Invested More Than 10000 Rupees In Get Rich Mall. Which I Came To Known As Amazon Part Time Jobs. They Told To Invest Money In Get Rich Mall. They Told To Grab An Order In The Website. After The Completion Of The Task They Told Me I Will Receive Money Along With My Commission. I Have Lost More Than 11000",
+  "answer": "Based on the information provided, it sounds like you may have been involved in a Ponzi scheme or a similar fraudulent investment activity. The Get Rich Mall appears to be a fraudulent platform that promised high returns through a commission-based system, but the promised returns did not materialize, and you lost your investment.\n\nHere are some steps you can consider taking:\n\n1. **Report to SEBI**: Since you have invested more than 10,000 rupees, you can file a complaint with SEBI (Securities and Exchange Board of India). SEBI can investigate the matter and take appropriate action against the fraudulent entities involved.\n\n2. **Consumer Disputes Redressal Commission**: You can also file a complaint with the Consumer Disputes Redressal Commission (CDRC). They can help resolve disputes between consumers and service providers.\n\n3. **Legal Advice**: Consulting with a legal professional who specializes in consumer protection and securities law can provide you with more tailored advice and help you understand your legal rights and options.\n\n4. **Investor Protection Schemes**: Some countries have investor protection schemes that can assist in recovering losses from fraudulent activities. Check if such schemes are available in your country.\n\n5. **Public Awareness**: Informing others about the fraud can help prevent further losses and contribute to the enforcement of laws against such activities.\n\nGiven the severity of the situation, it is crucial to act promptly. SEBI and the CDRC can provide you with the necessary guidance and support to recover your losses or at least mitigate the damage.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1669,
+  "eval_count": 310,
+  "answer_char_count": 1609,
+  "generation_time_seconds": 71.576,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7105__chunk_00004",
+      "source_filename": "doc_7105.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 4,
+      "distance": 0.316173,
+      "question_id": "ts2_q_077"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4627__chunk_00003",
+      "source_filename": "doc_4627.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.320653,
+      "question_id": "ts2_q_077"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_7105__chunk_00000",
+      "source_filename": "doc_7105.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 0,
+      "distance": 0.326133,
+      "question_id": "ts2_q_077"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_7105__chunk_00006",
+      "source_filename": "doc_7105.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 6,
+      "distance": 0.330378,
+      "question_id": "ts2_q_077"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_1495__chunk_00022",
+      "source_filename": "doc_1495.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 22,
+      "distance": 0.333494,
+      "question_id": "ts2_q_077"
+    }
+  ]
+}

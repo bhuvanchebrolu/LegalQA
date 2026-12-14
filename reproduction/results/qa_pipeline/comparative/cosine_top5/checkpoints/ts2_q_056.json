@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_056",
+  "question": "I And My Wife Have Done Consensual Sex Like Foreplay... Licking Her Genitals ... She Piss On My Mouth Etc... Now She Manipulate In Such A Way That It Happened By Force /without Any Interest... She Told This To All Relatives To Tarnish My Reputation. I Suspect She Is A Narcissist Personality Disorder Person. How Should I Handle This? She Framed The Situation From Consensual Sex To Non Consensual Sex",
+  "answer": "Your situation is complex and emotionally charged. Here are some steps you might consider:\n\n1. **Seek Professional Help**: Consulting a psychologist or a counselor who specializes in trauma and mental health issues can provide you with a clearer understanding of your wife's behavior and help you navigate this situation. They can also provide strategies to cope with the emotional distress and protect your reputation.\n\n2. **Document Everything**: Keep a detailed record of all communications, including emails, texts, and any other interactions. This documentation can be crucial if you decide to take legal action or if you need to support your claims in court.\n\n3. **Consult a Legal Advisor**: Given the nature of the allegations, consulting with a legal professional who specializes in family law or sexual assault cases can be very helpful. They can provide guidance on how to handle the situation legally and protect your rights.\n\n4. **Seek Support from Friends and Family**: Having a support network can be very beneficial. Friends and family who understand the situation can offer emotional support and practical help.\n\n5. **Consider Medical Advice**: If you have any physical injuries or concerns, consulting a doctor can provide you with medical advice and support.\n\n6. **Avoid Engaging in Further Communication**: It's important not to engage in further communication with your wife until you have a clearer understanding of the situation and have consulted with professionals. Engaging in further communication could escalate the situation and make it more difficult to handle.\n\n7. **Consider the Impact on Your Children**: If you have children, it's important to consider how this situation might affect them. They may need support and guidance to understand what is happening.\n\n8. **Consider the Long-Term Consequences**: Reflect on the potential long-term consequences of this situation. It's important to make decisions that are in your best interest and that align with your values.\n\n9. **Seek Professional Help for Yourself**: Given the emotional and psychological impact of this situation, seeking help from a mental health professional can be crucial for your well-being.\n\n10. **Be Prepared for the Future**: If you decide to take legal action, be prepared for the process. This might involve gathering evidence, preparing for court, and potentially dealing with the aftermath of any legal proceedings.\n\nGiven the complexity of your situation, it's important to take time to process your emotions and seek professional guidance. Your wife's behavior raises serious concerns, and it's crucial to protect yourself and your reputation.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1707,
+  "eval_count": 486,
+  "answer_char_count": 2653,
+  "generation_time_seconds": 131.164,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4664__chunk_00022",
+      "source_filename": "doc_4664.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 22,
+      "distance": 0.335011,
+      "question_id": "ts2_q_056"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4326__chunk_00007",
+      "source_filename": "doc_4326.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.350795,
+      "question_id": "ts2_q_056"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_6478__chunk_00018",
+      "source_filename": "doc_6478.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 18,
+      "distance": 0.353187,
+      "question_id": "ts2_q_056"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_5743__chunk_00008",
+      "source_filename": "doc_5743.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.370899,
+      "question_id": "ts2_q_056"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_2738__chunk_00004",
+      "source_filename": "doc_2738.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.370985,
+      "question_id": "ts2_q_056"
+    }
+  ]
+}

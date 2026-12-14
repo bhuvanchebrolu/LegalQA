@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_034",
+  "question": "On 21 August We Took Our Child To A Hospital On The Recommendation Of One Of The Doctor, They Did A Blood Test In Which Child Had 3.8 Gm Blood Only Also Cells Were Down, They Told Us To Go To Blood Bank For The Blood, Give Me A Incomplete Filled Form And One Blood Sample, But As I Reach Blood Bank They Refuses To Give Blood As In The Form It Was Not Mentioned That What Type Of Blood Is Needed(whole Blood/red Cells) , Further I Had Only One Sample Of Blood And I Was Told I Need Two Sample , Thats The First Error That Hospital Make, Further When I Came Back To Hospital , I Told The Doctor Everything And He Then Filled The Form And Said Me That We Will Provide You The Second Sample, Just Wait. In This Process Our Child Was Get 4 Injections, We Didnt Even Know What Type Of Injections They Were, And Person Who Is Giving Injection Was Merely 25 Yr Old, One Of The Staff Member, We Didnt Even Know How Educated He Was To Gave That Injection, And Then I Go Back To The Senior Doctor And He Said That Second Sample Will Be Taken Early In The Morning And Then We Will Pump Blood Into His Body In The Morning, You Can Go Home And Come Tomorrow, We Thought Everything Is Fine, Because They Gave Us Leave And After 4 To 6hr Between 2am To 3am Our Baby Lost His Life, We Want To File Case Against The Doctor, How Can We Do That, What Are The Procedure, And What We Needed To Make Our Case Strong",
+  "answer": "Based on the context provided, it seems that you are dealing with a situation where your child was not properly treated at a hospital, leading to a tragic outcome. Here are some steps you can take to file a case against the doctor and the hospital:\n\n### Step 1: Gather Documentation\n- **Medical Records:** Collect all medical records, including the blood test results, the doctor's notes, and any other relevant documents.\n- **Hospital Records:** Obtain any records from the hospital, including the form you were asked to fill out, the injection records, and any correspondence with the hospital staff.\n- **Witness Statements:** If you have any witnesses who can testify about the events, gather their statements.\n- **Photographs:** Take photographs of the hospital environment and any relevant items, such as the form you were asked to fill out.\n\n### Step 2: Understand the Legal Process\n- **Consult a Legal Professional:** Since you are seeking legal advice, it is important to consult with a legal expert who can provide guidance specific to your situation. They can help you understand the legal process and the best course of action.\n- **Consultation with a Medical Expert:** You may need to consult with a medical expert to understand the medical procedures and whether they were performed correctly.\n\n### Step 3: File a Complaint with the Consumer Protection Authority\n- **Consumer Protection Act:** You can file a complaint under the Consumer Protection Act, 2019. This is a good starting point as it deals with consumer rights and can cover issues related to medical treatment.\n- **Formal Complaint:** Fill out the necessary forms and submit them to the appropriate Consumer Protection Authority. Provide all the documentation you have gathered.\n\n### Step 4: File a Criminal Complaint\n- **Criminal Complaint:** If you believe that the doctor or the hospital acted negligently or with malice, you can file a criminal complaint under Section 304A of the Indian Penal Code, which deals with culpable homicide not amounting to murder.\n- **Formal Complaint:** Submit a formal complaint to the appropriate police station, providing all the necessary documentation and evidence.\n\n### Step 5: File a Civil Suit\n- **Civil Suit:** If you believe that the negligence or malpractice caused financial loss or damage, you can file a civil suit against the doctor and the hospital.\n- **Formal Complaint:** Prepare a detailed complaint and file it with the appropriate court, providing all the necessary documentation and evidence.\n\n### Step 6: Seek Expert Opinions\n- **Medical Expert:** Hire a medical expert to review the medical records and provide an opinion on the standard of care provided.\n- **Legal Expert:** Consult with a legal expert who specializes in medical malpractice cases to understand your legal options and the strength of your case.\n\n### Step 7: Keep Records and Documentation\n- **Documentation:** Maintain a comprehensive record of all communications, documents, and evidence related to your case.\n- **Photographs:** Keep all photographs and any other relevant documents.\n\n### Step 8: Seek Support\n- **Support Groups:** Consider joining support groups for families who have experienced similar situations. They can provide emotional support and guidance.\n- **Legal Aid:** If you cannot afford legal representation, consider seeking legal aid from organizations that provide pro bono services.\n\n### Conclusion\nIt is important to act promptly and gather all necessary documentation. Consulting with legal and medical experts will help you build a strong case. If you need further assistance or specific advice, consulting with a legal professional who specializes in medical malpractice cases is highly recommended.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1102,
+  "eval_count": 720,
+  "answer_char_count": 3728,
+  "generation_time_seconds": 132.409,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6081__chunk_00002",
+      "source_filename": "doc_6081.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.248578,
+      "question_id": "ts2_q_034"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_286__chunk_00040",
+      "source_filename": "doc_286.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 40,
+      "distance": 0.264786,
+      "question_id": "ts2_q_034"
+    }
+  ]
+}

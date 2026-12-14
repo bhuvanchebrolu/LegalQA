@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_092",
+  "question": "I Have A Recording Of 10 Minutes Out Of Which Only The Starting 5 Mins Of The Recording Is What I Want To Provide As Evidence,rest Is Irrelevant Talk. Can It Be Accepted By Court If The Cut Audio Is Provided As Record",
+  "answer": "In most legal systems, the admissibility of a recording in court is not solely based on its relevance to the case, but also on its foundational requirements. The foundational requirements include the proper foundation for the admission of a sound recording, as outlined in American Jurisprudence 2d (Vol. 29). These requirements include showing that the recording device was capable of taking testimony, that the operator of the device was competent, and that the recording is authentic and correct.\n\nIf the cut audio (the first 5 minutes) is provided as evidence, it would need to meet these foundational requirements. If the recording device was capable of taking testimony, the operator was competent, and the authenticity and correctness of the recording are established, then the cut audio can be accepted by the court as evidence, provided it meets the foundational requirements.\n\nHowever, if any of these foundational requirements are not met, the court may reject the cut audio. Additionally, if the court finds that the cut audio is so inaudible and indistinct that the jury must speculate as to what was said, it may also be rejected.\n\nIn summary, the cut audio can be accepted by the court if it meets the foundational requirements, but if it fails to do so, it may not be accepted.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1738,
+  "eval_count": 258,
+  "answer_char_count": 1293,
+  "generation_time_seconds": 72.334,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1735__chunk_00025",
+      "source_filename": "doc_1735.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 25,
+      "distance": 0.251333,
+      "question_id": "ts2_q_092"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_16__chunk_00019",
+      "source_filename": "doc_16.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 19,
+      "distance": 0.291569,
+      "question_id": "ts2_q_092"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_2472__chunk_00058",
+      "source_filename": "doc_2472.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 58,
+      "distance": 0.281753,
+      "question_id": "ts2_q_092"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_1735__chunk_00023",
+      "source_filename": "doc_1735.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 23,
+      "distance": 0.269249,
+      "question_id": "ts2_q_092"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_7048__chunk_00004",
+      "source_filename": "doc_7048.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 4,
+      "distance": 0.281374,
+      "question_id": "ts2_q_092"
+    }
+  ]
+}

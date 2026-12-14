@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_088",
+  "question": "I Want A Certified Order Copy Of My Old Case Announced In April 2006",
+  "answer": "Based on the context provided, it seems you are looking for a certified copy of an old case that was announced in April 2006. The context discusses the importance of certified copies in legal proceedings, particularly in the context of appeals and the production of records.\n\nTo obtain a certified copy of your old case, you would need to follow these steps:\n\n1. **Contact the Court**: Reach out to the court where your case was originally heard. They will be able to provide you with the necessary information and guidance on how to obtain a certified copy of your old case.\n\n2. **Prepare the Request**: You will need to fill out any necessary forms or provide a written request to the court. This request should specify that you are seeking a certified copy of the judgment or order from April 2006.\n\n3. **Provide Necessary Documentation**: Depending on the court's requirements, you may need to provide identification documents, proof of your identity, and possibly a court fee.\n\n4. **Wait for Processing**: After submitting your request, the court will process your request and provide you with a certified copy of the judgment or order.\n\n5. **Review and Verify**: Once you receive the certified copy, review it to ensure it matches the original judgment or order.\n\nIf you need further assistance or specific guidance on how to proceed, it would be best to contact the court directly. They can provide you with the most accurate and up-to-date information.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1742,
+  "eval_count": 293,
+  "answer_char_count": 1460,
+  "generation_time_seconds": 68.679,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6151__chunk_00013",
+      "source_filename": "doc_6151.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.325672,
+      "question_id": "ts2_q_088"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5800__chunk_00004",
+      "source_filename": "doc_5800.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.380775,
+      "question_id": "ts2_q_088"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_2183__chunk_00026",
+      "source_filename": "doc_2183.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 26,
+      "distance": 0.384604,
+      "question_id": "ts2_q_088"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_4121__chunk_00026",
+      "source_filename": "doc_4121.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 26,
+      "distance": 0.341146,
+      "question_id": "ts2_q_088"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_6472__chunk_00687",
+      "source_filename": "doc_6472.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 687,
+      "distance": 0.379253,
+      "question_id": "ts2_q_088"
+    }
+  ]
+}

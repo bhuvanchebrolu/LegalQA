@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_021",
+  "question": "I Am A Government Job Aspirant, And In A Property Dispute, An Fir Under Sections 447, 341, 323, 354, 379, 504, 506, And 34 Of The Indian Penal Code Was Lodged Against My Father, My Uncle, And Me By My Aunt On May 30, 2019. Since My Date Of Birth Is January 2, 2002, My Age At The Time Of The Alleged Incident Was 17 Years, 4 Months, And 28 Days, Making Me A Juvenile. Due To A Lack Of Legal Awareness, I Was Unaware Of The Existence Of Any Juvenile Justice Act. The Concerned Court Granted Anticipatory Bail On July 3, 2019, And Since Then, We Have Been On Bail. It's Worth Noting That None Of The Offences Specified In These Sections Of The Indian Penal Code Carry Punishments Considered Heinous Under The Juvenile Justice (care And Protection Of Children) Act, 2015, As None Of The Punishments Exceeds Or Equals 7 Years Of Imprisonment. My Questions And Concerns: \u25cf My Advocate Lied About My Age In Court And Portrayed Me As An Adult. He Also Told Me To Say That I Was Uneducated When Asked By The Judge. Luckily, The Judge Did Not Ask About My Education. I Don\u2019t Know Why He Did It Or What Consequences It May Have For My Case Now. \u25cf Despite Being Above The Age Of 16 At The Time Of The Alleged Incident, I Want My Case To Be Tried By The Juvenile Justice Board And Not A Children\u2019s Court, As None Of The Offences Are Considered Heinous. How Can I Do It? How Can I Transfer My Case From A District Court, Where It Is Pending, To The Juvenile Justice Board? \u25cf Since The Fir Was Filed By My Very Own Aunt, She Now Regrets Filing This False Fir In The Heat Of The Moment And Wants To Retract It. However, Since Section 354 Is Non-compoundable, It Must Be Contested. She Can Testify In Court That Nothing Of This Sort Has Happened, But Then Again, I Will Likely Be Acquitted Due To The Benefit Of The Doubt. So, Will Section 24 Of The Juvenile Justice (care And Protection Of Children) Act, 2015 Apply? Will My Records Be Deleted, And Will I Not Suffer From Any Sort Of Disqualification?",
+  "answer": "Based on the information provided, you are in a complex legal situation. Let's break down your concerns and address them step-by-step.\n\n### 1. Age and Juvenile Status\n- **Age Claim**: You are 17 years, 4 months, and 28 days old, which makes you a juvenile under the Juvenile Justice (Care and Protection of Children) Act, 2015.\n- **Legal Awareness**: You were unaware of the existence of the Juvenile Justice Act, which is understandable given your lack of legal awareness. However, it is important to understand that the Act applies retroactively to cases where the juvenile was below the age of 18 at the time of the offense.\n\n### 2. Anticipatory Bail and Court Proceedings\n- **Anticipatory Bail**: The court granted anticipatory bail, which is a good start. However, your advocate's actions regarding your age and education could have implications. It is crucial to ensure that your legal representation is accurate and truthful to avoid any adverse consequences.\n- **Court Proceedings**: Since you are a juvenile, your case should ideally be handled by the Juvenile Justice Board (JJB) rather than a regular court. The Juvenile Justice Act, 2015, mandates that cases involving juveniles should be heard by the JJB unless the offense is considered heinous.\n\n### 3. Transfer of Case to Juvenile Justice Board\n- **Procedure**: To transfer your case to the Juvenile Justice Board, you need to file a petition with the District Court. The petition should state that the offense is not considered heinous and that you should be tried by the Juvenile Justice Board.\n- **Formalities**: You will need to file a petition with the District Court, along with supporting documents such as your age certificate, and a request for transfer to the Juvenile Justice Board. The court will then decide whether to transfer your case or not.\n\n### 4. Aunt's Statement and Section 354\n- **Section 354**: This section is indeed non-compoundable, meaning it cannot be withdrawn or retracted. However, your aunt's statement can be used to challenge the FIR and potentially influence the court's decision.\n- **Section 24 of the Juvenile Justice Act**: Section 24 of the Juvenile Justice Act, 2015, allows for the deletion of records and the protection of a juvenile's record. If your case is transferred to the Juvenile Justice Board, your records will be protected and deleted, and you will not suffer any disqualification.\n\n### Steps to Take:\n1. **Consult a Legal Expert**: It is crucial to consult a legal expert who specializes in juvenile cases. They can guide you through the process and ensure that your rights are protected.\n2. **File a Petition**: File a petition with the District Court requesting the transfer of your case to the Juvenile Justice Board.\n3. **Supporting Documents**: Gather all necessary documents, including your age certificate, and any supporting statements from your aunt.\n4. **Legal Representation**: Ensure that your legal representation is accurate and truthful. If your advocate is not providing the correct information, you may need to seek a new legal team.\n\n### Conclusion:\n- **Age and Status**: You are a juvenile and should be tried by the Juvenile Justice Board.\n- **Transfer**: File a petition with the District Court to transfer your case to the Juvenile Justice Board.\n- **Legal Protection**: Section 24 of the Juvenile Justice Act will protect your records and prevent any disqualification.\n\nIt is important to act promptly and ensure that your legal representation is accurate and truthful.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1249,
+  "eval_count": 750,
+  "answer_char_count": 3513,
+  "generation_time_seconds": 165.243,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1506__chunk_00001",
+      "source_filename": "doc_1506.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.174055,
+      "question_id": "ts2_q_021"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_7089__chunk_00001",
+      "source_filename": "doc_7089.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 1,
+      "distance": 0.197679,
+      "question_id": "ts2_q_021"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "experiment_classification": "Local-model reproduction variant automated text evaluation (qwen2.5:3b, MMR top-2, original_stage2_rag v1.0)",
+  "disclaimer": "Automated lexical and semantic similarity metrics measure surface/embedding overlap with scraped Test Set 2 reference answers and do NOT establish legal correctness.",
+  "inputs": {
+    "generated_csv": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\cosine_top2\\cosine_top2.csv",
+    "generated_csv_sha256": "25ac6d406dbca40cc95a6ccd75343c97e18aac9066e55ae912dc8da3d1eb1074",
+    "reference_csv": "D:\\legalQA\\AILQA\\Test Set 2\\test_questions_100.csv",
+    "reference_csv_sha256": "3a39d830cbf8e760ded16f9394f58a8940d8d25ad7026f706fa1895e1ca1e493",
+    "provenance_csv": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\cosine_top2\\cosine_top2_provenance.csv",
+    "provenance_csv_sha256": "1c86fc893177f2f65fdf1e26773684b1585e50e1ccb8d7e9af58f1e820dc8ff9"
+  },
+  "join_validation": {
+    "total_rows": 100,
+    "valid_n": 100,
+    "excluded_n": 0,
+    "excluded_questions": []
+  },
+  "metric_configuration": {
+    "rouge": "rouge-score RougeScorer(['rouge1','rouge2','rougeL'], use_stemmer=True); F1",
+    "bleu": "NLTK corpus_bleu (primary) & sentence_bleu (secondary) with SmoothingFunction().method1 and lowercase word_tokenize",
+    "meteor": "NLTK meteor_score([reference_tokens], hypothesis_tokens) \u2014 corrects swapped-argument bug in original Codes/metric.ipynb",
+    "semantic_similarity": "sentence-transformers/all-mpnet-base-v2 (revision=e8c3b32edf5434bc2275fc9bab85f82640a19130, CPU float32, cosine similarity)"
+  },
+  "package_versions": {
+    "rouge-score": "0.1.2",
+    "nltk": "3.10.4",
+    "sentence-transformers": "6.3.0",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1"
+  },
+  "hardware": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "device": "cpu"
+  },
+  "elapsed_sec": 247.447,
+  "outputs": {
+    "evaluation_dataset": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\evaluation\\cosine_top2\\evaluation_dataset.csv",
+    "per_question_metrics": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\evaluation\\cosine_top2\\per_question_metrics.csv",
+    "overall_metrics": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\evaluation\\cosine_top2\\overall_metrics.json",
+    "category_metrics": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\evaluation\\cosine_top2\\category_metrics.csv",
+    "evaluation_report": "D:\\legalQA\\AILQA\\reproduction\\results\\qa_pipeline\\comparative\\evaluation\\cosine_top2\\evaluation_report.md"
+  }
+}

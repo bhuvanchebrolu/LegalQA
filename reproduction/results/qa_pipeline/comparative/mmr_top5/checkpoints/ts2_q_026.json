@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_026",
+  "question": "My Daughter's Teacher Confiscated Her Earrings And Has Lost Them.now She Is Not Willing To Repay",
+  "answer": "Based on the context provided, it seems that the issue at hand involves a theft of jewelry, not a case of the teacher confiscating and losing the earrings. The teacher is not the accused in this case, and there is no indication that the teacher has committed any theft or misappropriation of the jewelry. The jewelry in question was allegedly stolen by the accused, and the complainant is seeking compensation or a return of the stolen items.\n\nIf the teacher has indeed lost the earrings and is not willing to repay or replace them, this would be a matter between the complainant and the teacher. The complainant should directly address the teacher regarding the loss and seek a resolution. If the teacher refuses to return the earrings, the complainant may need to seek legal advice to understand their rights and options in this situation.\n\nIt's important to note that the context provided is related to a criminal case involving theft and misappropriation of jewelry, not a case of the teacher confiscating and losing the earrings. Therefore, the teacher's refusal to repay or replace the earrings does not align with the legal context described.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1907,
+  "eval_count": 222,
+  "answer_char_count": 1149,
+  "generation_time_seconds": 53.013,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1670__chunk_00025",
+      "source_filename": "doc_1670.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 25,
+      "distance": 0.338024,
+      "question_id": "ts2_q_026"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3124__chunk_00002",
+      "source_filename": "doc_3124.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.362936,
+      "question_id": "ts2_q_026"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_3134__chunk_00300",
+      "source_filename": "doc_3134.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 300,
+      "distance": 0.368919,
+      "question_id": "ts2_q_026"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_4165__chunk_00025",
+      "source_filename": "doc_4165.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 25,
+      "distance": 0.37817,
+      "question_id": "ts2_q_026"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5907__chunk_00012",
+      "source_filename": "doc_5907.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 12,
+      "distance": 0.353646,
+      "question_id": "ts2_q_026"
+    }
+  ]
+}

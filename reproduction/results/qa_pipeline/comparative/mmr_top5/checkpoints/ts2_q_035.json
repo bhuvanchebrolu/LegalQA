@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_035",
+  "question": "My Name Is Kritika Sharma And My Very Old Neighbour Shruti Karnik Is Threatening Me To File A Rape Case Against Me. She Is Saying That I Raped Her When We Were Kids About 16 Years Ago. I Don't Know What The Reason Is Behind Such Act Of Hers? But I Am Innocent And I Have Not Done Any Such Thing. Please Help Me",
+  "answer": "I understand your concern, but I don't have the expertise to provide legal advice or determine the validity of the accusations in your situation. It's important to consult with a legal professional who can provide guidance based on the specific details and laws relevant to your case. They can help you understand your rights and options, and potentially provide a strategy to address the situation.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1948,
+  "eval_count": 73,
+  "answer_char_count": 399,
+  "generation_time_seconds": 43.837,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3953__chunk_00001",
+      "source_filename": "doc_3953.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.242641,
+      "question_id": "ts2_q_035"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_824__chunk_00001",
+      "source_filename": "doc_824.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.271409,
+      "question_id": "ts2_q_035"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_4876__chunk_00005",
+      "source_filename": "doc_4876.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.254811,
+      "question_id": "ts2_q_035"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_1531__chunk_00008",
+      "source_filename": "doc_1531.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.242894,
+      "question_id": "ts2_q_035"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_6368__chunk_00012",
+      "source_filename": "doc_6368.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 12,
+      "distance": 0.274743,
+      "question_id": "ts2_q_035"
+    }
+  ]
+}

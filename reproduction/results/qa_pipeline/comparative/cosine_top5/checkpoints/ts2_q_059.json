@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_059",
+  "question": "I Am Married. I Have In Contact Of One Person Through Instagram. In Insta His Name Is Xyz. I Have Shared My Mobile Number Through Instagram. In Talk Between Us He Said That His Name Is Xyz And I Am Residing At Hij Area Of Surat, Native Savarkundla Of Amreli District. We Had Gone To Hotel 4 Times In City Of Surat. After That I Came Into Know That His Real Name Is Abc And He Is Residing At Efg Area Of Surat, His Real Native Is Different. He Was Lying All The Things. What Legal Action Can Be Taken Against Him?",
+  "answer": "The situation you're describing involves potential fraud and misrepresentation, which could be grounds for legal action. Here are some steps you can take:\n\n1. **Document Everything**: Keep all communications, including screenshots of messages, as evidence. This includes the conversations where he claimed to be Xyz and the times you went to the hotel.\n\n2. **Report to Instagram**: Report the account to Instagram for violating their terms of service by impersonating someone else. They may take action against the account.\n\n3. **Report to the Police**: If you believe the person is engaging in fraud, you can file a complaint with the local police. In India, you can file a complaint under Section 468 of the Indian Penal Code (IPC), which deals with fraud and cheating. You can also file a complaint under Section 323 of IPC, which covers misrepresentation.\n\n4. **Civil Action**: You can also file a civil suit against the person for defamation, fraud, and misrepresentation. This would require proving that the person intentionally deceived you and caused you harm. You would need to show that you relied on their false information and that you suffered damages as a result.\n\n5. **Legal Advice**: It might be helpful to consult with a lawyer who specializes in cyber law and personal injury cases. They can provide guidance on the best course of action and help you prepare your case.\n\n6. **Seek Support**: Consider seeking support from family, friends, or a support group. Dealing with such situations can be emotionally taxing.\n\n### Steps to Take:\n\n1. **Document Everything**: Keep a record of all communications, including screenshots of messages and any evidence of the times you went to the hotel.\n\n2. **Report to Instagram**: Use Instagram's reporting feature to flag the account for impersonation.\n\n3. **File a Complaint with the Police**: Visit a police station and file a complaint under Section 468 of the IPC for fraud and misrepresentation.\n\n4. **File a Civil Suit**: Consult a lawyer to draft a complaint for defamation, fraud, and misrepresentation. You may need to prove that you relied on the false information and suffered damages.\n\n5. **Seek Support**: Consider seeking support from friends, family, or support groups to help you navigate this situation.\n\nBy taking these steps, you can address the issue and seek justice.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1877,
+  "eval_count": 473,
+  "answer_char_count": 2343,
+  "generation_time_seconds": 125.421,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7091__chunk_00006",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 6,
+      "distance": 0.245653,
+      "question_id": "ts2_q_059"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3371__chunk_00023",
+      "source_filename": "doc_3371.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 23,
+      "distance": 0.258396,
+      "question_id": "ts2_q_059"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_4574__chunk_00001",
+      "source_filename": "doc_4574.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.25869,
+      "question_id": "ts2_q_059"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_3371__chunk_00006",
+      "source_filename": "doc_3371.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.264631,
+      "question_id": "ts2_q_059"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5159__chunk_00001",
+      "source_filename": "doc_5159.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.26648,
+      "question_id": "ts2_q_059"
+    }
+  ]
+}

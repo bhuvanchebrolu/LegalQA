@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_009",
+  "question": "I Have 498a Only And Dp 3 & 4 Only, 1) Is Anticipatory Bail Mandatory In 498a Case After Issuing 41a Notice?, 2) If The Bail Condition Says, That The Person Should Not Leave The Jurisdiction Without Prior Notice, Then Should I Have To Inform The Police Every Time I Travel To Another City For Work. 3) What Document Are Required By The Police To Arrest The Person On 498a",
+  "answer": "Based on the information provided, here are my answers to your questions:\n\n1) **Is Anticipatory Bail Mandatory In 498a Case After Issuing 41a Notice?**\n   - Anticipatory bail is not mandatory in a 498A case after issuing a 41A notice. The 41A notice is a preliminary inquiry notice issued by the police to the accused, and it does not automatically trigger the need for anticipatory bail. However, the court may consider granting anticipatory bail based on the facts and circumstances of the case, including the nature of the offense (498A), the seriousness of the allegations, and the applicant's version of the facts. The court will assess whether there is a reasonable apprehension of arrest and whether any conditions should be imposed to ensure the person's presence for interrogation or to prevent them from leaving the jurisdiction.\n\n2) **If The Bail Condition Says, That The Person Should Not Leave The Jurisdiction Without Prior Notice, Then Should I Have To Inform The Police Every Time I Travel To Another City For Work?**\n   - If the bail condition requires informing the police before leaving the jurisdiction, you should comply with this condition. This means you should inform the police every time you travel to another city for work. Failure to do so could be a violation of the bail conditions and could lead to legal consequences.\n\n3) **What Document Are Required By The Police To Arrest The Person On 498a?**\n   - Under Section 498A of the Indian Penal Code (IPC), the police do not require any specific document to arrest a person. The arrest can be made based on the 41A notice or any other valid legal notice. However, the police must have a reasonable suspicion or evidence to arrest the person. The arrest can be made without prior notice if the police have a valid reason to believe that the person is likely to abscond or tamper with evidence.\n\nPlease consult with a legal expert for a thorough understanding of your specific case and the best course of action.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 786,
+  "eval_count": 422,
+  "answer_char_count": 1988,
+  "generation_time_seconds": 61.072,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5970__chunk_00189",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 189,
+      "distance": 0.218632,
+      "question_id": "ts2_q_009"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_7053__chunk_00002",
+      "source_filename": "doc_7053.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 2,
+      "distance": 0.222436,
+      "question_id": "ts2_q_009"
+    }
+  ]
+}

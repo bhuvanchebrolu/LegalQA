@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_067",
+  "question": "Fraudulently A Sum Of Rs 39500 Has Been Taken Away From My Paytm Postpaid Wallet.it Seems The Fraudster Called Me Up And Online Hacked My Paytm Account. I Reported The Matter To Paytm Via Mail The Same Day And Registered A Complaint With Gurgaon Cyber Cell The Next Day. Since It Was A Post Paid Account. Paytm Has Raised A Bill Now. What Is My Liability To Pay This Amount Of Rs 39500/-",
+  "answer": "Based on the information provided, it seems that you have reported the fraud to Paytm and registered a complaint with the Gurgaon Cyber Cell. Paytm has raised a bill for the amount of Rs 39500, which they consider to be your liability. However, the legal liability to pay this amount ultimately depends on the outcome of the investigation and any legal proceedings that may follow.\n\nHere are some key points to consider:\n\n1. **Paytm's Liability**: Paytm has raised a bill for the amount, which they consider to be your liability. This bill is based on their internal investigation and your reported fraud.\n\n2. **Your Liability**: Whether you are legally liable to pay the Rs 39500 depends on the outcome of the investigation and any legal proceedings. If Paytm can prove that you are responsible for the fraud, you may be held liable to pay the amount.\n\n3. **Legal Advice**: It is advisable to seek legal advice to understand your specific legal position. You should review the terms and conditions of your Paytm account, the terms of service, and any relevant laws and regulations.\n\n4. **Investigation**: Paytm has raised the bill based on their internal investigation. You should ensure that the investigation is thorough and that all relevant parties are involved in the investigation.\n\n5. **Legal Proceedings**: If Paytm decides to pursue legal proceedings against you, you should be prepared to defend yourself. You may want to consult with a legal professional who can advise you on your rights and obligations.\n\nIn summary, your liability to pay the Rs 39500 depends on the outcome of the investigation and any legal proceedings. Paytm has raised the bill based on their internal investigation, but you should seek legal advice to understand your specific legal position.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1797,
+  "eval_count": 362,
+  "answer_char_count": 1778,
+  "generation_time_seconds": 62.779,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2570__chunk_00013",
+      "source_filename": "doc_2570.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.308837,
+      "question_id": "ts2_q_067"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3707__chunk_00002",
+      "source_filename": "doc_3707.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.340534,
+      "question_id": "ts2_q_067"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_6134__chunk_00009",
+      "source_filename": "doc_6134.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.321144,
+      "question_id": "ts2_q_067"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_3378__chunk_00002",
+      "source_filename": "doc_3378.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.337855,
+      "question_id": "ts2_q_067"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_2073__chunk_00005",
+      "source_filename": "doc_2073.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.340057,
+      "question_id": "ts2_q_067"
+    }
+  ]
+}

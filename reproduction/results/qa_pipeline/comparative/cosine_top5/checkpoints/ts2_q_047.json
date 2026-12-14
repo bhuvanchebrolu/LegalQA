@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_047",
+  "question": "A Boy In My Near By Place Used To Stalked Me While My Studying 8th Standard....due To False Friendship I Too Talked With Him Unknowingly At That Tender Age...but My Parents Found Out That And Fought With His House...and We Stopped Talking...but After Two Years He Got My Contact Number Somewhere Else..and Contacted Me...at This Time ...he Spoke With Me For Some Days And Without Any Reason He Blocked Me In Social Media And All Sort Of Thhings And Went Out...the Same Thing Continue After Two Years...and In The Year Of 2021 He Joined In Indian Army ...at The Year Of 2022 In The Month Of January After Completing His Training...he Got My Number Somewhere And Used To Call Me Always Eventhough I Blocked Him...and At Once I Called Hi Back And Explained...i Dont Have Much Maturity At That Time So I Talked With You...but Now I Have Some Bit Of Maturity And Said That It Wont It Work It Out And Dont Disturb Me...but He Didnt Leave Me...he Ued To Call Again And Again Daily....and At Some Point I Too Accepted His Love...because Even After These Much Of Years He Searched And Returned Backed To Me...i Had Been Emotionally Fooled....one Day He Said That If We Have Physical Relationship No One Even Can Separate Us...but I Refused To That...he Used To Force Me For A Long Time..but I Refused All Time...one Day While We Went Out For An Outing...he Forcefully Made Me To Have An Intimate Relationship...i Cant Resist Him...as He Was Very Much Violent At That Time...now He Is Saying That I Cant Marry You As We Are Belonging To Different Community And My Family Wont Accept This...i Dont Know What To Do..since I Was Studying...i Have Been Undergoing A Sever Mental Depression And Agony",
+  "answer": "It sounds like you are in a very difficult and distressing situation. It's important to seek legal and psychological support to navigate this complex and sensitive issue. Here are some steps you might consider:\n\n### Legal Advice\n1. **Domestic Violence**: The behavior you describe, including the physical assault and threats, could be considered domestic violence. You should report this to the police and seek legal advice to understand your rights and options. You may also want to consider filing a complaint with the local magistrate or a court, especially if you have any evidence of harassment or threats.\n\n2. **Dowry and Property**: The dowry system is illegal in India, and any dowry-related issues should be addressed with legal professionals. Your parents' decision to give you Rs. 5 lakhs as dowry could be seen as a violation of your rights, and you should seek legal advice to understand your rights and any potential legal action you can take.\n\n3. **Community Marriage**: The issue of your marriage being considered a community marriage (where the couple is from different communities) could complicate your future plans. You should consult with a legal expert to understand the legal implications and your rights.\n\n4. **Property Ownership**: The property you mentioned was purchased with your husband's consent and the dowry money. You should seek legal advice to understand your rights regarding the property and any potential disputes.\n\n### Psychological Support\n1. **Mental Health**: Given the emotional and psychological impact of the situation, it's crucial to seek support from a psychologist or a counselor. They can provide you with the necessary emotional support and help you process your feelings.\n\n2. **Support Groups**: Joining support groups for survivors of domestic violence can provide you with a sense of community and understanding from others who have experienced similar situations.\n\n### Practical Steps\n1. **Documentation**: Keep all communications, threats, and any evidence of harassment in writing. This can be crucial for legal proceedings.\n\n2. **Safety Measures**: Ensure your safety and that of your family. Consider moving to a safer environment if necessary.\n\n3. **Legal Representation**: Engage the services of a lawyer who specializes in family law and domestic violence. They can provide you with guidance and support throughout the legal process.\n\n### Seeking Help\n1. **Local Authorities**: Contact local authorities such as the police, women's help centers, and legal aid organizations for guidance and support.\n\n2. **Online Resources**: Utilize online resources and support groups for survivors of domestic violence. Websites like the National Domestic Violence Hotline (18002545454) can provide you with immediate support and guidance.\n\n### Conclusion\nYour situation is complex and requires a comprehensive approach involving legal, psychological, and practical support. It's important to prioritize your safety and well-being. Seeking professional help is the first step towards addressing these issues.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 2118,
+  "eval_count": 577,
+  "answer_char_count": 3056,
+  "generation_time_seconds": 134.609,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3371__chunk_00004",
+      "source_filename": "doc_3371.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.237656,
+      "question_id": "ts2_q_047"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_173__chunk_00049",
+      "source_filename": "doc_173.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 49,
+      "distance": 0.264379,
+      "question_id": "ts2_q_047"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_4876__chunk_00005",
+      "source_filename": "doc_4876.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.265239,
+      "question_id": "ts2_q_047"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_5182__chunk_00004",
+      "source_filename": "doc_5182.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.26852,
+      "question_id": "ts2_q_047"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4660__chunk_00034",
+      "source_filename": "doc_4660.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 34,
+      "distance": 0.280336,
+      "question_id": "ts2_q_047"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_056",
+  "question": "I And My Wife Have Done Consensual Sex Like Foreplay... Licking Her Genitals ... She Piss On My Mouth Etc... Now She Manipulate In Such A Way That It Happened By Force /without Any Interest... She Told This To All Relatives To Tarnish My Reputation. I Suspect She Is A Narcissist Personality Disorder Person. How Should I Handle This? She Framed The Situation From Consensual Sex To Non Consensual Sex",
+  "answer": "It sounds like you are in a very difficult and emotionally charged situation. Here are some steps you might consider:\n\n1. **Seek Professional Legal Advice**: Given the complexity of the situation, it would be wise to consult with a lawyer who specializes in sexual assault cases. They can provide you with legal advice and help you understand your rights and options.\n\n2. **Document Everything**: Keep a detailed record of all communications, including emails, texts, and any other interactions. This documentation can be crucial in any legal proceedings.\n\n3. **Seek Support**: Consider speaking with a counselor or therapist who specializes in trauma and abuse. They can help you process your emotions and provide strategies for dealing with the situation.\n\n4. **Avoid Further Communication**: Until you have consulted with a legal professional, avoid further communication with your wife. This can prevent any more potential misinterpretation or fabrication of the situation.\n\n5. **Consider Medical and Forensic Evidence**: If you suspect that there might be medical evidence to support your claim, consider consulting a forensic expert or a gynecologist. They can provide a professional opinion and possibly evidence that might be useful in your case.\n\n6. **Protect Your Reputation**: If you decide to take legal action, ensure that you have a strong defense strategy. This might include gathering evidence and possibly hiring an attorney who can help you navigate the legal system.\n\n7. **Consider Your Health**: Given the emotional and psychological impact of this situation, it is important to take care of your own health. Consider seeking medical attention if you are experiencing physical or mental health issues.\n\n8. **Legal Action**: If you decide to take legal action, ensure that you have a clear understanding of the legal process and the potential outcomes. This might include filing a complaint with the police, seeking a restraining order, or pursuing a civil lawsuit.\n\n9. **Support System**: Build a support system of friends, family, or professionals who can provide you with emotional support and guidance.\n\nRemember, this is a sensitive and complex situation, and it is important to handle it with care and professionalism.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 792,
+  "eval_count": 415,
+  "answer_char_count": 2243,
+  "generation_time_seconds": 97.684,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4664__chunk_00022",
+      "source_filename": "doc_4664.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 22,
+      "distance": 0.335011,
+      "question_id": "ts2_q_056"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4326__chunk_00007",
+      "source_filename": "doc_4326.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.350795,
+      "question_id": "ts2_q_056"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_017",
+  "question": "I Blackmailed A Girl By Asking For Her Nude Pictures. The Girl Can Complain To The Police Anytime.i Am Afraid Police Will Arrest Me..can I Apply For Anticipatory Bail..can I Get Anticipatory Bail From Court",
+  "answer": "Based on the context provided, you cannot apply for anticipatory bail in this situation. Anticipatory bail is typically granted when there is a genuine fear of arrest or detention without cause, and it is often used in cases where the accused is likely to be arrested by the investigating agency due to a non-bailable offense. In your case, you have already been arrested and released on bail, and the police have not yet made an arrest. Therefore, you do not have a valid reason to apply for anticipatory bail.\n\nHowever, you can apply for regular bail under Section 439 of the Code of Criminal Procedure (CrPC) if you are facing regular bail proceedings. The court will consider your application based on the facts and circumstances of your case, including the nature of the offense, your criminal record, and the reasons for your application.\n\nRegarding your fear of arrest, you should address this in your regular bail application. You can explain your situation to the court, including the blackmail incident and the fear of arrest. The court will evaluate your application based on these factors and may consider granting bail if it deems it appropriate.\n\nRemember, it is important to provide accurate and truthful information to the court. Misrepresentation can lead to serious consequences.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 687,
+  "eval_count": 251,
+  "answer_char_count": 1297,
+  "generation_time_seconds": 39.493,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1296__chunk_00052",
+      "source_filename": "doc_1296.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 52,
+      "distance": 0.250429,
+      "question_id": "ts2_q_017"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5410__chunk_00003",
+      "source_filename": "doc_5410.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.25477,
+      "question_id": "ts2_q_017"
+    }
+  ]
+}

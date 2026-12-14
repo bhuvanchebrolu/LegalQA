@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_008",
+  "question": "Sir I Have Breakup With My Ex Boyfriend 4 Years Ago.. Now I Am Getting Married In Another Place.. My Ex Boyfriend Has Suicide Attempt And In Suicide Note My Name And My Family Name Is Written... Will We Be Jailed... Because My Father And Brother Threatened To Kill Ex Boyfriend.. And I Broke Up With Him So He Is In Depression.. Now Ex Boyfriend Is In Hospital If Anything Happens To Him What Should We Do Can There Be Jail... Is There Any Way To Avoid It",
+  "answer": "It sounds like you are in a very difficult and sensitive situation. Let's break down the key points and provide some guidance:\n\n1. **Suicide Note and Legal Implications**: The suicide note written by your ex-boyfriend mentions your name and your family name. Whether this note will lead to legal consequences depends on the specific laws and circumstances in the place where you are getting married. In many jurisdictions, threats of violence or suicide notes can be considered serious matters, but the exact legal implications would depend on the local laws and the specific details of the note.\n\n2. **Threats and Legal Protection**: Your father and brother threatening your ex-boyfriend can be a serious issue. In many places, threats of violence are illegal and can result in legal action against the perpetrators. It is important to ensure that your family members are not involved in any illegal activities or threats.\n\n3. **Medical and Psychological Support**: Your ex-boyfriend is in the hospital, and it is crucial to ensure that he receives the necessary medical and psychological support. This is not only the right thing to do for his well-being but also a legal requirement in many places.\n\n4. **Legal Advice**: Given the complexity of the situation, it would be wise to seek legal advice from a qualified attorney who understands the local laws and can provide guidance tailored to your specific circumstances. They can help you understand the potential legal implications and provide advice on how to proceed.\n\n5. **Communication and Support**: It might be helpful to communicate with your ex-boyfriend and his family in a calm and supportive manner. Understanding their situation and providing support can help prevent any escalation of the situation.\n\n6. **Avoiding Legal Issues**: To avoid legal issues, it is important to ensure that all actions taken are within the bounds of the law. This includes not making any threats or engaging in any illegal activities.\n\nIn summary, while the suicide note and threats of violence can lead to legal consequences, it is important to seek legal advice to understand the specific implications in your area. Ensuring your ex-boyfriend receives the necessary medical and psychological support is crucial, and it is important to maintain a calm and supportive approach to all parties involved.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1955,
+  "eval_count": 439,
+  "answer_char_count": 2346,
+  "generation_time_seconds": 77.609,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6612__chunk_00007",
+      "source_filename": "doc_6612.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.311348,
+      "question_id": "ts2_q_008"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4876__chunk_00005",
+      "source_filename": "doc_4876.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.330383,
+      "question_id": "ts2_q_008"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_5591__chunk_00019",
+      "source_filename": "doc_5591.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 19,
+      "distance": 0.330645,
+      "question_id": "ts2_q_008"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_6399__chunk_00001",
+      "source_filename": "doc_6399.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.335631,
+      "question_id": "ts2_q_008"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5195__chunk_00002",
+      "source_filename": "doc_5195.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.338466,
+      "question_id": "ts2_q_008"
+    }
+  ]
+}

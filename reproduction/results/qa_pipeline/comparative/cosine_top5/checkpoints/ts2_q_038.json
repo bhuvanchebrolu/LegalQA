@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_038",
+  "question": "We Had A Care Taker (i Assume To Be Juvenile) Who Ran Away With Clothes And Money. I Filed An Fir, Later Got Call From Ngo That She Was Recovered By Cwc. I Went For A Lawyer In The Meanwhile Who Suggested Me For An Anicipatory Bail. Please Advice What And How Can I Pursue Further So That My Career And Myself Are Not At Stake",
+  "answer": "Given your situation, it seems you have already taken the right step by filing a FIR and seeking an anticipatory bail. Here\u2019s a step-by-step approach to pursue further:\n\n### Step 1: Understand the Legal Framework\n- **Anticipatory Bail**: This is a preventive measure taken before a person is arrested. It is granted when there is a reasonable apprehension that the person might be arrested or prosecuted.\n- **Negotiable Instruments Act (Section 138)**: This act is indeed a bailable offense, and the court usually directs the accused to furnish bail bonds on the first appearance.\n\n### Step 2: Consult a Lawyer\n- **Legal Advice**: Since you have already consulted a lawyer who suggested an anticipatory bail, it is important to follow their advice. They can provide you with a more detailed plan.\n- **Legal Representation**: Consider hiring a lawyer who specializes in criminal law. They can help you navigate the legal process and ensure that your rights are protected.\n\n### Step 3: Gather Evidence and Documentation\n- **FIR Details**: Ensure you have all the details of the FIR, including the FIR number, date, and the names of all parties involved.\n- **Police Reports**: Collect any reports or statements from the NGO that recovered the person. These can be crucial in proving that the person has been recovered.\n- **Medical Reports**: If the person was injured during the incident, obtain medical reports.\n- **Witness Statements**: Gather statements from any witnesses who can corroborate the recovery.\n\n### Step 4: File an Application for Anticipatory Bail\n- **Application**: Draft an application for anticipatory bail. Ensure it includes all the necessary details such as the FIR number, the names of the accused, and the reasons for the bail.\n- **Legal Documents**: Provide all the necessary legal documents, including the police reports, medical reports, and witness statements.\n\n### Step 5: Present Your Case\n- **Court Appearance**: Be prepared to appear in court and present your case. Be ready to explain the circumstances of the incident, the recovery of the person, and the need for bail.\n- **Legal Arguments**: Use your lawyer\u2019s expertise to make strong legal arguments for why bail should be granted.\n\n### Step 6: Follow Up and Monitor the Process\n- **Regular Updates**: Keep the lawyer updated on any developments in the case.\n- **Court Proceedings**: Attend all court hearings and be prepared to present your case.\n\n### Step 7: Consider Other Options\n- **Pecuniary Bail**: If the court does not grant anticipatory bail, you might consider a pecuniary bail. However, given the circumstances, monetary bail might not be the best option.\n- **Community Bond**: As suggested in the context, you might consider a community bond or surety from a trusted person or organization.\n\n### Step 8: Protect Your Career and Reputation\n- **Professional Advice**: Consult with your professional associations or mentors to understand how this incident might affect your career.\n- **Public Relations**: If necessary, consider hiring a public relations firm to manage any potential fallout from the incident.\n\n### Conclusion\n- **Stay Calm**: Maintain composure and focus on the legal process. Your lawyer will guide you through the steps.\n- **Support System**: Ensure you have a support system, including family and friends, to help you through this process.\n\nBy following these steps, you can ensure that your case is handled professionally and that your career and reputation are protected.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1646,
+  "eval_count": 707,
+  "answer_char_count": 3488,
+  "generation_time_seconds": 130.638,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5805__chunk_00001",
+      "source_filename": "doc_5805.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.259288,
+      "question_id": "ts2_q_038"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5805__chunk_00003",
+      "source_filename": "doc_5805.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.260305,
+      "question_id": "ts2_q_038"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_795__chunk_00023",
+      "source_filename": "doc_795.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 23,
+      "distance": 0.266149,
+      "question_id": "ts2_q_038"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_4846__chunk_00002",
+      "source_filename": "doc_4846.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.272675,
+      "question_id": "ts2_q_038"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_7008__chunk_00001",
+      "source_filename": "doc_7008.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 1,
+      "distance": 0.273034,
+      "question_id": "ts2_q_038"
+    }
+  ]
+}

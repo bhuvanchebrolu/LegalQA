@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_003",
+  "question": "My Sister Filed A False Fir Of Torture Against My Parents And Me. She Has Been Mentally Unstable After Her Divorce And Refuses Treatment. She Has Claimed That We Are Torturing Her Using Supernatural Powers. I Have Applied For Anticipatory Bail At District Court. After The Application I Was Handed A Surrender Slip And Asked To Submit It In The Police Station. What Does This Mean? Also The Next Date After 6 Months Is Mentioned In The Slip",
+  "answer": "Based on the information provided, it seems that your sister has filed a false FIR (First Information Report) accusing you and your parents of torture using supernatural powers. She has also been declared a proclaimed offender due to her mental instability and refusal to seek treatment. \n\nThe fact that you have been granted anticipatory bail by the District Court suggests that the court believed your application and found it justified. The \"surrender slip\" you received means that the court has directed you to surrender yourself to the police station. This is a common practice when a person is granted anticipatory bail, as it ensures that the person is available for further proceedings if needed.\n\nThe mention of the next date after 6 months in the slip indicates that the court has scheduled a hearing for you after a period of 6 months. This is likely to be a regular bail hearing where the court will review your case and decide whether you should continue to be on bail or be required to surrender.\n\nIn summary, the \"surrender slip\" means you are required to return to the police station to surrender yourself, and the next hearing is scheduled for 6 months from now. You should prepare for this hearing and ensure that you are ready to explain your situation and the reasons why you should continue to be on bail.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1632,
+  "eval_count": 259,
+  "answer_char_count": 1326,
+  "generation_time_seconds": 58.191,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5410__chunk_00003",
+      "source_filename": "doc_5410.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.252198,
+      "question_id": "ts2_q_003"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3354__chunk_00006",
+      "source_filename": "doc_3354.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.252241,
+      "question_id": "ts2_q_003"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_5970__chunk_00178",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 178,
+      "distance": 0.256906,
+      "question_id": "ts2_q_003"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_6207__chunk_00002",
+      "source_filename": "doc_6207.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.25711,
+      "question_id": "ts2_q_003"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_1296__chunk_00052",
+      "source_filename": "doc_1296.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 52,
+      "distance": 0.259053,
+      "question_id": "ts2_q_003"
+    }
+  ]
+}

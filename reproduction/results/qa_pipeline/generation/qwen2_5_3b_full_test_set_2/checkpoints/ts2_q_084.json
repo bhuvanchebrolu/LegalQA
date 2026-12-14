@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_084",
+  "question": "How Can We Get Early Hearing For Matter Pending In District Court, Can We File Writ Petition?",
+  "answer": "The context provided does not contain any information about how to get an early hearing for a matter pending in a District Court or whether one can file a writ petition. The context appears to be related to the Indian Code of Criminal Procedure (CrPC) and related judicial proceedings.\n\nTo address your question about getting an early hearing for a matter pending in a District Court, you would typically need to follow the normal judicial process, which includes filing a petition for reconsideration or seeking a direction from the court to expedite the matter. However, filing a writ petition is not the usual course of action for seeking an early hearing in a District Court. Writ petitions are generally used for challenging the validity of laws, executive actions, or judicial orders, not for seeking expedited hearings in ongoing cases.\n\nIf you need to seek an early hearing for a matter in a District Court, you should file a petition for reconsideration or seek a direction from the court. If you believe the court is not acting in a timely manner, you can file a petition under Section 246 of the CrPC, which allows for the court to take action within a specified time frame.\n\nIf you need legal advice on how to proceed with your matter, it is best to consult with a legal professional who can provide guidance based on the specific details of your case.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 509,
+  "eval_count": 268,
+  "answer_char_count": 1364,
+  "generation_time_seconds": 41.086,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_172__chunk_00004",
+      "source_filename": "doc_172.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.268758,
+      "question_id": "ts2_q_084"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6531__chunk_00007",
+      "source_filename": "doc_6531.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.324442,
+      "question_id": "ts2_q_084"
+    }
+  ]
+}

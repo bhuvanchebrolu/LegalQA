@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_083",
+  "question": "My Friend Got Served A Notice From His Local Thana Asking Him To Visit The Police Station Relating To A Fight That Took Place Between Him & His Friend A Couple Of Days Back In Drunk State. The Other Friend Registered A Case Against My Friend Since He Got Hurt And Had A Few Stiches In The Head Area. I Want To Know If A Bail Can Be Taken Before Going To The Police Station Or Is It Safe For Him To Go To Police Station And Get A Bail Afterwards. I Also Need To Know About The Possibility Of My Friend Being Arrested If He Goes To The Police Station As Per What Is Mentioned In The Notice Received",
+  "answer": "Based on the information provided, it seems that your friend has been served with a notice from the local police station (Thana) asking him to visit the police station regarding the fight that took place. The other friend has already registered a case against your friend, and your friend has been injured with stitches in the head area.\n\nIn such a scenario, your friend can apply for bail to the High Court or the Court of Session. Section 438 of the Code of Criminal Procedure (CrPC) provides for the direction for the grant of bail to a person who has reason to believe that they may be arrested on accusation of having committed a non-bailable offense. The court will consider factors such as the nature and gravity of the accusation, the applicant's antecedents, the possibility of the applicant fleeing from justice, and whether the accusation was made with the object of injuring or humiliating the applicant.\n\nGiven that your friend has already been served with a notice, it is advisable for him to apply for bail before going to the police station. If granted bail, he can then proceed to the police station to get the bail bond and attend to any formalities. However, it is important to note that the police station can still arrest your friend if they have reasonable grounds to believe that he may flee from justice or if the court has not issued a bail order.\n\nIt is advisable for your friend to consult with a legal expert to understand his specific situation and to ensure that he takes the appropriate steps to protect his rights.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1710,
+  "eval_count": 305,
+  "answer_char_count": 1546,
+  "generation_time_seconds": 68.582,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5970__chunk_00105",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 105,
+      "distance": 0.217127,
+      "question_id": "ts2_q_083"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6472__chunk_00561",
+      "source_filename": "doc_6472.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 561,
+      "distance": 0.227618,
+      "question_id": "ts2_q_083"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_5787__chunk_00003",
+      "source_filename": "doc_5787.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.228506,
+      "question_id": "ts2_q_083"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_5262__chunk_00005",
+      "source_filename": "doc_5262.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.229286,
+      "question_id": "ts2_q_083"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_3354__chunk_00003",
+      "source_filename": "doc_3354.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.236359,
+      "question_id": "ts2_q_083"
+    }
+  ]
+}

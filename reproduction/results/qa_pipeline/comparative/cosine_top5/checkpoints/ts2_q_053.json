@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_053",
+  "question": "My Bestie And His Bf Had 1.5 Yrs Of Relationship But His Bf Used To Always Lie And Hide Many Things From Her.. He Even Hugged And Lifted Another Girls And Posted On Social Media Even After Having Gf..he Promised To Marry Her After Completion Of His Studies And Had Sexual Intercourse..but One Day My Bestie Told His Mom About Hug And Lift Which He Did With Other Girls And He Broke Up With Her And Said That He Doesn't Want Any Kind Of Relation With Her..what Should She Do Now?",
+  "answer": "The situation you're describing is complex and involves several ethical and legal considerations. Here are some steps your best friend might consider:\n\n1. **Communicate Clearly**: Your best friend should have an open and honest conversation with her boyfriend. She should express her feelings and concerns about his dishonesty and inappropriate behavior. It's important for her to be clear about her expectations and boundaries.\n\n2. **Document Everything**: Keep a record of all communications, including messages, emails, and any incidents. This documentation can be crucial if she decides to take further steps.\n\n3. **Seek Support**: Talking to a trusted friend, family member, or counselor can provide emotional support and help her process her feelings. Sometimes, talking to someone outside the relationship can offer a fresh perspective.\n\n4. **Consider Legal Advice**: If the boyfriend's behavior is concerning and potentially illegal (such as harassment or stalking), she might want to consult with a lawyer. However, if the issue is primarily about trust and communication, legal advice might not be necessary.\n\n5. **Evaluate the Relationship**: After having these conversations, your best friend should evaluate whether the relationship is worth continuing. If she feels that the relationship is not sustainable and she is not comfortable with the current situation, she might need to consider ending the relationship.\n\n6. **Protect Her Reputation**: If the boyfriend's actions have caused damage to her reputation, she might need to take steps to mitigate this. This could involve addressing the issue with her friends, family, and colleagues.\n\n7. **Consider Moving Forward**: If she decides to end the relationship, she should do so in a mature and respectful manner. This can help preserve her reputation and the relationships she has with others.\n\n8. **Seek Professional Help**: If the boyfriend's behavior has caused significant distress, she might benefit from seeking therapy or counseling to help her cope with the situation.\n\nRemember, it's important for your best friend to prioritize her own well-being and happiness. If she feels that the relationship is not healthy or respectful, it's important for her to take steps to protect herself and her reputation.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1779,
+  "eval_count": 419,
+  "answer_char_count": 2278,
+  "generation_time_seconds": 119.063,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4291__chunk_00019",
+      "source_filename": "doc_4291.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 19,
+      "distance": 0.407375,
+      "question_id": "ts2_q_053"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3371__chunk_00004",
+      "source_filename": "doc_3371.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.412118,
+      "question_id": "ts2_q_053"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_5907__chunk_00015",
+      "source_filename": "doc_5907.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 15,
+      "distance": 0.413061,
+      "question_id": "ts2_q_053"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_4291__chunk_00017",
+      "source_filename": "doc_4291.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 17,
+      "distance": 0.418356,
+      "question_id": "ts2_q_053"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4291__chunk_00018",
+      "source_filename": "doc_4291.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 18,
+      "distance": 0.423028,
+      "question_id": "ts2_q_053"
+    }
+  ]
+}

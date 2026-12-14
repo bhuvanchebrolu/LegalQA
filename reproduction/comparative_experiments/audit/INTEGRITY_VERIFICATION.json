@@ -1,0 +1,122 @@
+{
+  "all_baseline_hashes_match": true,
+  "verified_baseline_files": 8,
+  "baseline_file_checks": {
+    "reproduction/results/qa_pipeline/generation/qwen2_5_3b_full_test_set_2/qwen2_5_3b_full_test_set_2.csv": true,
+    "reproduction/results/qa_pipeline/generation/qwen2_5_3b_full_test_set_2/qwen2_5_3b_full_test_set_2_provenance.csv": true,
+    "reproduction/results/qa_pipeline/generation/qwen2_5_3b_full_test_set_2/qwen2_5_3b_full_test_set_2_metadata.json": true,
+    "reproduction/results/qa_pipeline/generation/qwen2_5_3b_full_test_set_2/checkpoints/_experiment_config.json": true,
+    "reproduction/results/qa_pipeline/evaluation/automated/overall_metrics.json": true,
+    "reproduction/results/qa_pipeline/evaluation/automated/per_question_metrics.csv": true,
+    "reproduction/results/qa_pipeline/evaluation/automated/category_metrics.csv": true,
+    "reproduction/evaluation_audit/INDEPENDENT_METRIC_VALIDATION.md": true
+  },
+  "chroma_count": 130085,
+  "chroma_count_matches_130085": true,
+  "chroma_metadata_matches": true,
+  "all_4_fingerprints_distinct": true,
+  "config_identities": {
+    "cosine_top2": {
+      "fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+      "model_digest_matches": true,
+      "prompt_name": "original_stage2_rag",
+      "prompt_version": "1.0",
+      "prompt_hash_matches": true,
+      "temperature": 0.0,
+      "max_output_tokens": 1024,
+      "retrieval_method": "cosine",
+      "context_top_k": 2,
+      "embedding_revision_matches": true
+    },
+    "cosine_top5": {
+      "fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+      "model_digest_matches": true,
+      "prompt_name": "original_stage2_rag",
+      "prompt_version": "1.0",
+      "prompt_hash_matches": true,
+      "temperature": 0.0,
+      "max_output_tokens": 1024,
+      "retrieval_method": "cosine",
+      "context_top_k": 5,
+      "embedding_revision_matches": true
+    },
+    "mmr_top2": {
+      "fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+      "model_digest_matches": true,
+      "prompt_name": "original_stage2_rag",
+      "prompt_version": "1.0",
+      "prompt_hash_matches": true,
+      "temperature": 0.0,
+      "max_output_tokens": 1024,
+      "retrieval_method": "mmr",
+      "context_top_k": 2,
+      "embedding_revision_matches": true
+    },
+    "mmr_top5": {
+      "fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+      "model_digest_matches": true,
+      "prompt_name": "original_stage2_rag",
+      "prompt_version": "1.0",
+      "prompt_hash_matches": true,
+      "temperature": 0.0,
+      "max_output_tokens": 1024,
+      "retrieval_method": "mmr",
+      "context_top_k": 5,
+      "embedding_revision_matches": true
+    }
+  },
+  "provenance_summary": {
+    "cosine_top2": {
+      "total_provenance_rows": 200,
+      "expected_rows": 200,
+      "min_per_q": 2,
+      "max_per_q": 2,
+      "missing_chunk_ids": 0,
+      "missing_source_filenames": 0,
+      "duplicate_chunk_ids_within_q": 0,
+      "method_matches": true,
+      "top_k_matches": true
+    },
+    "cosine_top5": {
+      "total_provenance_rows": 500,
+      "expected_rows": 500,
+      "min_per_q": 5,
+      "max_per_q": 5,
+      "missing_chunk_ids": 0,
+      "missing_source_filenames": 0,
+      "duplicate_chunk_ids_within_q": 0,
+      "method_matches": true,
+      "top_k_matches": true
+    },
+    "mmr_top2": {
+      "total_provenance_rows": 200,
+      "expected_rows": 200,
+      "min_per_q": 2,
+      "max_per_q": 2,
+      "missing_chunk_ids": 0,
+      "missing_source_filenames": 0,
+      "duplicate_chunk_ids_within_q": 0,
+      "method_matches": true,
+      "top_k_matches": true
+    },
+    "mmr_top5": {
+      "total_provenance_rows": 500,
+      "expected_rows": 500,
+      "min_per_q": 5,
+      "max_per_q": 5,
+      "missing_chunk_ids": 0,
+      "missing_source_filenames": 0,
+      "duplicate_chunk_ids_within_q": 0,
+      "method_matches": true,
+      "top_k_matches": true
+    }
+  },
+  "stats_check": {
+    "total_tests": 28,
+    "unique_metrics": 7,
+    "all_p_holm_ge_0_05": true,
+    "min_p_holm": 0.212881,
+    "corpus_bleu_rows": 4,
+    "corpus_bleu_no_wilcoxon_stat": true
+  }
+}

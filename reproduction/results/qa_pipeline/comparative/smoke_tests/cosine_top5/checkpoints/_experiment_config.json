@@ -1,0 +1,20 @@
+{
+  "config_fingerprint": "30aa095dd127a12c4860e90f971f3903bfb3db2833d941102faf23a07137dd54",
+  "config": {
+    "schema_version": "2.0",
+    "dataset": "test_set_2",
+    "dataset_content_hash": "ec78a29a4ec0a05ea600ef9411eecef2db18c0fffb2f64046edcf5ed1b274c8f",
+    "retrieval_method": "cosine",
+    "context_top_k": 5,
+    "retrieval_index_identity": "01bb2c4d9396f9102db21c5c044e750f318350c52a15692458b241c94743a760",
+    "embedding_model_revision": "b33106f585b9ce46904ad7443a3b52b7a63e231c",
+    "prompt_name": "original_stage2_rag",
+    "prompt_version": "1.0",
+    "prompt_content_hash": "de1c927ea4772d7c2e7856894bd47d0e0cef0711768627382ed8772d4da3698e",
+    "provider": "OllamaProvider",
+    "model_name": "qwen2.5:3b",
+    "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "temperature": 0.0,
+    "max_output_tokens": 1024
+  }
+}

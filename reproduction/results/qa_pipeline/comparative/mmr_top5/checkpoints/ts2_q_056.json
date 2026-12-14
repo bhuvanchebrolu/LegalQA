@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_056",
+  "question": "I And My Wife Have Done Consensual Sex Like Foreplay... Licking Her Genitals ... She Piss On My Mouth Etc... Now She Manipulate In Such A Way That It Happened By Force /without Any Interest... She Told This To All Relatives To Tarnish My Reputation. I Suspect She Is A Narcissist Personality Disorder Person. How Should I Handle This? She Framed The Situation From Consensual Sex To Non Consensual Sex",
+  "answer": "Your situation sounds extremely distressing and complex. It is important to approach this with a clear understanding of the legal and psychological aspects involved. Here are some steps you might consider:\n\n### Legal Perspective:\n1. **Consult a Legal Expert**: Given the severity of the allegations, it is crucial to consult with a legal expert who specializes in family law and sexual assault cases. They can provide you with a comprehensive understanding of your rights and the legal options available to you.\n\n2. **Document Everything**: Keep a detailed record of all communications, including emails, texts, and any conversations with your wife or her family. This documentation can be crucial in any legal proceedings.\n\n3. **Seek Medical Advice**: If you suspect your wife has a mental health condition such as Narcissistic Personality Disorder (NPD), it is important to consult a psychologist or psychiatrist. They can provide a professional assessment and help you understand the nature of her behavior.\n\n4. **Consider a Restraining Order**: If you feel that your safety is at risk, you may consider seeking a restraining order. This can help prevent further harassment and ensure your safety.\n\n### Psychological Perspective:\n1. **Seek Professional Help**: Consulting a psychologist or a counselor who specializes in trauma and relationship issues can be very beneficial. They can help you understand your wife's behavior and provide strategies to cope with the situation.\n\n2. **Educate Yourself**: Understanding NPD can help you recognize and respond to manipulative behaviors. Resources like the DSM-5 (Diagnostic and Statistical Manual of Mental Disorders) can provide you with a better understanding of NPD.\n\n3. **Support System**: Build a support system of friends, family, or support groups who can provide emotional support and advice. Sometimes talking to others who have experienced similar situations can be very helpful.\n\n### Practical Steps:\n1. **Maintain Your Privacy**: Be cautious about sharing personal details online or with people you do not trust. This can prevent further manipulation and protect your privacy.\n\n2. **Legal Advice on Divorce**: If you decide to pursue a divorce, ensure you have legal advice. Divorce proceedings can be complex and require careful planning to protect your rights and interests.\n\n3. **Financial Planning**: If you have significant financial stakes, it is important to consult with a financial advisor to understand your rights and potential financial outcomes.\n\n### Conclusion:\nYour wife's behavior is concerning and may indicate a serious mental health issue. It is important to seek professional help to understand and address the situation. Legal and psychological support can provide you with the necessary tools to navigate this challenging time.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1849,
+  "eval_count": 515,
+  "answer_char_count": 2810,
+  "generation_time_seconds": 85.445,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4664__chunk_00022",
+      "source_filename": "doc_4664.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 22,
+      "distance": 0.335011,
+      "question_id": "ts2_q_056"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6399__chunk_00002",
+      "source_filename": "doc_6399.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.381657,
+      "question_id": "ts2_q_056"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_1656__chunk_00030",
+      "source_filename": "doc_1656.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 30,
+      "distance": 0.384283,
+      "question_id": "ts2_q_056"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_1546__chunk_00007",
+      "source_filename": "doc_1546.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.381668,
+      "question_id": "ts2_q_056"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4487__chunk_00019",
+      "source_filename": "doc_4487.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 19,
+      "distance": 0.388075,
+      "question_id": "ts2_q_056"
+    }
+  ]
+}

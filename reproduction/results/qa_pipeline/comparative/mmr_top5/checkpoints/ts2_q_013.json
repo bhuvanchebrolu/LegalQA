@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_013",
+  "question": "In How Many Days Does The Accused Get Bail In A Non-bailable Case?",
+  "answer": "According to the context provided, if the trial of a person accused of a non-bailable offence is not concluded within a period of sixty days from the first date fixed for taking evidence in the case, such person shall be released on bail to the satisfaction of the Magistrate, unless the Magistrate otherwise directs. \n\nSo, the accused gets bail within 60 days from the first date fixed for taking evidence in the case.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1488,
+  "eval_count": 87,
+  "answer_char_count": 419,
+  "generation_time_seconds": 42.813,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_9__chunk_00008",
+      "source_filename": "doc_9.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.187271,
+      "question_id": "ts2_q_013"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_7212__chunk_00002",
+      "source_filename": "doc_7212.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 2,
+      "distance": 0.248431,
+      "question_id": "ts2_q_013"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_6472__chunk_00555",
+      "source_filename": "doc_6472.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 555,
+      "distance": 0.26663,
+      "question_id": "ts2_q_013"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_1854__chunk_00039",
+      "source_filename": "doc_1854.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 39,
+      "distance": 0.243469,
+      "question_id": "ts2_q_013"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_949__chunk_00004",
+      "source_filename": "doc_949.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.230519,
+      "question_id": "ts2_q_013"
+    }
+  ]
+}

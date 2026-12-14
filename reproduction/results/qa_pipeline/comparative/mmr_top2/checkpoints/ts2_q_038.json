@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_038",
+  "question": "We Had A Care Taker (i Assume To Be Juvenile) Who Ran Away With Clothes And Money. I Filed An Fir, Later Got Call From Ngo That She Was Recovered By Cwc. I Went For A Lawyer In The Meanwhile Who Suggested Me For An Anicipatory Bail. Please Advice What And How Can I Pursue Further So That My Career And Myself Are Not At Stake",
+  "answer": "Given the context of your situation, it seems you have a care-taker (assumed to be a juvenile) who ran away with clothes and money. You have already filed a FIR and have received a call from an NGO indicating that the care-taker has been recovered by the CWC (Central Welfare Committee). You have also consulted a lawyer who has suggested you pursue an anticipatory bail.\n\nHere\u2019s a step-by-step approach you can take:\n\n### Step 1: Understand the Legal Framework\n- **Anticipatory Bail**: This is a preventive measure where a person is granted bail before the final hearing of a case. It is often granted when there is a risk that the person might abscond before the final hearing.\n- **CWC (Central Welfare Committee)**: In India, the CWC is responsible for the welfare and protection of children. They often handle cases related to child welfare and protection.\n\n### Step 2: Document Your Case\n- **FIR (First Information Report)**: Ensure you have a copy of the FIR filed. This is crucial as it forms the basis of your case.\n- **CWC\u2019s Recovery Report**: Obtain a copy of the report from the NGO indicating that the care-taker has been recovered by the CWC.\n- **Consultation with the Lawyer**: Have a copy of the consultation with your lawyer, detailing the suggestion for anticipatory bail.\n\n### Step 3: File an Application for Anticipatory Bail\n- **Draft the Application**: Write a detailed application for anticipatory bail. Mention the following points:\n  - The nature of the offense (in this case, running away with clothes and money).\n  - The care-taker\u2019s age and status (assumed to be a juvenile).\n  - The recovery of the care-taker by the CWC.\n  - The risk of the care-taker absconding before the final hearing.\n  - The impact on your career and personal life if the care-taker absconds.\n- **Include Supporting Documents**: Attach the FIR, the CWC\u2019s recovery report, and any other relevant documents.\n- **Submit the Application**: File the application with the appropriate court. Ensure you file it in a timely manner, as the court may consider the urgency of the situation.\n\n### Step 4: Attend Court Proceedings\n- **Court Hearing**: Be prepared to attend the court hearing where your application for anticipatory bail will be discussed. Be ready to explain the situation and the reasons for your application.\n- **Legal Representation**: If possible, have your lawyer present at the court hearing to support your case.\n\n### Step 5: Follow Up\n- **Court\u2019s Decision**: After the court hearing, you will receive a decision. If the court grants the anticipatory bail, ensure you comply with the conditions set by the court.\n- **Monitor the Care-taker**: Keep a close eye on the care-taker to ensure they are not absconding. If you notice any signs of the care-taker absconding, inform the court immediately.\n\n### Step 6: Seek Further Assistance\n- **Legal Advice**: If you have any doubts or need further legal advice, consult with your lawyer or seek advice from another legal expert.\n- **Support from NGOs**: Continue to work with NGOs like the CWC to ensure the care-taker is properly rehabilitated and not at risk of absconding.\n\n### Conclusion\nBy following these steps, you can ensure that your application for anticipatory bail is handled efficiently and effectively. This will help protect your career and personal life while ensuring the care-taker is properly addressed.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1006,
+  "eval_count": 729,
+  "answer_char_count": 3379,
+  "generation_time_seconds": 130.345,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5805__chunk_00001",
+      "source_filename": "doc_5805.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.259288,
+      "question_id": "ts2_q_038"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4846__chunk_00002",
+      "source_filename": "doc_4846.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.272675,
+      "question_id": "ts2_q_038"
+    }
+  ]
+}

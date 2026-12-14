@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_025",
+  "question": "My Friend's Daughter Is Under Depression And Keeps Crying For No Reason And Performing Poorly In Exams. She's Desperately Reaching Out To Phone Even If It Was Locked Inside. She's In Relationship With Someone From Same School But We Feel She's Under Emotional Blackmail Or Threats From Him Since She's Not Opening Up To Us. We Should Go To Police Station And Raise A Complaint Against Him Or Should We Take Legal Opinion From Lawyer Or Should We Have A Discussion With Elders Since This Is Sensitive Issue With Girl Who Is Already Depressed",
+  "answer": "Given the sensitive nature of the situation and the fact that your friend's daughter is already showing signs of depression, it's important to handle this with care and sensitivity. Here are some steps you can consider:\n\n1. **Support and Communication**: Start by having a calm and supportive conversation with your friend's daughter. Let her know that you are there for her and that you are concerned about her well-being. Encourage her to express her feelings and concerns without judgment.\n\n2. **Support System**: Ensure she has a strong support system. This could be you, her parents, or other trusted adults. Sometimes, having a safe space to talk can be very helpful.\n\n3. **Professional Help**: Encourage her to seek professional help. A counselor or therapist can provide a safe environment for her to express her feelings and concerns. They can also offer strategies to cope with depression and emotional blackmail.\n\n4. **Legal Advice**: If you decide to take legal action, consulting with a lawyer is a good idea. They can provide guidance on the best course of action and ensure that any steps taken are appropriate and effective.\n\n5. **Elderly Involvement**: It might be helpful to involve her parents or other elders in the conversation. They can provide emotional support and may have insights into her situation that you don't have.\n\n6. **Monitoring**: Keep a close eye on her behavior and mental state. If her condition worsens, it might be necessary to seek further medical or legal advice.\n\nGiven the sensitive nature of the situation, it's important to proceed with caution and ensure that any steps taken are supportive and protective of her well-being.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1715,
+  "eval_count": 330,
+  "answer_char_count": 1672,
+  "generation_time_seconds": 65.171,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7073__chunk_00012",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 12,
+      "distance": 0.2612,
+      "question_id": "ts2_q_025"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2307__chunk_00003",
+      "source_filename": "doc_2307.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.267796,
+      "question_id": "ts2_q_025"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_6523__chunk_00009",
+      "source_filename": "doc_6523.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.269396,
+      "question_id": "ts2_q_025"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_1396__chunk_00001",
+      "source_filename": "doc_1396.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.273774,
+      "question_id": "ts2_q_025"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5946__chunk_00009",
+      "source_filename": "doc_5946.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.279058,
+      "question_id": "ts2_q_025"
+    }
+  ]
+}

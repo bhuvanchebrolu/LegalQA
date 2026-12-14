@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_082",
+  "question": "How To Handle Fake Police Threatening ??",
+  "answer": "Handling fake police threatening situations can be complex and requires a careful approach to ensure the safety and rights of all parties involved. Here are some steps to consider:\n\n1. **Document Everything**: Keep a record of all communications, threats, and any other relevant information. This includes emails, messages, and any physical evidence. Documenting everything can be crucial for legal action.\n\n2. **Seek Legal Advice**: Consult with a legal professional who specializes in criminal law and civil rights. They can provide guidance on how to proceed and what legal actions can be taken.\n\n3. **Report to the Authorities**: Report the incident to the appropriate law enforcement agency. If you believe the threat is genuine, report it to the police. If you believe it is a fake, report it to the relevant authority that oversees weapons licensing and regulation.\n\n4. **Contact the Vigilance Department**: If you feel that the threat is coming from a government official, you can also contact the Vigilance Department. They are responsible for investigating complaints against government officials.\n\n5. **Seek Protection**: Depending on the severity of the threat, you may need to seek protection from law enforcement or the court. This could involve obtaining a restraining order or other legal measures.\n\n6. **Avoid Direct Interaction**: Try to avoid direct interaction with the threatening party. This can help prevent escalation and ensure your safety.\n\n7. **Maintain Records of Interactions**: Keep a record of all interactions, including any meetings, phone calls, or emails. This can be important for legal proceedings.\n\n8. **Consider Legal Action**: If the threat is severe and continues, consider filing a complaint with the court. This could involve filing a complaint under Section 504 or 506 of the Indian Penal Code, which deals with criminal intimidation.\n\n9. **Seek Support**: Consider seeking support from friends, family, or professional organizations that can provide emotional and practical support.\n\n10. **Stay Informed**: Keep yourself informed about your rights and the legal process. Understanding your rights can help you make informed decisions.\n\nEach situation is unique, and the best course of action will depend on the specific details of the threat and your circumstances. It's important to act promptly and seek professional legal advice to ensure your safety and rights are protected.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1576,
+  "eval_count": 458,
+  "answer_char_count": 2424,
+  "generation_time_seconds": 82.629,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5876__chunk_00006",
+      "source_filename": "doc_5876.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.330147,
+      "question_id": "ts2_q_082"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_112__chunk_00007",
+      "source_filename": "doc_112.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.354745,
+      "question_id": "ts2_q_082"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_3236__chunk_00015",
+      "source_filename": "doc_3236.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 15,
+      "distance": 0.356004,
+      "question_id": "ts2_q_082"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_3219__chunk_00017",
+      "source_filename": "doc_3219.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 17,
+      "distance": 0.359306,
+      "question_id": "ts2_q_082"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4808__chunk_00001",
+      "source_filename": "doc_4808.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.361106,
+      "question_id": "ts2_q_082"
+    }
+  ]
+}

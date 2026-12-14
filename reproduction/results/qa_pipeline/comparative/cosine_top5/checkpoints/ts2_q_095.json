@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_095",
+  "question": "Sir We Got The From Additional Metropolitan Court In Dvc Case In That Order She Did Not Prove Any Thing Regarding What She Put Allegations So We Now Can Use That Order In 498a Case To Prove Our Innocent",
+  "answer": "The order from the Additional Metropolitan Court in the DVC (likely referring to a Divorce Court) case does not provide any evidence regarding what the de facto complainant alleged. Therefore, you cannot use that order to prove your innocence in the 498A case. The two cases are separate, and the evidence from one does not automatically apply to the other. In the 498A case, you need to present your own evidence and arguments to prove your innocence.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1599,
+  "eval_count": 98,
+  "answer_char_count": 452,
+  "generation_time_seconds": 45.275,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1503__chunk_00001",
+      "source_filename": "doc_1503.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.270694,
+      "question_id": "ts2_q_095"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2085__chunk_00002",
+      "source_filename": "doc_2085.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.270707,
+      "question_id": "ts2_q_095"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_1848__chunk_00035",
+      "source_filename": "doc_1848.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 35,
+      "distance": 0.276202,
+      "question_id": "ts2_q_095"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_1848__chunk_00028",
+      "source_filename": "doc_1848.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 28,
+      "distance": 0.27696,
+      "question_id": "ts2_q_095"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5024__chunk_00002",
+      "source_filename": "doc_5024.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.277311,
+      "question_id": "ts2_q_095"
+    }
+  ]
+}

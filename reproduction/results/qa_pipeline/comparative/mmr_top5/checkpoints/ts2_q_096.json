@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_096",
+  "question": "My Friend Had Beaten A Sub Registrar Using His Hands And Legs, Also Pushed A Couple Of People Who Tried To Stop. Under What Sections Can This Case Fall? Is It Non-bailable? Also, The Other Party Is Saying They Will Keep It Under Section 307 And Non-bailable. Any Help In This Matter Is Highly Appreciated. Thanks In Advance!",
+  "answer": "Based on the information provided, it seems that your friend has been involved in a physical altercation where he used his hands and legs to beat a Sub-Registrar and pushed other people who tried to stop the incident. The other party is threatening to file a case under Section 307 of the Indian Penal Code (IPC) and also under Section 302 IPC, which is non-bailable.\n\n### Analysis:\n\n1. **Section 307 IPC (Criminal Homicide by Act of Insanity):**\n   - **Applicability:** Section 307 IPC is applicable when a person commits an act which is likely to cause death, but the act is not done with the intention to cause death. It is often used in cases where the accused is suffering from a mental disorder or insanity at the time of the act.\n   - **Non-Bailable:** Section 307 IPC is non-bailable. This means that if the accused is arrested, they cannot be released on bail. They must be kept in custody until the trial is concluded.\n\n2. **Section 302 IPC (Murder):**\n   - **Applicability:** Section 302 IPC is applicable when the act is done with the intention to cause death. It is a more serious offense than Section 307.\n   - **Non-Bailable:** Section 302 IPC is also non-bailable. If the accused is arrested, they cannot be released on bail. They must be kept in custody until the trial is concluded.\n\n### Recommendation:\n\nGiven the nature of the incident and the threats from the other party, it is advisable to seek legal advice from a qualified lawyer who can provide a comprehensive analysis of the situation and suggest the best course of action. Here are some general steps you can take:\n\n1. **Consult a Lawyer:** Hire a lawyer who specializes in criminal law. They can provide you with a detailed understanding of the legal implications and help you navigate the legal process.\n\n2. **Document Everything:** Keep a record of all communications, including emails, messages, and any statements made. This can be crucial in building your defense.\n\n3. **Negotiate with the Other Party:** Try to negotiate with the other party to avoid the non-bailable sections. Sometimes, a compromise can be reached to avoid prolonged legal battles.\n\n4. **Seek Legal Advice:** If the other party insists on filing under Section 302 or 307, seek legal advice to understand the implications and how to proceed.\n\n### Conclusion:\n\nGiven the non-bailable nature of Sections 302 and 307, it is crucial to seek legal advice to understand your rights and the best course of action. Your friend should not be released on bail and must be kept in custody until the trial is concluded.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1658,
+  "eval_count": 574,
+  "answer_char_count": 2561,
+  "generation_time_seconds": 112.527,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6159__chunk_00035",
+      "source_filename": "doc_6159.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 35,
+      "distance": 0.26082,
+      "question_id": "ts2_q_096"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2617__chunk_00011",
+      "source_filename": "doc_2617.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 11,
+      "distance": 0.28699,
+      "question_id": "ts2_q_096"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_331__chunk_00002",
+      "source_filename": "doc_331.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.266534,
+      "question_id": "ts2_q_096"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_4520__chunk_00015",
+      "source_filename": "doc_4520.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 15,
+      "distance": 0.281014,
+      "question_id": "ts2_q_096"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5344__chunk_00002",
+      "source_filename": "doc_5344.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.280301,
+      "question_id": "ts2_q_096"
+    }
+  ]
+}

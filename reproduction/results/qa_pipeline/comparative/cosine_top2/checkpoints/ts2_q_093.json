@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_093",
+  "question": "Complainant Husband Submitted Theft Complaint To Local Police Station In June 2019 Against Wife & Inlaws As They Broke Lock Of House In The Absence Of Complainant And Stolen Material Worth Rs 3 Lacs. As Police Station Do Not Take Proper Cognizance Of Written Complaint, Then, Complainant Submitted Private Complaint Under Section 156(3) Before Hon. Jmfc Court In September 2019. Hon Court Called Report From Local Police Station & Local Police Station Submitted Report & Stated That There Is No Theft As It Is Done By Wife Of Complainant And She Only Took Material From The Locked House . Recently, Hon Court Disposed Of Application And Issued Order And Thereby Directed Registration Of Fir Against 03 Non Applicants (wife , Mother In Law, Father In Law) Under Section 378, 379 And 34 And Also Ordered Police Station To Submit Investigation Report To Court Within 01 Month. However, Police Station Again Submitted Similar Report In Favour Of Non Applicants And Stated That There Is No Theft Done As It Is Done By Wife Of Complaintant As She Only Took Material From The Locked House Of Complainant Husband. What To Do Next For Getting Justice In This Matter. Please Explain In Detail",
+  "answer": "Given the situation you've described, it appears that the complainant's application has been dismissed by the court, and the police station has submitted a report again in favor of the non-applicants, stating that the theft was committed by the wife of the complainant. Here are some steps you can consider to further pursue your case for justice:\n\n### 1. **Review the Court's Orders and Reports:**\n   - **Order of the Court:** Ensure that you have a copy of the court's order. It should provide details of the directions given to the police station, including the deadline for submitting the investigation report.\n   - **Police Station's Report:** Carefully review the police station's report. If the report is still not satisfactory, you may need to request for a more detailed or independent investigation.\n\n### 2. **Seek Independent Investigation:**\n   - **Independent Investigation:** You can request the court to order an independent investigation. This can be done by filing a fresh application with the court. The court may appoint a police officer or a private investigator to conduct an investigation.\n   - **Legal Representation:** Consider hiring a legal advocate who can represent your interests and ensure that the investigation is conducted properly and impartially.\n\n### 3. **File a Criminal Revision Appeal:**\n   - **Criminal Revision:** If the court's order dismissing the application is not in your favor, you can file a Criminal Revision appeal. This is a higher court review of the lower court's decision.\n   - **Legal Basis:** Ensure that you have a strong legal basis for your appeal. You can argue that the police station's report is not credible and that the court should have taken a different course of action.\n\n### 4. **File a Criminal Appeal:**\n   - **Criminal Appeal:** If the Criminal Revision appeal is unsuccessful, you can file a Criminal Appeal. This is a further appeal to a higher court, such as the High Court.\n   - **Legal Basis:** You can argue that the court's order dismissing the application was not based on a fair and impartial investigation. You can also argue that the court should have taken a different course of action, such as ordering the police station to submit a fresh investigation report.\n\n### 5. **Seek Interim Relief:**\n   - **Interim Relief:** If you believe that the non-applicants are continuing to obstruct the investigation, you can seek interim relief from the court. This can include restraining orders or other measures to prevent the non-applicants from interfering with the investigation.\n   - **Legal Basis:** You can argue that the non-applicants are hindering the investigation and that the court should take appropriate measures to ensure a fair and impartial investigation.\n\n### 6. **Seek Assistance from Legal Aid Organizations:**\n   - **Legal Aid:** Consider seeking assistance from legal aid organizations or NGOs that specialize in handling such cases. They can provide you with legal support and help you navigate the legal process.\n   - **Legal Assistance:** They can also help you in preparing your case and ensuring that all your rights are protected.\n\n### 7. **Document Everything:**\n   - **Documentation:** Keep all your documents, including the court orders, the police station's reports, and any correspondence with the court. This will help you in any further legal proceedings.\n   - **Photographs and Videos:** If possible, gather photographs and videos of the crime scene and any other relevant evidence. This can be crucial in supporting your case.\n\n### 8. **Consult with Experts:**\n   - **Expert Witnesses:** If necessary, consult with experts such as forensic experts or experts in property valuation. They can provide valuable insights and support your case.\n   - **Legal Basis:** You can argue that the non-applicants are obstructing the investigation and that the court should appoint experts to provide a fair and impartial assessment.\n\n### 9. **Consider Mediation:**\n   - **Mediation:** Sometimes, mediation can be a useful step. It can help resolve the dispute without the need for further legal proceedings. However, ensure that the mediation process is fair and impartial.\n\n### 10. **Stay Informed:**\n   - **Court Proceedings:** Stay informed about the progress of your case. Keep track of any court hearings and ensure that you are present or represented at these hearings.\n   - **Legal Updates:** Keep yourself updated with any legal updates or changes in the law that may affect your case.\n\n### Conclusion:\nBy taking these steps, you can ensure that your case is given the attention it deserves and that you have a fair and impartial investigation. It is important to stay persistent and to seek the help of legal professionals who can provide you with the necessary support and guidance.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1060,
+  "eval_count": 951,
+  "answer_char_count": 4791,
+  "generation_time_seconds": 130.046,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_503__chunk_00003",
+      "source_filename": "doc_503.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.19067,
+      "question_id": "ts2_q_093"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4398__chunk_00017",
+      "source_filename": "doc_4398.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 17,
+      "distance": 0.19246,
+      "question_id": "ts2_q_093"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_076",
+  "question": "Hello ... I M Getting Unwanted Calls In A Single Days Out Of 100 Calls They Are Abusing Me .... Harrassing Me Mentally. It's Been 3 Days I Facing Same Issue. What Should I Do For Stom Them I'm Worried. They Have My All Documents. And My All Datas",
+  "answer": "It sounds like you are in a very distressing situation. Here are some steps you can take to address the issue:\n\n1. **Document Everything**: Keep a record of all the calls, including dates, times, and any messages exchanged. This documentation can be crucial for any legal action you might take.\n\n2. **Report to the Authorities**: Contact the local police station to report the harassment. Provide them with all the details you have gathered. They may be able to take further action, such as issuing a harassment order or conducting an investigation.\n\n3. **Seek Legal Advice**: Given the severity of the situation, it might be advisable to consult a legal professional who can provide you with guidance on your rights and the legal steps you can take. They can also help you draft a harassment complaint if necessary.\n\n4. **Secure Your Personal Information**: If you have any documents or personal information that has been misused, ensure they are securely stored and not accessible to the harasser. Consider taking copies of important documents and keeping them in a safe place.\n\n5. **Contact Your Bank and Credit Card Companies**: If your financial information has been compromised, contact your bank and credit card companies to secure your accounts and prevent unauthorized transactions.\n\n6. **Seek Support**: Consider seeking support from friends, family, or support groups who can provide emotional support during this difficult time.\n\n7. **Avoid Engaging**: It's important not to engage with the harasser, as this could escalate the situation. Avoid responding to their calls or messages, and do not provide any personal information.\n\n8. **Report to Telecom Providers**: If the harassment is coming from a specific number, you can report it to your telecom service provider. They may be able to block the number or take other measures to prevent further harassment.\n\n9. **Consider a Lawyer**: If the harassment continues, you might want to consider hiring a lawyer who specializes in harassment cases. They can provide you with legal advice and help you take further legal action.\n\nRemember, your safety and well-being are the most important considerations. Take the necessary steps to protect yourself and seek help from the authorities and professionals.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 869,
+  "eval_count": 429,
+  "answer_char_count": 2263,
+  "generation_time_seconds": 58.328,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3707__chunk_00002",
+      "source_filename": "doc_3707.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.331109,
+      "question_id": "ts2_q_076"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3038__chunk_00008",
+      "source_filename": "doc_3038.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.354599,
+      "question_id": "ts2_q_076"
+    }
+  ]
+}

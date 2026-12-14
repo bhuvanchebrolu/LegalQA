@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_027",
+  "question": "I Had Confess My Crime In Juvenile Court And Got Punishment Of 1 Year Probation And 20000 Fine...i Want To Know That Can I Join Police Or Other Government Jobs",
+  "answer": "Based on the information provided, it seems you have a history of criminal misconduct, which is a significant concern for government employment. Here are some key points to consider:\n\n1. **Nature of Offense**: The offense you committed involves accepting gratification and obtaining pecuniary advantage by corrupt and illegal means. This offense is punishable under Section 161 of the Indian Penal Code (IPC) and Section 5(2) of the Prevention of Corruption Act, 1947.\n\n2. **Probation and Fine**: You were convicted and received a sentence of 1 year of probation and a fine of Rs. 20,000. This indicates that the court recognized the seriousness of your offense and imposed a significant punishment.\n\n3. **Probation of Offenders Act, 1958**: The fact that you were granted probation suggests that the court believed you had shown some improvement or potential for rehabilitation. However, probation does not necessarily mean you are automatically eligible for government jobs.\n\n4. **Government Employment**: In India, government jobs are highly competitive and require candidates to have a clean record. The fact that you have a history of criminal misconduct, especially involving corruption, makes it unlikely that you would be eligible for government jobs, including police jobs, without further evidence of rehabilitation and a clean record.\n\n5. **Rehabilitation**: To be considered for government jobs, you would need to demonstrate that you have successfully completed your probation and have a clean record. This might involve providing proof of rehabilitation, such as letters from probation officers or other relevant authorities attesting to your good behavior and rehabilitation.\n\n6. **Legal Advice**: Given the seriousness of your offense and the potential impact on your career, it is advisable to seek legal advice from a qualified attorney who can provide guidance tailored to your specific situation. They can help you understand your options and the steps you need to take to clear your record.\n\nIn summary, based on your history, it is unlikely that you would be eligible for government jobs, including police jobs, without further evidence of rehabilitation and a clean record. You should focus on demonstrating your rehabilitation and seek legal advice to understand your options.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1643,
+  "eval_count": 438,
+  "answer_char_count": 2300,
+  "generation_time_seconds": 70.556,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2226__chunk_00165",
+      "source_filename": "doc_2226.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 165,
+      "distance": 0.339716,
+      "question_id": "ts2_q_027"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4199__chunk_00015",
+      "source_filename": "doc_4199.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 15,
+      "distance": 0.358232,
+      "question_id": "ts2_q_027"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_2646__chunk_00006",
+      "source_filename": "doc_2646.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.363416,
+      "question_id": "ts2_q_027"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_1002__chunk_00009",
+      "source_filename": "doc_1002.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.365048,
+      "question_id": "ts2_q_027"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4104__chunk_00018",
+      "source_filename": "doc_4104.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 18,
+      "distance": 0.359432,
+      "question_id": "ts2_q_027"
+    }
+  ]
+}

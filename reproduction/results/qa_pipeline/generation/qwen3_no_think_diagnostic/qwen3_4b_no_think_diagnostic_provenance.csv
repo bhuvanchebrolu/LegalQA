@@ -1,0 +1,5 @@
+question_id,dataset,retrieval_method,top_k,rank,chunk_id,source_filename,document_type,chunk_index,distance
+ts2_q_001,test_set_2,mmr,2,1,doc_6044__chunk_00002,doc_6044.txt,Supreme Court Judgment,2,0.201711
+ts2_q_001,test_set_2,mmr,2,2,doc_824__chunk_00002,doc_824.txt,Supreme Court Judgment,2,0.222581
+ts2_q_002,test_set_2,mmr,2,1,doc_4326__chunk_00014,doc_4326.txt,Supreme Court Judgment,14,0.245218
+ts2_q_002,test_set_2,mmr,2,2,doc_5128__chunk_00007,doc_5128.txt,Supreme Court Judgment,7,0.296664

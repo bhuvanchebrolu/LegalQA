@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_055",
+  "question": "My Boyfriend(24m) Took Videos Of Us Being Intimate Without My Consent And He Still Has Those Videos. I (18f) Want To Break Up With Him But Im Scared He's Going To Leak Them As Revenge. But If This Is An Illegal Act I Think He's Less Likely To Do It. I Just Want To Calm My Nerves And Learn More About Child Porn/revenge Porn Laws. Thank You So Much. Please Help Me Out",
+  "answer": "It sounds like you are in a very uncomfortable and distressing situation. Let's break down the legal aspects of the situation you described.\n\n### Storage and Possession of Pornographic Material Involving a Child\n\nThe law you referenced in the context pertains to the storage and possession of pornographic material involving a child. Here are the key points:\n\n1. **Storage or Possession of Pornographic Material Involving a Child**: Any person who stores or possesses pornographic material in any form involving a child, except for the purpose of reporting or using as evidence in court, can be punished with imprisonment of either description which may extend to three years, or with fine, or with both.\n\n2. **Commercial Purpose**: If the material is stored or possessed for a commercial purpose, the punishment can be more severe. The first conviction can result in imprisonment of either description which shall not be less than three years, which may extend to five years, or with fine, or with both. For a second or subsequent conviction, the punishment can be imprisonment of either description which shall not be less than five years, which may extend to seven years, and also with fine.\n\n### Revenge Porn\n\nRevenge porn is a specific form of cyberbullying where an individual shares intimate images or videos of another person without their consent. While the law you provided does not specifically address revenge porn, it is generally considered a form of harassment and can be prosecuted under various laws, including those related to harassment, stalking, and invasion of privacy.\n\n### Steps You Can Take\n\n1. **Document Everything**: Keep a record of all communications, including messages, emails, and any other interactions with your boyfriend. This can be crucial if you decide to take legal action.\n\n2. **Seek Legal Advice**: Consult with a lawyer who specializes in family law or cybercrime. They can provide you with a more detailed understanding of your rights and the legal options available to you. They can also help you draft a separation agreement or a restraining order if necessary.\n\n3. **Report to Authorities**: If you believe your boyfriend is in violation of the law, you can report him to the appropriate authorities. In India, you can report such cases to the police or the cybercrime department.\n\n4. **Seek Support**: Consider seeking support from friends, family, or support groups. It's important to have a support system during this time.\n\n### Conclusion\n\nWhile the law you provided does not specifically address revenge porn, it does provide a framework for dealing with the storage and possession of pornographic material involving a child. If your boyfriend is using this material for revenge, it is likely that he is violating multiple laws, including harassment and invasion of privacy.\n\nIt's important to take these steps to protect yourself and ensure that your rights are upheld.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 770,
+  "eval_count": 561,
+  "answer_char_count": 2922,
+  "generation_time_seconds": 103.052,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4425__chunk_00023",
+      "source_filename": "doc_4425.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 23,
+      "distance": 0.365699,
+      "question_id": "ts2_q_055"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4425__chunk_00022",
+      "source_filename": "doc_4425.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 22,
+      "distance": 0.370165,
+      "question_id": "ts2_q_055"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_048",
+  "question": "How To Loadge A Complaint Against Sextotarion Un-offically( Bcz On Family Concern Pooint Of View)",
+  "answer": "Based on the context provided, it seems that you are dealing with multiple complex issues, including allegations of dowry harassment, sexual harassment, and family disputes. Here are some general steps you might consider for lodging a complaint, but please note that the specific legal procedures and requirements can vary significantly based on your location and the specific details of your case. Here are some general guidelines:\n\n1. **Document Everything**: Keep a detailed record of all communications, incidents, and any evidence you have. This includes emails, messages, witness statements, and any physical evidence.\n\n2. **Seek Legal Advice**: Consult with a legal professional who can provide guidance specific to your situation. They can help you understand your rights and the legal procedures you need to follow.\n\n3. **Report to the Police**: If you decide to report the incidents to the police, ensure you have all the necessary documents and evidence ready. The police will investigate the complaints and may take statements from witnesses and victims.\n\n4. **File a Complaint with the Magistrate**: After the police investigation, you can file a complaint with the local magistrate. Ensure you have all the required documents and evidence to support your complaint.\n\n5. **Seek Support from Authorities**: Depending on the severity and nature of the complaints, you might seek support from other authorities such as the District Magistrate, Women and Child Development Department, or other relevant government bodies.\n\n6. **Legal Proceedings**: If the magistrate or police do not take appropriate action, you can file a complaint with a higher court. This might involve filing a writ petition or other legal actions.\n\n7. **Seek Support from NGOs and Support Groups**: There are many NGOs and support groups that can provide legal assistance, counseling, and support to victims of domestic violence and harassment.\n\n8. **Consider Mediation**: In some cases, mediation might be an option to resolve disputes amicably. However, this should be considered after you have exhausted other legal avenues.\n\nGiven the complexity of your situation, it is crucial to seek professional legal advice to navigate the legal system effectively.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1559,
+  "eval_count": 412,
+  "answer_char_count": 2240,
+  "generation_time_seconds": 68.12,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4031__chunk_00002",
+      "source_filename": "doc_4031.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.327868,
+      "question_id": "ts2_q_048"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2049__chunk_00001",
+      "source_filename": "doc_2049.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.359374,
+      "question_id": "ts2_q_048"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_4541__chunk_00022",
+      "source_filename": "doc_4541.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 22,
+      "distance": 0.343456,
+      "question_id": "ts2_q_048"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_5389__chunk_00015",
+      "source_filename": "doc_5389.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 15,
+      "distance": 0.365552,
+      "question_id": "ts2_q_048"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_1531__chunk_00005",
+      "source_filename": "doc_1531.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.352031,
+      "question_id": "ts2_q_048"
+    }
+  ]
+}

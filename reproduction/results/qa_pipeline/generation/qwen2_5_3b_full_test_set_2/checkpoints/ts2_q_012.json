@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_012",
+  "question": "My Ex Girlfriend Tried To Implicate Me In A False Case...for Which I Was Called To The Police Station...i Was Threatened And Asked For My Social Media Account's I'd Password At The Police Station...which I Told The Reason For The Police Rate..after That The Policemen Left After Giving A Warning...now I Have No Relation With My Ex Girlfriend...but When I Gave The Password Of My Social Media Account To The Police, My Ex Girlfriend's Brother Overheard It And Hacked My Password...now I Do Police Complaint In Cyber Cell...and After That What Should Be Done If The Girl Tries To Trap Again In The Same Old Case.. I Have No Contact With My Ex Girlfriend Since One Year Now Girl's Brother Has Hacked Her Social Media Account If I Complain Then Girl Back I Have Any Chance Of Getting False Case...the Old Case Was Settled In The Police Station Last Time, Now If The Girl Complains About The Same Old Case, Can The Police Take Action? Please Give Me Advise What Should I Do So That The Person Who Hacked My Id Is Punished And My Old Pea Doesn't Even Open",
+  "answer": "Your situation is complex and involves multiple layers of legal and cyber security issues. Here are some steps you can take to address your concerns:\n\n### 1. **Secure Your Social Media Accounts**\n   - **Change Passwords:** Immediately change the passwords for all your social media accounts, including your ex-girlfriend's account. Use strong, unique passwords.\n   - **Enable Two-Factor Authentication (2FA):** This adds an extra layer of security to your accounts.\n   - **Report the Hacking:** Report the hacking to the social media platform's security team. They can take appropriate action to secure your account and prevent further unauthorized access.\n\n### 2. **Document Everything**\n   - **Keep Records:** Keep a record of all communications, including screenshots, emails, and messages. This can be crucial for your legal defense.\n   - **Legal Advice:** Consult with a legal professional who specializes in cyber security and privacy issues. They can provide guidance on how to proceed and what legal actions you can take.\n\n### 3. **Legal Actions Against the Hacking**\n   - **Cyber Crime Complaint:** File a cyber crime complaint with the cyber cell or the appropriate police station. Provide them with all the evidence you have, including screenshots and records of your communications.\n   - **Legal Representation:** Consider hiring a lawyer who specializes in cyber crimes and privacy issues. They can help you navigate the legal process and ensure that the hacker is held accountable.\n\n### 4. **Legal Actions Against Your Ex-Girlfriend**\n   - **Cyberstalking:** If your ex-girlfriend is using your social media accounts to harass or threaten you, she could be facing cyberstalking charges. Report this to the police and seek legal advice.\n   - **Cyber Cell:** File a complaint with the cyber cell. They can investigate and take appropriate action against your ex-girlfriend.\n   - **Legal Advice:** Consult with a lawyer who can help you understand your rights and the legal options available to you.\n\n### 5. **Prevent Future Incidents**\n   - **Social Media Security:** Educate yourself and your friends/family about the importance of securing your social media accounts. Teach them to be vigilant and to take necessary precautions.\n   - **Legal Protection:** Consider obtaining legal protection against cyberstalking or harassment. This can be done through restraining orders or other legal measures.\n\n### 6. **Communication with the Police**\n   - **Be Clear:** When you report the hacking to the police, be clear and concise about what happened. Provide them with all the necessary details to help them investigate.\n   - **Follow Up:** Keep track of the progress of your case and follow up with the police regularly. Ensure that they are taking the necessary steps to investigate and take action.\n\n### 7. **Avoid Engaging with Your Ex-Girlfriend**\n   - **Avoid Contact:** Continue to avoid any contact with your ex-girlfriend. She may try to manipulate you or use you as leverage. Stay vigilant and maintain a safe distance.\n\n### 8. **Seek Support**\n   - **Support System:** Consider seeking support from friends, family, or a support group. Having a support system can help you navigate this difficult situation.\n\n### Conclusion\nYour situation is serious and requires immediate attention. By taking the steps outlined above, you can help protect yourself and ensure that the hacker is held accountable. Additionally, seeking legal advice will provide you with the best guidance and support throughout this process.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 933,
+  "eval_count": 702,
+  "answer_char_count": 3527,
+  "generation_time_seconds": 113.387,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7073__chunk_00010",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 10,
+      "distance": 0.29256,
+      "question_id": "ts2_q_012"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6653__chunk_00006",
+      "source_filename": "doc_6653.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.310353,
+      "question_id": "ts2_q_012"
+    }
+  ]
+}

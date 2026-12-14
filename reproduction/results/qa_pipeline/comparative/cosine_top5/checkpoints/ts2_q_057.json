@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_057",
+  "question": "Hi, Sir If Some One Recorded Your Video And Blackmail For Viral . And Next You Receive A Call From Unknown Number They Say He Is An Officer From Delhi Crime Branch They Want To Know About Video. If You Not Share Information They They Make A Team For Your Arrest. Then What Can Individual Do?",
+  "answer": "In such a scenario, it is crucial to remain calm and take several steps to protect yourself and your situation. Here are some recommendations:\n\n1. **Do Not Share Information**: Do not share any information with the caller. They may be attempting to intimidate you into sharing the video, but this is a tactic to get you to reveal sensitive information.\n\n2. **Document Everything**: Keep a record of all communications, including the date, time, and content of the call. Take screenshots or notes of any messages or conversations.\n\n3. **Report to the Police**: Inform the police about the call. You can call the Delhi Crime Branch directly or report it to your local police station. Provide them with all the details you have gathered.\n\n4. **Seek Legal Advice**: Consult with a legal professional who can provide you with guidance on how to proceed. They can help you understand your rights and the legal steps you can take.\n\n5. **Secure Your Digital Footprint**: If the video was recorded on a digital device, ensure that it is backed up and secure. If possible, delete the video from the device and ensure that no copies are stored elsewhere.\n\n6. **Monitor Your Social Media and Online Presence**: Be vigilant about your online activities. If the video is shared online, monitor your social media accounts and take necessary steps to remove or block the video.\n\n7. **Consider a Lawyer\u2019s Assistance**: A lawyer can help you draft a statement and ensure that your rights are protected. They can also assist in preparing for any potential legal proceedings.\n\n8. **Document Your Experience**: Keep a detailed account of the incident, including dates, times, and any interactions with the caller. This can be useful for your legal and insurance purposes.\n\nBy taking these steps, you can better protect yourself and your situation.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1552,
+  "eval_count": 361,
+  "answer_char_count": 1826,
+  "generation_time_seconds": 93.92,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5256__chunk_00005",
+      "source_filename": "doc_5256.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.279314,
+      "question_id": "ts2_q_057"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5380__chunk_00005",
+      "source_filename": "doc_5380.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.279314,
+      "question_id": "ts2_q_057"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_2472__chunk_00008",
+      "source_filename": "doc_2472.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.297704,
+      "question_id": "ts2_q_057"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2472__chunk_00007",
+      "source_filename": "doc_2472.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.298037,
+      "question_id": "ts2_q_057"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_3738__chunk_00001",
+      "source_filename": "doc_3738.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.299389,
+      "question_id": "ts2_q_057"
+    }
+  ]
+}

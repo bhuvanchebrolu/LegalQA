@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_010",
+  "question": "My Wife Is Given Dowry Case On My Family But I Was Staying Out Of My Village. So First I Can Get Anticipatory Bail,after I Getting Bail I Can Apply For My Family Members Is This Possible",
+  "answer": "Based on the information provided, it seems you are in a situation where you are facing a dowry case, and you are seeking bail for yourself and your family members. Here\u2019s a summary of the key points and what you can do:\n\n1. **Anticipatory Bail**: You can apply for anticipatory bail before the trial court. This is a preventive measure where the court considers your request for bail before the actual trial begins. If you are granted anticipatory bail, you can stay out of custody until the trial is concluded.\n\n2. **Bail Application**: After securing bail for yourself, you can then apply for bail for your family members. This is possible if the court considers it appropriate and if there are no compelling reasons to keep them in custody.\n\n3. **Legal Advice**: It is important to consult with a legal expert who can provide you with detailed advice based on the specific circumstances of your case, including the relevant laws and precedents.\n\n4. **Legal Representation**: Having legal representation can be very helpful in navigating the bail process and ensuring that your rights are protected.\n\n5. **Evidence and Documentation**: Ensure that you have all the necessary evidence and documentation to support your bail application and any other legal proceedings.\n\n6. **Timing**: The court may consider the timing of your application and the circumstances of your case. If you can demonstrate that you have taken reasonable steps to ensure your family members are not in immediate danger, this could be a factor in your favor.\n\nGiven the complexity of the situation, it is advisable to seek legal advice from a qualified lawyer who can provide you with tailored guidance based on the specific details of your case.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 491,
+  "eval_count": 332,
+  "answer_char_count": 1721,
+  "generation_time_seconds": 42.212,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1069__chunk_00022",
+      "source_filename": "doc_1069.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 22,
+      "distance": 0.261703,
+      "question_id": "ts2_q_010"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2987__chunk_00014",
+      "source_filename": "doc_2987.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 14,
+      "distance": 0.264653,
+      "question_id": "ts2_q_010"
+    }
+  ]
+}

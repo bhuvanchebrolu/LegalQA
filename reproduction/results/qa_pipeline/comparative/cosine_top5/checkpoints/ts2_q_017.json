@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_017",
+  "question": "I Blackmailed A Girl By Asking For Her Nude Pictures. The Girl Can Complain To The Police Anytime.i Am Afraid Police Will Arrest Me..can I Apply For Anticipatory Bail..can I Get Anticipatory Bail From Court",
+  "answer": "Based on the information provided, you can apply for anticipatory bail. The key points are:\n\n1. You have reason to believe you may be arrested on accusation of a non-bailable offense (in this case, blackmailing someone by asking for nude pictures).\n2. You can apply to the High Court or the Court of Sessions for a direction under Section 438 of the Code of Criminal Procedure (CrPC) that you should be released on bail in the event of such arrest.\n3. The court will consider factors such as the nature and gravity of the accusation, your antecedents, the possibility of you fleeing justice, and whether the accusation is made with the object of injuring or humiliating you.\n4. The court may either reject your application or issue an interim order for the grant of anticipatory bail.\n5. If the court does not pass an interim order or reject your application, the police can arrest you without a warrant based on the accusation.\n\nGiven that you are afraid of being arrested, it is reasonable to apply for anticipatory bail. The court will consider your apprehension and the seriousness of the threat. If the court finds that your apprehension is reasonable and the threat is serious, it may grant you anticipatory bail.\n\nHowever, it's important to note that the court's decision is based on the facts and circumstances of your case. If you can provide clear and essential facts relating to the offense and why you reasonably apprehend your arrest, the court is more likely to consider your application favorably.\n\nIn summary, yes, you can apply for anticipatory bail, and it is possible that you might get it. However, the court's decision will depend on the specific details of your case and your ability to substantiate your apprehension.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1565,
+  "eval_count": 356,
+  "answer_char_count": 1740,
+  "generation_time_seconds": 70.125,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1296__chunk_00052",
+      "source_filename": "doc_1296.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 52,
+      "distance": 0.250429,
+      "question_id": "ts2_q_017"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5410__chunk_00003",
+      "source_filename": "doc_5410.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.25477,
+      "question_id": "ts2_q_017"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_6472__chunk_00561",
+      "source_filename": "doc_6472.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 561,
+      "distance": 0.265956,
+      "question_id": "ts2_q_017"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_5970__chunk_00189",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 189,
+      "distance": 0.267377,
+      "question_id": "ts2_q_017"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5787__chunk_00003",
+      "source_filename": "doc_5787.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.270159,
+      "question_id": "ts2_q_017"
+    }
+  ]
+}

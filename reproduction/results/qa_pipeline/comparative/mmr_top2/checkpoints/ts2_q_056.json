@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_056",
+  "question": "I And My Wife Have Done Consensual Sex Like Foreplay... Licking Her Genitals ... She Piss On My Mouth Etc... Now She Manipulate In Such A Way That It Happened By Force /without Any Interest... She Told This To All Relatives To Tarnish My Reputation. I Suspect She Is A Narcissist Personality Disorder Person. How Should I Handle This? She Framed The Situation From Consensual Sex To Non Consensual Sex",
+  "answer": "Handling such a situation requires a careful and professional approach. Here are some steps you can consider:\n\n1. **Seek Professional Legal Advice**: Given the complexity of the situation, consulting with a legal expert who specializes in family law and sexual assault cases would be highly beneficial. They can provide you with a clearer understanding of your rights and the legal implications of the situation.\n\n2. **Document Everything**: Keep a detailed record of all communications, including emails, messages, and any other interactions with your wife. This documentation can be crucial in any legal proceedings.\n\n3. **Seek Psychological Support**: Given your suspicion of a personality disorder, it might be helpful to consult a psychologist or a psychiatrist. They can provide you with a professional assessment and guidance on how to handle the situation.\n\n4. **Consult with a Family Mediator**: If you are considering legal action, a family mediator can help facilitate communication between you and your wife, potentially resolving the issue through mediation before it escalates to court.\n\n5. **Consider a Mental Health Professional**: A therapist who specializes in personality disorders can help you understand your wife's behavior and provide strategies to cope with her manipulative tactics.\n\n6. **Legal Advice on Family Law**: Consult with a family lawyer who can advise you on the best course of action, including whether to file a complaint, how to protect your interests, and what steps to take to safeguard your family's future.\n\n7. **Consider Your Emotional Well-being**: It's important to take care of your own mental health. Consider speaking with a counselor or therapist who can help you process your emotions and provide strategies to cope with the stress and trauma.\n\n8. **Avoid Self-Harm**: It's crucial to avoid any form of self-harm or suicide. Seek immediate help if you feel overwhelmed or suicidal.\n\nGiven the complexity of the situation, it's important to take a measured and professional approach. Consulting with experts in various fields can provide you with the necessary guidance to navigate this challenging situation.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 843,
+  "eval_count": 397,
+  "answer_char_count": 2159,
+  "generation_time_seconds": 83.08,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4664__chunk_00022",
+      "source_filename": "doc_4664.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 22,
+      "distance": 0.335011,
+      "question_id": "ts2_q_056"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6399__chunk_00002",
+      "source_filename": "doc_6399.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.381657,
+      "question_id": "ts2_q_056"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+question_id,dataset,retrieval_method,top_k,rank,chunk_id,source_filename,document_type,chunk_index,distance
+ts2_q_001,test_set_2,cosine,2,1,doc_6044__chunk_00002,doc_6044.txt,Supreme Court Judgment,2,0.20171
+ts2_q_001,test_set_2,cosine,2,2,doc_5410__chunk_00004,doc_5410.txt,Supreme Court Judgment,4,0.204998
+ts2_q_002,test_set_2,cosine,2,1,doc_4326__chunk_00014,doc_4326.txt,Supreme Court Judgment,14,0.245218
+ts2_q_002,test_set_2,cosine,2,2,doc_3748__chunk_00004,doc_3748.txt,Supreme Court Judgment,4,0.268714
+ts2_q_003,test_set_2,cosine,2,1,doc_5410__chunk_00003,doc_5410.txt,Supreme Court Judgment,3,0.252198
+ts2_q_003,test_set_2,cosine,2,2,doc_3354__chunk_00006,doc_3354.txt,Supreme Court Judgment,6,0.252242
+ts2_q_004,test_set_2,cosine,2,1,doc_5291__chunk_00008,doc_5291.txt,Supreme Court Judgment,8,0.225428
+ts2_q_004,test_set_2,cosine,2,2,doc_9__chunk_00008,doc_9.txt,Supreme Court Judgment,8,0.225428
+ts2_q_005,test_set_2,cosine,2,1,doc_6472__chunk_00729,doc_6472.txt,Indian Statute / Act,729,0.224954
+ts2_q_005,test_set_2,cosine,2,2,doc_5970__chunk_00149,doc_5970.txt,Supreme Court Judgment,149,0.228343

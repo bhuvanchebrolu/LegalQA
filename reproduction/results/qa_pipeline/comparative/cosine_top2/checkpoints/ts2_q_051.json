@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_051",
+  "question": "Bf Forcefully Coming To Home After Denying By Doing Emotional Blackmails And Promises..also Emotionally Blackmailed To Masturbate On Video Call To Convince Him When He Was Angry And Upset And Broke Up When Gf Told Few Truths To His Mom..what Should She Do Now?",
+  "answer": "The scenario you've described involves complex emotional and legal issues. Here are some steps she might consider:\n\n1. **Seek Professional Legal Advice**: Given the severity of the allegations and the emotional blackmail, consulting with a legal professional who specializes in sexual assault and harassment cases is crucial. They can provide guidance on the legal aspects of the situation, including the possibility of filing a complaint or seeking a restraining order.\n\n2. **Document Everything**: Keep a detailed record of all communications, including emails, text messages, and any other interactions. This documentation can be crucial in any legal proceedings.\n\n3. **Seek Support**: Consider seeking support from friends, family, or support groups. Sometimes, talking to someone who understands what you're going through can provide comfort and clarity.\n\n4. **Consider a Restraining Order**: If the accused is threatening her, she may want to consider filing for a restraining order. This can help protect her from further harassment and potential physical harm.\n\n5. **Seek Counseling**: Given the emotional distress she's experiencing, seeking counseling or therapy can be beneficial. A counselor can help her process her emotions and provide strategies for coping with the situation.\n\n6. **Report to the Authorities**: If she feels that the situation is escalating and she believes she is in immediate danger, she should report it to the police. She can also file a complaint with the local police station.\n\n7. **Legal Representation**: If she decides to pursue legal action, she should consider hiring a lawyer who specializes in sexual assault and harassment cases. A lawyer can provide her with legal advice and help her navigate the legal process.\n\n8. **Protect Personal Information**: Be cautious about sharing personal information, especially sensitive details, with others. This can help prevent further harassment or exploitation.\n\n9. **Monitor Her Mental Health**: Given her history of depression and suicidal thoughts, it's important for her to monitor her mental health and seek help if needed. She may need to see a mental health professional to manage her emotional distress.\n\n10. **Consider Moving**: If the situation is becoming unbearable, she might consider moving to a new place or seeking a new living situation to avoid further harassment.\n\nEach of these steps can help her navigate the complex situation she's in. It's important for her to prioritize her safety and well-being.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 807,
+  "eval_count": 460,
+  "answer_char_count": 2506,
+  "generation_time_seconds": 77.841,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_824__chunk_00001",
+      "source_filename": "doc_824.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.345056,
+      "question_id": "ts2_q_051"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4291__chunk_00018",
+      "source_filename": "doc_4291.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 18,
+      "distance": 0.354143,
+      "question_id": "ts2_q_051"
+    }
+  ]
+}

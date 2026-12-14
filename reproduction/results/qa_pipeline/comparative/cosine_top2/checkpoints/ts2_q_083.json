@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_083",
+  "question": "My Friend Got Served A Notice From His Local Thana Asking Him To Visit The Police Station Relating To A Fight That Took Place Between Him & His Friend A Couple Of Days Back In Drunk State. The Other Friend Registered A Case Against My Friend Since He Got Hurt And Had A Few Stiches In The Head Area. I Want To Know If A Bail Can Be Taken Before Going To The Police Station Or Is It Safe For Him To Go To Police Station And Get A Bail Afterwards. I Also Need To Know About The Possibility Of My Friend Being Arrested If He Goes To The Police Station As Per What Is Mentioned In The Notice Received",
+  "answer": "Based on the information provided, it seems that your friend has been served with a notice to visit the police station regarding the incident. The notice likely mentions that a case has been registered against your friend, and your friend's friend has registered a complaint. \n\nIn such a scenario, your friend can consider taking bail before going to the police station. The notice should provide details about the bail conditions, if any, and the process to follow. If the notice does not specify bail conditions, your friend can apply for bail at the police station or seek a direction from the High Court or the Court of Sessions for anticipatory bail.\n\nHere are the steps your friend can take:\n\n1. **Check the Notice**: Look for any bail conditions or directions provided in the notice. If there are no specific bail conditions, your friend can proceed with applying for bail.\n\n2. **Apply for Bail**: Your friend can apply for bail at the police station. If the police station does not have the authority to grant bail, they can refer your friend to the appropriate court (High Court or Court of Sessions).\n\n3. **Seek Direction from the Court**: If the notice does not specify bail conditions, your friend can apply to the High Court or the Court of Sessions for a direction under Section 439 of the Code of Criminal Procedure (CrPC). This section allows for the grant of anticipatory bail, which is a type of bail that can be granted before the arrest is made.\n\n4. **Consider the Notice**: The notice mentions that your friend's friend has registered a case against your friend. If your friend decides to go to the police station, it is important to be prepared for the possibility of arrest. The notice does not explicitly state that your friend will be arrested, but it is possible if the police or the court decides to proceed with the arrest.\n\n5. **Legal Advice**: It is advisable to seek legal advice from a qualified lawyer who can provide specific guidance based on the details of the case and the specific provisions of the law.\n\nIn summary, your friend can apply for bail at the police station or seek a direction from the court. The possibility of arrest depends on the decision of the court and the police, but your friend can take steps to ensure they have the necessary bail conditions in place before visiting the police station.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 886,
+  "eval_count": 467,
+  "answer_char_count": 2348,
+  "generation_time_seconds": 65.484,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5970__chunk_00105",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 105,
+      "distance": 0.217127,
+      "question_id": "ts2_q_083"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6472__chunk_00561",
+      "source_filename": "doc_6472.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 561,
+      "distance": 0.227618,
+      "question_id": "ts2_q_083"
+    }
+  ]
+}

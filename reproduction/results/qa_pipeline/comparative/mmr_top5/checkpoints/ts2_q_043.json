@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_043",
+  "question": "I Was With My Boyfriend For A Year, And He Cheated On Me. Despite That, We Got Physically Involved, And He Promised To Marry Me. I Have Evidence, And I Want To File An Fir. Will The Police Involve My Parents In This?...i Am Legally 18",
+  "answer": "Based on the information provided, it seems like you are in a complex situation involving allegations of sexual assault and a potential marriage promise. The legal system in India is complex, and the involvement of your parents in the FIR (First Information Report) filing process would depend on several factors, including the specific circumstances of your case and the actions of the police.\n\nHere are some key points to consider:\n\n1. **Age and Consent**: You are legally 18, which is the legal age of majority in India. This means that you can make your own decisions regarding your personal life, including whether to file a complaint.\n\n2. **Police Involvement**: The police may involve your parents if they believe that your parents have a legitimate interest in the case, such as if they are the legal guardian or if they have a significant role in your upbringing. However, this is not a given and depends on the specific circumstances.\n\n3. **Legal Provisions**: Section 376 of the Indian Penal Code (IPC) deals with rape, and there are specific provisions regarding minors and consent. If you are under 18, the law may consider your consent in certain circumstances, but this is a complex area of law.\n\n4. **Evidence**: You mentioned having evidence. The police will likely need to verify the authenticity and relevance of this evidence. They may also need to interview you and your boyfriend to understand the full context of the situation.\n\n5. **Legal Advice**: It is highly advisable to seek legal advice from a qualified lawyer who can provide you with tailored guidance based on the specific details of your case. They can help you understand your rights, the legal process, and how to proceed.\n\n6. **Protection**: Given the allegations of sexual assault, you may also want to consider seeking protection from your boyfriend, such as a restraining order, which can be obtained through the legal system.\n\nIn summary, while the police may involve your parents, it is not a guaranteed outcome. It is important to have a clear understanding of the legal landscape and to seek professional legal advice to navigate this situation effectively.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1749,
+  "eval_count": 422,
+  "answer_char_count": 2151,
+  "generation_time_seconds": 88.381,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3953__chunk_00001",
+      "source_filename": "doc_3953.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.295298,
+      "question_id": "ts2_q_043"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5062__chunk_00020",
+      "source_filename": "doc_5062.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 20,
+      "distance": 0.329897,
+      "question_id": "ts2_q_043"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_6961__chunk_00002",
+      "source_filename": "doc_6961.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 2,
+      "distance": 0.325985,
+      "question_id": "ts2_q_043"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_4032__chunk_00003",
+      "source_filename": "doc_4032.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.34139,
+      "question_id": "ts2_q_043"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_6472__chunk_00314",
+      "source_filename": "doc_6472.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 314,
+      "distance": 0.341152,
+      "question_id": "ts2_q_043"
+    }
+  ]
+}

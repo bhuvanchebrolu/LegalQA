@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_086",
+  "question": "One Of My Female Family Member Alleged That I Abused Her On Phone Call And Threatened To Kill Her. She Has Mentioned My Phone Number In Complaint But Didn't Mention The Number On Which I Made A Call. I Have My Numbers 3 Months Call Details Where Not A Single Number Belongs To Her And Nor I Abused To Anyone. Actually I Didn't Make A Call To Her Thatswhy I Want To Make Complaint Against Her And File Defamation Case For Financial Compensation. Kindly Suggest What Could Be Done In Such Case And I Also Want To Punish Her By Court ?",
+  "answer": "Based on the information provided, it seems like you are dealing with a situation where your female family member has made a complaint about you, claiming that you abused her on a phone call and threatened to kill her. However, she did not mention the number on which you allegedly made the call, and you have no record of making a call to her. Additionally, you are seeking to file a defamation case for financial compensation and to punish the person who made the complaint.\n\n### Steps You Can Take:\n\n1. **Review the Complaint:**\n   - Carefully review the complaint to understand the details provided. If the complaint is vague or lacks specific details, it might be challenging to proceed with a case.\n\n2. **Document Your Side of the Story:**\n   - Keep a record of all your communications, including calls, texts, and emails. This can help in proving your innocence if needed.\n\n3. **Seek Legal Advice:**\n   - Consult with a legal professional who specializes in family law and defamation cases. They can provide you with a more tailored and comprehensive advice based on the specific details of your case.\n\n4. **File a Counter-Complaint:**\n   - If you believe you have been wrongfully accused, you can file a counter-complaint against the person who made the complaint. This can be done in a court of law, and you can seek legal remedies such as defamation and harassment.\n\n5. **Defamation Case:**\n   - If you believe you have been defamed, you can file a defamation case. However, you need to provide evidence that the statements made were false and caused you harm. You should also ensure that the statements were made publicly, which is a requirement for defamation cases.\n\n6. **Harassment Case:**\n   - If you believe you are being harassed, you can file a harassment case. This can be done under various sections of the Indian Penal Code, such as Section 506 (which deals with criminal intimidation) or Section 354 (which deals with criminal force).\n\n### Steps to Take:\n\n1. **File a Counter-Information Report (CIR):**\n   - If you have evidence that the complaint is false, you can file a Counter-Information Report (CIR) with the police. This can be done if you have evidence that the complaint is baseless.\n\n2. **Seek a Protection Order:**\n   - If you are being harassed or threatened, you can seek a protection order from the court. This can help prevent further harassment and ensure your safety.\n\n3. **Seek Financial Compensation:**\n   - If you believe you have been financially harmed, you can seek compensation. This can be done through a civil court, where you can file a case for financial compensation.\n\n### Legal Advice:\n- **Defamation:** If the complaint is found to be false, you can sue for defamation. However, you need to prove that the statements were made publicly and that they caused you harm.\n- **Harassment:** If you are being harassed, you can file a case under Section 354 of the Indian Penal Code, which deals with criminal force.\n- **Counter-Complaint:** If you have evidence that the complaint is false, you can file a counter-complaint.\n\n### Conclusion:\nGiven the complexity of your situation, it is advisable to seek legal advice from a qualified lawyer who can provide you with a more detailed and effective strategy. They can help you navigate the legal system and ensure that your rights are protected.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 840,
+  "eval_count": 710,
+  "answer_char_count": 3341,
+  "generation_time_seconds": 92.183,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_2049__chunk_00002",
+      "source_filename": "doc_2049.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.278822,
+      "question_id": "ts2_q_086"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5746__chunk_00016",
+      "source_filename": "doc_5746.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 16,
+      "distance": 0.288001,
+      "question_id": "ts2_q_086"
+    }
+  ]
+}

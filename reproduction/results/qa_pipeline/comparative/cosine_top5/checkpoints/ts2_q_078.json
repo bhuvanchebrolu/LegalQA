@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_078",
+  "question": "I Am Getting An Message N Call Fro Repaying Fraud Loans App",
+  "answer": "Based on the context provided, it sounds like you are receiving messages and calls asking you to repay what you believe is a fraudulent loan. This type of scam is unfortunately common, especially in the digital age. Here are some steps you can take to address this situation:\n\n1. **Do Not Repay**: Do not send any money or provide any personal or financial information. This is a classic tactic used by scammers to trick victims into thinking they are dealing with a legitimate company.\n\n2. **Report It**: Report the scam to the relevant authorities. In India, you can report it to the National Financial Reporting Authority (NFRA) or the local police. You can also report it to the Indian Central Informatics Organization (ICIO) if you believe it is a national-level scam.\n\n3. **Document Everything**: Keep a record of all communications, including dates, times, and any details of the messages or calls. This can be useful for reporting the scam.\n\n4. **Contact the Company**: If you believe the company is legitimate, contact them directly to verify the information. Do not use the contact information provided in the message or call. Instead, look up the company's official contact details from their website or official documents.\n\n5. **Use Official Channels**: If you need to contact the company, use official channels such as their customer service number or email address, not the one provided in the message.\n\n6. **Inform Your Bank**: If you have already transferred money, inform your bank immediately. They may be able to reverse the transaction or at least alert you to any suspicious activity.\n\n7. **Avoid Sharing Information**: Do not share any personal or financial information with anyone, especially if they ask for it via text, email, or phone call. This includes your bank account details, credit card numbers, or any other sensitive information.\n\n8. **Stay Informed**: Stay updated with the latest scams and how to recognize them. This can help you avoid falling victim to similar scams in the future.\n\n9. **Seek Legal Advice**: If you believe you have been defrauded, consider seeking legal advice. You may want to consult with a legal professional who specializes in fraud cases.\n\nRemember, the most important thing is to stay vigilant and do not engage with the scam. If you need further assistance, you can contact the National Financial Reporting Authority (NFRA) or your local police for guidance.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1533,
+  "eval_count": 484,
+  "answer_char_count": 2422,
+  "generation_time_seconds": 88.071,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_7091__chunk_00004",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 4,
+      "distance": 0.327082,
+      "question_id": "ts2_q_078"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4077__chunk_00006",
+      "source_filename": "doc_4077.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.335806,
+      "question_id": "ts2_q_078"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_7091__chunk_00000",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 0,
+      "distance": 0.336901,
+      "question_id": "ts2_q_078"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_3378__chunk_00002",
+      "source_filename": "doc_3378.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.343854,
+      "question_id": "ts2_q_078"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_7091__chunk_00005",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 5,
+      "distance": 0.35284,
+      "question_id": "ts2_q_078"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_050",
+  "question": "Recently I Had Sex With Call Girl Now Some Random People Are Calling Me And Blackmailing Me That I Will Ruin Your Carrier Blah Blah They Are Having My Location And They're Saying That They Will Send Police Etc",
+  "answer": "It sounds like you are in a very distressing situation. The threats you are receiving are not only illegal but also extremely harmful to your mental and emotional well-being. Here are some steps you should consider taking:\n\n1. **Do Not Respond to the Threats**: Avoid engaging with the people who are making these threats. Responding to them could escalate the situation and make the threats more serious.\n\n2. **Report the Threats to the Police**: Contact your local police department and report the threats. Provide them with all the details you have, including the names of the people involved, their contact information, and any evidence you have (such as screenshots of messages or calls).\n\n3. **Document Everything**: Keep a record of all communications, including text messages, emails, and phone calls. This can be crucial for your legal defense and for the police investigation.\n\n4. **Seek Support**: Consider speaking to a counselor or therapist who can help you manage the emotional impact of these threats. They can also provide you with strategies to cope with the situation.\n\n5. **Legal Advice**: Consult with a lawyer who specializes in cybercrime and harassment. They can provide you with legal advice and help you understand your rights and options.\n\n6. **Protect Your Privacy**: If you feel that your privacy is being invaded, you might consider changing your phone number and using a new SIM card. Also, consider changing your email and social media accounts to ensure that your personal information is not compromised.\n\n7. **Business and Financial Protection**: If you have a business, you should also consider taking steps to protect your business reputation and financial interests. This might include contacting your bank to secure your accounts and possibly filing a complaint with the relevant authorities.\n\n8. **Avoid Self-Harm**: Do not engage in any self-harm or suicidal thoughts. These threats are serious, but they are not a reason to harm yourself. Seek help from a professional if you are feeling overwhelmed.\n\nRemember, you are not alone, and there are professionals who can help you navigate this difficult situation.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 764,
+  "eval_count": 411,
+  "answer_char_count": 2151,
+  "generation_time_seconds": 65.011,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_522__chunk_00013",
+      "source_filename": "doc_522.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.354458,
+      "question_id": "ts2_q_050"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_7091__chunk_00006",
+      "source_filename": "doc_7091.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 6,
+      "distance": 0.386557,
+      "question_id": "ts2_q_050"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_015",
+  "question": "After Taking Anticipatory Bail, If The Accused Is Found Guilty Of The Same Offence, Can The Police Arrest Him?if You Can Get Arrested, Is There Any Way To Avoid It?",
+  "answer": "After taking anticipatory bail, if the accused is found guilty of the same offence, the police cannot arrest them based on the anticipatory bail order. The anticipatory bail order is designed to prevent arrest in anticipation of a non-bailable offence, and once the accused is found guilty, the focus shifts to the regular bail process, which is different from anticipatory bail.\n\nRegarding your second question, if you have taken anticipatory bail, you cannot avoid being arrested if you are found guilty of the same offence. The purpose of anticipatory bail is to prevent arrest in anticipation of a non-bailable offence, and once you are found guilty, the regular bail process will be applied. However, the anticipatory bail order itself does not provide a mechanism to avoid arrest if you are found guilty. The best way to avoid arrest is to ensure that you do not commit the offence in the first place or to ensure that the accusation is not made against you.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1658,
+  "eval_count": 191,
+  "answer_char_count": 964,
+  "generation_time_seconds": 48.537,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1296__chunk_00052",
+      "source_filename": "doc_1296.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 52,
+      "distance": 0.167266,
+      "question_id": "ts2_q_015"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_107__chunk_00010",
+      "source_filename": "doc_107.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 10,
+      "distance": 0.183245,
+      "question_id": "ts2_q_015"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_6472__chunk_00561",
+      "source_filename": "doc_6472.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 561,
+      "distance": 0.186962,
+      "question_id": "ts2_q_015"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_7053__chunk_00001",
+      "source_filename": "doc_7053.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 1,
+      "distance": 0.188275,
+      "question_id": "ts2_q_015"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_1004__chunk_00010",
+      "source_filename": "doc_1004.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 10,
+      "distance": 0.193865,
+      "question_id": "ts2_q_015"
+    }
+  ]
+}

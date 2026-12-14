@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_004",
+  "question": "My Relative Is In Judicial Custody In A False Case And Today Was Bail Hearing The Magistrate Gave One More Date Of 12 Oct.he Is In Custody Since 1 Week.will The Magistrate Give Bail In Next Hearing Or He Will Give More Dates",
+  "answer": "Based on the information provided, the learned Magistrate has already granted bail to your relative and set a new date for the next hearing. The fact that the Magistrate has set a new date for the hearing does not necessarily mean that the bail will be granted. The Magistrate may decide to grant bail, but they may also decide to continue the case and set more dates for further proceedings.\n\nGiven the context, the Magistrate might consider several factors before deciding on the next step, including the nature of the offense, the seriousness of the case, and the availability of evidence. If the Magistrate believes that more time is needed to gather evidence or to ensure that all procedural aspects are met, they may set another date for the hearing.\n\nIt is important to note that the decision to grant bail is within the discretion of the Magistrate and can vary based on the specific circumstances of each case. Therefore, it is best to wait for the outcome of the next hearing to determine the status of your relative's case.\n\nIf you are concerned about your relative's situation, you may consider seeking legal advice from a qualified legal professional who can provide more tailored guidance based on the specific details of your case.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1300,
+  "eval_count": 239,
+  "answer_char_count": 1246,
+  "generation_time_seconds": 44.345,
+  "error_message": "",
+  "config_fingerprint": "712d287e264970fba34a1ae45663fa8a350eae9f8b775918d739070034693dfa",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_9__chunk_00008",
+      "source_filename": "doc_9.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.225428,
+      "question_id": "ts2_q_004"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3602__chunk_00008",
+      "source_filename": "doc_3602.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.2536,
+      "question_id": "ts2_q_004"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_4589__chunk_00004",
+      "source_filename": "doc_4589.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.255316,
+      "question_id": "ts2_q_004"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_457__chunk_00008",
+      "source_filename": "doc_457.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.252472,
+      "question_id": "ts2_q_004"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_6605__chunk_00012",
+      "source_filename": "doc_6605.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 12,
+      "distance": 0.253252,
+      "question_id": "ts2_q_004"
+    }
+  ]
+}

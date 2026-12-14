@@ -1,0 +1,285 @@
+==========================================================================================
+AILQA REPRODUCTION — TASK 4 PART 1 & PART 2: FULL CORPUS AUDIT REPORT
+==========================================================================================
+Timestamp (local) : 2026-12-01 14:38:40
+Corpus directory  : D:\legalQA\AILQA\Dataset_For_Context
+Audit runtime     : 10.35 s
+
+------------------------------------------------------------------------------------------
+1. FILE INVENTORY & INTEGRITY
+------------------------------------------------------------------------------------------
+Subdirectories found             : 0
+Total TXT files                  : 7,221
+Non-TXT files                    : 1 (.DS_Store)
+Successfully read TXT files      : 7,221
+Unreadable TXT files             : 0
+Empty files (0 bytes)            : 0
+Whitespace-only files (>0 bytes) : 0
+Total corpus size (bytes)        : 168,456,057 bytes
+Total corpus size (MB / GB)      : 160.65 MB (0.1569 GB)
+Files matching 'doc_<N>.txt'     : 7,221 / 7,221
+
+------------------------------------------------------------------------------------------
+2. DUPLICATE FILE ANALYSIS (EXACT SHA-256 CONTENT HASH)
+------------------------------------------------------------------------------------------
+Unique content hashes            : 7,183
+Duplicate hash groups            : 37
+Total files in duplicate groups  : 75
+Redundant duplicate copies       : 38
+
+Sample duplicate groups (up to 15):
+   1. count=3 | chars=23,626 | files=['doc_1509.txt', 'doc_4096.txt', 'doc_918.txt']
+      preview: Supreme Court of India State Of Orissa vs Babaji Charan Mohanty & Anr on 31 July, 2003Author: P Reddi Bench: S. Rajendra Babu, P. Venkataram
+   2. count=2 | chars=23,650 | files=['doc_1009.txt', 'doc_3979.txt']
+      preview: Supreme Court of India Extra Judl.Exec.Victim Families ... vs Union Of India & Anr on 4 January, 2013Author: …..………………………….J. Bench: Aftab A
+   3. count=2 | chars=27,901 | files=['doc_103.txt', 'doc_3614.txt']
+      preview: Supreme Court of India Mohd. Azad @ Samin vs State Of West Bengal on 5 November, 2008Author: . A Pasayat Bench: Arijit Pasayat, P. Sathasiva
+   4. count=2 | chars=15,964 | files=['doc_1288.txt', 'doc_6649.txt']
+      preview: Supreme Court of India Nirmal Kanti Roy, Ganesh Lal ... vs State Of West Bengal, S. Dasgupta ... on 23 April, 1998Author: Thomas Bench: Cji,
+   5. count=2 | chars=32,759 | files=['doc_1303.txt', 'doc_693.txt']
+      preview: Supreme Court of India Syed Askari Hadi Ali Augustine ... vs State (Delhi Admn.) & Anr on 3 March, 2009Author: S Sinha Bench: S.B. Sinha, Lo
+   6. count=2 | chars=16,448 | files=['doc_1367.txt', 'doc_3323.txt']
+      preview: Supreme Court of India Madan Lal And Anr vs State Of Himachal Pradesh on 19 August, 2003Author: J Arijit Pasayat Bench: Doraiswamy Raju, Ari
+   7. count=2 | chars=9,123 | files=['doc_1371.txt', 'doc_6926.txt']
+      preview: Supreme Court of India Rajendran And Anr vs State Asstt.Commnr.Of Police Law ... on 2 December, 2008Author: . A Pasayat Bench: Arijit Pasaya
+   8. count=2 | chars=49,604 | files=['doc_1388.txt', 'doc_6538.txt']
+      preview: Supreme Court of India Murugan & Anr vs State By Pub.Prosecutor, Tamil ... on 30 September, 2008Author: . A Pasayat Bench: Arijit Pasayat, M
+   9. count=2 | chars=31,594 | files=['doc_1565.txt', 'doc_3506.txt']
+      preview: Supreme Court of India U.P.Pollution Control Board vs Bhupendra Kumar Modi & Anr on 12 December, 2008Author: P Sathasivam Bench: K.G. Balakr
+  10. count=2 | chars=17,026 | files=['doc_1588.txt', 'doc_3188.txt']
+      preview: Supreme Court of India M.N.Ojha & Ors vs Alok Kumar Srivastav & Anr on 21 August, 2009Author: B Reddy Bench: R.V. Raveendran, B. Sudershan R
+  11. count=2 | chars=15,535 | files=['doc_1593.txt', 'doc_6475.txt']
+      preview: Supreme Court of India Dr. Subramanian Swamy And Ors vs Raju Thr.Member Juvenile Justice ... on 22 August, 2013Author: R Gogoi Bench: P Sath
+  12. count=2 | chars=10,428 | files=['doc_1955.txt', 'doc_5943.txt']
+      preview: Supreme Court of India State Of Rajasthan vs Lala @ Abdul Salam on 21 February, 2008Author: H S Bedi Bench: S. B. Sinha, Harjit Singh Bedi C
+  13. count=2 | chars=36,581 | files=['doc_1961.txt', 'doc_997.txt']
+      preview: Supreme Court of India Ajay Pandit @ Jagdish Dayabhai ... vs State Of Maharashtra on 17 July, 2012Author: …………………………….J. Bench: K.S. Radhakr
+  14. count=2 | chars=7,955 | files=['doc_1980.txt', 'doc_5397.txt']
+      preview: Supreme Court of India Babubhai Odhavji Patel, Etc. Etc vs State Of Gujarat on 27 October, 2005Author: K Balakrishnan Bench: K.G. Balakrishn
+  15. count=2 | chars=30,745 | files=['doc_2079.txt', 'doc_813.txt']
+      preview: Supreme Court of India D.Venkatasubramaniam & Ors vs M.K.Mohan Krishnamachari & Ors on 14 September, 2009Author: B S Reddy Bench: R.V. Ravee
+
+------------------------------------------------------------------------------------------
+3. NEWLINE / WHITESPACE STRUCTURE (CRITICAL FOR CharacterTextSplitter)
+------------------------------------------------------------------------------------------
+Files containing '\n\n' (double newline) :      0 (0.00%)
+Files containing '\n'   (any newline)    :      0 (0.00%)
+Single-line files (no newlines at all)   :  7,221 (100.00%)
+
+------------------------------------------------------------------------------------------
+4. CHARACTER LENGTH STATISTICS & DISTRIBUTION
+------------------------------------------------------------------------------------------
+Min characters     : 248
+Max characters     : 2,207,983
+Mean characters    : 23,282.26
+Median characters  : 15,604.00
+Std dev characters : 46,463.58
+Percentiles (chars):
+  p05 : 1,945.0
+  p10 : 3,312.0
+  p25 : 8,235.0
+  p50 : 15,604.0
+  p75 : 26,192.0
+  p90 : 42,775.0
+  p95 : 60,446.0
+  p99 : 141,351.6
+
+Character length distribution:
+  < 500 chars          :      2 (  0.03%)
+  500 - 1,000          :     81 (  1.12%)
+  1,000 - 2,000        :    295 (  4.09%)
+  2,000 - 5,000        :    696 (  9.64%)
+  5,000 - 10,000       :  1,184 ( 16.40%)
+  10,000 - 25,000      :  3,007 ( 41.64%)
+  25,000 - 50,000      :  1,435 ( 19.87%)
+  50,000 - 100,000     :    381 (  5.28%)
+  >= 100,000 chars     :    140 (  1.94%)
+
+------------------------------------------------------------------------------------------
+5. APPROXIMATE WORD-COUNT STATISTICS & DISTRIBUTION
+------------------------------------------------------------------------------------------
+Min words          : 37
+Max words          : 357,852
+Mean words         : 3,983.06
+Median words       : 2,680.00
+Std dev words      : 7,794.51
+Percentiles (words):
+  p05 : 321.0
+  p10 : 544.0
+  p25 : 1,394.0
+  p50 : 2,680.0
+  p75 : 4,499.0
+  p90 : 7,374.0
+  p95 : 10,365.0
+  p99 : 24,878.6
+
+Word-count distribution:
+  < 100 words          :     15 (  0.21%)
+  100 - 250            :    238 (  3.30%)
+  250 - 500            :    404 (  5.59%)
+  500 - 1,000          :    617 (  8.54%)
+  1,000 - 2,500        :  2,104 ( 29.14%)
+  2,500 - 5,000        :  2,355 ( 32.61%)
+  5,000 - 10,000       :  1,094 ( 15.15%)
+  >= 10,000 words      :    394 (  5.46%)
+
+------------------------------------------------------------------------------------------
+6. UNUSUALLY LARGE DOCUMENTS (TOP 20 BY CHARACTER LENGTH)
+------------------------------------------------------------------------------------------
+99th percentile threshold : 141,352 chars
+Docs >= 50,000 chars      : 521 (7.22%)
+Docs >= 100,000 chars     : 140 (1.94%)
+Docs >= 200,000 chars     : 46 (0.64%)
+
+Top 20 longest documents:
+   1. doc_6263.txt | chars=2,207,983 | words=357,852 | type=Supreme Court Judgment
+      preview: Supreme Court of India Justice K.S.Puttaswamy(Retd) vs Union Of India on 26 September, 2018Author: A Sikri Bench: A Bhushan, A Khanwilkar, A Sikri, D 
+   2. doc_5640.txt | chars=  912,667 | words=153,711 | type=Supreme Court Judgment
+      preview: Supreme Court of India Yakub Abdul Razak Memon vs State Of Maharashtra Th:Cbi ... on 21 March, 2013Author: .…………………………J. Bench: P. Sathasivam, B.S. Ch
+   3. doc_6472.txt | chars=  897,112 | words=158,406 | type=Indian Statute / Act
+      preview: 1 THE CODE OF CRIMINAL PROCEDURE, 1973 ________ ARRANGEMENT OF SECTIONS ________ CHAPTER I PRELIMINARY SECTIONS 1. Short title, extent and commencemen
+   4. doc_3184.txt | chars=  848,402 | words=140,338 | type=Supreme Court Judgment
+      preview: Supreme Court of India Justice K.S.Puttaswamy(Retd) ... vs Union Of India And Ors. on 24 August, 2017Author: D Y Chandrachud Bench: [ K Kaul], [ D Cha
+   5. doc_4515.txt | chars=  734,856 | words=120,080 | type=Supreme Court Judgment
+      preview: Supreme Court of India Govt. Of Nct Of Delhi vs Union Of India on 4 July, 2018Author: ………………………………….J. Bench: A B Delhi Reportable IN THE SUPREME COUR
+   6. doc_2707.txt | chars=  697,888 | words=112,702 | type=Supreme Court Judgment
+      preview: Supreme Court of India Navtej Singh Johar vs Union Of India Ministry Of Law And ... on 6 September, 2018Author: ………………………………. 1 REPORTABLE IN THE SUPR
+   7. doc_13.txt   | chars=  629,268 | words=104,226 | type=Supreme Court Judgment
+      preview: Supreme Court of India Essa @ Anjum Abdul Razak Memon vs State Of Maharashtra Tr.Stf,Cbi ... on 21 March, 2013Author: .…………………………J. Bench: P. Sathasiv
+   8. doc_835.txt  | chars=  589,422 | words=100,842 | type=Supreme Court Judgment
+      preview: Supreme Court of India Mukesh & Anr vs State For Nct Of Delhi & Ors on 5 May, 2017Author: ………………………J. Bench: Dipak Misra, R. Banumathi, Ashok Bhushan 
+   9. doc_4023.txt | chars=  536,247 | words= 89,699 | type=Supreme Court Judgment
+      preview: Supreme Court of India Bachan Singh Etc. Etc vs State Of Punjab Etc. Etc on 16 August, 1982Equivalent citations: 1982 AIR 1325, 1983 SCR (1) 145 Autho
+  10. doc_2042.txt | chars=  520,325 | words= 89,606 | type=Supreme Court Judgment
+      preview: Supreme Court of India Md.Ajmal Md.Amir Kasab @Abu ... vs State Of Maharashtra on 29 August, 2012Author: …………………………………… Bench: Aftab Alam, Chandramaul
+  11. doc_3134.txt | chars=  480,181 | words= 85,995 | type=Indian Statute / Act
+      preview: 1 THE INDIAN PENAL CODE ___________ ARRANGEMENT OF SECTIONS __________ CHAPTER I INTRODUCTION PREAMBLE SECTIONS 1. Title and extent of operation of th
+  12. doc_5348.txt | chars=  466,989 | words= 79,336 | type=Supreme Court Judgment
+      preview: Supreme Court of India State (N.C.T. Of Delhi) vs Navjot Sandhu@ Afsan Guru on 4 August, 2005Author: P V Reddi Bench: P. Venkatarama Reddi, P.P. Naole
+  13. doc_5228.txt | chars=  445,146 | words= 78,442 | type=Supreme Court Judgment
+      preview: Supreme Court of India Kehar Singh & Ors vs State (Delhi Admn.) on 3 August, 1988Equivalent citations: 1988 AIR 1883, 1988 SCR Supl. (2) 24 Author: G 
+  14. doc_4942.txt | chars=  433,800 | words= 71,082 | type=Supreme Court Judgment
+      preview: Supreme Court of India Sahara India Real Estate ... vs Securities & Exch.Board Of India & ... on 31 August, 2012Author: ……………………………………J. Bench: K.S. R
+  15. doc_2141.txt | chars=  431,462 | words= 82,582 | type=Supreme Court Judgment
+      preview: Supreme Court of India State Of Karnataka vs Selvi J. Jayalalitha & Ors on 14 February, 2017Author: A Roy Bench: Pinaki Chandra Ghose, Amitava Roy REP
+  16. doc_1104.txt | chars=  425,105 | words= 71,596 | type=Supreme Court Judgment
+      preview: Supreme Court of India Union Of India vs V. Sriharan @ ,Murugan & Ors on 2 December, 2015Author: …....….………..……………………C.J.I. Bench: H.L. Dattu, Fakkir 
+  17. doc_4529.txt | chars=  418,591 | words= 70,520 | type=Supreme Court Judgment
+      preview: Supreme Court of India Ahmed Shah Khan Durrani @ A.S. ... vs State Of Maharashtra on 21 March, 2013Author: . B.S. Chauhan Bench: P. Sathasivam, B.S. C
+  18. doc_2526.txt | chars=  413,595 | words= 72,187 | type=Supreme Court Judgment
+      preview: Supreme Court of India A.R. Antulay vs R.S. Nayak & Anr on 29 April, 1988Equivalent citations: 1988 AIR 1531, 1988 SCR Supl. (1) 1 Author: S Mukharji 
+  19. doc_507.txt  | chars=  381,143 | words= 63,903 | type=Supreme Court Judgment
+      preview: Supreme Court of India Subrata Roy Sahara vs Uoi & Ors on 6 May, 1947Author: …………………………….J. Bench: K.S. Radhakrishnan, Jagdish Singh Khehar “REPORTABL
+  20. doc_6853.txt | chars=  381,143 | words= 63,903 | type=Supreme Court Judgment
+      preview: Supreme Court of India Subrata Roy Sahara vs Uoi & Ors on 6 May, 2014Author: …………………………….J. Bench: K.S. Radhakrishnan, Jagdish Singh Khehar “REPORTABL
+
+------------------------------------------------------------------------------------------
+7. SHORTEST DOCUMENTS (BOTTOM 10 BY CHARACTER LENGTH)
+------------------------------------------------------------------------------------------
+   1. doc_7201.txt | chars=  248 | words=  37 | type=Legal Article
+      preview: Title: India: India's Anti-Corruption Laws (June 03, 2016) (Video Content) Content: self The content of this article is intended to provide a general 
+   2. doc_7149.txt | chars=  320 | words=  47 | type=Legal Article
+      preview: Title: India: Webinar: Parliament Tightens the Noose on Corruption: Prevention of Corruption (Amendment) Act, 2018 (August 27, 2018) Promo (Video) Con
+   3. doc_4700.txt | chars=  504 | words=  81 | type=Supreme Court Judgment
+      preview: Supreme Court of India State Of Rajasthan vs Brij Lal on 23 November, 2010Bench: Harjit Singh Bedi, J.M. Panchal IN THE SUPREME COURT OF INDIA CRIMINA
+   4. doc_1375.txt | chars=  545 | words=  83 | type=Supreme Court Judgment
+      preview: Supreme Court of India Babu Lal & Ors vs Gram Panchayat, Deroli Jat & Ors on 24 January, 2011Bench: Harjit Singh Bedi, Chandramauli Kr. Prasad IN THE 
+   5. doc_1886.txt | chars=  549 | words=  86 | type=Supreme Court Judgment
+      preview: Supreme Court of India H.S. Thapar vs State Of Haryana on 9 April, 2010Bench: Harjit Singh Bedi, J.M. Panchal IN THE SUPREME COURT OF INDIA CRIMINAL O
+   6. doc_6254.txt | chars=  551 | words=  89 | type=Supreme Court Judgment
+      preview: Supreme Court of India Nirmala Devi & Ors vs Anshu Sharma on 19 April, 2010Bench: Harjit Singh Bedi, J.M. Panchal IN THE SUPREME COURT OF INDIA CRIMIN
+   7. doc_1780.txt | chars=  570 | words=  83 | type=Supreme Court Judgment
+      preview: Supreme Court of India S.K. Hari vs Radhika Narayana on 10 September, 2010Bench: Harjit Singh Bedi, Chandramauli Kr. Prasad CORRECTED COPY IN THE SUPR
+   8. doc_3851.txt | chars=  600 | words=  91 | type=Supreme Court Judgment
+      preview: Supreme Court of India Vijayamoni vs Jayarajan & Anr on 17 August, 2010Bench: Harjit Singh Bedi, Chandramauli Kr. Prasad IN THE SUPREME COURT OF INDIA
+   9. doc_5765.txt | chars=  601 | words=  94 | type=Supreme Court Judgment
+      preview: Supreme Court of India Madanlal Verma vs Ganesh & Ors on 12 January, 2011Bench: Harjit Singh Bedi, Chandramauli Kr. Prasad IN THE SUPREME COURT OF IND
+  10. doc_3943.txt | chars=  602 | words=  91 | type=Supreme Court Judgment
+      preview: Supreme Court of India Sripal Singh Pathariya vs Union Of India & Ors on 28 September, 2010Author: .......................J. Bench: Harjit Singh Bedi,
+
+------------------------------------------------------------------------------------------
+8. DOCUMENT-TYPE CLASSIFICATION ANALYSIS (CONTENT-BASED HEURISTIC)
+------------------------------------------------------------------------------------------
+Classification method:
+  - Filenames are generic sequential identifiers (doc_1.txt .. doc_7221.txt);
+    filename rules alone cannot reliably classify document types.
+  - Heuristic rules inspect leading headers and structural markers:
+      1. Indian Statute / Act     : leading 'THE ... ACT/CODE/CONSTITUTION' + statutory markers
+      2. Supreme Court Judgment   : leading 'Supreme Court of India'
+      3. High Court Judgment      : leading '... High Court'
+      4. Legal Article            : leading 'Title:' (scraped article format)
+      5. Case / Judgment Summary  : leading 'Summary:' / 'Summary Article:' with court terms
+      6. Legal Summary (Other)    : leading 'Summary:' / 'Summary Article:' without court terms
+      7. Judgment (Uncertain)     : case citation markers (Bench/Author/Equivalent citations)
+      8. Uncertain / Other        : no high-confidence leading marker
+
+Category breakdown:
+  Supreme Court Judgment                           : 6,942 ( 96.14%) | median= 16,077 chars | mean= 23,502 chars | ids=doc_0..doc_6956
+  Legal Article                                    :   264 (  3.66%) | median=  7,794 chars | mean=  9,536 chars | ids=doc_6957..doc_7220
+  Indian Statute / Act                             :    15 (  0.21%) | median= 76,766 chars | mean=163,266 chars | ids=doc_259..doc_6593
+
+Representative examples per category (and edge/uncertain cases):
+
+  [Supreme Court Judgment] (total=6,942)
+    - doc_4700.txt | chars=    504 | words=    81 | rule=leading_supreme_court_header
+      preview: Supreme Court of India State Of Rajasthan vs Brij Lal on 23 November, 2010Bench: Harjit Singh Bedi, J.M. Panchal IN THE SUPREME COURT OF INDIA CRIMINAL APPELLAT
+    - doc_2100.txt | chars= 16,078 | words= 2,779 | rule=leading_supreme_court_header
+      preview: Supreme Court of India Gagan Bihari Samal And Anr vs State Of Orissa on 9 July, 1991Equivalent citations: 1991 SCR (2) 839, 1991 SCC (3) 562 Author: B Ray Bench
+    - doc_6263.txt | chars=2,207,983 | words=357,852 | rule=leading_supreme_court_header
+      preview: Supreme Court of India Justice K.S.Puttaswamy(Retd) vs Union Of India on 26 September, 2018Author: A Sikri Bench: A Bhushan, A Khanwilkar, A Sikri, D Misra REPO
+
+  [Legal Article] (total=264)
+    - doc_7201.txt | chars=    248 | words=    37 | rule=leading_title_field
+      preview: Title: India: India's Anti-Corruption Laws (June 03, 2016) (Video Content) Content: self The content of this article is intended to provide a general guide to t
+    - doc_7205.txt | chars=  7,866 | words= 1,061 | rule=leading_title_field
+      preview: Title: India: On A Sticky Wicket: A Point Of View On Understanding The Impact Of The Proposed Prevention Of Sporting Fraud Bill, 2013 Content: Timing is everyth
+    - doc_7047.txt | chars= 65,709 | words=10,450 | rule=leading_title_field
+      preview: Title: India: Business Crime 2021 Content: 1. GENERAL CRIMINAL LAW ENFORCEMENT 1.1 What authorities can prosecute business crimes, and are there different enfor
+
+  [Indian Statute / Act] (total=15)
+    - doc_4774.txt | chars=  9,421 | words= 1,621 | rule=statute_title_and_structure
+      preview: 1 THE CRIMINAL PROCEDURE (IDENTIFICATION) ACT, 202 2 ______________ ARRANGEMENT OF SECTIONS ______________ SECTIONS 1. Short title and commencement . 2. Definit
+    - doc_259.txt  | chars= 22,423 | words= 4,012 | rule=statute_title_and_structure
+      preview: 1 THE CONTEMPT OF COURTS ACT, 1971 __________ ARRANGEMENT OF SECTIONS __________ SECTIONS 1. Short title and extent. 2. Definitions. 3. Innocent publication and
+    - doc_4592.txt | chars= 33,646 | words= 5,877 | rule=statute_title_and_structure
+      preview: 1 THE GRAM NYAYALAYAS ACT, 2008 __________________ ARRANGEMENT OF SECTIONS __________________ CHAPTER I PRELIMINARY SECTIONS 1. Short title, extent and commence
+    - doc_6593.txt | chars= 35,235 | words= 6,203 | rule=statute_title_and_structure
+      preview: 1 THE EXTRADITION ACT, 1962 _________ ARRANGEMENT OF SECTIONS __________ CHAPTER I PRELIMINARY SECTIONS 1. Short title, extent and commencement. 2. Definitions.
+    - doc_4425.txt | chars= 55,010 | words= 9,594 | rule=statute_title_and_structure
+      preview: 1 THE PROTECTION OF CHILDREN FROM SEXUAL OFFENCES ACT, 2012 __________________ ARRANGEMENT OF SECTION S Last update - 28-02-2023 ____________________ CHAPTER I 
+    - doc_6189.txt | chars= 57,609 | words=10,127 | rule=statute_title_and_structure
+      preview: 1 THE PREVENTION OF CORRUPTION ACT, 1988 _________ ARRANGEMENT OF SECTIONS ________ CHAPTER I PRELIMINARY SECTIONS 1. Short title and extent. 2. Definitions. CH
+    - doc_3015.txt | chars= 58,212 | words=10,161 | rule=statute_title_and_structure
+      preview: 1 THE PRISONS ACT, 1894 __________ ARRANGEMENT OF SECTIONS __________ CHAPTER I PRELIMINARY SECTIONS 1. Title, extent and commencement . 2. [Repealed .]. 3. Def
+    - doc_903.txt  | chars= 76,766 | words=13,666 | rule=statute_title_and_structure
+      preview: 1 THE ARMS ACT, 1959 ―― ARRANGEMENT OF SECTIONS ―― CHAPTER I PRELIMINARY SECTIONS 1. Short title, extent and commencement . 2. Definition s and interpretation. 
+    - doc_2368.txt | chars= 96,601 | words=16,629 | rule=statute_title_and_structure
+      preview: 1 THE UNLAWFUL ACTIVITIES (PREVENTION) ACT, 1967 ____________ ARRANGEMENT OF SECTIONS ________ CHAPTER I PRELIMINARY SECTIONS 1. Short title , extent and applic
+    - doc_1630.txt | chars=130,725 | words=21,594 | rule=statute_title_and_structure
+      preview: 1 THE INFORMATION TECHNOLOGY ACT, 2000 ––––––––– ARRANGEMENT OF SECTIONS ––––––– –– CHAPTER I PRELIMINARY SECTIONS 1. Short title, extent, commencement and appl
+    - doc_5461.txt | chars=140,206 | words=24,473 | rule=statute_title_and_structure
+      preview: 1 THE PREVENTION OF MONEY -LAUNDERING ACT, 2002 __________________ ARRANGEMENT OF SECTIONS __________________ CHAPTER I PRELIMINARY SECTIONS 1. Short title, ext
+    - doc_785.txt  | chars=176,761 | words=29,898 | rule=statute_title_and_structure
+      preview: 1 THE NARCOTIC DRUGS AND PSYCHOTROPIC SUBSTANCES, ACT, 1985 ____________ ARRANGEMENT OF SECTIONS Last Update 3-1-2022 ___________________ CHAPTER I PRELIMINARY 
+    - doc_1032.txt | chars=179,096 | words=32,325 | rule=statute_title_and_structure
+      preview: 1 THE INDIAN EVIDENCE ACT, 1872 _________ ARRANGEMENT OF SECTIONS __________ Preamble. PART I RELEVANCY OF FACTS CHAPTER I. –– PRELIMINARY SECTIONS 1. Short tit
+    - doc_3134.txt | chars=480,181 | words=85,995 | rule=statute_title_and_structure
+      preview: 1 THE INDIAN PENAL CODE ___________ ARRANGEMENT OF SECTIONS __________ CHAPTER I INTRODUCTION PREAMBLE SECTIONS 1. Title and extent of operation of the Code. 2.
+    - doc_6472.txt | chars=897,112 | words=158,406 | rule=statute_title_and_structure
+      preview: 1 THE CODE OF CRIMINAL PROCEDURE, 1973 ________ ARRANGEMENT OF SECTIONS ________ CHAPTER I PRELIMINARY SECTIONS 1. Short title, extent and commencement. 2. Defi
+
+  [Edge / Potential Noise / Uncertain Subtype Notes]
+    - Very short Legal Articles (<600 chars, e.g. video/webinar stubs): 2
+      * doc_7149.txt | chars=  320 | preview: Title: India: Webinar: Parliament Tightens the Noose on Corruption: Prevention of Corruption (Amendment) Act, 2018 (August 27, 2018) Promo (
+      * doc_7201.txt | chars=  248 | preview: Title: India: India's Anti-Corruption Laws (June 03, 2016) (Video Content) Content: self The content of this article is intended to provide 
+    - Filename reliability note: All 7,221 TXT files use generic 'doc_<N>.txt' names.
+      While Legal Articles appear contiguous at doc_6957..doc_7220, Indian Statutes are
+      interleaved among Supreme Court Judgments (doc_259..doc_6593), so filename ranges
+      cannot substitute for content-based classification.
+    - Near-duplicate note: Exact SHA-256 detects 38 redundant copies; inspection of top
+      lengths also revealed near-duplicates differing only in metadata (e.g., doc_507.txt
+      dated '6 May, 1947' vs doc_6853.txt dated '6 May, 2014', both 381,143 chars).
+
+==========================================================================================
+END OF CORPUS AUDIT REPORT
+==========================================================================================

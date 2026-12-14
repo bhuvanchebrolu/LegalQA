@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_099",
+  "question": "My First Motion Has Been Done And My Wife Had Her Recieved Alimony Amount And According To Settlement She Has Cancelled The 498a Fir And Has Withdrawn The Domestic Violence Case But Now In Second Motion She Is Denying To Attend Court And I Want To Ask Can She Again Reopen Or 498a And Domestic Violence Case Or She Can File New Case On Me To Harrass Me Again As Their Family Is Sharp Minded And Want To Harrass Me",
+  "answer": "Based on the information provided, it seems that both parties have agreed to a settlement and have withdrawn the 498A FIR and the domestic violence case. The wife has received her alimony and has canceled the 498A FIR and the domestic violence case. \n\nGiven that the parties have already agreed to a settlement and the wife has withdrawn the cases, she should not be able to reopen or file new cases against you without a valid reason. The settlement appears to be a mutual agreement, and both parties have agreed to its terms. \n\nHowever, it is important to note that the enforcement of such agreements can sometimes be challenging, especially if one party does not comply. If the wife is not attending court as per the settlement, you should seek legal advice to understand your rights and options. You may need to file a contempt petition against her for not complying with the settlement agreement.\n\nIn summary, she should not be able to reopen or file new cases against you based on the settlement, but you should ensure that the terms of the settlement are properly enforced.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1722,
+  "eval_count": 215,
+  "answer_char_count": 1080,
+  "generation_time_seconds": 61.895,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4861__chunk_00003",
+      "source_filename": "doc_4861.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.26869,
+      "question_id": "ts2_q_099"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3251__chunk_00001",
+      "source_filename": "doc_3251.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.281701,
+      "question_id": "ts2_q_099"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_3917__chunk_00016",
+      "source_filename": "doc_3917.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 16,
+      "distance": 0.282461,
+      "question_id": "ts2_q_099"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_3424__chunk_00006",
+      "source_filename": "doc_3424.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.286119,
+      "question_id": "ts2_q_099"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_3465__chunk_00008",
+      "source_filename": "doc_3465.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.287595,
+      "question_id": "ts2_q_099"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_010",
+  "question": "My Wife Is Given Dowry Case On My Family But I Was Staying Out Of My Village. So First I Can Get Anticipatory Bail,after I Getting Bail I Can Apply For My Family Members Is This Possible",
+  "answer": "Based on the information provided, it seems that you are in a situation where your wife has been accused of dowry-related harassment, and you are seeking bail for yourself and your family members. Here's a summary of the legal context and your options:\n\n1. **Anticipatory Bail**: You can apply for anticipatory bail even if no FIR has been lodged. This is a way to prevent your arrest before the FIR is filed. You can file this application and after giving notice to the Public Prosecutor, the court can grant it.\n\n2. **Post-Accusatory Bail**: Once you are granted bail, you can apply for bail for your family members. This is a common practice in such cases.\n\nHowever, there are some important points to consider:\n\n- **Section 498-A**: This section is used to combat harassment by a husband and his relatives. It is a cognizable and non-bailable offense, which means that if you are arrested under this section, you cannot be released on bail without the court's permission.\n\n- **Anticipatory Bail**: While you can apply for anticipatory bail, the court will consider your application based on the merits of your case. The court will not be influenced by the appeal you mentioned.\n\n- **Family Members**: Once you are granted bail, you can apply for bail for your family members. However, the court will consider the specific circumstances of each case and may impose conditions or restrictions.\n\n- **Location**: The court may also consider your location when deciding on bail. If you are staying out of your village, this might be seen as a reason to deny bail, as the court may want to ensure you are present to face the proceedings.\n\nGiven these points, it is advisable to consult with a legal expert who can provide you with a detailed legal opinion based on your specific circumstances. They can also help you prepare a strong case for bail, including any relevant documentation and evidence.\n\nIn summary, yes, you can apply for anticipatory bail and then for your family members, but the court will consider all aspects of your case, including your location and the specific circumstances of your situation.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1465,
+  "eval_count": 431,
+  "answer_char_count": 2113,
+  "generation_time_seconds": 99.359,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1069__chunk_00022",
+      "source_filename": "doc_1069.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 22,
+      "distance": 0.261703,
+      "question_id": "ts2_q_010"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1664__chunk_00001",
+      "source_filename": "doc_1664.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.267022,
+      "question_id": "ts2_q_010"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_5970__chunk_00003",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.296126,
+      "question_id": "ts2_q_010"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2987__chunk_00014",
+      "source_filename": "doc_2987.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 14,
+      "distance": 0.264653,
+      "question_id": "ts2_q_010"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_1574__chunk_00009",
+      "source_filename": "doc_1574.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.28429,
+      "question_id": "ts2_q_010"
+    }
+  ]
+}

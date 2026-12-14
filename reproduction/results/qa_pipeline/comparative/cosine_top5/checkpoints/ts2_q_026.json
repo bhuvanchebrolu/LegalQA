@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_026",
+  "question": "My Daughter's Teacher Confiscated Her Earrings And Has Lost Them.now She Is Not Willing To Repay",
+  "answer": "The scenario you've described involves a situation where a teacher has allegedly confiscated your daughter's earrings and subsequently lost them. This situation appears to be more of a civil dispute rather than a criminal one, as it involves a breach of trust and potential negligence rather than a criminal act such as theft or misappropriation.\n\nHere are some steps and considerations for your situation:\n\n1. **Document Everything**: Keep all communications with the school and any relevant documents. This includes emails, letters, and any notes from the teacher.\n\n2. **Seek Legal Advice**: Given the complexity of the situation, it would be wise to consult with a legal professional who can provide guidance tailored to your specific circumstances. They can help you understand your rights and the best course of action.\n\n3. **Contact the School**: Reach out to the school administration to discuss the issue. They may have a protocol for such incidents and can provide guidance on what steps to take.\n\n4. **Document Your Loss**: Keep a record of any financial or emotional losses resulting from the loss of the earrings. This can be important for any potential civil action.\n\n5. **Consider Civil Action**: If the school cannot or will not resolve the issue, you might consider filing a civil lawsuit against the school or the teacher. This would be a civil breach of contract or negligence case, not a criminal one.\n\n6. **Seek Support**: If the situation is causing significant distress, consider seeking support from family, friends, or professional counselors.\n\nRemember, this is a complex situation, and it's important to seek professional legal advice to navigate the best course of action.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1845,
+  "eval_count": 321,
+  "answer_char_count": 1699,
+  "generation_time_seconds": 103.164,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1670__chunk_00025",
+      "source_filename": "doc_1670.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 25,
+      "distance": 0.338024,
+      "question_id": "ts2_q_026"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5907__chunk_00012",
+      "source_filename": "doc_5907.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 12,
+      "distance": 0.353646,
+      "question_id": "ts2_q_026"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_3124__chunk_00002",
+      "source_filename": "doc_3124.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.362936,
+      "question_id": "ts2_q_026"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_3134__chunk_00300",
+      "source_filename": "doc_3134.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 300,
+      "distance": 0.368919,
+      "question_id": "ts2_q_026"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_5484__chunk_00005",
+      "source_filename": "doc_5484.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.372454,
+      "question_id": "ts2_q_026"
+    }
+  ]
+}

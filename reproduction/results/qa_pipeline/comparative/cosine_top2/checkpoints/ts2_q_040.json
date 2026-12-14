@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_040",
+  "question": "How To Child Marage Cansilation In Not Supported Child Girl Parents His Demanding Money",
+  "answer": "The scenario you've described involves complex legal issues related to dowry, harassment, and child marriage. The context suggests that the parents of the deceased girl are demanding money from the accused, who are allegedly involved in harassment and ill-treatment. However, the specific legal question about child marriage cancellation is not directly addressed by the provided context.\n\nIn India, child marriage is illegal and is prohibited by the Child Marriage Restraint Act, 1929. The Act states that no marriage shall be valid if either of the parties is below the age of 18 years. If the parents of a child are involved in a child marriage and are demanding money, the parents can seek legal advice to understand their rights and options.\n\nHere are some steps they can take:\n\n1. **Seek Legal Advice**: Consult with a legal expert who can provide guidance based on the specific circumstances and laws applicable in their jurisdiction.\n\n2. **Report to the Police**: If the parents believe that the child marriage is being forced and that the girl is being subjected to harassment or abuse, they can report the situation to the police. The police can investigate and take appropriate action.\n\n3. **Seek Support from Social Workers or NGOs**: Organizations that work with child rights and women's issues can provide support and guidance. They can also help in mediating the situation and ensuring the girl's safety.\n\n4. **Legal Proceedings**: If the parents believe that the marriage is invalid due to the girl's age, they can file a petition in court to annul the marriage. The court can consider various factors, including the girl's age, consent, and the circumstances of the marriage.\n\n5. **Dowry Prohibition**: The parents can also seek legal advice on the dowry laws. If the girl has been subjected to dowry harassment, they can file a complaint under the Dowry Prohibition Act, 1961.\n\n6. **Child Welfare Board**: In some cases, the parents can approach the Child Welfare Board for assistance and support.\n\nGiven the complexity of the situation, it is crucial for the parents to seek professional legal advice to understand their rights and the best course of action.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 750,
+  "eval_count": 437,
+  "answer_char_count": 2177,
+  "generation_time_seconds": 89.123,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4227__chunk_00001",
+      "source_filename": "doc_4227.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.297936,
+      "question_id": "ts2_q_040"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1864__chunk_00017",
+      "source_filename": "doc_1864.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 17,
+      "distance": 0.301695,
+      "question_id": "ts2_q_040"
+    }
+  ]
+}

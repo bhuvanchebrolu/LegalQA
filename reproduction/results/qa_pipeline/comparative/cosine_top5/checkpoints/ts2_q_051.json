@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_051",
+  "question": "Bf Forcefully Coming To Home After Denying By Doing Emotional Blackmails And Promises..also Emotionally Blackmailed To Masturbate On Video Call To Convince Him When He Was Angry And Upset And Broke Up When Gf Told Few Truths To His Mom..what Should She Do Now?",
+  "answer": "The scenario you've described involves complex emotional and legal issues. Here are some steps and considerations for the situation:\n\n1. **Seek Professional Legal Advice**: Given the emotional and legal complexities, it's important to consult with a lawyer who specializes in family law. They can provide guidance tailored to your specific situation and help you understand your legal rights and options.\n\n2. **Document Everything**: Keep a detailed record of all communications, including emails, text messages, and any other interactions. This documentation can be crucial in any legal proceedings.\n\n3. **Seek Support**: Consider seeking support from friends, family, or a therapist who can provide emotional support and help you navigate the situation. It's important to have a support system during this time.\n\n4. **Communicate Clearly**: If you decide to communicate with Vikas, ensure that your messages are clear, respectful, and professional. Avoid emotional blackmail and focus on your feelings and concerns.\n\n5. **Consider Mediation**: Sometimes, mediation can be a helpful way to resolve conflicts without going to court. A neutral third party can help facilitate a conversation and find a mutually acceptable solution.\n\n6. **Legal Action**: If you decide to take legal action, you might consider filing for divorce or seeking a restraining order. A lawyer can help you understand the legal process and what actions are available to you.\n\n7. **Financial Planning**: If you have any concerns about financial support, discuss this with a lawyer. They can help you understand your rights regarding property, assets, and any potential financial support.\n\n8. **Protect Your Reputation**: If you feel that your reputation has been damaged, consider taking steps to protect it. This might involve seeking legal advice on defamation or other related issues.\n\n9. **Consider Your Future**: Reflect on your future and what you want for yourself and your children. This can help guide your decisions and ensure that you are making choices that align with your long-term goals.\n\nGiven the complexity of your situation, it's important to seek professional advice to navigate the legal and emotional aspects of your situation.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1776,
+  "eval_count": 411,
+  "answer_char_count": 2222,
+  "generation_time_seconds": 121.582,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_824__chunk_00001",
+      "source_filename": "doc_824.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.345056,
+      "question_id": "ts2_q_051"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4291__chunk_00018",
+      "source_filename": "doc_4291.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 18,
+      "distance": 0.354143,
+      "question_id": "ts2_q_051"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_5182__chunk_00004",
+      "source_filename": "doc_5182.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.357828,
+      "question_id": "ts2_q_051"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_4291__chunk_00017",
+      "source_filename": "doc_4291.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 17,
+      "distance": 0.359851,
+      "question_id": "ts2_q_051"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4291__chunk_00019",
+      "source_filename": "doc_4291.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 19,
+      "distance": 0.359989,
+      "question_id": "ts2_q_051"
+    }
+  ]
+}

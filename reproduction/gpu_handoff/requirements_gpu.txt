@@ -1,0 +1,7 @@
+# Minimal GPU-side dependencies for gpu_embed_runner.py (NO ChromaDB required)
+# Install CUDA-enabled PyTorch matching your GPU driver first if not already installed:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu121
+sentence-transformers>=3.0.0
+transformers>=4.40.0
+numpy>=1.26.0
+tqdm>=4.66.0

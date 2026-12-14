@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_016",
+  "question": "Hello Sir Anticipatory Bail Lene K Bad Kisi Crime Me Aaropi Doshi Paya Jata Hai To Police Aaropi Ko Giraftar Kr Leti Hai Usse Bachne Ka Koi Rasta Hai Kya.... Specially Jo Crime Ki Saja Kam Se Kam 3 Saal Or Jyada Se Jyada 7 Saal Tak Ho.... Please Btaye",
+  "answer": "The question you've presented seems to be a mix of legal terminology and a request for advice, but it's not in a structured format that allows for a clear response. However, I can provide some general legal information based on the context you've provided.\n\nIn India, anticipatory bail is a form of bail that is granted before a person is arrested. It is granted when there is a reasonable apprehension that the person might be arrested and the person is likely to be detained for a long period of time. The conditions for anticipatory bail are stringent and are decided by the court based on the nature of the offense, the person's character, and the likelihood of the person absconding.\n\nRegarding the specific case you mentioned, it appears that the person A1 has been granted bail on certain conditions. The bail conditions include a personal bond and a surety, which are financial guarantees that the person will appear in court as required. The bail is conditional and will continue to be in force until the court passes appropriate orders regarding the person's application for regular bail.\n\nThe context also mentions that another FIR (First Information Report) has been filed against the appellant, which is a separate case and does not affect the current bail order.\n\nAs for your question about anticipatory bail in cases of serious crimes, the answer is that anticipatory bail is not granted for serious crimes. The court does not grant anticipatory bail for offenses that are considered serious, such as those involving serious crimes like murder, rape, or other heinous offenses. For such serious offenses, the court would not grant anticipatory bail, and the person would be required to appear in court as required.\n\nIn summary, anticipatory bail is not granted for serious crimes, and the person A1 is not eligible for anticipatory bail in this case. The bail granted is for a specific set of conditions and will continue to be in force until the court passes appropriate orders regarding the person's application for regular bail.\n\nIf you have specific questions about the case or need further clarification on any legal aspect, I would recommend consulting with a legal expert who can provide detailed and accurate information based on the specific facts and circumstances of the case.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 537,
+  "eval_count": 438,
+  "answer_char_count": 2302,
+  "generation_time_seconds": 69.543,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3047__chunk_00026",
+      "source_filename": "doc_3047.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 26,
+      "distance": 0.239699,
+      "question_id": "ts2_q_016"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4555__chunk_00002",
+      "source_filename": "doc_4555.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.257363,
+      "question_id": "ts2_q_016"
+    }
+  ]
+}

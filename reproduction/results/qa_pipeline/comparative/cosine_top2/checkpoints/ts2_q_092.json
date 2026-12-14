@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_092",
+  "question": "I Have A Recording Of 10 Minutes Out Of Which Only The Starting 5 Mins Of The Recording Is What I Want To Provide As Evidence,rest Is Irrelevant Talk. Can It Be Accepted By Court If The Cut Audio Is Provided As Record",
+  "answer": "Based on the principles you've provided, the court would likely not accept the entire 10-minute recording as evidence, even if only the first 5 minutes are relevant. The court would expect the recording to be carefully cut and sealed, with only the relevant portion provided. The court would also expect the maker of the recording to prove the accuracy of the cut audio and ensure that no tampering or erasure has occurred. Additionally, the relevance of the statement must be established according to the rules of evidence, and the recording must be preserved in a safe and official manner.\n\nTherefore, the court would likely require the following:\n\n1. **Cut and Sealed Recording**: Only the relevant portion (the first 5 minutes) should be provided, and it should be carefully cut and sealed.\n2. **Proof of Accuracy**: The maker of the recording must provide satisfactory evidence to prove the accuracy of the cut audio.\n3. **No Tampering**: Any possibility of tampering or erasure must be ruled out.\n4. **Relevance**: The statement must be relevant according to the rules of evidence.\n5. **Preservation**: The recording must be carefully preserved in a safe and official manner.\n\nIf these conditions are met, the court might consider the relevant portion of the recording as admissible evidence.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 646,
+  "eval_count": 262,
+  "answer_char_count": 1298,
+  "generation_time_seconds": 39.92,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_1735__chunk_00025",
+      "source_filename": "doc_1735.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 25,
+      "distance": 0.251333,
+      "question_id": "ts2_q_092"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2469__chunk_00062",
+      "source_filename": "doc_2469.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 62,
+      "distance": 0.253547,
+      "question_id": "ts2_q_092"
+    }
+  ]
+}

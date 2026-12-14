@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_053",
+  "question": "My Bestie And His Bf Had 1.5 Yrs Of Relationship But His Bf Used To Always Lie And Hide Many Things From Her.. He Even Hugged And Lifted Another Girls And Posted On Social Media Even After Having Gf..he Promised To Marry Her After Completion Of His Studies And Had Sexual Intercourse..but One Day My Bestie Told His Mom About Hug And Lift Which He Did With Other Girls And He Broke Up With Her And Said That He Doesn't Want Any Kind Of Relation With Her..what Should She Do Now?",
+  "answer": "The situation you're describing involves a complex web of issues, including trust, communication, and the impact of infidelity on a relationship. Here are some steps your best friend might consider:\n\n1. **Communicate with Your Best Friend**: It's important to have an open and honest conversation with your best friend. Express your feelings and concerns about the situation. Let them know how their actions have affected you and your relationship.\n\n2. **Seek Support**: Consider seeking support from a trusted friend, family member, or a professional counselor. Sometimes, an outside perspective can help clarify your feelings and provide guidance.\n\n3. **Set Boundaries**: If you feel that your best friend is not respecting your boundaries or is not taking your concerns seriously, it might be necessary to set clear boundaries. This could involve limiting the amount of time you spend together or not allowing them to use your social media accounts.\n\n4. **Consider the Future**: Reflect on whether you want to continue the relationship. If you feel that the relationship is not sustainable or if you are not comfortable with the level of infidelity, it might be best to end the relationship.\n\n5. **Seek Legal Advice**: If you feel that your best friend is not taking responsibility for their actions, you might consider seeking legal advice. However, this is a personal decision and should be made after considering all options.\n\n6. **Self-Care**: Ensure you take care of yourself. This includes maintaining your own relationships, hobbies, and self-care activities. It's important to prioritize your own well-being.\n\n7. **Professional Help**: If you're feeling overwhelmed or if the situation is causing significant distress, consider seeking help from a therapist or counselor who can provide professional guidance and support.\n\nRemember, it's important to prioritize your own emotional and physical well-being. If you feel that your best friend is not respecting your boundaries or is not taking responsibility for their actions, it might be necessary to set clear boundaries or consider ending the relationship.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1756,
+  "eval_count": 396,
+  "answer_char_count": 2118,
+  "generation_time_seconds": 68.154,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4291__chunk_00019",
+      "source_filename": "doc_4291.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 19,
+      "distance": 0.407375,
+      "question_id": "ts2_q_053"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1656__chunk_00022",
+      "source_filename": "doc_1656.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 22,
+      "distance": 0.434182,
+      "question_id": "ts2_q_053"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_5738__chunk_00002",
+      "source_filename": "doc_5738.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.442379,
+      "question_id": "ts2_q_053"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2049__chunk_00001",
+      "source_filename": "doc_2049.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.43873,
+      "question_id": "ts2_q_053"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_1211__chunk_00001",
+      "source_filename": "doc_1211.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.437497,
+      "question_id": "ts2_q_053"
+    }
+  ]
+}

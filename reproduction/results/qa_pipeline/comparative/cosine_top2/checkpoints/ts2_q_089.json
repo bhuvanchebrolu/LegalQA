@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_089",
+  "question": "My Mom Got 0.9 Acres Of Agricultural Land As A Dowry From My Maternal Grand Father. He Used To Work And Give Us Some Amount Per Year As Compensation. 3 Years Back My Grandfather Was Ill And He Won't Be Able To Work Anymore ( He Died 2 Months Back) . My Uncle Took Over That Land As A Lease Farmer And 1st Year He Gave Us Compensation But From Past 2 Years He Is Not Giving Any Money. We Are Having Some Financial Problem Now And Want To Sell That Land. Now My Uncle Is Threatening He Will Not Allow Us To Sell That Land And Will Not Give Any Compensation Also ( He Is Falsely Accusing My Grandfather Gave Some Money In Return He Will Keep This Land ). This Is 100% False Argument And Don't Have Any Proofs. How Can We Throw Him From My Mother's Land So That We Can Sell That Land Peace Fully ( We Have 100% Original Documents, He Has Nothing )",
+  "answer": "Based on the context provided, it seems like you are dealing with a situation where your uncle is threatening to prevent you from selling the land, which is causing you financial distress. Here are some steps you can consider to address this situation:\n\n1. **Documentation and Evidence**: Ensure you have all the necessary documents and evidence that support your case. This includes any compensation receipts, lease agreements, and any communications with your uncle. Keep copies of all documents and keep them safe.\n\n2. **Legal Advice**: Consult with a legal professional who can provide you with tailored advice based on your specific situation. They can help you draft a formal letter to your uncle, outlining the false nature of his claims and requesting him to vacate the land.\n\n3. **Mediation**: Consider seeking mediation to resolve the dispute. A neutral third party can help facilitate a peaceful resolution and may be able to mediate between you and your uncle.\n\n4. **Legal Action**: If mediation does not work, you may need to consider legal action. You can file a complaint with the local authorities or seek a court order to remove your uncle from the land. This might involve filing a suit for eviction or a restraining order.\n\n5. **Financial Assistance**: Since you are facing financial difficulties, you might also consider seeking financial assistance from local NGOs, community groups, or government schemes that provide support to vulnerable individuals.\n\n6. **Communication**: Maintain a calm and professional tone in all communications with your uncle. Avoid confrontational language and focus on the facts and your legitimate claims.\n\n7. **Legal Representation**: If you decide to take legal action, having a lawyer who specializes in property disputes can be very beneficial. They can help you navigate the legal process and ensure that your rights are protected.\n\nGiven the urgency of your situation and the importance of having solid documentation, it is crucial to take these steps promptly. Your mother's land is an important asset, and securing it for your financial stability and future is essential.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 999,
+  "eval_count": 395,
+  "answer_char_count": 2130,
+  "generation_time_seconds": 64.444,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4757__chunk_00001",
+      "source_filename": "doc_4757.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.208104,
+      "question_id": "ts2_q_089"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3038__chunk_00007",
+      "source_filename": "doc_3038.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 7,
+      "distance": 0.240979,
+      "question_id": "ts2_q_089"
+    }
+  ]
+}

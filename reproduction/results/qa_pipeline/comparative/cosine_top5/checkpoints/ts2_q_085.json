@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_085",
+  "question": "Madam/sir! Some People Are Spreading A Rumor About Me That I Grabbed A Girl Child With Wrong Intention, Since Last 4 Months. They Extend This Rumor To Each And Every One, With Whom They See Me Talking Or Meeting. These People, Who Are Brainwashed By The Rumors, Pass Some Comments Indirectly Indicating The Rumor, While Talking To Me. I Have Some Video Recordings. When I Asked One Rumor-spreader, He Accepted That He Spread That Rumor Because He Had Heard So From Someone Else. I Have The Audio Recording Of This Argument. This They Are Defaming, Mentally Torturing And Provoking To Commit Suicide. Now, I Want To Ask You What Legal Steps I Can Take Against These People. Does Their Offense Amount To A Crime Under Ipc For Which I Can File Fir? Can I File A Criminal Defamation Case? Please Help Me ?",
+  "answer": "Based on the information provided, it seems that you are facing a situation where rumors have been spread about you, and these rumors are causing you mental distress and are potentially leading to threats of suicide. Here are some steps you can consider taking:\n\n1. **File a Complaint with the Police:**\n   - **Section 506(2) of the IPC:** This section deals with defamation. If the rumors are defamatory and causing you distress, you can file a complaint under Section 506(2) of the IPC. This section covers cases where someone publishes defamatory material about you, which can cause mental distress.\n   - **Section 323 of the IPC:** This section covers acts that cause fear or alarm, which can also be applicable if the rumors are causing you to fear for your life or mental health.\n   - **Section 326 of the IPC:** This section covers acts that cause fear or alarm, which can also be applicable if the rumors are causing you to fear for your life or mental health.\n\n2. **File a Criminal Defamation Case:**\n   - If the rumors are defamatory and causing you significant distress, you can file a criminal defamation case under Section 499 of the IPC. This section covers defamation, which is the act of making false statements that harm someone's reputation.\n\n3. **Seek Legal Advice:**\n   - It is advisable to seek legal advice from a qualified lawyer who can provide you with a comprehensive understanding of your rights and the best course of action. They can also help you prepare the necessary documents and ensure that your case is handled professionally.\n\n4. **Document Everything:**\n   - Keep all your communications, including emails, messages, and any recordings, as evidence. This will be crucial in building your case.\n\n5. **Seek Support:**\n   - Consider seeking support from family, friends, or professional counselors to help you cope with the mental distress caused by the rumors.\n\n6. **Report to the Authorities:**\n   - Report the spread of rumors to the local police station. They can take necessary steps to investigate and take appropriate action.\n\nGiven the severity of the situation, it is important to take immediate legal action. Consulting with a lawyer who specializes in criminal law and defamation cases will be beneficial in navigating this situation effectively.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1911,
+  "eval_count": 473,
+  "answer_char_count": 2291,
+  "generation_time_seconds": 101.567,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6523__chunk_00009",
+      "source_filename": "doc_6523.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.24835,
+      "question_id": "ts2_q_085"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3970__chunk_00006",
+      "source_filename": "doc_3970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.257342,
+      "question_id": "ts2_q_085"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_7073__chunk_00009",
+      "source_filename": "doc_7073.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 9,
+      "distance": 0.260986,
+      "question_id": "ts2_q_085"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_6706__chunk_00019",
+      "source_filename": "doc_6706.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 19,
+      "distance": 0.263353,
+      "question_id": "ts2_q_085"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_7166__chunk_00006",
+      "source_filename": "doc_7166.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 6,
+      "distance": 0.273739,
+      "question_id": "ts2_q_085"
+    }
+  ]
+}

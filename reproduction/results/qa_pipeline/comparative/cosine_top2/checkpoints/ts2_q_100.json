@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_100",
+  "question": "If My Cousins And Aunt Come In My House Forcefully And Attack On My Mom And Dad Due To Land Dispute. Then How Can I Make The Case Strong So They Don't Get A Chance Of Bail",
+  "answer": "Given the context you've provided, it sounds like you are dealing with a complex situation involving family disputes and potential criminal charges. Here are some steps you can take to make your case strong and ensure that your parents are protected:\n\n1. **Document Everything**: Keep a detailed record of all incidents, including dates, times, and witnesses. Document any injuries, threats, and any conversations with your wife and her family. This documentation will be crucial in building your case.\n\n2. **Medical Records**: Ensure you have all medical records from your parents. Any injuries sustained should be documented and can be used as evidence.\n\n3. **Witness Statements**: Gather statements from any witnesses who can confirm the incidents. This includes neighbors, friends, or anyone who saw the attack or heard about it. Witnesses can provide crucial evidence and support your case.\n\n4. **Legal Representation**: Consider hiring a lawyer who specializes in family law and criminal cases. They can provide guidance on how to present your case effectively and advocate for your parents' rights.\n\n5. **Legal Action**: If your parents are in a vulnerable position, you may need to take legal action. This could include filing a complaint with the police, seeking a restraining order, or even considering legal proceedings against your wife and her family.\n\n6. **Community Support**: Engage with your community and seek support from local organizations or community leaders who can help you navigate the situation and provide additional support.\n\n7. **Legal Aid**: If you cannot afford a lawyer, look into legal aid services. Many countries offer legal aid programs for those who cannot afford a lawyer.\n\n8. **Protect Your Parents**: Ensure your parents are safe and have a safe place to stay. If necessary, you may need to seek temporary shelter for them.\n\n9. **Legal Proceedings**: If the situation escalates, you may need to file a complaint with the police and potentially take the case to court. This could involve filing a criminal complaint and seeking a restraining order.\n\n10. **Documentation of Threats**: If your wife and her family have made threats, document these as well. Any threats can be used as evidence in court.\n\nBy taking these steps, you can build a strong case and ensure that your parents are protected from further harm.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 776,
+  "eval_count": 452,
+  "answer_char_count": 2354,
+  "generation_time_seconds": 61.669,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_6399__chunk_00002",
+      "source_filename": "doc_6399.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.295819,
+      "question_id": "ts2_q_100"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5955__chunk_00001",
+      "source_filename": "doc_5955.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.299945,
+      "question_id": "ts2_q_100"
+    }
+  ]
+}

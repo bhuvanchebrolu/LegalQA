@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_081",
+  "question": "I Have Filed Fir Via Magistrate. While Submitting Original Documents To Police, They Told To Bring 2 Witnesses Along With Me So They Can Witness Handover Of Documents. Is There Less Hassle And Easier Method To Do It?",
+  "answer": "When submitting original case documents to the police, it is important to ensure that all necessary procedures are followed correctly. The method you described, where you bring witnesses along with you to witness the handover of documents, is not typically required by standard procedures. The police should have the necessary protocols in place to handle the submission of documents without requiring witnesses to be present.\n\nHowever, if you have already submitted the documents and the police have requested witnesses to be present, it is important to comply with their request to avoid any delays or complications. If you are uncomfortable with this requirement, you should communicate with the police to understand their reasons and seek alternative arrangements if possible.\n\nIn general, the submission of documents should be handled by the parties concerned, and witnesses are not usually required to be present for such procedures. If you have any doubts or concerns, it is advisable to seek clarification from the police or consult with a legal professional to ensure that all procedures are followed correctly.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1587,
+  "eval_count": 192,
+  "answer_char_count": 1120,
+  "generation_time_seconds": 62.434,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_682__chunk_00013",
+      "source_filename": "doc_682.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.286971,
+      "question_id": "ts2_q_081"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_6997__chunk_00005",
+      "source_filename": "doc_6997.txt",
+      "document_type": "Legal Article",
+      "chunk_index": 5,
+      "distance": 0.308745,
+      "question_id": "ts2_q_081"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_2932__chunk_00006",
+      "source_filename": "doc_2932.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.309358,
+      "question_id": "ts2_q_081"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_1848__chunk_00063",
+      "source_filename": "doc_1848.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 63,
+      "distance": 0.296806,
+      "question_id": "ts2_q_081"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_6472__chunk_00690",
+      "source_filename": "doc_6472.txt",
+      "document_type": "Indian Statute / Act",
+      "chunk_index": 690,
+      "distance": 0.30767,
+      "question_id": "ts2_q_081"
+    }
+  ]
+}

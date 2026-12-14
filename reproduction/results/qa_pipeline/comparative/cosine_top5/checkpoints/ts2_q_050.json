@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_050",
+  "question": "Recently I Had Sex With Call Girl Now Some Random People Are Calling Me And Blackmailing Me That I Will Ruin Your Carrier Blah Blah They Are Having My Location And They're Saying That They Will Send Police Etc",
+  "answer": "It sounds like you are in a very distressing situation. The threats and blackmail you are receiving are concerning and could be illegal. Here are some steps you should consider taking:\n\n1. **Document Everything**: Keep a record of all communications, including dates, times, and any evidence of threats. This includes screenshots, recordings, and emails.\n\n2. **Report to the Police**: Contact the police immediately. Provide them with all the information you have gathered. They can take a statement and investigate the situation.\n\n3. **Seek Legal Advice**: Consult with a lawyer who can provide you with legal advice and help you understand your rights and options. They can also assist in drafting a restraining order or other legal documents if necessary.\n\n4. **Protect Your Privacy**: Change your phone number and take steps to secure your online presence. This might include changing passwords, securing your social media accounts, and avoiding sharing personal information.\n\n5. **Support System**: Reach out to friends, family, or support groups for emotional support. Sometimes talking to someone who understands what you are going through can be very helpful.\n\n6. **Avoid Responding**: Do not engage with the blackmailer or provide any more information. This could escalate the situation.\n\n7. **Consider a Restraining Order**: If you feel it is necessary, you can seek a restraining order to protect yourself from further harassment.\n\nGiven the sensitive nature of the situation, it is important to take these steps as soon as possible. Your safety and well-being are paramount.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1866,
+  "eval_count": 302,
+  "answer_char_count": 1586,
+  "generation_time_seconds": 81.597,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_522__chunk_00013",
+      "source_filename": "doc_522.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 13,
+      "distance": 0.354458,
+      "question_id": "ts2_q_050"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_3707__chunk_00002",
+      "source_filename": "doc_3707.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.357305,
+      "question_id": "ts2_q_050"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_835__chunk_00114",
+      "source_filename": "doc_835.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 114,
+      "distance": 0.357346,
+      "question_id": "ts2_q_050"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_2926__chunk_00006",
+      "source_filename": "doc_2926.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.362674,
+      "question_id": "ts2_q_050"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_3038__chunk_00008",
+      "source_filename": "doc_3038.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 8,
+      "distance": 0.384567,
+      "question_id": "ts2_q_050"
+    }
+  ]
+}

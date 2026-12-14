@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_087",
+  "question": "Sir Vac Iniated Trial Case In 2015 Against Me In A Trap Case. Since I Have Got Various Docs Thro Rti In Various Dept In Support Me They Got Irritated N Intentionally Filed 2nd Fir On Me In 2016 On D Grounds That I Got It Out Of My Influence As Well Fabricated By Inserting In The File Illegally During My Suspension Period. This I Don't Know. Now In 5/2021 They Transferred This Fir To Commissioner Of Disciplinary Proceedings With Additional Corruption Demand Charges. I Know They Intentionally Foisted This Case. Can I Move To Hc To Quash This On Merit?",
+  "answer": "Based on the information provided, it seems that the FIR against you was initially filed in 2015, and then in 2016, a second FIR was filed with additional corruption demands. The FIR was then transferred to the Commissioner of Disciplinary Proceedings in 2021. You are alleging that this second FIR was filed in a manner that was intentional and to fabricate evidence against you, and you are seeking to quash the FIR on merit.\n\nGiven the context, you have a strong case to argue that the FIR was filed in a manner that was not in accordance with the law and that it was done with the intention to fabricate evidence. You have also provided various documents from RTI applications in support of your case.\n\nHere are some steps you can consider:\n\n1. **Legal Advice**: It is crucial to seek legal advice from a qualified lawyer who specializes in criminal law and can provide you with a detailed analysis of your case. They can help you prepare a strong legal argument and possibly draft a petition to the High Court.\n\n2. **Drafting a Petition**: You can draft a petition to the High Court under Section 482 of the Code of Criminal Procedure (CrPC) to quash the FIR. The petition should clearly state the grounds on which you are seeking quashing, including the allegations of fabrication and intentional filing of the FIR.\n\n3. **Evidence**: You should present all the documents and evidence that you have obtained from RTI applications. These documents can be crucial in supporting your argument that the FIR was fabricated and filed in a manner that is not in accordance with the law.\n\n4. **Legal Representation**: It is advisable to have a lawyer who can represent you in court. They can help you navigate the legal process and present your case effectively.\n\n5. **Preparation for Hearing**: Be prepared for the hearing. You should be ready to explain your case, present your evidence, and argue your points. It is also important to be ready to address any questions or objections that the court might raise.\n\n6. **Consider Other Remedies**: While you are considering filing a petition to quash the FIR, you might also consider filing a writ petition under Article 32 of the Indian Constitution to seek a direction from the Supreme Court to quash the FIR. This is a higher court and might be more effective in your case.\n\nIn summary, you can move to the High Court to quash the FIR on merit, provided you have strong evidence and a well-argued case. It is advisable to seek legal advice and prepare a robust petition.",
+  "retrieval_method": "cosine",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1990,
+  "eval_count": 526,
+  "answer_char_count": 2518,
+  "generation_time_seconds": 105.743,
+  "error_message": "",
+  "config_fingerprint": "87391731b470eb3bd83fb7d28b9cf115b00c1638008d72567a7a295c997e2a1a",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_3371__chunk_00009",
+      "source_filename": "doc_3371.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.235105,
+      "question_id": "ts2_q_087"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5959__chunk_00004",
+      "source_filename": "doc_5959.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 4,
+      "distance": 0.238303,
+      "question_id": "ts2_q_087"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_4381__chunk_00009",
+      "source_filename": "doc_4381.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 9,
+      "distance": 0.247657,
+      "question_id": "ts2_q_087"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_5434__chunk_00002",
+      "source_filename": "doc_5434.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.249717,
+      "question_id": "ts2_q_087"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_2904__chunk_00002",
+      "source_filename": "doc_2904.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.249717,
+      "question_id": "ts2_q_087"
+    }
+  ]
+}

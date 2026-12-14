@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_014",
+  "question": "A Girl Is Threatening To Implicate Me In A False Case..can I Apply For Anticipatory Bail...what Do I Need To Write In The Application For Anticipatory Bail...because I Don't Know In Which Case The Girl Is Threatening To Implicate.. That Girl Can Implicate Me In Any Non-bailable Case... Please Help Me",
+  "answer": "Based on the context provided and the legal principles outlined in the PC, here is a suggested approach for your anticipatory bail application:\n\n---\n\n**Application for Anticipatory Bail**\n\n**To the Hon'ble [Name of the Court],**\n\n**Subject: Application for Anticipatory Bail**\n\n**1. Introduction**\n\nI, [Your Full Name], [Your Occupation], residing at [Your Address], hereby apply for anticipatory bail under Section 438 of the Code of Criminal Procedure, 1973 (Cr. PC).\n\n**2. Facts and Grounds for Application**\n\nI am currently facing a threat from [Name of the Girl], who has threatened to implicate me in a false case. The girl's threat is vague and not specific to any particular case or offense. However, she has indicated that she may implicate me in any non-bailable case, which could include any offense under the Indian Penal Code (IPC) or any other relevant statutes.\n\n**3. Basis for Anticipatory Bail**\n\nThe application for anticipatory bail is based on the following grounds:\n\n- The girl's threat is based on vague and general allegations, not specific to any particular offense or case.\n- The girl has not provided concrete facts or specific details regarding the offense or the case she intends to implicate me in.\n- The girl's threat is not based on any concrete facts or specific allegations, but rather on a general apprehension or suspicion.\n\n**4. Reason for Anticipatory Bail**\n\nGiven the vague and general nature of the girl's threat, the court should consider the gravity and seriousness of the potential threat. The court should also consider the need to prevent any undue influence or coercion on the girl's part, which could lead to her fabricating or exaggerating the allegations against me.\n\n**5. Request for Anticipatory Bail**\n\nI respectfully request the court to grant me anticipatory bail, pending the final disposal of the application, so that I can present my version of the facts and address the court's concerns regarding the girl's threat.\n\n**6. Conclusion**\n\nI humbly request the court to consider the above application and grant me anticipatory bail, with the understanding that I will be available for further proceedings as required by the court.\n\n---\n\n**Your Name**\n\n**Date**\n\n---\n\nPlease note that this is a general template and should be tailored to your specific circumstances. It is advisable to consult with a legal expert or a lawyer to ensure that your application is comprehensive and legally sound.",
+  "retrieval_method": "cosine",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 710,
+  "eval_count": 506,
+  "answer_char_count": 2446,
+  "generation_time_seconds": 62.394,
+  "error_message": "",
+  "config_fingerprint": "5922584f8ddfb563d409c9844994c588a522770b87eb5594b9afd51b4a22a547",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5410__chunk_00003",
+      "source_filename": "doc_5410.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.224392,
+      "question_id": "ts2_q_014"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_5970__chunk_00189",
+      "source_filename": "doc_5970.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 189,
+      "distance": 0.229732,
+      "question_id": "ts2_q_014"
+    }
+  ]
+}

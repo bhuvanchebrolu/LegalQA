@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_038",
+  "question": "We Had A Care Taker (i Assume To Be Juvenile) Who Ran Away With Clothes And Money. I Filed An Fir, Later Got Call From Ngo That She Was Recovered By Cwc. I Went For A Lawyer In The Meanwhile Who Suggested Me For An Anicipatory Bail. Please Advice What And How Can I Pursue Further So That My Career And Myself Are Not At Stake",
+  "answer": "Given the context of your situation, it seems you are dealing with a case where a care taker (assumed to be a juvenile) ran away with clothes and money. You have already filed a FIR and have received a call from an NGO indicating that the care taker has been recovered by the CWC (Central Work Coordination Committee). You have also consulted a lawyer who has suggested you pursue an anticipatory bail.\n\nHere\u2019s a step-by-step approach to pursue further:\n\n### Step 1: Understand the Legal Framework\n- **Anticipatory Bail**: This is a preventive measure where a person is granted bail before a final decision is made on their case. It is often granted when there is a risk that the person might abscond or evade justice.\n- **CWC (Central Work Coordination Committee)**: This is a government body that deals with the rehabilitation of children who have run away from home or are in need of care and protection.\n\n### Step 2: Document Your Case\n- **FIR**: Ensure you have a copy of the FIR and any related documents.\n- **CWC Recovery Report**: Obtain a copy of the report from the CWC indicating that the care taker has been recovered.\n- **Consultation with Lawyer**: Have a detailed conversation with your lawyer to understand the legal implications and the steps to be taken.\n\n### Step 3: File an Application for Anticipatory Bail\n- **Application**: Draft an application for anticipatory bail. This should include:\n  - A brief summary of the case.\n  - The reasons why you believe you should be granted bail.\n  - Any relevant documents (FIR, CWC report, etc.).\n  - The grounds for anticipatory bail, such as the risk of the care taker absconding or evading justice.\n- **Submit the Application**: Submit the application to the court. Ensure you provide all necessary documents and evidence.\n\n### Step 4: Attend Court\n- **Court Appearance**: Attend the court hearing where your application for anticipatory bail will be discussed. Be prepared to explain your case and the reasons why you believe you should be granted bail.\n- **Legal Representation**: If you have a lawyer, ensure they are present at the court hearing to support your case.\n\n### Step 5: Monitor the Case\n- **Follow Up**: After submitting the application, keep track of the progress of your case. Monitor any further developments and ensure you are informed about the court\u2019s decision.\n- **Legal Advice**: If you have any concerns or if the court does not grant the anticipatory bail, consult your lawyer for further advice.\n\n### Step 6: Consider Other Options\n- **Temporary Custody**: If the court does not grant anticipatory bail, you might consider seeking temporary custody of the care taker. This could involve filing a petition for custody in the family court.\n- **Legal Proceedings**: If the care taker absconds or evades justice, you may need to pursue legal proceedings to recover the care taker and ensure they are brought back under proper supervision.\n\n### Conclusion\n- **Legal Advice**: It is crucial to have legal advice throughout this process. Your lawyer can provide guidance based on the specific details of your case and the laws in your jurisdiction.\n- **Support**: Ensure you have support from family, friends, and any relevant NGOs to help you navigate this situation.\n\nBy following these steps, you can ensure that your case is handled appropriately and that your career and personal interests are protected.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1780,
+  "eval_count": 708,
+  "answer_char_count": 3391,
+  "generation_time_seconds": 106.346,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_5805__chunk_00001",
+      "source_filename": "doc_5805.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.259288,
+      "question_id": "ts2_q_038"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_4846__chunk_00002",
+      "source_filename": "doc_4846.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 2,
+      "distance": 0.272675,
+      "question_id": "ts2_q_038"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_795__chunk_00023",
+      "source_filename": "doc_795.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 23,
+      "distance": 0.266149,
+      "question_id": "ts2_q_038"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_372__chunk_00006",
+      "source_filename": "doc_372.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.284956,
+      "question_id": "ts2_q_038"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4680__chunk_00014",
+      "source_filename": "doc_4680.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 14,
+      "distance": 0.278585,
+      "question_id": "ts2_q_038"
+    }
+  ]
+}

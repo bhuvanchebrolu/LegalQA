@@ -1,0 +1,68 @@
+{
+  "question_id": "ts2_q_070",
+  "question": "Sbi Credit Card Used Fraudulently Multiple Times Consecutively In Flipkart To Order Apple Store Gift Cards. (card Was Stored In Flipkart Account) Otp Received In My Phone And Amount Directly Deducted From My Card. Sbi Customer Care Is Saying Dispute Is Not In My Favour Now. How Do I Go About This To Not Be Liable For These Transactions. Complaint Lodged On Same Day To Bank Card And Also To Flipkart. Complaint Lodged On Cybercrime Portal The Next Day",
+  "answer": "I understand you're dealing with a complex situation involving fraudulent use of your SBI credit card to purchase Apple Store gift cards from Flipkart. Here\u2019s a step-by-step approach to address this issue:\n\n### Step 1: Verify the Transactions\n- **Review Your Statements:** Check your SBI credit card statement for any unauthorized transactions. Ensure you have a clear understanding of the transactions that were made.\n- **Contact SBI Credit Card Customer Care:** Reach out to SBI Credit Card customer care to confirm the legitimacy of the transactions. They may need to review the transactions with Flipkart and Apple Store.\n\n### Step 2: Contact Flipkart\n- **Contact Flipkart Support:** Reach out to Flipkart\u2019s customer support. Explain the situation and request them to investigate the transactions. They may need to verify the transactions with Apple Store.\n- **Request Refund:** Ask Flipkart to refund the amount directly to your SBI credit card. If they are unable to do so, request them to issue a refund to your bank account.\n\n### Step 3: Report to Cybercrime Portal\n- **Report to Cybercrime Portal:** Since the transactions were fraudulent, you can report this to the cybercrime portal. Provide all the necessary details including the transaction dates, amounts, and any evidence you have (like screenshots, transaction receipts, etc.).\n- **File a Complaint with the Police:** If the cybercrime portal does not resolve the issue, you may need to file a complaint with your local police station. Provide them with all the details and evidence you have.\n\n### Step 4: Legal Advice\n- **Seek Legal Advice:** Given the complexity of the situation, it might be wise to seek legal advice. A lawyer specializing in cybercrime and fraud can provide you with guidance on your rights and the best course of action.\n- **Consider Filing a Complaint with the SEBI (Securities and Exchange Board of India):** If the fraud involves the use of your credit card to purchase Apple Store gift cards, you might also consider filing a complaint with SEBI, as this could be a case of misuse of financial instruments.\n\n### Step 5: Monitor Your Credit Score\n- **Monitor Your Credit Score:** Fraudulent transactions can affect your credit score. Keep an eye on your credit report and take necessary steps to improve it if needed.\n\n### Step 6: Prevent Future Incidents\n- **Change Your PIN and Security Questions:** To prevent future unauthorized transactions, change your credit card PIN and security questions.\n- **Enable Fraud Alerts:** Enable fraud alerts with your bank and credit card issuer to get alerts for any suspicious activity.\n\n### Summary\n- **Contact SBI Credit Card:** To verify and resolve the transactions.\n- **Contact Flipkart:** To request a refund or resolution.\n- **Report to Cybercrime Portal:** To ensure the issue is taken seriously.\n- **Seek Legal Advice:** For comprehensive guidance.\n- **Monitor Your Credit Score:** To protect your financial health.\n\nThis approach should help you navigate through the fraudulent transactions and ensure you are not liable for them.",
+  "retrieval_method": "mmr",
+  "context_top_k": 5,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 1568,
+  "eval_count": 619,
+  "answer_char_count": 3073,
+  "generation_time_seconds": 89.907,
+  "error_message": "",
+  "config_fingerprint": "40a6e462b33e5bd0fd5b5ead538063546070db5294e0125a38e53b4d42453f28",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_4615__chunk_00001",
+      "source_filename": "doc_4615.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 1,
+      "distance": 0.300526,
+      "question_id": "ts2_q_070"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_2073__chunk_00005",
+      "source_filename": "doc_2073.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.321347,
+      "question_id": "ts2_q_070"
+    },
+    {
+      "rank": 3,
+      "chunk_id": "doc_2570__chunk_00005",
+      "source_filename": "doc_2570.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 5,
+      "distance": 0.32415,
+      "question_id": "ts2_q_070"
+    },
+    {
+      "rank": 4,
+      "chunk_id": "doc_6853__chunk_00045",
+      "source_filename": "doc_6853.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 45,
+      "distance": 0.323704,
+      "question_id": "ts2_q_070"
+    },
+    {
+      "rank": 5,
+      "chunk_id": "doc_4454__chunk_00006",
+      "source_filename": "doc_4454.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.32557,
+      "question_id": "ts2_q_070"
+    }
+  ]
+}

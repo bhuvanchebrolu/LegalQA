@@ -1,0 +1,41 @@
+{
+  "question_id": "ts2_q_094",
+  "question": "Respected Sir, I Have Been Lodged Under Ipc Section 420 And 66 D It Act. It Was A False Case. And I Was Acquitted From This Case By The Court. And Another I Have Been Lodged Under Ipc Section 380. It Was Also A False Case. I Was Also Acquitted From This Case Also. I Have Started Preparation Through Ilp For Upsc And State Government Examination. And I Am Constantly Facing A Dilemma And Agony Over Whether I Am Eligible For Upsc Or Not. Please Help Me Sir. And Please Tell Me What Should I Do? Is There Any Problem After Selection ?",
+  "answer": "Your situation is quite complex and emotional. Let's break down your concerns and provide some guidance.\n\n### Legal Status After Acquittal\n1. **Acquittal Under IPC Section 420 and 66D**: Since you were acquitted under these sections, it means the court did not find you guilty of the offenses you were accused of. This is a significant positive outcome, as it means the court did not believe you committed the offenses you were accused of.\n\n2. **Acquittal Under IPC Section 380**: Similarly, since you were acquitted under this section, it means the court did not find you guilty of the offenses you were accused of under this section as well.\n\n### Eligibility for UPSC and State Government Examinations\n- **UPSC**: The UPSC (Union Public Service Commission) does not consider acquittals in its selection process. An acquittal means the court did not find you guilty, which is a positive outcome. Therefore, you are eligible to apply for UPSC examinations.\n  \n- **State Government Examinations**: The eligibility for state government examinations is generally not affected by acquittals. However, it's always a good idea to check the specific eligibility criteria for each state and examination.\n\n### Preparation for UPSC\n- **Preparation**: You have started preparing for UPSC through ILP (Indian Leadership Programme). This is a good initiative, and you should continue with your preparation. The fact that you were acquitted under the IPC sections you were accused of does not affect your eligibility for UPSC, but it might affect your confidence and motivation.\n\n### Emotional and Psychological Support\n- **Emotional Support**: It's important to manage your emotions. The fact that you were acquitted is a significant positive step. You might want to seek support from friends, family, or professionals who can help you cope with the emotional impact of the acquittal.\n\n- **Career Planning**: Since you have been acquitted, you can focus on your career planning. You can consider roles that do not involve public service or where your acquittal will not be a significant factor.\n\n### Next Steps\n- **Continue Preparation**: Focus on your ILP and other UPSC preparation. Keep in mind that your acquittal is a positive outcome.\n- **Seek Guidance**: If you are still unsure, you might want to seek guidance from a legal expert or a counselor who can provide more personalized advice based on your specific situation.\n\nIn summary, your acquittal under IPC Sections 420, 66D, and 380 does not affect your eligibility for UPSC or state government examinations. You are eligible to apply for these examinations. Continue with your preparation and seek emotional support as needed.",
+  "retrieval_method": "mmr",
+  "context_top_k": 2,
+  "prompt_name": "original_stage2_rag",
+  "prompt_version": "1.0",
+  "model_name": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "generation_status": "ok",
+  "done_reason": "stop",
+  "prompt_eval_count": 761,
+  "eval_count": 551,
+  "answer_char_count": 2675,
+  "generation_time_seconds": 89.484,
+  "error_message": "",
+  "config_fingerprint": "1f18f0f1d43e6b8bb2e5f40a210a4fcfae354378847f4068d4d61b05c9936f7b",
+  "provenance": [
+    {
+      "rank": 1,
+      "chunk_id": "doc_273__chunk_00003",
+      "source_filename": "doc_273.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 3,
+      "distance": 0.265886,
+      "question_id": "ts2_q_094"
+    },
+    {
+      "rank": 2,
+      "chunk_id": "doc_1749__chunk_00006",
+      "source_filename": "doc_1749.txt",
+      "document_type": "Supreme Court Judgment",
+      "chunk_index": 6,
+      "distance": 0.274966,
+      "question_id": "ts2_q_094"
+    }
+  ]
+}
